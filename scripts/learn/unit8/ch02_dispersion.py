@@ -22,6 +22,15 @@ cv_a = 10 / 50 * 100
 cv_b = 6 / 40 * 100
 assert cv_a == 20 and cv_b == 15
 
+# Combined SD of two groups
+n1, m1, s1, n2, m2, s2 = 50, 60, 8, 50, 70, 6
+mc = (n1 * m1 + n2 * m2) / (n1 + n2)
+assert mc == 65
+var_c = (n1 * (s1 ** 2 + (m1 - mc) ** 2) + n2 * (s2 ** 2 + (m2 - mc) ** 2)) / (n1 + n2)
+assert var_c == 75
+sd_c = var_c ** 0.5
+close(sd_c, 8.66, 0.01)
+
 CHAPTER = chapter(
     "measures-of-dispersion", "Measures of Dispersion",
     "How spread out data are around their average: range and quartile deviation, mean deviation, variance and standard deviation, and the coefficient of variation for comparing spreads.",
@@ -77,6 +86,9 @@ CHAPTER = chapter(
                 ["Effect of extremes", "None", "Moderate", "Large (squares them)"],
                 ["Algebraic use", "Poor", "Poor (ignores signs)", "Good: combined SD, tests, regression"],
             ]),
+            table("Formulas for different series", ["Measure", "Individual", "Discrete / continuous"], [["Mean deviation", "Σ|x − A| ÷ N", "Σf|x − A| ÷ Σf (m for mid-points)"], ["Variance", "Σ(x − x̄)² ÷ N", "Σf(x − x̄)² ÷ Σf; by step deviations [Σfd′² ÷ N − (Σfd′ ÷ N)²] × i²"], ["Standard deviation", "√variance", "√variance"]]),
+            p(f"<b>Combined SD.</b> Two sections of 50 students score a mean of 60 (SD 8) and 70 (SD 6). The combined mean is 65. Combined variance = [50(8² + 5²) + 50(6² + 5²)] ÷ 100 = {var_c:.0f}, so the combined SD is √{var_c:.0f} = {sd_c:.2f}, larger than either group’s SD because the two means differ."),
+            mix("Don’t write QD = ⅔ MD.", "Some notes give that. From QD : MD : SD ≈ 10 : 12 : 15, QD ≈ ⅚ MD and QD ≈ ⅔ SD, while MD ≈ ⅘ SD. These hold only for normal or near-normal data."),
             mix("Don’t compare variances in different units directly.", "Variance is in squared units (rupees²). Standard deviation is back in the original units, which is why it is reported."),
             b("Where it breaks.", "SD gives great weight to extreme values because it squares deviations. For heavily skewed data, QD or MD may describe the typical spread better."),
             b("For exams.", "SD is the most widely used measure; it is unaffected by a change of origin (adding a constant) but affected by a change of scale (multiplying by a constant). MD is least when taken about the median."),

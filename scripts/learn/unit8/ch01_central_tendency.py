@@ -25,6 +25,20 @@ close(hm, 48)
 close(gm, 48.99, 0.01)
 close(am * hm, gm ** 2, 1e-6)
 
+# Grouped data: daily sales of a tea stall over 40 days
+classes = [(0, 10, 5), (10, 20, 8), (20, 30, 12), (30, 40, 10), (40, 50, 5)]
+N = sum(f for *_, f in classes)
+assert N == 40
+g_mean = sum((lo + hi) / 2 * f for lo, hi, f in classes) / N
+assert g_mean == 25.5
+# median class: cumulative frequency first reaches N/2 = 20 in 20-30 (cf before it 13)
+g_median = 20 + (N / 2 - 13) / 12 * 10
+close(g_median, 25.83, 0.01)
+# modal class 20-30: f1 = 12, f0 = 8, f2 = 10
+g_mode = 20 + (12 - 8) / (2 * 12 - 8 - 10) * 10
+close(g_mode, 26.67, 0.01)
+close(3 * g_median - 2 * g_mean, 26.5, 0.01)
+
 CHAPTER = chapter(
     "measures-of-central-tendency", "Measures of Central Tendency",
     "One number that stands for a whole set of data: the arithmetic and weighted means, the median and mode, and the geometric and harmonic means for rates and ratios.",
@@ -44,6 +58,8 @@ CHAPTER = chapter(
                 ["Algebraic", "Combined mean of groups can be calculated from group means"],
                 ["Sensitive to extremes", "One very large value pulls it up"],
             ]),
+            table("Mean for different kinds of series", ["Series", "Formula"], [["Individual", "x̄ = Σx ÷ N"], ["Discrete (with frequencies)", "x̄ = Σfx ÷ Σf"], ["Continuous (classes)", "x̄ = Σfm ÷ Σf, where m is the mid-point; or by step deviations, x̄ = A + (Σfd′ ÷ Σf) × i, with d′ = (m − A) ÷ i"]]),
+            table("Mathematical and positional averages", ["Basis", "Mathematical averages", "Positional averages"], [["Examples", "Arithmetic, geometric and harmonic mean", "Median, quartiles, percentiles, mode"], ["How found", "By formula, using every value", "By position in ordered data, or by frequency"], ["Extreme values", "Strongly affected (AM most)", "Little or not affected"], ["Further algebra", "Usable in variance, correlation, regression", "Not usable"], ["Best for", "Symmetric numeric data", "Skewed, ranked or open-ended data"]]),
             mix("Don’t use a simple mean when items differ in importance.", "Averaging prices of rice and saffron without weighting by quantity bought gives a meaningless “average price”. Price indices use weighted means for this reason."),
             b("Where it breaks.", "Extreme values distort it, and it cannot be found for open-ended classes or for qualitative data such as colours or opinions."),
             b("For exams.", "Mean of a frequency table = Σfx ÷ Σf. Combined mean = (n₁x̄₁ + n₂x̄₂) ÷ (n₁ + n₂)."),
@@ -85,6 +101,8 @@ CHAPTER = chapter(
                 ["Median", "Data are skewed (incomes, house prices)", "Ignores the size of other values"],
                 ["Mode", "Most common item matters (sizes, brands)", "May not exist or may not be unique"],
             ]),
+            p(f"<b>Grouped data.</b> A tea stall’s daily sales over 40 days fall in classes 0–10 (5 days), 10–20 (8), 20–30 (12), 30–40 (10) and 40–50 (5). Mean = Σfm ÷ N = 1,020 ÷ 40 = {g_mean}. Median: N ÷ 2 = 20 falls in the 20–30 class (cumulative frequency before it 13), so Median = L + [(N/2 − cf) ÷ f] × i = 20 + (7 ÷ 12) × 10 = {g_median:.2f}. Mode: the modal class is 20–30, so Mode = L + [(f₁ − f₀) ÷ (2f₁ − f₀ − f₂)] × i = 20 + (4 ÷ 6) × 10 = {g_mode:.2f}. The empirical rule gives 3 × {g_median:.2f} − 2 × {g_mean} = {3 * g_median - 2 * g_mean:.2f}, close to the computed mode."),
+            table("Mean, median and mode compared", ["Basis", "Mean", "Median", "Mode"], [["Found by", "All values, by formula", "Position in ordered data", "Highest frequency"], ["Extreme values", "Highly affected", "Not affected", "Not affected"], ["Data type", "Quantitative", "Ordinal or ranked as well", "Nominal or categorical as well"], ["Unique?", "Always", "Always", "Not always; may be several or none"], ["Further algebra", "Yes", "No", "No"], ["Typical use", "Average marks or output", "Median income or age", "Most popular product or size"]]),
             mix("Don’t forget to sort before finding the median.", "The middle of the list as written is not the median unless the list is in order."),
             b("Where it breaks.", "The median and mode cannot be combined across groups algebraically, and the empirical relation holds only for moderately skewed data."),
             b("For exams.", "Median and mode are positional averages, not affected by extreme values. Mode can be found graphically from a histogram; median from an ogive."),
@@ -126,6 +144,8 @@ CHAPTER = chapter(
             ]),
             eq("AM ≥ GM ≥ HM; for two values, GM² = AM × HM"),
             p(f"Check: 50 × 48 = 2,400 = (√2,400)² = {gm:.2f}²."),
+            table("Formulas and uses", ["Mean", "Formula", "Best for", "Weakness"], [["Geometric", "G = (Πx)^(1/N); log G = Σlog x ÷ N (grouped: Σf log x ÷ N)", "Growth rates, index numbers, finance", "No zero or negative values"], ["Harmonic", "H = N ÷ Σ(1/x) (grouped: N ÷ Σ(f/x))", "Speed, time and rate problems", "Very sensitive to small values"], ["Weighted", "Σwx ÷ Σw", "Index numbers, composite scores, grades", "Misleading if weights are wrong"]]),
+            mix("Don’t file quartile or percentile deviation under central tendency.", "Some notes list them with the averages. They measure spread, not the centre, and belong with the measures of dispersion in the next chapter."),
             mix("Don’t average percentage growth rates with the arithmetic mean.", "Growth compounds. A 50% fall followed by a 50% rise leaves you at 75% of where you started, though the arithmetic average change is 0%."),
             b("Where it breaks.", "The GM cannot be found if any value is zero or negative. The HM gives heavy weight to small values."),
             b("For exams.", "GM for rates of growth, index numbers and ratios; HM for speeds, prices per unit when equal amounts are spent. AM ≥ GM ≥ HM; AM × HM = GM² for two numbers."),
