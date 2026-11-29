@@ -1,0 +1,1381 @@
+[
+ {
+  "id": "absolute-advantage",
+  "letter": "A",
+  "term": "Absolute Advantage",
+  "def": "Adam Smith's idea that a country gains by specialising in goods it can produce using fewer resources than others, and trading for everything else.",
+  "chapter": 2
+ },
+ {
+  "id": "accommodating-transactions",
+  "letter": "A",
+  "term": "Accommodating Transactions",
+  "def": "Balance of Payments items undertaken to finance a deficit or surplus, such as IMF support or changes in forex reserves. Also called 'below the line' items.",
+  "chapter": 3
+ },
+ {
+  "id": "agreement-on-agriculture-aoa",
+  "letter": "A",
+  "term": "Agreement on Agriculture (AoA)",
+  "def": "A 1995 WTO agreement that disciplines farm trade through three pillars: market access, domestic support and export competition.",
+  "chapter": 6
+ },
+ {
+  "id": "amber-box",
+  "letter": "A",
+  "term": "Amber Box",
+  "def": "Domestic farm subsidies that distort production and trade, so they are subject to reduction commitments under the AoA.",
+  "chapter": 6
+ },
+ {
+  "id": "anti-dumping-duty",
+  "letter": "A",
+  "term": "Anti-dumping Duty",
+  "def": "An extra import duty imposed on dumped goods, permitted only after an investigation shows dumping has caused material injury to domestic producers.",
+  "chapter": 6
+ },
+ {
+  "id": "artificial-intelligence-ai",
+  "letter": "A",
+  "term": "Artificial Intelligence (AI)",
+  "def": "Software that performs tasks needing human-like intelligence, such as learning, prediction and decision-making.",
+  "chapter": 8
+ },
+ {
+  "id": "asean",
+  "letter": "A",
+  "term": "ASEAN",
+  "def": "Association of Southeast Asian Nations, a regional grouping cited as an example of political and trade-agreement drivers of globalization.",
+  "chapter": 1
+ },
+ {
+  "id": "autonomous-transactions",
+  "letter": "A",
+  "term": "Autonomous Transactions",
+  "def": "Balance of Payments items undertaken independently of the BoP position, such as exports, imports and private investment. Also called 'above the line' items.",
+  "chapter": 3
+ },
+ {
+  "id": "balance-of-payments-bop",
+  "letter": "B",
+  "term": "Balance of Payments (BoP)",
+  "def": "A systematic record of all economic transactions between a country's residents and the rest of the world during a period, usually a year.",
+  "chapter": 3
+ },
+ {
+  "id": "balance-of-trade-bot",
+  "letter": "B",
+  "term": "Balance of Trade (BOT)",
+  "def": "The difference between a country's exports and imports of physical goods. It is the main part of the current account.",
+  "chapter": 3
+ },
+ {
+  "id": "bali-package-2013",
+  "letter": "B",
+  "term": "Bali Package (2013)",
+  "def": "A WTO package of decisions that includes the Trade Facilitation Agreement, food-security stockholding flexibility and better market access for LDCs.",
+  "chapter": 6
+ },
+ {
+  "id": "big-data",
+  "letter": "B",
+  "term": "Big Data",
+  "def": "Data sets too large, fast-moving or varied for traditional tools, analysed to find patterns and insights.",
+  "chapter": 8
+ },
+ {
+  "id": "bill-of-entry",
+  "letter": "B",
+  "term": "Bill of Entry",
+  "def": "The import customs document filed by the importer to declare goods, pay duties and obtain release of the consignment.",
+  "chapter": 5
+ },
+ {
+  "id": "bill-of-lading",
+  "letter": "B",
+  "term": "Bill of Lading",
+  "def": "A document issued by the carrier that acts as evidence of shipment and as the transport document for goods.",
+  "chapter": 5
+ },
+ {
+  "id": "blue-box",
+  "letter": "B",
+  "term": "Blue Box",
+  "def": "Farm subsidies tied to production-limiting programmes, so they are treated as less trade-distorting under the AoA.",
+  "chapter": 6
+ },
+ {
+  "id": "bop-deficit",
+  "letter": "B",
+  "term": "BoP Deficit",
+  "def": "A situation in which payments exceed receipts, creating external debt and possibly causing currency depreciation and inflation.",
+  "chapter": 3
+ },
+ {
+  "id": "bop-surplus",
+  "letter": "B",
+  "term": "BoP Surplus",
+  "def": "A situation in which receipts exceed payments, so foreign reserves build up and the currency tends to strengthen.",
+  "chapter": 3
+ },
+ {
+  "id": "bretton-woods",
+  "letter": "B",
+  "term": "Bretton Woods",
+  "def": "The 1944 conference that set up the post-war monetary order and led to the creation of the IMF and the World Bank.",
+  "chapter": 7
+ },
+ {
+  "id": "capital-account",
+  "letter": "C",
+  "term": "Capital Account",
+  "def": "The BoP account recording capital transfers and transactions in non-produced, non-financial assets. Debt forgiveness and migrant transfers are examples.",
+  "chapter": 3
+ },
+ {
+  "id": "capital-inflows",
+  "letter": "C",
+  "term": "Capital Inflows",
+  "def": "Foreign investment and external borrowing that bring foreign exchange into a country, used as a measure to correct BoP disequilibrium.",
+  "chapter": 3
+ },
+ {
+  "id": "certificate-of-origin",
+  "letter": "C",
+  "term": "Certificate of Origin",
+  "def": "A document that identifies the country where goods were produced, often needed for customs treatment and tariff benefits.",
+  "chapter": 5
+ },
+ {
+  "id": "cif-cost-insurance-and-freight",
+  "letter": "C",
+  "term": "CIF (Cost, Insurance and Freight)",
+  "def": "An international delivery term under which the seller pays the cost of goods, insurance and freight to the destination port.",
+  "chapter": 5
+ },
+ {
+  "id": "commercial-invoice",
+  "letter": "C",
+  "term": "Commercial Invoice",
+  "def": "The seller's bill that states the goods, their price and the sale terms; it is used in both export and import customs clearance.",
+  "chapter": 5
+ },
+ {
+  "id": "communication-driven-dss",
+  "letter": "C",
+  "term": "Communication-driven DSS",
+  "def": "A decision support system that supports group collaboration and joint decision-making among several users.",
+  "chapter": 8
+ },
+ {
+  "id": "comparative-advantage",
+  "letter": "C",
+  "term": "Comparative Advantage",
+  "def": "David Ricardo's principle that trade benefits both countries when each specialises in goods with the lowest opportunity cost, even if one country is more efficient in everything.",
+  "chapter": 2
+ },
+ {
+  "id": "conditionality",
+  "letter": "C",
+  "term": "Conditionality",
+  "def": "The policy conditions an IMF borrower must accept in return for financial support; it is often criticised as harsh and austerity-promoting.",
+  "chapter": 7
+ },
+ {
+  "id": "conglomerate-fdi",
+  "letter": "C",
+  "term": "Conglomerate FDI",
+  "def": "Investment abroad in a business unrelated to the investor’s existing business at home, usually to diversify.",
+  "chapter": 4
+ },
+ {
+  "id": "consular-invoice",
+  "letter": "C",
+  "term": "Consular Invoice",
+  "def": "An invoice certified by the importing country's consulate in the exporter's country, required by some countries for customs purposes.",
+  "chapter": 5
+ },
+ {
+  "id": "contract-production",
+  "letter": "C",
+  "term": "Contract Production",
+  "def": "An entry mode in which a firm has a local manufacturer in the foreign market produce goods for it, without making equity investment.",
+  "chapter": 1
+ },
+ {
+  "id": "country-similarity-theory",
+  "letter": "C",
+  "term": "Country Similarity Theory",
+  "def": "Staffan Linder's theory that countries with similar income levels and consumer preferences trade manufactured goods with each other (intra-industry trade).",
+  "chapter": 2
+ },
+ {
+  "id": "cultural-environment",
+  "letter": "C",
+  "term": "Cultural Environment",
+  "def": "The language, religion, values and social norms of a foreign market, including Hofstede's dimensions, which shape consumer behaviour and product acceptance.",
+  "chapter": 1
+ },
+ {
+  "id": "currency-basket",
+  "letter": "C",
+  "term": "Currency Basket",
+  "def": "The group of five currencies that determine the SDR's value: the US dollar, euro, Chinese renminbi, Japanese yen and British pound.",
+  "chapter": 7
+ },
+ {
+  "id": "currency-depreciation",
+  "letter": "C",
+  "term": "Currency Depreciation",
+  "def": "A market-driven fall in a currency's value under a floating exchange-rate system, which makes exports cheaper and imports costlier.",
+  "chapter": 3
+ },
+ {
+  "id": "current-account-balance-of-payments",
+  "letter": "C",
+  "term": "Current Account (balance of payments)",
+  "def": "The BoP account that records trade in goods and services, primary income (profits, dividends, interest) and transfers such as remittances.",
+  "chapter": 3
+ },
+ {
+  "id": "customer-segmentation",
+  "letter": "C",
+  "term": "Customer Segmentation",
+  "def": "A data-mining application that groups customers with similar traits or behaviour so that marketing can be targeted.",
+  "chapter": 9
+ },
+ {
+  "id": "customs-clearance",
+  "letter": "C",
+  "term": "Customs Clearance",
+  "def": "The process of filing the required documents (a Shipping Bill for exports, a Bill of Entry for imports), paying duties and getting goods released by customs.",
+  "chapter": 5
+ },
+ {
+  "id": "cyclical-disequilibrium",
+  "letter": "C",
+  "term": "Cyclical Disequilibrium",
+  "def": "A BoP imbalance that arises from booms, recessions and trade cycles in the economy.",
+  "chapter": 3
+ },
+ {
+  "id": "data-mining",
+  "letter": "D",
+  "term": "Data Mining",
+  "def": "The use of statistical techniques, algorithms and machine learning to uncover hidden patterns, relationships and trends in large datasets.",
+  "chapter": 9
+ },
+ {
+  "id": "data-warehouse",
+  "letter": "D",
+  "term": "Data Warehouse",
+  "def": "A central repository that integrates, cleans and stores data from many sources for analysis and decision-making. It holds historical data and works as a corporate memory bank.",
+  "chapter": 9
+ },
+ {
+  "id": "data-driven-dss",
+  "letter": "D",
+  "term": "Data-driven DSS",
+  "def": "A decision support system that relies on large databases and business intelligence tools to support decisions.",
+  "chapter": 8
+ },
+ {
+  "id": "decision-support-system-dss",
+  "letter": "D",
+  "term": "Decision Support System (DSS)",
+  "def": "An interactive system that combines data, analytical models and the user's judgement to support complex, non-routine decisions. It supports managers rather than replacing them.",
+  "chapter": 8
+ },
+ {
+  "id": "demonstration-effect",
+  "letter": "D",
+  "term": "Demonstration Effect",
+  "def": "A social cause of BoP disequilibrium in which people imitate foreign lifestyles and luxury consumption, pushing up imports.",
+  "chapter": 3
+ },
+ {
+  "id": "depreciation-vs-devaluation",
+  "letter": "D",
+  "term": "Depreciation vs Devaluation",
+  "def": "Depreciation is a market-driven, unplanned fall in currency value under floating rates, whereas devaluation is a deliberate official reduction under fixed or pegged rates.",
+  "chapter": 3
+ },
+ {
+  "id": "devaluation",
+  "letter": "D",
+  "term": "Devaluation",
+  "def": "An official, deliberate reduction in a currency's value under a fixed or pegged exchange-rate regime, such as China's yuan devaluation in 2015.",
+  "chapter": 3
+ },
+ {
+  "id": "diffusion",
+  "letter": "D",
+  "term": "Diffusion",
+  "def": "The third stage of technological change, in which a new technology spreads and is adopted widely.",
+  "chapter": 9
+ },
+ {
+  "id": "directorate-general-of-foreign-trade-dgft",
+  "letter": "D",
+  "term": "Directorate General of Foreign Trade (DGFT)",
+  "def": "The Indian authority that implements and monitors the export-import (EXIM) policy.",
+  "chapter": 5
+ },
+ {
+  "id": "disequilibrium-bop",
+  "letter": "D",
+  "term": "Disequilibrium (BoP)",
+  "def": "A persistent external imbalance in the BoP that may point to underlying structural or policy weaknesses.",
+  "chapter": 3
+ },
+ {
+  "id": "dispute-settlement-body-dsb",
+  "letter": "D",
+  "term": "Dispute Settlement Body (DSB)",
+  "def": "The WTO body, which is the General Council in another capacity, that handles the settlement of trade disputes between members.",
+  "chapter": 6
+ },
+ {
+  "id": "document-driven-dss",
+  "letter": "D",
+  "term": "Document-driven DSS",
+  "def": "A decision support system that draws on documents, emails and other unstructured data.",
+  "chapter": 8
+ },
+ {
+  "id": "documents-against-acceptance-d-a",
+  "letter": "D",
+  "term": "Documents against Acceptance (D/A)",
+  "def": "A payment term under which shipping documents are released when the importer accepts a bill of exchange payable at a later date.",
+  "chapter": 5
+ },
+ {
+  "id": "documents-against-payment-d-p",
+  "letter": "D",
+  "term": "Documents against Payment (D/P)",
+  "def": "A payment term under which shipping documents are handed to the importer only once payment is made.",
+  "chapter": 5
+ },
+ {
+  "id": "doha-declaration-2001",
+  "letter": "D",
+  "term": "Doha Declaration (2001)",
+  "def": "A WTO declaration confirming that TRIPS should not stop members from protecting public health, giving flexibility on access to medicines.",
+  "chapter": 6
+ },
+ {
+  "id": "domestic-companies",
+  "letter": "D",
+  "term": "Domestic Companies",
+  "def": "Firms that operate within a single country and focus on the local market.",
+  "chapter": 1
+ },
+ {
+  "id": "domestic-support",
+  "letter": "D",
+  "term": "Domestic Support",
+  "def": "Government subsidies and aid to farmers, which the AoA classifies into boxes (green, blue, amber) based on how much they distort trade.",
+  "chapter": 6
+ },
+ {
+  "id": "dumping",
+  "letter": "D",
+  "term": "Dumping",
+  "def": "Exporting a product at a price below its normal value in the exporter's home market.",
+  "chapter": 6
+ },
+ {
+  "id": "duty-drawback",
+  "letter": "D",
+  "term": "Duty Drawback",
+  "def": "A refund of eligible customs or excise duties paid on inputs or goods that are later exported.",
+  "chapter": 5
+ },
+ {
+  "id": "eclectic-paradigm-oli",
+  "letter": "E",
+  "term": "Eclectic Paradigm (OLI)",
+  "def": "John Dunning's framework explaining FDI through three combined advantages: Ownership, Location and Internalisation. FDI occurs when all three are present.",
+  "chapter": 4
+ },
+ {
+  "id": "economic-environment",
+  "letter": "E",
+  "term": "Economic Environment",
+  "def": "The economic conditions of a country, such as GDP, taxation, infrastructure and market size, which determine viability and profitability of doing business there.",
+  "chapter": 1
+ },
+ {
+  "id": "economies-of-scale-in-trade-theory",
+  "letter": "E",
+  "term": "Economies of Scale (in trade theory)",
+  "def": "Cost savings that come from producing in larger volumes. They explain trade under New Trade Theory and drive efficiency-seeking FDI.",
+  "chapter": 2
+ },
+ {
+  "id": "efficiency-seeking-fdi",
+  "letter": "E",
+  "term": "Efficiency-seeking FDI",
+  "def": "FDI undertaken to cut costs and gain economies of scale, for example by shifting production to lower-cost locations.",
+  "chapter": 4
+ },
+ {
+  "id": "enterprise-resource-planning-erp",
+  "letter": "E",
+  "term": "Enterprise Resource Planning (ERP)",
+  "def": "An integrated software system that links business functions such as finance, HR, inventory and sales on a common database.",
+  "chapter": 8
+ },
+ {
+  "id": "equilibrium-bop",
+  "letter": "E",
+  "term": "Equilibrium (BoP)",
+  "def": "A position in which total receipts and payments balance overall, after counting financing and reserve transactions.",
+  "chapter": 3
+ },
+ {
+  "id": "etl-process",
+  "letter": "E",
+  "term": "ETL Process",
+  "def": "Extract, Transform, Load: the sequence of pulling data from several sources, cleaning and standardising it, and loading it into a data warehouse, with periodic refreshing.",
+  "chapter": 9
+ },
+ {
+  "id": "exchange-controls",
+  "letter": "E",
+  "term": "Exchange Controls",
+  "def": "Government rules that regulate and ration foreign currency, usually reserving it for essential imports.",
+  "chapter": 3
+ },
+ {
+  "id": "exchange-rate-regime",
+  "letter": "E",
+  "term": "Exchange Rate Regime",
+  "def": "The system used to set a currency's value, such as floating, soft peg, hard peg or merged currency. Regimes differ in policy independence and in the forex reserves they need.",
+  "chapter": 3
+ },
+ {
+  "id": "exchange-rate-disequilibrium",
+  "letter": "E",
+  "term": "Exchange-rate Disequilibrium",
+  "def": "A BoP imbalance caused by an overvalued or undervalued currency.",
+  "chapter": 3
+ },
+ {
+  "id": "executive-information-system-eis",
+  "letter": "E",
+  "term": "Executive Information System (EIS)",
+  "def": "A system giving top management a quick overview of key business metrics to support strategic decisions.",
+  "chapter": 8
+ },
+ {
+  "id": "experience-curve",
+  "letter": "E",
+  "term": "Experience Curve",
+  "def": "The decline in unit cost as cumulative output grows and a firm learns by doing; it is a barrier to entry in Global Strategic Rivalry Theory.",
+  "chapter": 2
+ },
+ {
+  "id": "explicit-knowledge",
+  "letter": "E",
+  "term": "Explicit Knowledge",
+  "def": "Knowledge that is documented and easily shared, such as manuals, documents and procedures.",
+  "chapter": 9
+ },
+ {
+  "id": "export-competition",
+  "letter": "E",
+  "term": "Export Competition",
+  "def": "The AoA pillar that disciplines export subsidies and other measures that make farm exports artificially cheap.",
+  "chapter": 6
+ },
+ {
+  "id": "export-incentives",
+  "letter": "E",
+  "term": "Export Incentives",
+  "def": "Benefits given to exporters, such as duty drawback, to encourage exports.",
+  "chapter": 5
+ },
+ {
+  "id": "export-licence",
+  "letter": "E",
+  "term": "Export Licence",
+  "def": "Official authorisation required to export certain restricted goods.",
+  "chapter": 5
+ },
+ {
+  "id": "export-promotion",
+  "letter": "E",
+  "term": "Export Promotion",
+  "def": "Measures such as subsidies, tax concessions and export-processing zones that raise exports and help correct a BoP deficit.",
+  "chapter": 3
+ },
+ {
+  "id": "extended-fund-facility-eff",
+  "letter": "E",
+  "term": "Extended Fund Facility (EFF)",
+  "def": "An IMF facility giving medium-term support for persistent BoP problems, tied to structural reforms.",
+  "chapter": 7
+ },
+ {
+  "id": "factor-conditions",
+  "letter": "F",
+  "term": "Factor Conditions",
+  "def": "The first element of Porter's Diamond: a nation's skilled labour, infrastructure, capital and other inputs for competing in an industry.",
+  "chapter": 2
+ },
+ {
+  "id": "financial-account",
+  "letter": "F",
+  "term": "Financial Account",
+  "def": "The BoP account that records cross-border ownership of assets and liabilities, including FDI, FPI, loans, changes in forex reserves and SDRs held with the IMF.",
+  "chapter": 3
+ },
+ {
+  "id": "firm-strategy-structure-and-rivalry",
+  "letter": "F",
+  "term": "Firm Strategy, Structure and Rivalry",
+  "def": "A Porter's Diamond element stating that domestic competition and the way firms are organised push them to innovate.",
+  "chapter": 2
+ },
+ {
+  "id": "first-mover-advantage",
+  "letter": "F",
+  "term": "First-mover Advantage",
+  "def": "The benefit a firm gets by entering a market early, such as scale, a strong brand and network effects. New Trade Theory uses it to explain trade patterns.",
+  "chapter": 2
+ },
+ {
+  "id": "floating-exchange-rate",
+  "letter": "F",
+  "term": "Floating Exchange Rate",
+  "def": "A regime in which demand and supply set the currency's value, giving high policy independence and no need for large reserves.",
+  "chapter": 3
+ },
+ {
+  "id": "fob-free-on-board",
+  "letter": "F",
+  "term": "FOB (Free on Board)",
+  "def": "An international delivery term under which the seller's responsibility ends once goods are loaded on the vessel.",
+  "chapter": 5
+ },
+ {
+  "id": "foreign-direct-investment-fdi",
+  "letter": "F",
+  "term": "Foreign Direct Investment (FDI)",
+  "def": "Cross-border investment that gives a lasting interest and significant influence over an enterprise abroad, usually 10% or more of voting power.",
+  "chapter": 4
+ },
+ {
+  "id": "foreign-portfolio-investment-fpi",
+  "letter": "F",
+  "term": "Foreign Portfolio Investment (FPI)",
+  "def": "Investment in foreign shares, bonds and funds without management control; more liquid and more volatile than FDI.",
+  "chapter": 4
+ },
+ {
+  "id": "foreign-trade-development-and-regulation-act-1992",
+  "letter": "F",
+  "term": "Foreign Trade (Development and Regulation) Act, 1992",
+  "def": "The main Indian law governing the framework for exports and imports.",
+  "chapter": 5
+ },
+ {
+  "id": "gats",
+  "letter": "G",
+  "term": "GATS",
+  "def": "General Agreement on Trade in Services, the WTO agreement that brings services trade under multilateral rules.",
+  "chapter": 6
+ },
+ {
+  "id": "gatt-1947",
+  "letter": "G",
+  "term": "GATT (1947)",
+  "def": "General Agreement on Tariffs and Trade, an agreement of 23 original participants (including India) focused on goods. It lacked a permanent institution and was replaced by the WTO.",
+  "chapter": 6
+ },
+ {
+  "id": "general-council",
+  "letter": "G",
+  "term": "General Council",
+  "def": "The WTO body that conducts regular business between Ministerial Conferences and also functions as the DSB and TPRB.",
+  "chapter": 6
+ },
+ {
+  "id": "generalised-system-of-preferences-gsp",
+  "letter": "G",
+  "term": "Generalised System of Preferences (GSP)",
+  "def": "A UNCTAD-backed scheme under which developed countries cut tariffs on imports from developing countries.",
+  "chapter": 7
+ },
+ {
+  "id": "geographical-indication-gi",
+  "letter": "G",
+  "term": "Geographical Indication (GI)",
+  "def": "An IPR tag under TRIPS identifying goods whose quality or reputation comes from their place of origin.",
+  "chapter": 6
+ },
+ {
+  "id": "global-companies",
+  "letter": "G",
+  "term": "Global Companies",
+  "def": "Firms that sell standardised products worldwide with central control, treating the world as one market, as Coca-Cola largely does.",
+  "chapter": 1
+ },
+ {
+  "id": "global-strategic-rivalry-theory",
+  "letter": "G",
+  "term": "Global Strategic Rivalry Theory",
+  "def": "A theory holding that MNCs compete globally and win advantage by creating entry barriers such as R&D, patents, economies of scale and control of resources.",
+  "chapter": 2
+ },
+ {
+  "id": "globalization-drivers",
+  "letter": "G",
+  "term": "Globalization Drivers",
+  "def": "The forces behind greater global integration: technological, political, economic, market and competitive drivers.",
+  "chapter": 1
+ },
+ {
+  "id": "government-intervention-in-trade",
+  "letter": "G",
+  "term": "Government Intervention in Trade",
+  "def": "State action, such as tariffs and subsidies, to protect domestic industry and promote growth. It risks retaliation, higher consumer prices and protection of inefficient firms.",
+  "chapter": 2
+ },
+ {
+  "id": "green-box",
+  "letter": "G",
+  "term": "Green Box",
+  "def": "Farm subsidies that are minimally trade-distorting and so are exempt from reduction commitments under the AoA.",
+  "chapter": 6
+ },
+ {
+  "id": "greenfield-investment",
+  "letter": "G",
+  "term": "Greenfield Investment",
+  "def": "FDI in which a firm builds new facilities in a foreign country from scratch.",
+  "chapter": 4
+ },
+ {
+  "id": "hard-peg",
+  "letter": "H",
+  "term": "Hard Peg",
+  "def": "An exchange-rate regime with a fixed rate or a very narrow band, giving limited policy independence and requiring large forex reserves.",
+  "chapter": 3
+ },
+ {
+  "id": "havana-charter",
+  "letter": "H",
+  "term": "Havana Charter",
+  "def": "The 1948 proposal to create an International Trade Organization, which failed because the US did not ratify it.",
+  "chapter": 6
+ },
+ {
+  "id": "heckscher-ohlin-model",
+  "letter": "H",
+  "term": "Heckscher–Ohlin Model",
+  "def": "A factor endowment theory that says countries export goods that use their abundant factors intensively and import goods needing scarce factors.",
+  "chapter": 2
+ },
+ {
+  "id": "hofstedes-dimensions",
+  "letter": "H",
+  "term": "Hofstede’s Dimensions",
+  "def": "A framework of cultural dimensions used to compare national cultures and understand how culture affects business behaviour.",
+  "chapter": 1
+ },
+ {
+  "id": "horizontal-fdi",
+  "letter": "H",
+  "term": "Horizontal FDI",
+  "def": "Investment in the same business activity abroad as at home, such as McDonald's outlets in India.",
+  "chapter": 4
+ },
+ {
+  "id": "ibrd",
+  "letter": "I",
+  "term": "IBRD",
+  "def": "International Bank for Reconstruction and Development, the World Bank Group arm giving long-term loans to middle-income and creditworthy low-income countries.",
+  "chapter": 7
+ },
+ {
+  "id": "icsid",
+  "letter": "I",
+  "term": "ICSID",
+  "def": "International Centre for Settlement of Investment Disputes, the World Bank Group arm offering arbitration and conciliation of investment disputes.",
+  "chapter": 7
+ },
+ {
+  "id": "ida",
+  "letter": "I",
+  "term": "IDA",
+  "def": "International Development Association, the World Bank Group arm giving concessional loans and grants to the poorest countries.",
+  "chapter": 7
+ },
+ {
+  "id": "ifc",
+  "letter": "I",
+  "term": "IFC",
+  "def": "International Finance Corporation, the World Bank Group arm providing loans and equity to private enterprises in developing countries.",
+  "chapter": 7
+ },
+ {
+  "id": "imf-quota",
+  "letter": "I",
+  "term": "IMF Quota",
+  "def": "A member's financial contribution to the IMF, which decides its voting power and how much it can borrow.",
+  "chapter": 7
+ },
+ {
+  "id": "imfc",
+  "letter": "I",
+  "term": "IMFC",
+  "def": "International Monetary and Financial Committee, which advises the IMF; it forms part of the IMF's structure with the Board of Governors and Executive Board.",
+  "chapter": 7
+ },
+ {
+  "id": "import-controls",
+  "letter": "I",
+  "term": "Import Controls",
+  "def": "Tariffs, quotas and import-substitution policies that cut imports to reduce a BoP deficit.",
+  "chapter": 3
+ },
+ {
+  "id": "import-export-code-iec",
+  "letter": "I",
+  "term": "Import Export Code (IEC)",
+  "def": "A code required for most import and export transactions in India, subject to some exemptions.",
+  "chapter": 5
+ },
+ {
+  "id": "import-licence",
+  "letter": "I",
+  "term": "Import Licence",
+  "def": "Official permission needed to import restricted goods.",
+  "chapter": 5
+ },
+ {
+  "id": "impossible-trinity",
+  "letter": "I",
+  "term": "Impossible Trinity",
+  "def": "A country cannot have a fixed exchange rate, free capital movement and an independent monetary policy all at once.",
+  "chapter": 3
+ },
+ {
+  "id": "infant-industry-protection",
+  "letter": "I",
+  "term": "Infant Industry Protection",
+  "def": "A reason for government intervention: temporarily shielding new domestic industries until they become competitive.",
+  "chapter": 2
+ },
+ {
+  "id": "innovation-technological-change",
+  "letter": "I",
+  "term": "Innovation (technological change)",
+  "def": "The second stage of technological change, in which an invention is applied practically in products or processes.",
+  "chapter": 9
+ },
+ {
+  "id": "inspection-certificate",
+  "letter": "I",
+  "term": "Inspection Certificate",
+  "def": "A document confirming that goods meet the required quality or standards.",
+  "chapter": 5
+ },
+ {
+  "id": "insurance-certificate",
+  "letter": "I",
+  "term": "Insurance Certificate",
+  "def": "A document giving evidence that the goods are insured in transit.",
+  "chapter": 5
+ },
+ {
+  "id": "internalisation-advantage",
+  "letter": "I",
+  "term": "Internalisation Advantage",
+  "def": "The 'I' in the OLI paradigm: the benefit a firm gets from keeping operations under its own control rather than using external markets.",
+  "chapter": 4
+ },
+ {
+  "id": "internalisation-theory",
+  "letter": "I",
+  "term": "Internalisation Theory",
+  "def": "The view that firms invest abroad to avoid the costs and risks of market transactions by keeping activities within the firm.",
+  "chapter": 4
+ },
+ {
+  "id": "international-business",
+  "letter": "I",
+  "term": "International Business",
+  "def": "Business that involves cross-border trade, investment, management and cultural interaction. It brings growth, technology transfer, resource efficiency and risk diversification.",
+  "chapter": 1
+ },
+ {
+  "id": "international-companies",
+  "letter": "I",
+  "term": "International Companies",
+  "def": "Firms that extend home-country products and know-how to foreign markets with little adaptation, keeping key decisions at headquarters.",
+  "chapter": 1
+ },
+ {
+  "id": "international-monetary-fund-imf",
+  "letter": "I",
+  "term": "International Monetary Fund (IMF)",
+  "def": "The body planned at Bretton Woods (1944), set up in 1945 and operating from 1947 in Washington, D.C., to promote monetary stability and give temporary BoP support.",
+  "chapter": 7
+ },
+ {
+  "id": "intra-industry-trade",
+  "letter": "I",
+  "term": "Intra-industry Trade",
+  "def": "Two-way trade in similar products between countries, which Country Similarity Theory explains.",
+  "chapter": 2
+ },
+ {
+  "id": "invention-technological-change",
+  "letter": "I",
+  "term": "Invention (technological change)",
+  "def": "The first stage of technological change, which is the creation of a new technology.",
+  "chapter": 9
+ },
+ {
+  "id": "invisible-trade",
+  "letter": "I",
+  "term": "Invisible Trade",
+  "def": "Trade in services such as IT, consulting and finance, since services are not physically visible.",
+  "chapter": 1
+ },
+ {
+  "id": "inward-fdi",
+  "letter": "I",
+  "term": "Inward FDI",
+  "def": "Investment made by foreign firms in the domestic economy.",
+  "chapter": 4
+ },
+ {
+  "id": "knowledge-management-km",
+  "letter": "K",
+  "term": "Knowledge Management (KM)",
+  "def": "The systematic capture, organisation, sharing and application of an organisation's knowledge. Its process runs: discover, capture, organise, then share and apply.",
+  "chapter": 9
+ },
+ {
+  "id": "knowledge-driven-dss",
+  "letter": "K",
+  "term": "Knowledge-driven DSS",
+  "def": "A decision support system that relies on expert knowledge and rules.",
+  "chapter": 8
+ },
+ {
+  "id": "leontief-paradox",
+  "letter": "L",
+  "term": "Leontief Paradox",
+  "def": "The finding that the capital-abundant US exported relatively labour-intensive goods, which challenged the Heckscher–Ohlin model.",
+  "chapter": 2
+ },
+ {
+  "id": "letter-of-credit-lc",
+  "letter": "L",
+  "term": "Letter of Credit (LC)",
+  "def": "A bank's undertaking to pay the exporter once the stipulated conditions and documents are met.",
+  "chapter": 5
+ },
+ {
+  "id": "licensing-and-franchising",
+  "letter": "L",
+  "term": "Licensing and Franchising",
+  "def": "Giving permission to a foreign party to use intellectual property, technology or a business model, usually for a fee.",
+  "chapter": 1
+ },
+ {
+  "id": "location-advantage",
+  "letter": "L",
+  "term": "Location Advantage",
+  "def": "The 'L' in the OLI paradigm: the benefit of producing in a particular country, such as resources, market size or lower costs.",
+  "chapter": 4
+ },
+ {
+  "id": "long-run-disequilibrium",
+  "letter": "L",
+  "term": "Long-run Disequilibrium",
+  "def": "A persistent mismatch between exports and imports over time.",
+  "chapter": 3
+ },
+ {
+  "id": "management-information-system-mis",
+  "letter": "M",
+  "term": "Management Information System (MIS)",
+  "def": "An integrated user–machine system of hardware, software, data, people and procedures that collects, processes, stores and shares information for managerial decisions.",
+  "chapter": 8
+ },
+ {
+  "id": "management-levels-and-decision-types",
+  "letter": "M",
+  "term": "Management Levels and Decision Types",
+  "def": "Operational managers take structured (routine) decisions, tactical managers semi-structured ones, and strategic managers unstructured ones.",
+  "chapter": 8
+ },
+ {
+  "id": "market-imperfection-theory",
+  "letter": "M",
+  "term": "Market Imperfection Theory",
+  "def": "A theory that firms invest abroad to exploit market imperfections and gain control of advantages that the market would otherwise not allow.",
+  "chapter": 4
+ },
+ {
+  "id": "market-seeking-fdi",
+  "letter": "M",
+  "term": "Market-seeking FDI",
+  "def": "FDI undertaken to enter new markets or strengthen an existing presence in them.",
+  "chapter": 4
+ },
+ {
+  "id": "marrakesh-agreement",
+  "letter": "M",
+  "term": "Marrakesh Agreement",
+  "def": "The 1994 agreement that established the WTO.",
+  "chapter": 6
+ },
+ {
+  "id": "mates-receipt",
+  "letter": "M",
+  "term": "Mate’s Receipt",
+  "def": "A receipt issued by the ship's officer acknowledging that cargo has been loaded on board.",
+  "chapter": 5
+ },
+ {
+  "id": "mercantilism",
+  "letter": "M",
+  "term": "Mercantilism",
+  "def": "A 16th-century European doctrine holding that national wealth comes from a favourable trade balance and gold or silver accumulation.",
+  "chapter": 2
+ },
+ {
+  "id": "merchandise-trade",
+  "letter": "M",
+  "term": "Merchandise Trade",
+  "def": "The export and import of physical goods such as machinery and clothing.",
+  "chapter": 1
+ },
+ {
+  "id": "merged-currency",
+  "letter": "M",
+  "term": "Merged Currency",
+  "def": "An exchange-rate regime in which several countries use one currency (for example the euro), leaving no independent monetary policy.",
+  "chapter": 3
+ },
+ {
+  "id": "mergers-and-acquisitions-as-an-fdi-route",
+  "letter": "M",
+  "term": "Mergers and Acquisitions (as an FDI route)",
+  "def": "An FDI entry route in which a firm combines with, or buys, an existing foreign company.",
+  "chapter": 4
+ },
+ {
+  "id": "minimum-viable-product-mvp",
+  "letter": "M",
+  "term": "Minimum Viable Product (MVP)",
+  "def": "A basic version of a product with just enough features to test an idea early and learn from user feedback; it supports gradual technology adoption.",
+  "chapter": 9
+ },
+ {
+  "id": "ministerial-conference",
+  "letter": "M",
+  "term": "Ministerial Conference",
+  "def": "The WTO's supreme decision-making body, which meets at least once every two years.",
+  "chapter": 6
+ },
+ {
+  "id": "model-driven-dss",
+  "letter": "M",
+  "term": "Model-driven DSS",
+  "def": "A decision support system built on quantitative and optimisation models.",
+  "chapter": 8
+ },
+ {
+  "id": "most-favoured-nation-mfn-treatment",
+  "letter": "M",
+  "term": "Most-favoured-nation (MFN) Treatment",
+  "def": "The WTO principle that a trade advantage given to one member must be given to all members.",
+  "chapter": 6
+ },
+ {
+  "id": "multilateral-investment-guarantee-agency-miga",
+  "letter": "M",
+  "term": "Multilateral Investment Guarantee Agency (MIGA)",
+  "def": "The World Bank Group arm that provides political-risk insurance to investors in developing countries.",
+  "chapter": 7
+ },
+ {
+  "id": "multinational-corporations-mncs",
+  "letter": "M",
+  "term": "Multinational Corporations (MNCs)",
+  "def": "In Bartlett and Ghoshal’s sense, firms whose fairly independent national subsidiaries adapt products and strategies to each local market (multi-domestic).",
+  "chapter": 1
+ },
+ {
+  "id": "national-treatment",
+  "letter": "N",
+  "term": "National Treatment",
+  "def": "The WTO principle that imported goods, once inside a country, must be treated no worse than locally made goods.",
+  "chapter": 6
+ },
+ {
+  "id": "network-approach",
+  "letter": "N",
+  "term": "Network Approach",
+  "def": "An internationalisation view in which expansion depends on relationships, partnerships and alliances that provide resources, knowledge and market access.",
+  "chapter": 4
+ },
+ {
+  "id": "new-trade-theory",
+  "letter": "N",
+  "term": "New Trade Theory",
+  "def": "Paul Krugman's theory that trade arises from economies of scale, first-mover advantages and network effects. It explains why similar countries trade and why some industries are concentrated.",
+  "chapter": 2
+ },
+ {
+  "id": "oecd-10-benchmark",
+  "letter": "O",
+  "term": "OECD 10% Benchmark",
+  "def": "The rule of thumb that holding at least 10% of voting power in a foreign enterprise signals a lasting interest, and thus FDI.",
+  "chapter": 4
+ },
+ {
+  "id": "operational-database",
+  "letter": "O",
+  "term": "Operational Database",
+  "def": "A database that records current transactions, unlike a data warehouse, which stores historical data for analysis.",
+  "chapter": 9
+ },
+ {
+  "id": "opportunity-cost-in-trade-theory",
+  "letter": "O",
+  "term": "Opportunity Cost (in trade theory)",
+  "def": "The value of the next best alternative given up when resources are used for one good. It is the basis of comparative advantage.",
+  "chapter": 2
+ },
+ {
+  "id": "outward-fdi",
+  "letter": "O",
+  "term": "Outward FDI",
+  "def": "Investment made by domestic firms in foreign countries.",
+  "chapter": 4
+ },
+ {
+  "id": "ownership-advantage",
+  "letter": "O",
+  "term": "Ownership Advantage",
+  "def": "The 'O' in the OLI paradigm: a firm's own strengths, such as technology, brand or expertise.",
+  "chapter": 4
+ },
+ {
+  "id": "packing-list",
+  "letter": "P",
+  "term": "Packing List",
+  "def": "A document listing package details, weight and dimensions of the shipment.",
+  "chapter": 5
+ },
+ {
+  "id": "persistent-dumping",
+  "letter": "P",
+  "term": "Persistent Dumping",
+  "def": "Continuous selling abroad at lower prices than at home, which is a form of price discrimination.",
+  "chapter": 6
+ },
+ {
+  "id": "political-environment",
+  "letter": "P",
+  "term": "Political Environment",
+  "def": "A country's political risk, government policies and trade restrictions, which affect tariffs, licensing and market entry.",
+  "chapter": 1
+ },
+ {
+  "id": "porters-national-competitive-advantage-diamond-model",
+  "letter": "P",
+  "term": "Porter’s National Competitive Advantage (Diamond Model)",
+  "def": "Michael Porter’s 1990 theory that national competitiveness rests on factor conditions, demand conditions, related and supporting industries, and firm strategy, structure and rivalry.",
+  "chapter": 2
+ },
+ {
+  "id": "pre-shipment-finance",
+  "letter": "P",
+  "term": "Pre-shipment Finance",
+  "def": "Funds an exporter arranges before shipping in order to manufacture, pack and inspect the goods.",
+  "chapter": 5
+ },
+ {
+  "id": "predatory-dumping",
+  "letter": "P",
+  "term": "Predatory Dumping",
+  "def": "Selling abroad below cost to push out rivals, and then raising prices.",
+  "chapter": 6
+ },
+ {
+  "id": "price-specie-flow-doctrine",
+  "letter": "P",
+  "term": "Price–Specie Flow Doctrine",
+  "def": "David Hume's idea that trade imbalances correct themselves automatically through the movement of gold, which changes prices.",
+  "chapter": 2
+ },
+ {
+  "id": "privatisation",
+  "letter": "P",
+  "term": "Privatisation",
+  "def": "Transfer of state-owned enterprises to private ownership, which can create an entry route for foreign investors.",
+  "chapter": 1
+ },
+ {
+  "id": "pro-forma-invoice",
+  "letter": "P",
+  "term": "Pro Forma Invoice",
+  "def": "A preliminary invoice sent to the buyer before shipment, stating the price and terms, which acts as a quotation.",
+  "chapter": 5
+ },
+ {
+  "id": "product-life-cycle-theory",
+  "letter": "P",
+  "term": "Product Life Cycle Theory",
+  "def": "Raymond Vernon's theory that products pass through new, maturing and standardised stages, with production moving from the innovating country to lower-cost locations.",
+  "chapter": 2
+ },
+ {
+  "id": "quota-import",
+  "letter": "Q",
+  "term": "Quota (Import)",
+  "def": "A limit on the quantity of a good that may be imported, used as an import control to cut a BoP deficit.",
+  "chapter": 3
+ },
+ {
+  "id": "related-and-supporting-industries",
+  "letter": "R",
+  "term": "Related and Supporting Industries",
+  "def": "A Porter's Diamond element: competitive suppliers and linked industries that strengthen an industry's innovation and efficiency.",
+  "chapter": 2
+ },
+ {
+  "id": "resource-seeking-fdi",
+  "letter": "R",
+  "term": "Resource-seeking FDI",
+  "def": "FDI undertaken to obtain natural resources, raw materials or lower-cost labour.",
+  "chapter": 4
+ },
+ {
+  "id": "sba-stand-by-arrangement",
+  "letter": "S",
+  "term": "SBA (Stand-By Arrangement)",
+  "def": "An IMF facility giving short-term BoP support with phased disbursement and policy conditions.",
+  "chapter": 7
+ },
+ {
+  "id": "sdr-special-drawing-right",
+  "letter": "S",
+  "term": "SDR (Special Drawing Right)",
+  "def": "An international reserve asset created by the IMF in 1969, not a currency, used to supplement reserves and as a unit of account in international organisations.",
+  "chapter": 7
+ },
+ {
+  "id": "sentiment-analysis",
+  "letter": "S",
+  "term": "Sentiment Analysis",
+  "def": "A data-mining application that studies customers' opinions to find whether they are positive or negative.",
+  "chapter": 9
+ },
+ {
+  "id": "service-trade",
+  "letter": "S",
+  "term": "Service Trade",
+  "def": "Cross-border trade in services such as IT, consulting and finance, often called invisible trade.",
+  "chapter": 1
+ },
+ {
+  "id": "shipping-bill",
+  "letter": "S",
+  "term": "Shipping Bill",
+  "def": "The key customs document filed for exports so that goods can be cleared for shipment.",
+  "chapter": 5
+ },
+ {
+  "id": "short-run-disequilibrium",
+  "letter": "S",
+  "term": "Short-run Disequilibrium",
+  "def": "A temporary BoP imbalance caused by events such as disasters, strikes or political instability.",
+  "chapter": 3
+ },
+ {
+  "id": "soft-peg",
+  "letter": "S",
+  "term": "Soft Peg",
+  "def": "An exchange-rate regime where the market rate is set with periodic official intervention, giving moderate policy independence.",
+  "chapter": 3
+ },
+ {
+  "id": "specialised-councils-wto",
+  "letter": "S",
+  "term": "Specialised Councils (WTO)",
+  "def": "The three councils for goods, services and TRIPS that operate under the General Council.",
+  "chapter": 6
+ },
+ {
+  "id": "sporadic-dumping",
+  "letter": "S",
+  "term": "Sporadic Dumping",
+  "def": "Occasional selling of surplus stock abroad at a lower price.",
+  "chapter": 6
+ },
+ {
+  "id": "strategic-asset-seeking-fdi",
+  "letter": "S",
+  "term": "Strategic-asset-seeking FDI",
+  "def": "FDI undertaken to acquire technology, patents, brands or specialised capabilities.",
+  "chapter": 4
+ },
+ {
+  "id": "structural-adjustment-programmes-saps",
+  "letter": "S",
+  "term": "Structural Adjustment Programmes (SAPs)",
+  "def": "IMF-supported market-oriented reforms such as privatisation, trade liberalisation, subsidy cuts and deregulation; they are criticised because austerity may raise unemployment and poverty.",
+  "chapter": 7
+ },
+ {
+  "id": "structural-disequilibrium",
+  "letter": "S",
+  "term": "Structural Disequilibrium",
+  "def": "A BoP imbalance resulting from long-term changes in production, technology or demand.",
+  "chapter": 3
+ },
+ {
+  "id": "tacit-knowledge",
+  "letter": "T",
+  "term": "Tacit Knowledge",
+  "def": "Personal experience, skills and expertise that are hard to document or transfer.",
+  "chapter": 9
+ },
+ {
+  "id": "tariff-import-duty",
+  "letter": "T",
+  "term": "Tariff (import duty)",
+  "def": "A tax on imported goods, used to protect domestic industry or raise revenue.",
+  "chapter": 2
+ },
+ {
+  "id": "technological-change",
+  "letter": "T",
+  "term": "Technological Change",
+  "def": "The development or improvement of products and processes that raises output or efficiency from the same or fewer inputs. It runs through invention, innovation and diffusion.",
+  "chapter": 9
+ },
+ {
+  "id": "technological-environment",
+  "letter": "T",
+  "term": "Technological Environment",
+  "def": "The level of innovation, IT, internet access and technology transfer in a market, which affects productivity and global competitiveness.",
+  "chapter": 1
+ },
+ {
+  "id": "trade-and-development-board",
+  "letter": "T",
+  "term": "Trade and Development Board",
+  "def": "The UNCTAD body that oversees its work between conferences.",
+  "chapter": 7
+ },
+ {
+  "id": "trade-facilitation-agreement-tfa",
+  "letter": "T",
+  "term": "Trade Facilitation Agreement (TFA)",
+  "def": "A WTO agreement (Bali Package) that simplifies customs procedures and reduces the cost of trade.",
+  "chapter": 6
+ },
+ {
+  "id": "trade-policy-review-body-tprb",
+  "letter": "T",
+  "term": "Trade Policy Review Body (TPRB)",
+  "def": "The WTO body that reviews members' trade policies; it is the General Council acting in another capacity.",
+  "chapter": 6
+ },
+ {
+  "id": "transaction-cost-approach",
+  "letter": "T",
+  "term": "Transaction Cost Approach",
+  "def": "An internationalisation view that firms choose the entry mode that minimises search, contracting and enforcement costs. They prefer internalisation when market transactions are costly or risky.",
+  "chapter": 4
+ },
+ {
+  "id": "transaction-processing-system-tps",
+  "letter": "T",
+  "term": "Transaction Processing System (TPS)",
+  "def": "A system that records routine business transactions accurately and quickly and supplies the detailed data used by higher-level systems. POS sales and payroll are examples.",
+  "chapter": 8
+ },
+ {
+  "id": "transnational-companies-tncs",
+  "letter": "T",
+  "term": "Transnational Companies (TNCs)",
+  "def": "Firms that seek global efficiency and local responsiveness at once, sharing knowledge across a network of units.",
+  "chapter": 1
+ },
+ {
+  "id": "trims",
+  "letter": "T",
+  "term": "TRIMs",
+  "def": "Trade-Related Investment Measures, a WTO agreement that disciplines trade-distorting investment measures, including local-content requirements.",
+  "chapter": 6
+ },
+ {
+  "id": "trips",
+  "letter": "T",
+  "term": "TRIPS",
+  "def": "Trade-Related Aspects of Intellectual Property Rights, the WTO agreement setting minimum IPR standards for patents, copyrights, trademarks, GIs and trade secrets. A patent lasts 20 years in general.",
+  "chapter": 6
+ },
+ {
+  "id": "unctad",
+  "letter": "U",
+  "term": "UNCTAD",
+  "def": "The UN Conference on Trade and Development, set up in 1964 in Geneva, which works on trade, investment and development for developing countries.",
+  "chapter": 7
+ },
+ {
+  "id": "uppsala-model",
+  "letter": "U",
+  "term": "Uppsala Model",
+  "def": "An internationalisation model of gradual expansion from exports to agents, subsidiaries and then production, driven by experiential learning and by entering psychologically close markets first.",
+  "chapter": 4
+ },
+ {
+  "id": "uruguay-round",
+  "letter": "U",
+  "term": "Uruguay Round",
+  "def": "The 1986–94 GATT negotiations that widened the scope of trade rules and led to the WTO.",
+  "chapter": 6
+ },
+ {
+  "id": "vertical-fdi",
+  "letter": "V",
+  "term": "Vertical FDI",
+  "def": "Investment in a related stage of the supply chain abroad, such as suppliers or distribution.",
+  "chapter": 4
+ },
+ {
+  "id": "vs-of-big-data",
+  "letter": "V",
+  "term": "Vs of Big Data",
+  "def": "The features that define big data: volume, velocity, variety and veracity, with value often added.",
+  "chapter": 8
+ },
+ {
+  "id": "world-bank-group",
+  "letter": "W",
+  "term": "World Bank Group",
+  "def": "Five institutions (IBRD, IDA, IFC, MIGA, ICSID), founded from 1944 and based in Washington, D.C., that finance development and poverty reduction.",
+  "chapter": 7
+ },
+ {
+  "id": "world-trade-organization-wto",
+  "letter": "W",
+  "term": "World Trade Organization (WTO)",
+  "def": "The permanent body, set up in 1995 in Geneva, that sets rules for trade in goods, services and intellectual property and settles disputes between members.",
+  "chapter": 6
+ }
+]

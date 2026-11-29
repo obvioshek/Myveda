@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "5s",
+  "letter": "S",
+  "term": "5S",
+  "def": "A workplace system from Japan: sort, set in order, shine, standardise and sustain.",
+  "chapter": 10
+ },
+ {
+  "id": "addition-law-of-probability",
+  "letter": "A",
+  "term": "Addition Law of Probability",
+  "def": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B): the chance of at least one of two events is the sum of their chances minus the chance of both.",
+  "chapter": 3
+ },
+ {
+  "id": "anova-analysis-of-variance",
+  "letter": "A",
+  "term": "ANOVA (Analysis of Variance)",
+  "def": "A parametric statistical test that extends the t-Test to compare the means of three or more groups at once by analyzing the variance between and within groups using the F-statistic.",
+  "chapter": 5
+ },
+ {
+  "id": "arithmetic-mean-a-m",
+  "letter": "A",
+  "term": "Arithmetic Mean (A.M.)",
+  "def": "The sum of all observations in a dataset divided by the number of observations; it is the most common average but is heavily affected by extreme values.",
+  "chapter": 1
+ },
+ {
+  "id": "backward-scheduling",
+  "letter": "B",
+  "term": "Backward Scheduling",
+  "def": "A scheduling strategy that starts from a job's due date and works backward to schedule operations as late as possible, which minimizes inventory holding costs but needs precise coordination.",
+  "chapter": 9
+ },
+ {
+  "id": "balking",
+  "letter": "B",
+  "term": "Balking",
+  "def": "A queuing behaviour in which an arriving customer sees the length of a queue and decides not to join it at all.",
+  "chapter": 11
+ },
+ {
+  "id": "binomial-distribution",
+  "letter": "B",
+  "term": "Binomial Distribution",
+  "def": "A discrete probability distribution that models the number of successes in a fixed number of independent trials, each with the same probability of success, with mean np and variance npq.",
+  "chapter": 3
+ },
+ {
+  "id": "break-even-analysis",
+  "letter": "B",
+  "term": "Break-Even Analysis",
+  "def": "In facility location, comparing sites’ fixed and variable costs to find the volume at which one site becomes cheaper than another.",
+  "chapter": 8
+ },
+ {
+  "id": "c-chart",
+  "letter": "C",
+  "term": "c Chart",
+  "def": "A statistical process control chart used to track the number of defects per unit when the sample size stays fixed.",
+  "chapter": 10
+ },
+ {
+  "id": "case-study-method",
+  "letter": "C",
+  "term": "Case Study Method",
+  "def": "A data-collection technique involving an in-depth exploration of an individual or group over an extended period, typically using multiple sources of evidence.",
+  "chapter": 4
+ },
+ {
+  "id": "centre-of-gravity-method",
+  "letter": "C",
+  "term": "Centre of Gravity Method",
+  "def": "A location method that finds the weighted average of destinations’ coordinates, weighted by volumes shipped, as a starting point for siting a warehouse.",
+  "chapter": 8
+ },
+ {
+  "id": "chi-square-test",
+  "letter": "C",
+  "term": "Chi-Square Test",
+  "def": "A non-parametric test that uses frequency counts across categories to check goodness-of-fit or independence in discrete, categorical data without assuming normality.",
+  "chapter": 5
+ },
+ {
+  "id": "classical-mathematical-probability",
+  "letter": "C",
+  "term": "Classical (Mathematical) Probability",
+  "def": "Probability worked out in advance from equally likely outcomes: favourable outcomes ÷ total possible outcomes, with no experiment needed.",
+  "chapter": 3
+ },
+ {
+  "id": "closed-ended-question",
+  "letter": "C",
+  "term": "Closed-Ended Question",
+  "def": "A questionnaire item that restricts respondents to a set of predetermined answer categories, making responses easier to quantify and analyze.",
+  "chapter": 4
+ },
+ {
+  "id": "cluster-sampling",
+  "letter": "C",
+  "term": "Cluster Sampling",
+  "def": "A probability method that divides the population into natural groups (clusters), randomly selects whole clusters and studies them; suited to large, scattered populations.",
+  "chapter": 4
+ },
+ {
+  "id": "clustering-effect",
+  "letter": "C",
+  "term": "Clustering Effect",
+  "def": "A facility-location advantage gained by locating a business near similar firms in the same area, allowing them to share infrastructure, suppliers, and skilled labour.",
+  "chapter": 8
+ },
+ {
+  "id": "coefficient-of-determination-r",
+  "letter": "C",
+  "term": "Coefficient of Determination (R²)",
+  "def": "A measure ranging from 0 to 1 showing how much of the variation in the dependent variable is explained by the independent variable in a regression; it equals the square of the correlation coefficient.",
+  "chapter": 6
+ },
+ {
+  "id": "coefficient-of-range",
+  "letter": "C",
+  "term": "Coefficient of Range",
+  "def": "A relative measure of dispersion calculated as the difference between the largest and smallest values divided by their sum.",
+  "chapter": 2
+ },
+ {
+  "id": "coefficient-of-variation-c-v",
+  "letter": "C",
+  "term": "Coefficient of Variation (C.V.)",
+  "def": "A relative measure of dispersion that expresses the standard deviation as a percentage of the mean, used to compare variability between datasets with different units or scales.",
+  "chapter": 2
+ },
+ {
+  "id": "combined-hybrid-layout",
+  "letter": "C",
+  "term": "Combined (Hybrid) Layout",
+  "def": "A facility layout that blends the sequential flow of a product layout with the grouping flexibility of a process layout, suited to producing several products that share some common characteristics.",
+  "chapter": 8
+ },
+ {
+  "id": "combined-standard-deviation",
+  "letter": "C",
+  "term": "Combined Standard Deviation",
+  "def": "A single standard deviation calculated for two or more merged groups of data, derived from each group's own mean, standard deviation, and size.",
+  "chapter": 2
+ },
+ {
+  "id": "conditional-probability",
+  "letter": "C",
+  "term": "Conditional Probability",
+  "def": "The probability of A given that B has occurred: P(A | B) = P(A ∩ B) ÷ P(B).",
+  "chapter": 3
+ },
+ {
+  "id": "control-chart",
+  "letter": "C",
+  "term": "Control Chart",
+  "def": "A statistical process control tool that plots process data over time against a center line and upper and lower control limits to detect unusual variation needing corrective action.",
+  "chapter": 10
+ },
+ {
+  "id": "correlation-statistics",
+  "letter": "C",
+  "term": "Correlation (statistics)",
+  "def": "A statistical measure of the strength and direction of the relationship between two variables; it is symmetric and does not by itself imply causation.",
+  "chapter": 6
+ },
+ {
+  "id": "covariance",
+  "letter": "C",
+  "term": "Covariance",
+  "def": "The average product of two variables’ deviations from their means. Its sign shows whether they move together or oppositely, but it measures only linear association and depends on units.",
+  "chapter": 6
+ },
+ {
+  "id": "covert-observation",
+  "letter": "C",
+  "term": "Covert Observation",
+  "def": "A data-collection method in which participants are unaware they are being observed, which preserves authentic behaviour but raises ethical and consent concerns.",
+  "chapter": 4
+ },
+ {
+  "id": "cpm-critical-path-method",
+  "letter": "C",
+  "term": "CPM (Critical Path Method)",
+  "def": "A project-scheduling technique used for projects with predictable, fixed activity durations, such as construction, that calculates earliest/latest start and finish times to identify the critical path.",
+  "chapter": 12
+ },
+ {
+  "id": "critical-path",
+  "letter": "C",
+  "term": "Critical Path",
+  "def": "The longest sequence of dependent activities through a project network, determining the shortest possible project duration; any delay on this path delays the entire project.",
+  "chapter": 12
+ },
+ {
+  "id": "critical-ratio-cr-scheduling",
+  "letter": "C",
+  "term": "Critical Ratio (CR) Scheduling",
+  "def": "A job-sequencing rule that divides the time remaining until a job's due date by the time still required to finish it, prioritizing jobs with the lowest ratio as most urgent.",
+  "chapter": 9
+ },
+ {
+  "id": "degeneracy-transportation-problem",
+  "letter": "D",
+  "term": "Degeneracy (Transportation Problem)",
+  "def": "A condition in a transportation problem where the number of allocated cells is fewer than the required m+n−1, which is fixed by adding a very small allocation to an otherwise empty cell.",
+  "chapter": 11
+ },
+ {
+  "id": "delivery-management",
+  "letter": "D",
+  "term": "Delivery Management",
+  "def": "An operations management role focused on overseeing logistics and distribution networks to ensure orders reach customers accurately and on time.",
+  "chapter": 7
+ },
+ {
+  "id": "dichotomous-question",
+  "letter": "D",
+  "term": "Dichotomous Question",
+  "def": "A closed-ended survey question offering only two possible response options, such as yes or no.",
+  "chapter": 4
+ },
+ {
+  "id": "discrete-random-variable",
+  "letter": "D",
+  "term": "Discrete Random Variable",
+  "def": "A random variable that can take only a finite or countable set of values, such as the number of defective items in a batch.",
+  "chapter": 3
+ },
+ {
+  "id": "dispersion",
+  "letter": "D",
+  "term": "Dispersion",
+  "def": "A statistical concept describing the degree to which data values vary, scatter, or spread out around a central value such as the mean.",
+  "chapter": 2
+ },
+ {
+  "id": "dmadv",
+  "letter": "D",
+  "term": "DMADV",
+  "def": "A Six Sigma framework — Define, Measure, Analyze, Design, Verify — used to design new processes or products to near-perfect quality standards from the outset.",
+  "chapter": 10
+ },
+ {
+  "id": "dmaic",
+  "letter": "D",
+  "term": "DMAIC",
+  "def": "A Six Sigma framework — Define, Measure, Analyze, Improve, Control — used to improve existing processes by systematically reducing variation.",
+  "chapter": 10
+ },
+ {
+  "id": "edd-earliest-due-date",
+  "letter": "E",
+  "term": "EDD (Earliest Due Date)",
+  "def": "A job-sequencing rule that prioritizes processing jobs in the order of their closest deadlines first.",
+  "chapter": 9
+ },
+ {
+  "id": "empirical-statistical-probability",
+  "letter": "E",
+  "term": "Empirical (Statistical) Probability",
+  "def": "A type of probability derived from actual observations or repeated experiments, calculated as the relative frequency of an event approaching its true value as the number of trials grows.",
+  "chapter": 3
+ },
+ {
+  "id": "empirical-relationship-mean-median-mode",
+  "letter": "E",
+  "term": "Empirical Relationship (Mean, Median, Mode)",
+  "def": "An approximate formula linking the three central tendency measures in a moderately skewed distribution, expressed as Mode = 3 Median − 2 Mean.",
+  "chapter": 1
+ },
+ {
+  "id": "existent-universe",
+  "letter": "E",
+  "term": "Existent Universe",
+  "def": "A universe in statistical sampling made up of tangible, physically countable entities, as opposed to abstract or hypothetical objects.",
+  "chapter": 4
+ },
+ {
+  "id": "f-test",
+  "letter": "F",
+  "term": "F-Test",
+  "def": "A test that compares two variances using F = larger variance ÷ smaller variance. ANOVA uses the same F ratio to compare variance between groups with variance within groups.",
+  "chapter": 5
+ },
+ {
+  "id": "factor-rating-method",
+  "letter": "F",
+  "term": "Factor Rating Method",
+  "def": "A facility-location technique that brings objectivity to site selection by listing relevant factors, assigning them weights, scoring each candidate site, and calculating a weighted total.",
+  "chapter": 8
+ },
+ {
+  "id": "fcfs-first-come-first-served",
+  "letter": "F",
+  "term": "FCFS (First Come First Served)",
+  "def": "A job-sequencing rule in which jobs are processed strictly in the order they arrive, which is fair but may not be the most efficient approach.",
+  "chapter": 9
+ },
+ {
+  "id": "finite-loading",
+  "letter": "F",
+  "term": "Finite Loading",
+  "def": "A production-loading approach that assigns work to resources strictly within their available capacity, preventing overloads but potentially delaying demand fulfilment.",
+  "chapter": 9
+ },
+ {
+  "id": "finite-population",
+  "letter": "F",
+  "term": "Finite Population",
+  "def": "A population consisting of a definite, countable number of units.",
+  "chapter": 4
+ },
+ {
+  "id": "fishers-exact-test",
+  "letter": "F",
+  "term": "Fisher's Exact Test",
+  "def": "A non-parametric test that gives an exact p-value for small samples in 2×2 contingency tables, used as an alternative to the Chi-Square test when expected frequencies are low.",
+  "chapter": 5
+ },
+ {
+  "id": "fixed-position-layout",
+  "letter": "F",
+  "term": "Fixed Position Layout",
+  "def": "A facility layout in which the product stays stationary while tools, machinery, and workers move to it, used for extremely large or bulky items such as ships or aircraft.",
+  "chapter": 8
+ },
+ {
+  "id": "forecasting",
+  "letter": "F",
+  "term": "Forecasting",
+  "def": "An operations management role that analyzes historical data and market trends to predict future demand, reducing the risk of stockouts or overproduction.",
+  "chapter": 7
+ },
+ {
+  "id": "forward-scheduling",
+  "letter": "F",
+  "term": "Forward Scheduling",
+  "def": "A scheduling strategy that starts jobs as early as possible from the current date, which shortens lead times but can increase inventory holding costs.",
+  "chapter": 9
+ },
+ {
+  "id": "free-trade-zones-ftzs",
+  "letter": "F",
+  "term": "Free Trade Zones (FTZs)",
+  "def": "Designated areas offering tax reliefs and reduced customs duties that influence facility-location decisions by lowering import and export costs.",
+  "chapter": 8
+ },
+ {
+  "id": "friedman-test",
+  "letter": "F",
+  "term": "Friedman Test",
+  "def": "A non-parametric test that compares three or more related samples (repeated measures) using ranks; the alternative to repeated-measures ANOVA.",
+  "chapter": 5
+ },
+ {
+  "id": "geometric-mean-g-m",
+  "letter": "G",
+  "term": "Geometric Mean (G.M.)",
+  "def": "The nth root of the product of n observations, best suited for averaging rates of growth or ratios rather than absolute values.",
+  "chapter": 1
+ },
+ {
+  "id": "harmonic-mean-h-m",
+  "letter": "H",
+  "term": "Harmonic Mean (H.M.)",
+  "def": "The reciprocal of the average of the reciprocals of a set of observations, best suited for averaging rates such as speed or efficiency.",
+  "chapter": 1
+ },
+ {
+  "id": "hypothetical-universe",
+  "letter": "H",
+  "term": "Hypothetical Universe",
+  "def": "A universe in statistical sampling composed of abstract objects that do not physically exist, such as the theoretical outcomes of repeatedly rolling a die.",
+  "chapter": 4
+ },
+ {
+  "id": "independent-t-test",
+  "letter": "I",
+  "term": "Independent t-Test",
+  "def": "A parametric test that compares the means of two unrelated groups to determine whether the difference between them is statistically significant.",
+  "chapter": 5
+ },
+ {
+  "id": "infinite-loading",
+  "letter": "I",
+  "term": "Infinite Loading",
+  "def": "A production-loading approach that assigns jobs to a work center without regard to its capacity limits, which exposes bottlenecks but risks overloading resources.",
+  "chapter": 9
+ },
+ {
+  "id": "infinite-population",
+  "letter": "I",
+  "term": "Infinite Population",
+  "def": "A population too large to be counted exactly, treated as an approximation of a very large or unbounded group.",
+  "chapter": 4
+ },
+ {
+  "id": "interquartile-range-i-q-r",
+  "letter": "I",
+  "term": "Interquartile Range (I.Q.R.)",
+  "def": "A measure of statistical spread calculated as the difference between the third quartile and the first quartile, capturing the middle 50% of a dataset.",
+  "chapter": 2
+ },
+ {
+  "id": "jockeying",
+  "letter": "J",
+  "term": "Jockeying",
+  "def": "A queuing behaviour in which a customer switches from one queue to another in the hope of receiving faster service.",
+  "chapter": 11
+ },
+ {
+  "id": "johnsons-rule",
+  "letter": "J",
+  "term": "Johnson's Rule",
+  "def": "A sequencing rule used to minimize total completion time for a set of jobs that must each pass through two work centers in the same order.",
+  "chapter": 9
+ },
+ {
+  "id": "kolmogorov-smirnov-k-s-test",
+  "letter": "K",
+  "term": "Kolmogorov–Smirnov (K-S) Test",
+  "def": "A non-parametric goodness-of-fit test that compares a sample's cumulative distribution to a reference distribution, suited to small or ungrouped continuous datasets.",
+  "chapter": 5
+ },
+ {
+  "id": "kruskal-wallis-h-test",
+  "letter": "K",
+  "term": "Kruskal–Wallis H Test",
+  "def": "A non-parametric alternative to one-way ANOVA that compares medians across three or more independent groups using ranked data.",
+  "chapter": 5
+ },
+ {
+  "id": "least-cost-method-lcm",
+  "letter": "L",
+  "term": "Least Cost Method (LCM)",
+  "def": "A technique for finding an initial feasible solution to a transportation problem by repeatedly allocating the maximum possible units to the cell with the lowest shipping cost.",
+  "chapter": 11
+ },
+ {
+  "id": "least-slack-time",
+  "letter": "L",
+  "term": "Least Slack Time",
+  "def": "A job-sequencing rule that prioritizes jobs with the smallest amount of extra time available before their deadline.",
+  "chapter": 9
+ },
+ {
+  "id": "line-balancing",
+  "letter": "L",
+  "term": "Line Balancing",
+  "def": "A facility-layout technique that distributes work evenly across the stations of an assembly line to eliminate bottlenecks and reduce idle time.",
+  "chapter": 8
+ },
+ {
+  "id": "linear-regression",
+  "letter": "L",
+  "term": "Linear Regression",
+  "def": "A form of regression analysis that models the relationship between variables as a straight line showing a constant, proportional rate of change.",
+  "chapter": 6
+ },
+ {
+  "id": "littles-law",
+  "letter": "L",
+  "term": "Little's Law",
+  "def": "In a stable queue, the average number in the system equals the arrival rate times the average time in the system: L = λW.",
+  "chapter": 11
+ },
+ {
+  "id": "load-distance-method",
+  "letter": "L",
+  "term": "Load-Distance Method",
+  "def": "A facility-location technique that selects a site to minimize the total weighted transportation cost, calculated from shipment volumes and distances to multiple destinations.",
+  "chapter": 8
+ },
+ {
+  "id": "lpt-longest-processing-time",
+  "letter": "L",
+  "term": "LPT (Longest Processing Time)",
+  "def": "A job-sequencing rule that clears the most time-consuming jobs first.",
+  "chapter": 9
+ },
+ {
+  "id": "mann-whitney-u-test",
+  "letter": "M",
+  "term": "Mann–Whitney U Test",
+  "def": "A non-parametric alternative to the independent t-Test that compares two independent groups using rank sums rather than means.",
+  "chapter": 5
+ },
+ {
+  "id": "mean-deviation-m-d",
+  "letter": "M",
+  "term": "Mean Deviation (M.D.)",
+  "def": "The average of the absolute deviations of each observation from a central value, such as the mean, median, or mode.",
+  "chapter": 2
+ },
+ {
+  "id": "median",
+  "letter": "M",
+  "term": "Median",
+  "def": "The middle value of a dataset arranged in order, dividing it into two equal halves; unlike the mean, it is not distorted by extreme values.",
+  "chapter": 1
+ },
+ {
+  "id": "mode",
+  "letter": "M",
+  "term": "Mode",
+  "def": "The value that occurs with the highest frequency in a dataset; a dataset may have more than one mode or none at all.",
+  "chapter": 1
+ },
+ {
+  "id": "multiple-regression",
+  "letter": "M",
+  "term": "Multiple Regression",
+  "def": "Regression that predicts a dependent variable from two or more independent variables at once.",
+  "chapter": 6
+ },
+ {
+  "id": "multiplication-law-of-probability",
+  "letter": "M",
+  "term": "Multiplication Law of Probability",
+  "def": "A rule stating that the joint probability of two independent events both occurring equals the product of their individual probabilities, written P(A∩B) = P(A) × P(B).",
+  "chapter": 3
+ },
+ {
+  "id": "multistage-sampling",
+  "letter": "M",
+  "term": "Multistage Sampling",
+  "def": "A probability sampling technique that selects a sample through several successive stages, such as states, then districts, then schools, to enhance comprehensiveness across large populations.",
+  "chapter": 4
+ },
+ {
+  "id": "naturalistic-observation",
+  "letter": "N",
+  "term": "Naturalistic Observation",
+  "def": "A data-collection method in which subjects are studied in their usual, real-world settings without any researcher manipulation.",
+  "chapter": 4
+ },
+ {
+  "id": "non-linear-regression",
+  "letter": "N",
+  "term": "Non-Linear Regression",
+  "def": "A form of regression analysis that models the relationship between variables as a curve rather than a straight line, reflecting a varying rate of change.",
+  "chapter": 6
+ },
+ {
+  "id": "non-parametric-tests",
+  "letter": "N",
+  "term": "Non-Parametric Tests",
+  "def": "Statistical tests, such as the Mann-Whitney or Chi-Square test, used as alternatives to parametric tests when data is ordinal, skewed, or does not meet normality assumptions.",
+  "chapter": 5
+ },
+ {
+  "id": "non-probability-sampling",
+  "letter": "N",
+  "term": "Non-Probability Sampling",
+  "def": "Sampling in which units are chosen by the researcher’s judgement or convenience rather than by chance, so the chance of each unit’s selection is unknown and bias cannot be measured.",
+  "chapter": 4
+ },
+ {
+  "id": "non-sampling-error",
+  "letter": "N",
+  "term": "Non-Sampling Error",
+  "def": "A discrepancy in survey results caused by factors within human control, such as flawed planning, ambiguous questionnaires, or data-entry mistakes, rather than by the act of sampling itself.",
+  "chapter": 4
+ },
+ {
+  "id": "normal-distribution",
+  "letter": "N",
+  "term": "Normal Distribution",
+  "def": "A continuous probability distribution forming a symmetric, bell-shaped curve around the mean, where the total area under the curve equals one.",
+  "chapter": 3
+ },
+ {
+  "id": "northwest-corner-method-nwc",
+  "letter": "N",
+  "term": "Northwest Corner Method (NWC)",
+  "def": "A way to find a first feasible solution to a transportation problem by allocating from the top-left cell, moving right or down as supply or demand runs out. It ignores costs.",
+  "chapter": 11
+ },
+ {
+  "id": "np-chart",
+  "letter": "N",
+  "term": "np Chart",
+  "def": "A statistical process control chart used to track the number of defective items in samples of a fixed size.",
+  "chapter": 10
+ },
+ {
+  "id": "observation-method",
+  "letter": "O",
+  "term": "Observation Method",
+  "def": "A data-collection approach that involves systematically watching and recording behaviour, which can be conducted overtly, covertly, naturalistically, or as a participant.",
+  "chapter": 4
+ },
+ {
+  "id": "odds-in-favour",
+  "letter": "O",
+  "term": "Odds in Favour",
+  "def": "The chance of an event happening compared with the chance of it not happening, P(A) : P(not A). A probability of 1/4 means odds in favour of 1 : 3.",
+  "chapter": 3
+ },
+ {
+  "id": "one-way-anova",
+  "letter": "O",
+  "term": "One-Way ANOVA",
+  "def": "A statistical test that compares the means of three or more groups classified by a single factor to determine whether at least one group differs significantly.",
+  "chapter": 5
+ },
+ {
+  "id": "open-ended-question",
+  "letter": "O",
+  "term": "Open-Ended Question",
+  "def": "A questionnaire item answered in the respondent's own words, capturing richer detail but requiring more effort to code and analyze.",
+  "chapter": 4
+ },
+ {
+  "id": "operations-management-om",
+  "letter": "O",
+  "term": "Operations Management (OM)",
+  "def": "The discipline of administering business practices that efficiently transform inputs such as labour and materials into valuable outputs, evaluated primarily by customer satisfaction.",
+  "chapter": 7
+ },
+ {
+  "id": "operations-research-o-r",
+  "letter": "O",
+  "term": "Operations Research (O.R.)",
+  "def": "A field that uses mathematical methods to transform raw data into actionable insights for optimizing production, scheduling, and logistics decisions.",
+  "chapter": 11
+ },
+ {
+  "id": "ordinal-question",
+  "letter": "O",
+  "term": "Ordinal Question",
+  "def": "A closed-ended survey question that asks respondents to rank or rate responses to measure intensity, such as on a Likert scale.",
+  "chapter": 4
+ },
+ {
+  "id": "overt-observation",
+  "letter": "O",
+  "term": "Overt Observation",
+  "def": "A data-collection method in which participants know they are being watched, which can cause them to alter their natural behaviour.",
+  "chapter": 4
+ },
+ {
+  "id": "p-chart",
+  "letter": "P",
+  "term": "p Chart",
+  "def": "A statistical process control chart used to track the fraction of defective items in samples that may vary in size.",
+  "chapter": 10
+ },
+ {
+  "id": "paired-t-test",
+  "letter": "P",
+  "term": "Paired t-Test",
+  "def": "A parametric test that compares two related sets of measurements, such as the same subjects before and after a treatment, to detect a significant difference.",
+  "chapter": 5
+ },
+ {
+  "id": "parameter",
+  "letter": "P",
+  "term": "Parameter",
+  "def": "A statistical measure, such as the mean or standard deviation, calculated for an entire population rather than a sample.",
+  "chapter": 4
+ },
+ {
+  "id": "parametric-tests",
+  "letter": "P",
+  "term": "Parametric Tests",
+  "def": "Statistical tests, such as the t-Test or ANOVA, that assume the underlying data is normally distributed and measured on a numeric scale.",
+  "chapter": 5
+ },
+ {
+  "id": "participant-observation",
+  "letter": "P",
+  "term": "Participant Observation",
+  "def": "A data-collection method in which the researcher actively joins the group being studied to gain an insider's perspective.",
+  "chapter": 4
+ },
+ {
+  "id": "pdsa-cycle",
+  "letter": "P",
+  "term": "PDSA Cycle",
+  "def": "Deming’s improvement cycle: plan a change, do it on a small scale, study the results, and act on what was learned.",
+  "chapter": 10
+ },
+ {
+  "id": "percentile-range",
+  "letter": "P",
+  "term": "Percentile Range",
+  "def": "A measure of spread that captures the gap between two specified percentiles of a dataset, such as the 90th and 10th percentiles.",
+  "chapter": 2
+ },
+ {
+  "id": "pert-program-evaluation-and-review-technique",
+  "letter": "P",
+  "term": "PERT (Program Evaluation & Review Technique)",
+  "def": "A project-scheduling technique suited to research or complex projects with uncertain durations, which estimates expected activity time from optimistic, most likely, and pessimistic time estimates.",
+  "chapter": 12
+ },
+ {
+  "id": "poisson-distribution",
+  "letter": "P",
+  "term": "Poisson Distribution",
+  "def": "A discrete distribution for the number of rare events in a fixed interval of time or space, with mean = variance = m. It is the limit of the binomial as n grows and p shrinks.",
+  "chapter": 3
+ },
+ {
+  "id": "polytomous-question",
+  "letter": "P",
+  "term": "Polytomous Question",
+  "def": "A closed-ended survey question that offers respondents more than two possible response categories.",
+  "chapter": 4
+ },
+ {
+  "id": "population",
+  "letter": "P",
+  "term": "Population",
+  "def": "The complete, specific set of items or individuals about which information is sought in a study.",
+  "chapter": 4
+ },
+ {
+  "id": "primary-data",
+  "letter": "P",
+  "term": "Primary Data",
+  "def": "Data gathered directly from original sources specifically for the current study, offering high relevance and quality control but at greater cost and time.",
+  "chapter": 4
+ },
+ {
+  "id": "probability-sampling",
+  "letter": "P",
+  "term": "Probability Sampling",
+  "def": "A sampling approach, such as simple random or stratified sampling, in which every unit has a known, calculable chance of selection, minimizing selection bias.",
+  "chapter": 4
+ },
+ {
+  "id": "process-functional-layout",
+  "letter": "P",
+  "term": "Process (Functional) Layout",
+  "def": "A facility layout that groups similar machines or operations together, offering maximum flexibility for small volumes of varied, customized products.",
+  "chapter": 8
+ },
+ {
+  "id": "product-line-layout",
+  "letter": "P",
+  "term": "Product (Line) Layout",
+  "def": "A facility layout in which machines are arranged sequentially along a line to enable smooth, standardized, high-volume production.",
+  "chapter": 8
+ },
+ {
+  "id": "product-design",
+  "letter": "P",
+  "term": "Product Design",
+  "def": "An operations management role that translates market needs and consumer preferences into tangible, manufacturable, and cost-effective products.",
+  "chapter": 7
+ },
+ {
+  "id": "qualitative-data",
+  "letter": "Q",
+  "term": "Qualitative Data",
+  "def": "Data consisting of non-numeric attributes, such as feelings or opinions, analyzed thematically to explore context and depth.",
+  "chapter": 4
+ },
+ {
+  "id": "quality-management-qm",
+  "letter": "Q",
+  "term": "Quality Management (QM)",
+  "def": "The systematic coordination of policy, planning, assurance, control, and continuous improvement activities to ensure products or processes consistently meet set standards.",
+  "chapter": 10
+ },
+ {
+  "id": "quantitative-data",
+  "letter": "Q",
+  "term": "Quantitative Data",
+  "def": "Data consisting of numerical values that quantify variables, analyzed through statistical testing to confirm or refute hypotheses.",
+  "chapter": 4
+ },
+ {
+  "id": "quartile-deviation-q-d",
+  "letter": "Q",
+  "term": "Quartile Deviation (Q.D.)",
+  "def": "Half the interquartile range, calculated as (Q3 − Q1) / 2, used as a measure of spread that is not affected by extreme values.",
+  "chapter": 2
+ },
+ {
+  "id": "questionnaire",
+  "letter": "Q",
+  "term": "Questionnaire",
+  "def": "A written instrument containing specific questions designed to elicit information from respondents in a cost-effective, standardized way.",
+  "chapter": 4
+ },
+ {
+  "id": "random-variable",
+  "letter": "R",
+  "term": "Random Variable",
+  "def": "A numerical representation of the outcomes of an experiment, which can be either discrete (finite/countable) or continuous (an infinite range).",
+  "chapter": 3
+ },
+ {
+  "id": "range-r",
+  "letter": "R",
+  "term": "Range (R)",
+  "def": "The simplest measure of dispersion, calculated as the difference between the largest and smallest values in a dataset.",
+  "chapter": 2
+ },
+ {
+  "id": "regression",
+  "letter": "R",
+  "term": "Regression",
+  "def": "A statistical method that describes the average relationship between variables and predicts a dependent variable from one or more independent variables. On its own it does not prove cause and effect.",
+  "chapter": 6
+ },
+ {
+  "id": "regression-coefficient",
+  "letter": "R",
+  "term": "Regression Coefficient",
+  "def": "A value (denoted b_xy or b_yx) in a regression equation that indicates the rate of change in one variable for a unit change in the other; the two coefficients in a pair always share the same sign.",
+  "chapter": 6
+ },
+ {
+  "id": "relative-frequency-probability",
+  "letter": "R",
+  "term": "Relative Frequency Probability",
+  "def": "A type of probability derived from how often an event actually occurs across repeated trials or experiments.",
+  "chapter": 3
+ },
+ {
+  "id": "reneging",
+  "letter": "R",
+  "term": "Reneging",
+  "def": "A queuing behaviour in which a customer leaves a queue after having already waited for some time.",
+  "chapter": 11
+ },
+ {
+  "id": "runs-test",
+  "letter": "R",
+  "term": "Runs Test",
+  "def": "A non-parametric test, using the Z-statistic, that checks whether a sequence of data points shows genuine randomness, often applied to time-series or binary data.",
+  "chapter": 5
+ },
+ {
+  "id": "sample",
+  "letter": "S",
+  "term": "Sample",
+  "def": "The specific, selected subset of units actually drawn from a population for study.",
+  "chapter": 4
+ },
+ {
+  "id": "sampling-error",
+  "letter": "S",
+  "term": "Sampling Error",
+  "def": "The difference between a sample statistic and the population parameter that arises because only part of the population is studied. It falls as the sample grows and is zero in a census.",
+  "chapter": 4
+ },
+ {
+  "id": "sampling-frame",
+  "letter": "S",
+  "term": "Sampling Frame",
+  "def": "The foundational list or construction of sampling units from which an actual sample is drawn.",
+  "chapter": 4
+ },
+ {
+  "id": "scheduling",
+  "letter": "S",
+  "term": "Scheduling",
+  "def": "The manufacturing function that dictates exactly when and in what order operations execute, bridging resource planning and time management to minimize delays.",
+  "chapter": 9
+ },
+ {
+  "id": "scope-creep",
+  "letter": "S",
+  "term": "Scope Creep",
+  "def": "An implementation risk, common in ERP projects, in which uncontrolled changes to requirements inflate budgets and delay timelines.",
+  "chapter": 9
+ },
+ {
+  "id": "secondary-data",
+  "letter": "S",
+  "term": "Secondary Data",
+  "def": "Data originally collected by someone else for a different purpose, which is cost-effective and readily available but may not perfectly match the current study's needs.",
+  "chapter": 4
+ },
+ {
+  "id": "sequence-analysis",
+  "letter": "S",
+  "term": "Sequence Analysis",
+  "def": "A computer-assisted facility-layout technique that arranges activities to reduce unnecessary linear or circular movement.",
+  "chapter": 8
+ },
+ {
+  "id": "sequencing",
+  "letter": "S",
+  "term": "Sequencing",
+  "def": "The logical ordering of tasks or jobs to reduce confusion, work-in-progress, and overall costs.",
+  "chapter": 9
+ },
+ {
+  "id": "sign-test",
+  "letter": "S",
+  "term": "Sign Test",
+  "def": "A simple non-parametric test that compares a sample against a hypothesized value using only the direction (positive or negative) of the differences.",
+  "chapter": 5
+ },
+ {
+  "id": "simple-random-sampling",
+  "letter": "S",
+  "term": "Simple Random Sampling",
+  "def": "A probability sampling technique in which every unit in the population has an equal chance of selection, typically using lottery methods or random number tables.",
+  "chapter": 4
+ },
+ {
+  "id": "six-sigma",
+  "letter": "S",
+  "term": "Six Sigma",
+  "def": "A quality-management methodology aiming to reduce process variation to near-perfection, targeting no more than 3.4 defects per million opportunities.",
+  "chapter": 10
+ },
+ {
+  "id": "spearman-rank-correlation",
+  "letter": "S",
+  "term": "Spearman Rank Correlation",
+  "def": "A rank-based measure of association between two variables: ρ = 1 − 6Σd² ÷ n(n² − 1). It suits ordinal or skewed data.",
+  "chapter": 6
+ },
+ {
+  "id": "spt-shortest-processing-time",
+  "letter": "S",
+  "term": "SPT (Shortest Processing Time)",
+  "def": "A job-sequencing rule that processes the quickest jobs first in order to reduce overall average waiting time.",
+  "chapter": 9
+ },
+ {
+  "id": "standard-deviation-s-d",
+  "letter": "S",
+  "term": "Standard Deviation (S.D.)",
+  "def": "The square root of the variance, representing the most widely used measure of how consistently data points are spread around the mean.",
+  "chapter": 2
+ },
+ {
+  "id": "standard-error-se",
+  "letter": "S",
+  "term": "Standard Error (SE)",
+  "def": "A measure of how precisely a sample statistic represents its population, reflecting the variability of that statistic across repeated samples.",
+  "chapter": 4
+ },
+ {
+  "id": "standard-error-of-estimate-see",
+  "letter": "S",
+  "term": "Standard Error of Estimate (SEE)",
+  "def": "A measure of the average deviation between a regression line's predicted values and the actual observed values, where a smaller value indicates better predictive accuracy.",
+  "chapter": 6
+ },
+ {
+  "id": "standard-error-of-mean-sem",
+  "letter": "S",
+  "term": "Standard Error of Mean (SEM)",
+  "def": "A measure of how much sample means are expected to vary around the true population mean, used in building confidence intervals and hypothesis tests.",
+  "chapter": 4
+ },
+ {
+  "id": "statistic",
+  "letter": "S",
+  "term": "Statistic",
+  "def": "A statistical measure, such as the mean or standard deviation, calculated from a sample rather than the whole population.",
+  "chapter": 4
+ },
+ {
+  "id": "statistical-process-control-spc",
+  "letter": "S",
+  "term": "Statistical Process Control (SPC)",
+  "def": "The use of statistical methods to monitor, control, and improve a process by identifying variability through tools such as control charts.",
+  "chapter": 10
+ },
+ {
+  "id": "stratified-random-sampling",
+  "letter": "S",
+  "term": "Stratified Random Sampling",
+  "def": "A probability sampling technique in which the population is divided into distinct, homogeneous strata (such as age or income groups), and a random sample is drawn from each.",
+  "chapter": 4
+ },
+ {
+  "id": "structured-observation",
+  "letter": "S",
+  "term": "Structured Observation",
+  "def": "A data-collection method that focuses on predefined behaviours in a controlled setting, often producing quantified results.",
+  "chapter": 4
+ },
+ {
+  "id": "supply-chain-management-scm",
+  "letter": "S",
+  "term": "Supply Chain Management (SCM)",
+  "def": "The coordination of the entire flow of materials from raw-material procurement through to final delivery, aimed at minimizing costs and avoiding production delays.",
+  "chapter": 7
+ },
+ {
+  "id": "survey-method",
+  "letter": "S",
+  "term": "Survey Method",
+  "def": "A data-collection approach using structured or unstructured questionnaires administered to respondents to gather standardized information.",
+  "chapter": 4
+ },
+ {
+  "id": "systematic-sampling",
+  "letter": "S",
+  "term": "Systematic Sampling",
+  "def": "A probability sampling technique that selects units from a list at fixed, regular intervals, such as every tenth unit, requiring a finite and listable population.",
+  "chapter": 4
+ },
+ {
+  "id": "t-test",
+  "letter": "T",
+  "term": "t-Test",
+  "def": "A parametric test used to compare means when the sample size is small and the population standard deviation is unknown, relying on the flatter, wider Student's t-distribution.",
+  "chapter": 5
+ },
+ {
+  "id": "total-float",
+  "letter": "T",
+  "term": "Total Float",
+  "def": "How long an activity can be delayed without delaying the whole project: latest start minus earliest start.",
+  "chapter": 12
+ },
+ {
+  "id": "traffic-intensity",
+  "letter": "T",
+  "term": "Traffic Intensity",
+  "def": "A queuing-theory measure calculated as the arrival rate divided by the service rate, indicating the overall load on a service system.",
+  "chapter": 11
+ },
+ {
+  "id": "transformation-process",
+  "letter": "T",
+  "term": "Transformation Process",
+  "def": "The core function of operations management that adds value by converting inputs like labour, materials, and technology into finished goods or services.",
+  "chapter": 7
+ },
+ {
+  "id": "transportation-problem-tp",
+  "letter": "T",
+  "term": "Transportation Problem (TP)",
+  "def": "A linear-programming method used to determine the shipping plan that minimizes total cost of moving goods from multiple supply sources to multiple demand destinations.",
+  "chapter": 11
+ },
+ {
+  "id": "two-way-anova",
+  "letter": "T",
+  "term": "Two-Way ANOVA",
+  "def": "A statistical test that extends one-way ANOVA to examine the effect of two independent factors, and their interaction, on a dependent variable.",
+  "chapter": 5
+ },
+ {
+  "id": "u-chart",
+  "letter": "U",
+  "term": "u Chart",
+  "def": "A statistical process control chart used to track the frequency of defects per unit when sample sizes vary.",
+  "chapter": 10
+ },
+ {
+  "id": "unbalanced-transportation-problem",
+  "letter": "U",
+  "term": "Unbalanced Transportation Problem",
+  "def": "A transportation problem in which total supply does not equal total demand, resolved by introducing a dummy source or destination with zero shipping cost.",
+  "chapter": 11
+ },
+ {
+  "id": "universe",
+  "letter": "U",
+  "term": "Universe",
+  "def": "The total set of items within a field of inquiry, which may be hypothetical (abstract) or existent (tangible).",
+  "chapter": 4
+ },
+ {
+  "id": "unstructured-questionnaire",
+  "letter": "U",
+  "term": "Unstructured Questionnaire",
+  "def": "A flexible survey format that allows open exploration of responses, yielding richer understanding but making answers harder to standardize or compare.",
+  "chapter": 4
+ },
+ {
+  "id": "upper-lower-control-limits-ucl-lcl",
+  "letter": "U",
+  "term": "Upper/Lower Control Limits (UCL/LCL)",
+  "def": "The statistical boundaries of normal process variability on a control chart; points falling outside these limits signal a special cause of variation requiring action.",
+  "chapter": 10
+ },
+ {
+  "id": "variance-variance",
+  "letter": "V",
+  "term": "Variance (σ²)",
+  "def": "The average of the squared deviations of each observation from the mean, expressed in squared units, forming the basis for calculating standard deviation.",
+  "chapter": 2
+ },
+ {
+  "id": "vogels-approximation-method-vam",
+  "letter": "V",
+  "term": "Vogel's Approximation Method (VAM)",
+  "def": "A way to find a first solution to a transportation problem using penalties (the gap between the two lowest costs in each row and column); it usually starts near the optimum.",
+  "chapter": 11
+ },
+ {
+  "id": "weighted-average-w-m",
+  "letter": "W",
+  "term": "Weighted Average (W.M.)",
+  "def": "An average in which each observation is multiplied by a weight reflecting its relative importance before being summed and divided by the total of the weights.",
+  "chapter": 1
+ },
+ {
+  "id": "weighted-factor-rating",
+  "letter": "W",
+  "term": "Weighted Factor Rating",
+  "def": "A facility-location method that blends qualitative and quantitative site-selection factors using explicit importance weights assigned to each.",
+  "chapter": 8
+ },
+ {
+  "id": "wilcoxon-signed-rank-test",
+  "letter": "W",
+  "term": "Wilcoxon Signed-Rank Test",
+  "def": "A non-parametric alternative to the paired t-Test that compares two related samples using the ranked differences between pairs.",
+  "chapter": 5
+ },
+ {
+  "id": "x-bar-and-r-chart",
+  "letter": "X",
+  "term": "X-bar and R Chart",
+  "def": "A statistical process control chart used to track the process mean and the range within subgroups of continuous, numeric data.",
+  "chapter": 10
+ },
+ {
+  "id": "z-test",
+  "letter": "Z",
+  "term": "Z-Test",
+  "def": "A parametric test of means or proportions based on the standard normal distribution, used when the sample is large or the population standard deviation is known.",
+  "chapter": 5
+ }
+]

@@ -30,6 +30,13 @@ export const PROBLEMS: { problem: string; slugs: string[] }[] = [
   { problem: "Cutting costs", slugs: ["target-costing-kaizen-costing-and-jit", "standard-costing-and-variance-analysis", "budgeting-and-budgetary-control"] },
   { problem: "Funding the business", slugs: ["sources-of-finance", "cost-of-capital", "capital-structure-theories"] },
   { problem: "Leading a change", slugs: ["organisation-development-and-change", "organisational-culture-and-climate", "employee-engagement-and-work-life-balance"] },
+  { problem: "Choosing which projects to fund", slugs: ["capital-budgeting", "time-value-of-money", "risk-and-return"] },
+  { problem: "Buying or merging with a company", slugs: ["mergers-and-acquisitions", "valuation-of-bonds-and-shares", "foreign-direct-investment"] },
+  { problem: "Making sense of data", slugs: ["measures-of-central-tendency", "hypothesis-testing", "correlation-and-regression"] },
+  { problem: "Running the shop floor", slugs: ["operations-management", "facility-location-and-layout", "erp-scheduling-and-sequencing"] },
+  { problem: "Improving quality", slugs: ["quality-management", "measures-of-dispersion", "target-costing-kaizen-costing-and-jit"] },
+  { problem: "Selling abroad", slugs: ["international-business", "export-import-procedures", "international-financial-management"] },
+  { problem: "Starting a business", slugs: ["entrepreneurship-and-the-entrepreneur", "business-plan-and-feasibility", "institutional-finance-for-small-industries"] },
 ];
 
 const missing = [...START_PATH.map(p => p.slug), ...PROBLEMS.flatMap(p => p.slugs)].filter(s => !chapterBySlug(s));

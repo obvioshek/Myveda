@@ -1,0 +1,1381 @@
+[
+ {
+  "id": "adaptability-entrepreneurial-trait",
+  "letter": "A",
+  "term": "Adaptability (entrepreneurial trait)",
+  "def": "An entrepreneurial trait of staying flexible, learning continuously and persisting when conditions change.",
+  "chapter": 1
+ },
+ {
+  "id": "adoptive-entrepreneur",
+  "letter": "A",
+  "term": "Adoptive Entrepreneur",
+  "def": "In Danhof's classification, an entrepreneur who copies and modifies innovations that others have already proven.",
+  "chapter": 2
+ },
+ {
+  "id": "advisor",
+  "letter": "A",
+  "term": "Advisor",
+  "def": "A personality-based entrepreneur type who offers expert guidance, much like an angel investor.",
+  "chapter": 2
+ },
+ {
+  "id": "agro-and-food-based-industries",
+  "letter": "A",
+  "term": "Agro and Food-based Industries",
+  "def": "A KVIC category of rural industries built on farm produce, such as jaggery, pickles and dairy products.",
+  "chapter": 5
+ },
+ {
+  "id": "analyst",
+  "letter": "A",
+  "term": "Analyst",
+  "def": "A personality-based entrepreneur type who relies on data to make decisions.",
+  "chapter": 2
+ },
+ {
+  "id": "ancillary-industries",
+  "letter": "A",
+  "term": "Ancillary Industries",
+  "def": "Small units that supply parts or machinery to larger firms, traditionally selling at least half of their output to parent units.",
+  "chapter": 8
+ },
+ {
+  "id": "artiste",
+  "letter": "A",
+  "term": "Artiste",
+  "def": "A personality-based entrepreneur type driven by creative originality.",
+  "chapter": 2
+ },
+ {
+  "id": "aspire",
+  "letter": "A",
+  "term": "ASPIRE",
+  "def": "A Scheme for Promotion of Innovation, Rural Industries and Entrepreneurship, which supports innovation, incubation and rural entrepreneurship at the district level.",
+  "chapter": 5
+ },
+ {
+  "id": "asset-management-companies-amcs",
+  "letter": "A",
+  "term": "Asset Management Companies (AMCs)",
+  "def": "Firms that manage mutual funds and pool investors' money, forming part of the institutional finance system alongside mutual funds.",
+  "chapter": 9
+ },
+ {
+  "id": "barriers-and-regulations",
+  "letter": "B",
+  "term": "Barriers and Regulations",
+  "def": "The capital, technology and legal or regulatory hurdles a new business must assess during market feasibility.",
+  "chapter": 7
+ },
+ {
+  "id": "bharatiya-mahila-bank-loan",
+  "letter": "B",
+  "term": "Bharatiya Mahila Bank Loan",
+  "def": "Business loans for women from the Bharatiya Mahila Bank, set up in 2013 and merged into the State Bank of India in 2017.",
+  "chapter": 5
+ },
+ {
+  "id": "brainstorming-idea-generation",
+  "letter": "B",
+  "term": "Brainstorming (idea generation)",
+  "def": "An idea-generation technique of free group sharing in which even unusual ideas are welcomed because they may lead to breakthroughs.",
+  "chapter": 6
+ },
+ {
+  "id": "breakthrough-innovation",
+  "letter": "B",
+  "term": "Breakthrough Innovation",
+  "def": "A major advance that opens up entirely new markets.",
+  "chapter": 6
+ },
+ {
+  "id": "brokerage-firms",
+  "letter": "B",
+  "term": "Brokerage Firms",
+  "def": "Financial intermediaries listed among the institutions that help channel finance to businesses.",
+  "chapter": 9
+ },
+ {
+  "id": "business-innovation-cycle",
+  "letter": "B",
+  "term": "Business Innovation Cycle",
+  "def": "The four-stage path of an innovation: idea generation, testing or discovery, development, and delivery or integration. Ideas are validated at small scale before full investment to reduce risk.",
+  "chapter": 6
+ },
+ {
+  "id": "business-model-innovation",
+  "letter": "B",
+  "term": "Business Model Innovation",
+  "def": "Innovation that changes how a firm earns revenue or operates, for example replacing one-time sales with subscriptions.",
+  "chapter": 6
+ },
+ {
+  "id": "business-plan",
+  "letter": "B",
+  "term": "Business Plan",
+  "def": "A formal written roadmap setting out a business's objectives, strategies, activities, timelines and financial projections. It clarifies the idea, estimates capital needs and helps attract investors.",
+  "chapter": 7
+ },
+ {
+  "id": "calculated-risk-taking",
+  "letter": "C",
+  "term": "Calculated Risk-Taking",
+  "def": "An essential success factor: willingness to accept uncertainty after weighing the possible outcomes.",
+  "chapter": 1
+ },
+ {
+  "id": "career-risk",
+  "letter": "C",
+  "term": "Career Risk",
+  "def": "The danger that entrepreneurial failure may damage future job prospects.",
+  "chapter": 1
+ },
+ {
+  "id": "cent-kalyani-scheme",
+  "letter": "C",
+  "term": "Cent Kalyani Scheme",
+  "def": "A finance scheme for women-led manufacturing and service businesses that meet eligibility conditions.",
+  "chapter": 5
+ },
+ {
+  "id": "cgtmse",
+  "letter": "C",
+  "term": "CGTMSE",
+  "def": "Credit Guarantee Fund Trust for Micro and Small Enterprises, which backs collateral-free loans and credit guarantees for micro and small units.",
+  "chapter": 5
+ },
+ {
+  "id": "chemical-based-industries",
+  "letter": "C",
+  "term": "Chemical-based Industries",
+  "def": "A KVIC category of rural industries using chemical processes, such as aloe vera gel and incense sticks.",
+  "chapter": 5
+ },
+ {
+  "id": "clcss",
+  "letter": "C",
+  "term": "CLCSS",
+  "def": "Credit Linked Capital Subsidy Scheme, which gave small units a capital subsidy to upgrade their technology.",
+  "chapter": 8
+ },
+ {
+  "id": "closed-innovation",
+  "letter": "C",
+  "term": "Closed Innovation",
+  "def": "An approach in which a firm keeps its research and development strictly internal and secret.",
+  "chapter": 6
+ },
+ {
+  "id": "closure-liquidation",
+  "letter": "C",
+  "term": "Closure / Liquidation",
+  "def": "The last remedial option for industrial sickness, used to exit non-viable units when recovery is not possible.",
+  "chapter": 8
+ },
+ {
+  "id": "cognitive-entrepreneur",
+  "letter": "C",
+  "term": "Cognitive Entrepreneur",
+  "def": "In Arthur H. Cole's classification, an entrepreneur who uses knowledge and expert guidance to carry out changes.",
+  "chapter": 2
+ },
+ {
+  "id": "commercial-and-cooperative-banks",
+  "letter": "C",
+  "term": "Commercial and Cooperative Banks",
+  "def": "Banks that provide credit to small businesses and form the base layer of institutional finance.",
+  "chapter": 9
+ },
+ {
+  "id": "commercial-entrepreneurs",
+  "letter": "C",
+  "term": "Commercial Entrepreneurs",
+  "def": "Entrepreneurs whose main aim is profit generation and business growth.",
+  "chapter": 2
+ },
+ {
+  "id": "company-description",
+  "letter": "C",
+  "term": "Company Description",
+  "def": "A business plan component outlining the firm's goals, strengths and competitive advantage.",
+  "chapter": 7
+ },
+ {
+  "id": "competitive-analysis",
+  "letter": "C",
+  "term": "Competitive Analysis",
+  "def": "A business plan section that examines rivals' strengths and weaknesses and how the firm will differentiate itself.",
+  "chapter": 7
+ },
+ {
+  "id": "competitor-analysis",
+  "letter": "C",
+  "term": "Competitor Analysis",
+  "def": "A market feasibility step that evaluates rivals, often using SWOT analysis.",
+  "chapter": 7
+ },
+ {
+  "id": "cooperatives",
+  "letter": "C",
+  "term": "Cooperatives",
+  "def": "Democratically run enterprises that meet the shared economic needs of their members; one organisational form of rural entrepreneurship.",
+  "chapter": 5
+ },
+ {
+  "id": "copreneurs",
+  "letter": "C",
+  "term": "Copreneurs",
+  "def": "Couples who run the same business jointly.",
+  "chapter": 2
+ },
+ {
+  "id": "corporate-innovation",
+  "letter": "C",
+  "term": "Corporate Innovation",
+  "def": "Team-based, collaborative innovation carried out inside a company.",
+  "chapter": 6
+ },
+ {
+  "id": "creative-destruction",
+  "letter": "C",
+  "term": "Creative Destruction",
+  "def": "Schumpeter’s term for the way new products and firms replace old ones, driving economic development.",
+  "chapter": 3
+ },
+ {
+  "id": "creator",
+  "letter": "C",
+  "term": "Creator",
+  "def": "The intrapreneur type linked to the discovery stage, who generates new ideas and opportunities but may struggle with routine or detailed work.",
+  "chapter": 4
+ },
+ {
+  "id": "current-market-analysis",
+  "letter": "C",
+  "term": "Current Market Analysis",
+  "def": "A market feasibility step that studies existing market conditions and relevant industry data.",
+  "chapter": 7
+ },
+ {
+  "id": "danhofs-classification",
+  "letter": "D",
+  "term": "Danhof’s Classification",
+  "def": "A four-way classification of entrepreneurs by attitude to change: Innovative, Adoptive, Fabian and Drone.",
+  "chapter": 2
+ },
+ {
+  "id": "dedicated-funding",
+  "letter": "D",
+  "term": "Dedicated Funding",
+  "def": "A resource authority option in the Wolcott and Lippitz models, in which money is set aside specifically for innovation.",
+  "chapter": 4
+ },
+ {
+  "id": "demand-supply-analysis",
+  "letter": "D",
+  "term": "Demand–Supply Analysis",
+  "def": "A market feasibility step that studies the key demand and supply factors in an industry.",
+  "chapter": 7
+ },
+ {
+  "id": "demand-supply-forecasting",
+  "letter": "D",
+  "term": "Demand–Supply Forecasting",
+  "def": "A market feasibility step that projects future demand and supply.",
+  "chapter": 7
+ },
+ {
+  "id": "dispersed-funding",
+  "letter": "D",
+  "term": "Dispersed Funding",
+  "def": "A resource authority option in the Wolcott and Lippitz models in which innovation funds are spread across units rather than held in one place.",
+  "chapter": 4
+ },
+ {
+  "id": "disruptive-innovation",
+  "letter": "D",
+  "term": "Disruptive Innovation",
+  "def": "A new solution that challenges and unsettles existing markets, as Netflix did to video rental.",
+  "chapter": 6
+ },
+ {
+  "id": "doer",
+  "letter": "D",
+  "term": "Doer",
+  "def": "The intrapreneur type linked to the incubation stage, who turns ideas into plans and organised action but may resist rigid organisational rules.",
+  "chapter": 4
+ },
+ {
+  "id": "drone-entrepreneur",
+  "letter": "D",
+  "term": "Drone Entrepreneur",
+  "def": "In Danhof's classification, an entrepreneur who resists change even when it causes losses.",
+  "chapter": 2
+ },
+ {
+  "id": "dual-entrepreneurs",
+  "letter": "D",
+  "term": "Dual Entrepreneurs",
+  "def": "Couples who each manage a separate business.",
+  "chapter": 2
+ },
+ {
+  "id": "ecgc",
+  "letter": "E",
+  "term": "ECGC",
+  "def": "Export Credit Guarantee Corporation, which provides export credit insurance against the risk of non-payment.",
+  "chapter": 9
+ },
+ {
+  "id": "empirical-entrepreneur",
+  "letter": "E",
+  "term": "Empirical Entrepreneur",
+  "def": "In Arthur H. Cole's classification, an entrepreneur who relies on practical experience and established practices.",
+  "chapter": 2
+ },
+ {
+  "id": "engineering-and-energy-based-industries",
+  "letter": "E",
+  "term": "Engineering and Energy-based Industries",
+  "def": "A KVIC category of rural industries such as farm equipment manufacturing.",
+  "chapter": 5
+ },
+ {
+  "id": "entrepreneur",
+  "letter": "E",
+  "term": "Entrepreneur",
+  "def": "A person who starts and manages an independent business, owns it fully, bears the financial risk and acts largely autonomously, motivated by personal success and profit.",
+  "chapter": 1
+ },
+ {
+  "id": "entrepreneurial-spirit",
+  "letter": "E",
+  "term": "Entrepreneurial Spirit",
+  "def": "A characteristic of potential intrapreneurs: the ability to work both independently and collaboratively.",
+  "chapter": 4
+ },
+ {
+  "id": "entrepreneurship",
+  "letter": "E",
+  "term": "Entrepreneurship",
+  "def": "The process of turning innovative ideas into viable ventures by spotting opportunities, organising resources and managing risk. It needs creativity, foresight and resilience.",
+  "chapter": 1
+ },
+ {
+  "id": "environmental-impact-assessment-eia",
+  "letter": "E",
+  "term": "Environmental Impact Assessment (EIA)",
+  "def": "A technical feasibility study of a project's short- and long-term environmental effects, which also ensures regulatory compliance.",
+  "chapter": 7
+ },
+ {
+  "id": "evaluation-and-scaling",
+  "letter": "E",
+  "term": "Evaluation and Scaling",
+  "def": "The last step of the intrapreneurship process, in which results are measured and successful innovations are expanded.",
+  "chapter": 4
+ },
+ {
+  "id": "execution-entrepreneurial-trait",
+  "letter": "E",
+  "term": "Execution (entrepreneurial trait)",
+  "def": "An entrepreneurial trait covering discipline, hard work, decisiveness and financial literacy.",
+  "chapter": 1
+ },
+ {
+  "id": "executive-summary",
+  "letter": "E",
+  "term": "Executive Summary",
+  "def": "The opening section of a business plan, giving an overview of the mission and vision.",
+  "chapter": 7
+ },
+ {
+  "id": "exim-bank",
+  "letter": "E",
+  "term": "EXIM Bank",
+  "def": "The Export-Import Bank, which gives export-import loans, refinancing, letters of credit and foreign-exchange support, and supports overseas ventures.",
+  "chapter": 9
+ },
+ {
+  "id": "fabian-entrepreneur",
+  "letter": "F",
+  "term": "Fabian Entrepreneur",
+  "def": "In Danhof's classification, an entrepreneur who adopts change only when circumstances force it.",
+  "chapter": 2
+ },
+ {
+  "id": "feasibility-analysis",
+  "letter": "F",
+  "term": "Feasibility Analysis",
+  "def": "An objective assessment of whether a business or project is viable, weighing costs, expected benefits, opportunities, weaknesses and risks. It helps assess potential success before major investment.",
+  "chapter": 7
+ },
+ {
+  "id": "financial-barriers",
+  "letter": "F",
+  "term": "Financial Barriers",
+  "def": "A challenge for women entrepreneurs: limited collateral, difficulty getting loans and reliance on personal savings.",
+  "chapter": 5
+ },
+ {
+  "id": "financial-projections",
+  "letter": "F",
+  "term": "Financial Projections",
+  "def": "The business plan section forecasting revenue, profit and loss, and cash flow.",
+  "chapter": 7
+ },
+ {
+  "id": "financial-risk",
+  "letter": "F",
+  "term": "Financial Risk",
+  "def": "The risk of losing capital and facing unstable cash flows in a venture.",
+  "chapter": 1
+ },
+ {
+  "id": "fireball",
+  "letter": "F",
+  "term": "Fireball",
+  "def": "A personality-based entrepreneur type marked by energy and enthusiasm.",
+  "chapter": 2
+ },
+ {
+  "id": "forest-based-industries",
+  "letter": "F",
+  "term": "Forest-based Industries",
+  "def": "A KVIC category of rural industries using forest produce, such as bamboo crafts and honey.",
+  "chapter": 5
+ },
+ {
+  "id": "funding-request",
+  "letter": "F",
+  "term": "Funding Request",
+  "def": "The business plan section stating how much capital is needed and how it will be used.",
+  "chapter": 7
+ },
+ {
+  "id": "googles-20-time",
+  "letter": "G",
+  "term": "Google’s 20% Time",
+  "def": "An intrapreneurship policy that lets employees spend part of their time on self-chosen innovative projects.",
+  "chapter": 4
+ },
+ {
+  "id": "grievance-redressal",
+  "letter": "G",
+  "term": "Grievance Redressal",
+  "def": "Mechanisms through which MSMEs can raise and resolve their complaints.",
+  "chapter": 8
+ },
+ {
+  "id": "group-entrepreneurship",
+  "letter": "G",
+  "term": "Group Entrepreneurship",
+  "def": "A rural enterprise form in which partners or companies share risks and resources.",
+  "chapter": 5
+ },
+ {
+  "id": "group-sketching",
+  "letter": "G",
+  "term": "Group Sketching",
+  "def": "An idea-generation technique in which a team expresses ideas visually through shared drawings.",
+  "chapter": 6
+ },
+ {
+  "id": "hagens-theory-of-entrepreneurship",
+  "letter": "H",
+  "term": "Hagen’s Theory of Entrepreneurship",
+  "def": "Everett Hagen’s view that a group that loses status respect, feeling its efforts are not valued, may over generations turn to innovation and entrepreneurship.",
+  "chapter": 3
+ },
+ {
+  "id": "hard-worker",
+  "letter": "H",
+  "term": "Hard Worker",
+  "def": "A personality-based entrepreneur type defined by persistent effort.",
+  "chapter": 2
+ },
+ {
+  "id": "healer",
+  "letter": "H",
+  "term": "Healer",
+  "def": "A personality-based entrepreneur type who leads with a people-centred approach.",
+  "chapter": 2
+ },
+ {
+  "id": "hero",
+  "letter": "H",
+  "term": "Hero",
+  "def": "A personality-based entrepreneur type who stays resilient during adversity.",
+  "chapter": 2
+ },
+ {
+  "id": "icici",
+  "letter": "I",
+  "term": "ICICI",
+  "def": "Industrial Credit and Investment Corporation of India, set up in 1955 to finance private industry; it became ICICI Bank in 2002.",
+  "chapter": 9
+ },
+ {
+  "id": "idbi",
+  "letter": "I",
+  "term": "IDBI",
+  "def": "Industrial Development Bank of India, formed in 1964 for industrial term finance and refinance; it later became a commercial bank.",
+  "chapter": 9
+ },
+ {
+  "id": "idea-generation",
+  "letter": "I",
+  "term": "Idea Generation",
+  "def": "The step of developing creative solutions, both in the intrapreneurship process and as the first stage of the business innovation cycle.",
+  "chapter": 6
+ },
+ {
+  "id": "idea-screening",
+  "letter": "I",
+  "term": "Idea Screening",
+  "def": "Evaluating ideas early and filtering out weak ones to save time and resources. It checks market, product, feasibility, organisational fit, financial viability and probability of success.",
+  "chapter": 6
+ },
+ {
+  "id": "idealist",
+  "letter": "I",
+  "term": "Idealist",
+  "def": "A personality-based entrepreneur type who is a creative dreamer.",
+  "chapter": 2
+ },
+ {
+  "id": "identifying-business-opportunities",
+  "letter": "I",
+  "term": "Identifying Business Opportunities",
+  "def": "Spotting openings by observing market trends, solving customer problems, tracking resource and investment patterns, using feedback and collaborating.",
+  "chapter": 6
+ },
+ {
+  "id": "ifci",
+  "letter": "I",
+  "term": "IFCI",
+  "def": "Industrial Finance Corporation of India, set up in 1948, India’s first development finance institution for industry.",
+  "chapter": 9
+ },
+ {
+  "id": "implementer",
+  "letter": "I",
+  "term": "Implementer",
+  "def": "The intrapreneur type linked to the execution stage, who ensures projects are completed and delivered but may focus on results at the cost of flexibility.",
+  "chapter": 4
+ },
+ {
+  "id": "improver",
+  "letter": "I",
+  "term": "Improver",
+  "def": "A personality-based entrepreneur type who takes an ethical, impact-oriented approach.",
+  "chapter": 2
+ },
+ {
+  "id": "incremental-innovation",
+  "letter": "I",
+  "term": "Incremental Innovation",
+  "def": "Small, continuous improvements to an existing product or process.",
+  "chapter": 6
+ },
+ {
+  "id": "incubation-scheme",
+  "letter": "I",
+  "term": "Incubation Scheme",
+  "def": "A government scheme that supports innovative ideas and enterprise development.",
+  "chapter": 8
+ },
+ {
+  "id": "individual-entrepreneurship",
+  "letter": "I",
+  "term": "Individual Entrepreneurship",
+  "def": "A rural enterprise form in which one owner or manager bears all the risks.",
+  "chapter": 5
+ },
+ {
+  "id": "industrial-sickness",
+  "letter": "I",
+  "term": "Industrial Sickness",
+  "def": "Persistent financial and operational difficulties that threaten a unit's viability and its ability to meet obligations.",
+  "chapter": 8
+ },
+ {
+  "id": "initiative",
+  "letter": "I",
+  "term": "Initiative",
+  "def": "A characteristic of potential intrapreneurs: acting proactively to solve problems.",
+  "chapter": 4
+ },
+ {
+  "id": "innovation-in-business",
+  "letter": "I",
+  "term": "Innovation (in business)",
+  "def": "The practical application of new or improved ideas, products, services or processes to create value. It aims at continuous renewal and competitiveness.",
+  "chapter": 6
+ },
+ {
+  "id": "innovative-entrepreneur",
+  "letter": "I",
+  "term": "Innovative Entrepreneur",
+  "def": "In Danhof's classification, an entrepreneur who introduces new ideas, products and methods.",
+  "chapter": 2
+ },
+ {
+  "id": "innovator",
+  "letter": "I",
+  "term": "Innovator",
+  "def": "An entrepreneurial role of creating new products, services or technologies.",
+  "chapter": 1
+ },
+ {
+  "id": "institutional-finance",
+  "letter": "I",
+  "term": "Institutional Finance",
+  "def": "Funds provided by specialised financial institutions to help establish, expand and modernise businesses. It adds appraisal, structured repayment and expert guidance.",
+  "chapter": 9
+ },
+ {
+  "id": "insurance-companies",
+  "letter": "I",
+  "term": "Insurance Companies",
+  "def": "Financial institutions that form part of the institutional finance framework.",
+  "chapter": 9
+ },
+ {
+  "id": "intrapreneur",
+  "letter": "I",
+  "term": "Intrapreneur",
+  "def": "An employee who starts ideas, takes ownership and develops innovations using the organisation's resources. They work within approval systems and with limited personal financial risk.",
+  "chapter": 4
+ },
+ {
+  "id": "intrapreneurship",
+  "letter": "I",
+  "term": "Intrapreneurship",
+  "def": "Empowering employees to innovate and act like entrepreneurs within an established organisation. The term combines 'internal' and 'entrepreneur'.",
+  "chapter": 4
+ },
+ {
+  "id": "intrapreneurship-process",
+  "letter": "I",
+  "term": "Intrapreneurship Process",
+  "def": "A six-step sequence: problem identification, idea generation, project development, resource mobilisation, execution, and evaluation and scaling.",
+  "chapter": 4
+ },
+ {
+  "id": "invention-in-business",
+  "letter": "I",
+  "term": "Invention (in business)",
+  "def": "The creation of something entirely new, with the focus on creation rather than practical use, such as the telephone.",
+  "chapter": 6
+ },
+ {
+  "id": "juggler",
+  "letter": "J",
+  "term": "Juggler",
+  "def": "A personality-based entrepreneur type who handles many functions at once.",
+  "chapter": 2
+ },
+ {
+  "id": "kvic",
+  "letter": "K",
+  "term": "KVIC",
+  "def": "Khadi and Village Industries Commission, which promotes small-scale, labour-intensive rural industries.",
+  "chapter": 5
+ },
+ {
+  "id": "kvic-categories-of-rural-industries",
+  "letter": "K",
+  "term": "KVIC Categories of Rural Industries",
+  "def": "Six groups of rural industries: mineral-based, forest-based, agro and food-based, chemical-based, engineering and energy-based, and textiles and services.",
+  "chapter": 5
+ },
+ {
+  "id": "lifestyle-entrepreneurial-trait",
+  "letter": "L",
+  "term": "Lifestyle (entrepreneurial trait)",
+  "def": "An entrepreneurial trait that combines calculated risk-taking with simplicity.",
+  "chapter": 1
+ },
+ {
+  "id": "lmrc-entrepreneurial-traits",
+  "letter": "L",
+  "term": "LMRC Entrepreneurial Traits",
+  "def": "A framework of the traits an entrepreneur needs: mindset, execution, adaptability, relationships and lifestyle.",
+  "chapter": 1
+ },
+ {
+  "id": "location-and-site",
+  "letter": "L",
+  "term": "Location and Site",
+  "def": "In plant planning, location is the broad geographical area (city or region) and site is the specific plot of land.",
+  "chapter": 7
+ },
+ {
+  "id": "mahila-udyam-nidhi",
+  "letter": "M",
+  "term": "Mahila Udyam Nidhi",
+  "def": "A scheme giving financial support to women to set up or modernise an enterprise.",
+  "chapter": 5
+ },
+ {
+  "id": "management-and-organisation",
+  "letter": "M",
+  "term": "Management and Organisation",
+  "def": "A business plan section describing structure, team, roles and responsibilities.",
+  "chapter": 7
+ },
+ {
+  "id": "manpower-planning",
+  "letter": "M",
+  "term": "Manpower Planning",
+  "def": "A technical feasibility parameter covering the availability of skilled labour, training needs, costs and timelines.",
+  "chapter": 7
+ },
+ {
+  "id": "manufacturing-industries",
+  "letter": "M",
+  "term": "Manufacturing Industries",
+  "def": "Small units that produce finished goods, including textiles, food products and engineering components.",
+  "chapter": 8
+ },
+ {
+  "id": "manufacturing-technology",
+  "letter": "M",
+  "term": "Manufacturing Technology",
+  "def": "A technical feasibility parameter covering cost, input materials, product mix, adaptability and the risk of obsolescence.",
+  "chapter": 7
+ },
+ {
+  "id": "market-analysis",
+  "letter": "M",
+  "term": "Market Analysis",
+  "def": "A business plan section covering market size, demand, trends and regulations.",
+  "chapter": 7
+ },
+ {
+  "id": "market-feasibility",
+  "letter": "M",
+  "term": "Market Feasibility",
+  "def": "A study of whether there is enough market potential for the business, covering industry outlook, market size, demand, competition, pricing and barriers.",
+  "chapter": 7
+ },
+ {
+  "id": "market-share-estimation",
+  "letter": "M",
+  "term": "Market Share Estimation",
+  "def": "A market feasibility step estimating the expected share of total market sales, in value or volume.",
+  "chapter": 7
+ },
+ {
+  "id": "market-size-and-growth",
+  "letter": "M",
+  "term": "Market Size and Growth",
+  "def": "A market feasibility step estimating the potential and addressable market and its growth.",
+  "chapter": 7
+ },
+ {
+  "id": "marketing-innovation",
+  "letter": "M",
+  "term": "Marketing Innovation",
+  "def": "Innovation in promotional strategies and how a product is marketed.",
+  "chapter": 6
+ },
+ {
+  "id": "marketing-plan",
+  "letter": "M",
+  "term": "Marketing Plan",
+  "def": "A business plan section describing the target market, promotion, pricing and channels.",
+  "chapter": 7
+ },
+ {
+  "id": "mind-mapping",
+  "letter": "M",
+  "term": "Mind Mapping",
+  "def": "An idea-generation technique that connects ideas around a central theme.",
+  "chapter": 6
+ },
+ {
+  "id": "mindset-entrepreneurial-trait",
+  "letter": "M",
+  "term": "Mindset (entrepreneurial trait)",
+  "def": "An entrepreneurial trait covering passion, goal orientation, self-motivation and positive thinking.",
+  "chapter": 1
+ },
+ {
+  "id": "mineral-based-industries",
+  "letter": "M",
+  "term": "Mineral-based Industries",
+  "def": "A KVIC category of rural industries such as stone crushing and cement.",
+  "chapter": 5
+ },
+ {
+  "id": "msmed-act-2006",
+  "letter": "M",
+  "term": "MSMED Act, 2006",
+  "def": "The legal framework for micro, small and medium enterprises in India.",
+  "chapter": 8
+ },
+ {
+  "id": "msmes",
+  "letter": "M",
+  "term": "MSMEs",
+  "def": "Micro, small and medium enterprises, classified under the MSMED Act, 2006 by investment and turnover (from 2025: micro up to ₹2.5 crore and ₹10 crore).",
+  "chapter": 8
+ },
+ {
+  "id": "mudra-yojana",
+  "letter": "M",
+  "term": "MUDRA Yojana",
+  "def": "A 2015 scheme of collateral-free micro-loans: Shishu up to ₹50,000, Kishor ₹50,000–₹5 lakh, Tarun ₹5–10 lakh, and Tarun Plus up to ₹20 lakh for repeat borrowers.",
+  "chapter": 5
+ },
+ {
+  "id": "mutual-funds",
+  "letter": "M",
+  "term": "Mutual Funds",
+  "def": "Pooled-investment vehicles run by asset management companies, counted among the institutions that finance business.",
+  "chapter": 9
+ },
+ {
+  "id": "nabard",
+  "letter": "N",
+  "term": "NABARD",
+  "def": "National Bank for Agriculture and Rural Development, which supports rural development and refinances cooperative and rural financial institutions.",
+  "chapter": 9
+ },
+ {
+  "id": "nbfcs",
+  "letter": "N",
+  "term": "NBFCs",
+  "def": "Non-Banking Financial Companies, which provide credit and financial services without being banks.",
+  "chapter": 9
+ },
+ {
+  "id": "nceus",
+  "letter": "N",
+  "term": "NCEUS",
+  "def": "National Commission for Enterprises in the Unorganised Sector, which made recommendations concerning the unorganised sector.",
+  "chapter": 8
+ },
+ {
+  "id": "need-for-achievement-n-ach",
+  "letter": "N",
+  "term": "Need for Achievement (n-Ach)",
+  "def": "David McClelland’s concept: a strong drive to excel and meet challenging goals, which he linked to entrepreneurial behaviour.",
+  "chapter": 3
+ },
+ {
+  "id": "ngos-vos-and-cbos",
+  "letter": "N",
+  "term": "NGOs, VOs and CBOs",
+  "def": "Non-profit or informal groups focused on welfare, community development or collective bargaining; one organisational form of rural entrepreneurship.",
+  "chapter": 5
+ },
+ {
+  "id": "nsic",
+  "letter": "N",
+  "term": "NSIC",
+  "def": "National Small Industries Corporation, which provides marketing, technology and training support to MSMEs. It also runs incubation centres and helps MSMEs take part in government procurement.",
+  "chapter": 9
+ },
+ {
+  "id": "open-innovation",
+  "letter": "O",
+  "term": "Open Innovation",
+  "def": "Innovation that involves collaborating with outside parties to share knowledge and risk.",
+  "chapter": 6
+ },
+ {
+  "id": "opportunist-enabler-advocate-and-producer",
+  "letter": "O",
+  "term": "Opportunist, Enabler, Advocate and Producer",
+  "def": "Wolcott and Lippitz’s four models of corporate entrepreneurship, formed by combining focused or diffused ownership with dedicated or ad hoc resources.",
+  "chapter": 4
+ },
+ {
+  "id": "optimiser",
+  "letter": "O",
+  "term": "Optimiser",
+  "def": "A personality-based entrepreneur type who keeps improving continuously.",
+  "chapter": 2
+ },
+ {
+  "id": "organisational-ownership",
+  "letter": "O",
+  "term": "Organisational Ownership",
+  "def": "A variable in the Wolcott and Lippitz models: whether ownership of innovation sits in a central unit (centralised) or across units (distributed).",
+  "chapter": 4
+ },
+ {
+  "id": "organisational-skills",
+  "letter": "O",
+  "term": "Organisational Skills",
+  "def": "An essential success factor covering planning, coordinating and managing resources.",
+  "chapter": 1
+ },
+ {
+  "id": "organiser",
+  "letter": "O",
+  "term": "Organiser",
+  "def": "An entrepreneurial role of coordinating financial, human and material resources.",
+  "chapter": 1
+ },
+ {
+  "id": "personal-and-educational-constraints",
+  "letter": "P",
+  "term": "Personal and Educational Constraints",
+  "def": "A challenge for women entrepreneurs: family responsibilities and limited business knowledge.",
+  "chapter": 5
+ },
+ {
+  "id": "personal-risk",
+  "letter": "P",
+  "term": "Personal Risk",
+  "def": "The risk of entrepreneurship harming one's health, family and lifestyle.",
+  "chapter": 1
+ },
+ {
+  "id": "persuasion",
+  "letter": "P",
+  "term": "Persuasion",
+  "def": "A characteristic of potential intrapreneurs: gaining support for innovative ideas.",
+  "chapter": 4
+ },
+ {
+  "id": "pioneers-of-intrapreneurship",
+  "letter": "P",
+  "term": "Pioneers of Intrapreneurship",
+  "def": "Gifford Pinchot III and Elizabeth Pinchot, who coined and popularised the idea of intrapreneurship.",
+  "chapter": 4
+ },
+ {
+  "id": "plant-and-machinery",
+  "letter": "P",
+  "term": "Plant and Machinery",
+  "def": "A technical feasibility parameter covering production capacity, technology, power availability, quality and after-sales service.",
+  "chapter": 7
+ },
+ {
+  "id": "plant-layout",
+  "letter": "P",
+  "term": "Plant Layout",
+  "def": "A technical feasibility parameter covering production flow, space use, safety, reduced material handling and room for expansion.",
+  "chapter": 7
+ },
+ {
+  "id": "pmegp",
+  "letter": "P",
+  "term": "PMEGP",
+  "def": "Prime Minister's Employment Generation Programme, which gives credit-linked subsidy to artisans and unemployed youth starting micro-enterprises.",
+  "chapter": 5
+ },
+ {
+  "id": "pricing-and-gross-margin",
+  "letter": "P",
+  "term": "Pricing and Gross Margin",
+  "def": "A market feasibility step that examines the pricing strategy and profitability targets.",
+  "chapter": 7
+ },
+ {
+  "id": "problem-identification",
+  "letter": "P",
+  "term": "Problem Identification",
+  "def": "The first step of the intrapreneurship process: recognising problems and unmet needs.",
+  "chapter": 4
+ },
+ {
+  "id": "problem-solver",
+  "letter": "P",
+  "term": "Problem Solver",
+  "def": "An entrepreneurial role of addressing business and social needs.",
+  "chapter": 1
+ },
+ {
+  "id": "process-innovation",
+  "letter": "P",
+  "term": "Process Innovation",
+  "def": "Improvement in production or delivery methods.",
+  "chapter": 6
+ },
+ {
+  "id": "product-innovation",
+  "letter": "P",
+  "term": "Product Innovation",
+  "def": "The creation of new or improved products.",
+  "chapter": 6
+ },
+ {
+  "id": "products-and-services",
+  "letter": "P",
+  "term": "Products and Services",
+  "def": "A business plan section covering features, production costs, pricing and intellectual property.",
+  "chapter": 7
+ },
+ {
+  "id": "project-development",
+  "letter": "P",
+  "term": "Project Development",
+  "def": "The intrapreneurship step of building prototypes and action plans.",
+  "chapter": 4
+ },
+ {
+  "id": "psychological-risk",
+  "letter": "P",
+  "term": "Psychological Risk",
+  "def": "The stress, burnout and emotional strain that come with running a venture.",
+  "chapter": 1
+ },
+ {
+  "id": "quality-management-standards-qms",
+  "letter": "Q",
+  "term": "Quality Management Standards (QMS)",
+  "def": "A scheme promoting quality and operational efficiency in MSMEs.",
+  "chapter": 8
+ },
+ {
+  "id": "radical-innovation",
+  "letter": "R",
+  "term": "Radical Innovation",
+  "def": "A fundamental transformation of markets.",
+  "chapter": 6
+ },
+ {
+  "id": "rational-entrepreneur",
+  "letter": "R",
+  "term": "Rational Entrepreneur",
+  "def": "In Arthur H. Cole's classification, an entrepreneur who uses systematic reasoning and informed decisions.",
+  "chapter": 2
+ },
+ {
+  "id": "rbi-criteria-for-sickness-historical",
+  "letter": "R",
+  "term": "RBI Criteria for Sickness (Historical)",
+  "def": "Older criteria for a sick small unit: running for at least two years, a loan overdue for over a year, and net worth eroded by 50% or more.",
+  "chapter": 8
+ },
+ {
+  "id": "regional-rural-banks-rrbs",
+  "letter": "R",
+  "term": "Regional Rural Banks (RRBs)",
+  "def": "Banks established in 1975 to serve rural areas.",
+  "chapter": 9
+ },
+ {
+  "id": "rehabilitation",
+  "letter": "R",
+  "term": "Rehabilitation",
+  "def": "A remedial measure that restructures a sick enterprise that is still viable so that it can recover.",
+  "chapter": 8
+ },
+ {
+  "id": "resilience",
+  "letter": "R",
+  "term": "Resilience",
+  "def": "A characteristic of potential intrapreneurs: learning from failure and persisting through setbacks.",
+  "chapter": 4
+ },
+ {
+  "id": "resource-authority",
+  "letter": "R",
+  "term": "Resource Authority",
+  "def": "A variable in the Wolcott and Lippitz models: whether funding for innovation is dedicated or dispersed.",
+  "chapter": 4
+ },
+ {
+  "id": "resource-mobilisation",
+  "letter": "R",
+  "term": "Resource Mobilisation",
+  "def": "The step of securing funding, teams and management support during the intrapreneurship process.",
+  "chapter": 4
+ },
+ {
+  "id": "reverse-brainstorming",
+  "letter": "R",
+  "term": "Reverse Brainstorming",
+  "def": "An idea-generation technique that identifies potential mistakes in order to avoid risks.",
+  "chapter": 6
+ },
+ {
+  "id": "risk-appetite",
+  "letter": "R",
+  "term": "Risk Appetite",
+  "def": "A characteristic of potential intrapreneurs: accepting uncertainty and challenges.",
+  "chapter": 4
+ },
+ {
+  "id": "risk-bearer",
+  "letter": "R",
+  "term": "Risk Bearer",
+  "def": "An entrepreneurial role of accepting financial, market and operational uncertainties.",
+  "chapter": 1
+ },
+ {
+  "id": "rsbdc",
+  "letter": "R",
+  "term": "RSBDC",
+  "def": "An institution named in the infographic for entrepreneurship development among disadvantaged groups.",
+  "chapter": 8
+ },
+ {
+  "id": "rural-entrepreneurship",
+  "letter": "R",
+  "term": "Rural Entrepreneurship",
+  "def": "Setting up enterprises in rural areas that use local resources to create jobs, supply affordable goods, foster exports and diversify income. It reduces rural–urban disparities and migration.",
+  "chapter": 5
+ },
+ {
+  "id": "rwed",
+  "letter": "R",
+  "term": "RWED",
+  "def": "An institutional support body that offers training and support to women entrepreneurs.",
+  "chapter": 5
+ },
+ {
+  "id": "sales-strategy",
+  "letter": "S",
+  "term": "Sales Strategy",
+  "def": "A business plan section covering sales targets, sales force and selling methods.",
+  "chapter": 7
+ },
+ {
+  "id": "schumpeterian-view",
+  "letter": "S",
+  "term": "Schumpeterian View",
+  "def": "Joseph Schumpeter's view that entrepreneurs are innovators who create, adapt or improve business ideas and so drive economic activity.",
+  "chapter": 3
+ },
+ {
+  "id": "self-help-groups-shgs",
+  "letter": "S",
+  "term": "Self Help Groups (SHGs)",
+  "def": "Small groups of about 10 to 20 people that encourage savings and microenterprise; a rural organisational form.",
+  "chapter": 5
+ },
+ {
+  "id": "service-industries",
+  "letter": "S",
+  "term": "Service Industries",
+  "def": "Small units that provide repair, maintenance and related services.",
+  "chapter": 8
+ },
+ {
+  "id": "sfurti",
+  "letter": "S",
+  "term": "SFURTI",
+  "def": "Scheme of Fund for Regeneration of Traditional Industries, which supports cluster-based development of traditional industries such as khadi and coir.",
+  "chapter": 5
+ },
+ {
+  "id": "sidbi",
+  "letter": "S",
+  "term": "SIDBI",
+  "def": "Small Industries Development Bank of India, which gives direct lending and refinance, supports MSME modernisation and startups, and offers financial and development assistance to MSMEs.",
+  "chapter": 9
+ },
+ {
+  "id": "six-thinking-hats",
+  "letter": "S",
+  "term": "Six Thinking Hats",
+  "def": "An idea-generation technique that analyses a problem from several different perspectives.",
+  "chapter": 6
+ },
+ {
+  "id": "social-barriers",
+  "letter": "S",
+  "term": "Social Barriers",
+  "def": "A challenge for women entrepreneurs: gender stereotypes, patriarchal attitudes and restricted mobility.",
+  "chapter": 5
+ },
+ {
+  "id": "social-entrepreneurs",
+  "letter": "S",
+  "term": "Social Entrepreneurs",
+  "def": "Entrepreneurs who focus on creating social value and societal welfare.",
+  "chapter": 2
+ },
+ {
+  "id": "social-image-risk",
+  "letter": "S",
+  "term": "Social Image Risk",
+  "def": "The risk of damage to reputation and social standing if a venture fails.",
+  "chapter": 1
+ },
+ {
+  "id": "social-innovation",
+  "letter": "S",
+  "term": "Social Innovation",
+  "def": "Innovation aimed at solving social problems.",
+  "chapter": 6
+ },
+ {
+  "id": "stand-up-india",
+  "letter": "S",
+  "term": "Stand-Up India",
+  "def": "A 2016 scheme for bank loans of ₹10 lakh to ₹1 crore to women and SC/ST entrepreneurs for new enterprises.",
+  "chapter": 5
+ },
+ {
+  "id": "state-financial-corporations-sfcs",
+  "letter": "S",
+  "term": "State Financial Corporations (SFCs)",
+  "def": "State-level institutions created under the State Financial Corporations Act, 1951, which finance fixed assets such as land and machinery for small industries.",
+  "chapter": 9
+ },
+ {
+  "id": "state-industrial-development-corporations-sidcs",
+  "letter": "S",
+  "term": "State Industrial Development Corporations (SIDCs)",
+  "def": "State-level bodies that develop industrial infrastructure, promote industries in backward regions, conduct feasibility studies and support training and joint ventures.",
+  "chapter": 9
+ },
+ {
+  "id": "storyboarding",
+  "letter": "S",
+  "term": "Storyboarding",
+  "def": "An idea-generation technique that visualises ideas as a sequence of events.",
+  "chapter": 6
+ },
+ {
+  "id": "superstar",
+  "letter": "S",
+  "term": "Superstar",
+  "def": "A personality-based entrepreneur type driven by building a personal brand.",
+  "chapter": 2
+ },
+ {
+  "id": "sustainer",
+  "letter": "S",
+  "term": "Sustainer",
+  "def": "A personality-based entrepreneur type who values balance and stability.",
+  "chapter": 2
+ },
+ {
+  "id": "swot-analysis-competitor-analysis",
+  "letter": "S",
+  "term": "SWOT Analysis (competitor analysis)",
+  "def": "A tool that evaluates strengths, weaknesses, opportunities and threats; here it is used to assess competitors.",
+  "chapter": 7
+ },
+ {
+  "id": "target-market-and-segmentation",
+  "letter": "T",
+  "term": "Target Market and Segmentation",
+  "def": "A market feasibility step identifying the specific customer groups the business will serve.",
+  "chapter": 7
+ },
+ {
+  "id": "technical-feasibility",
+  "letter": "T",
+  "term": "Technical Feasibility",
+  "def": "A study of whether a firm can produce and operate, covering plant location, layout, machinery, technology, infrastructure, manpower and environmental impact.",
+  "chapter": 7
+ },
+ {
+  "id": "technical-innovation",
+  "letter": "T",
+  "term": "Technical Innovation",
+  "def": "Applying new technology to improve efficiency.",
+  "chapter": 6
+ },
+ {
+  "id": "textiles-and-services-industries",
+  "letter": "T",
+  "term": "Textiles and Services Industries",
+  "def": "A KVIC category of rural industries such as spinning, weaving and tractor and pump repairs.",
+  "chapter": 5
+ },
+ {
+  "id": "tread-scheme",
+  "letter": "T",
+  "term": "TREAD Scheme",
+  "def": "Trade Related Entrepreneurship Assistance and Development, which supports women through loans and grants routed via NGOs.",
+  "chapter": 5
+ },
+ {
+  "id": "udyam-registration",
+  "letter": "U",
+  "term": "Udyam Registration",
+  "def": "The current MSME registration, which replaced the earlier simplified Udyog Aadhaar registration.",
+  "chapter": 8
+ },
+ {
+  "id": "ultrapreneurs",
+  "letter": "U",
+  "term": "Ultrapreneurs",
+  "def": "Entrepreneurs who combine business with broader social or transformative goals.",
+  "chapter": 2
+ },
+ {
+  "id": "value-innovation",
+  "letter": "V",
+  "term": "Value Innovation",
+  "def": "Innovation that offers customers more value at a lower cost.",
+  "chapter": 6
+ },
+ {
+  "id": "vision-success-factor",
+  "letter": "V",
+  "term": "Vision (success factor)",
+  "def": "An essential success factor: foreseeing opportunities and setting direction.",
+  "chapter": 1
+ },
+ {
+  "id": "visionary",
+  "letter": "V",
+  "term": "Visionary",
+  "def": "A personality-based entrepreneur type who is future-focused.",
+  "chapter": 2
+ },
+ {
+  "id": "wasme",
+  "letter": "W",
+  "term": "WASME",
+  "def": "World Association for Small and Medium Enterprises, which promotes small and medium enterprises internationally.",
+  "chapter": 8
+ },
+ {
+  "id": "wolcott-and-lippitz-models",
+  "letter": "W",
+  "term": "Wolcott and Lippitz Models",
+  "def": "Four models of corporate entrepreneurship (opportunist, enabler, advocate, producer) based on ownership (focused or diffused) and resources (dedicated or ad hoc).",
+  "chapter": 4
+ },
+ {
+  "id": "women-entrepreneur-government-of-india-definition",
+  "letter": "W",
+  "term": "Women Entrepreneur (Government of India Definition)",
+  "def": "An older definition: an enterprise owned by women with at least 51% of the capital and giving at least 51% of its jobs to women. The employment condition is contested.",
+  "chapter": 5
+ },
+ {
+  "id": "women-entrepreneurship",
+  "letter": "W",
+  "term": "Women Entrepreneurship",
+  "def": "The initiation, organisation and independent management of a business by a woman or group of women.",
+  "chapter": 5
+ },
+ {
+  "id": "women-entrepreneurship-platform-wep",
+  "letter": "W",
+  "term": "Women Entrepreneurship Platform (WEP)",
+  "def": "A platform supporting women entrepreneurs through three strands: Icha Shakti (motivation), Gyaan Shakti (knowledge) and Karma Shakti (practical support).",
+  "chapter": 5
+ },
+ {
+  "id": "word-banks",
+  "letter": "W",
+  "term": "Word Banks",
+  "def": "An idea-generation technique that lists associated words to spark new ideas.",
+  "chapter": 6
+ },
+ {
+  "id": "zero-defect-zero-effect-zed",
+  "letter": "Z",
+  "term": "Zero Defect Zero Effect (ZED)",
+  "def": "A scheme promoting quality manufacturing that causes minimal environmental harm.",
+  "chapter": 8
+ }
+]

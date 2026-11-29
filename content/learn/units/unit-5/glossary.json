@@ -1,0 +1,562 @@
+[
+ {
+  "id": "abc-analysis",
+  "letter": "A",
+  "term": "ABC Analysis",
+  "def": "An inventory-control technique that classifies stock into A (high value), B (moderate value), and C (low value) categories so that the tightest control is applied to the most valuable items.",
+  "chapter": 6
+ },
+ {
+  "id": "accounting-rate-of-return-arr",
+  "letter": "A",
+  "term": "Accounting Rate of Return (ARR)",
+  "def": "A traditional capital budgeting method that expresses a project's average annual accounting profit as a percentage of the average investment made in it.",
+  "chapter": 4
+ },
+ {
+  "id": "american-option",
+  "letter": "A",
+  "term": "American Option",
+  "def": "An option contract that can be exercised by the holder at any time up to and including its expiry date.",
+  "chapter": 7
+ },
+ {
+  "id": "arbitrage",
+  "letter": "A",
+  "term": "Arbitrage",
+  "def": "The simultaneous purchase and sale of an asset in different markets to profit from a temporary difference in its price.",
+  "chapter": 7
+ },
+ {
+  "id": "asset-based-valuation",
+  "letter": "A",
+  "term": "Asset-Based Valuation",
+  "def": "A method of valuing a business that calculates its worth as total assets minus total liabilities, based entirely on net assets.",
+  "chapter": 8
+ },
+ {
+  "id": "baumols-model-of-cash-management",
+  "letter": "B",
+  "term": "Baumol's Model of Cash Management",
+  "def": "A cash management model that determines the optimal cash balance a firm should hold by balancing the cost of transactions against the opportunity cost of holding idle cash.",
+  "chapter": 6
+ },
+ {
+  "id": "beta-beta",
+  "letter": "B",
+  "term": "Beta (β)",
+  "def": "A measure of how much a stock's returns move relative to the overall market, used to gauge the stock's systematic risk.",
+  "chapter": 3
+ },
+ {
+  "id": "bird-in-the-hand-theory",
+  "letter": "B",
+  "term": "Bird-in-the-Hand Theory",
+  "def": "The view of Myron Gordon and John Lintner that investors prefer certain current dividends to uncertain future capital gains, so a higher payout raises share value.",
+  "chapter": 5
+ },
+ {
+  "id": "black-scholes-pricing-model",
+  "letter": "B",
+  "term": "Black–Scholes Pricing Model",
+  "def": "A model (1973) that gives the theoretical value of a European option from the share price, strike price, risk-free rate, time to expiry and volatility.",
+  "chapter": 7
+ },
+ {
+  "id": "bond-valuation",
+  "letter": "B",
+  "term": "Bond Valuation",
+  "def": "The process of pricing a bond as the present value of all its future coupon payments and its face value at maturity, discounted at the required rate of return.",
+  "chapter": 2
+ },
+ {
+  "id": "call-option",
+  "letter": "C",
+  "term": "Call Option",
+  "def": "A derivative contract that gives the buyer the right, but not the obligation, to purchase an underlying asset at a predetermined price.",
+  "chapter": 7
+ },
+ {
+  "id": "capital-budgeting-techniques",
+  "letter": "C",
+  "term": "Capital Budgeting Techniques",
+  "def": "Methods used to evaluate and select long-term investment projects, broadly classified into traditional (non-discounting) and modern (discounting) approaches.",
+  "chapter": 4
+ },
+ {
+  "id": "comparable-company-analysis-cca",
+  "letter": "C",
+  "term": "Comparable Company Analysis (CCA)",
+  "def": "A valuation method that estimates a firm's worth by comparing its size, growth, and financial metrics, such as the P/E ratio, against similar companies in its industry.",
+  "chapter": 2
+ },
+ {
+  "id": "compound-return",
+  "letter": "C",
+  "term": "Compound Return",
+  "def": "A return calculated not only on the original principal but also on the interest already earned, which causes wealth to grow faster than under simple return.",
+  "chapter": 1
+ },
+ {
+  "id": "credit-risk",
+  "letter": "C",
+  "term": "Credit Risk",
+  "def": "The risk that a borrower or bond issuer fails to pay interest or principal on time.",
+  "chapter": 3
+ },
+ {
+  "id": "cultural-misfit",
+  "letter": "C",
+  "term": "Cultural Misfit",
+  "def": "A risk in mergers and acquisitions where differences in organizational culture between the merging firms cause friction, poor integration, and reduced post-merger performance.",
+  "chapter": 8
+ },
+ {
+  "id": "derivatives",
+  "letter": "D",
+  "term": "Derivatives",
+  "def": "Financial contracts, such as forwards, futures, options, and swaps, whose value is derived from an underlying asset like a stock, commodity, currency, or interest rate.",
+  "chapter": 7
+ },
+ {
+  "id": "discount-bond",
+  "letter": "D",
+  "term": "Discount Bond",
+  "def": "A bond that trades below its face value because its coupon rate is lower than the prevailing market interest rate.",
+  "chapter": 2
+ },
+ {
+  "id": "discounted-cash-flow-dcf",
+  "letter": "D",
+  "term": "Discounted Cash Flow (DCF)",
+  "def": "A valuation technique that estimates the worth of an asset or business by discounting its projected future cash flows back to their present value.",
+  "chapter": 2
+ },
+ {
+  "id": "discounted-payback-period",
+  "letter": "D",
+  "term": "Discounted Payback Period",
+  "def": "A modern capital budgeting technique measuring the time needed to recover a project's initial investment using cash inflows that have first been discounted at the firm's cost of capital.",
+  "chapter": 4
+ },
+ {
+  "id": "dividend-decisions",
+  "letter": "D",
+  "term": "Dividend Decisions",
+  "def": "Management's determination of what proportion of a firm's earnings should be distributed to shareholders as dividends versus retained for future growth.",
+  "chapter": 5
+ },
+ {
+  "id": "dividend-discount-model-ddm",
+  "letter": "D",
+  "term": "Dividend Discount Model (DDM)",
+  "def": "A share valuation method, best suited to stable dividend-paying companies, that prices a stock as the present value of its expected future dividends.",
+  "chapter": 2
+ },
+ {
+  "id": "due-diligence",
+  "letter": "D",
+  "term": "Due Diligence",
+  "def": "An in-depth investigation carried out during a merger or acquisition into a target company's finances, legal obligations, hidden liabilities, and other risks.",
+  "chapter": 8
+ },
+ {
+  "id": "economic-exposure",
+  "letter": "E",
+  "term": "Economic Exposure",
+  "def": "The long-term risk that unpredictable currency movements will permanently affect a firm's competitive position, market value, and export earnings.",
+  "chapter": 9
+ },
+ {
+  "id": "economic-order-quantity-eoq",
+  "letter": "E",
+  "term": "Economic Order Quantity (EOQ)",
+  "def": "The order size that minimizes a firm's combined inventory ordering and holding costs.",
+  "chapter": 6
+ },
+ {
+  "id": "employee-resistance",
+  "letter": "E",
+  "term": "Employee Resistance",
+  "def": "A post-merger risk in which changes create job insecurity and unrest among staff, often leading key people to leave.",
+  "chapter": 8
+ },
+ {
+  "id": "european-option",
+  "letter": "E",
+  "term": "European Option",
+  "def": "An option contract that can be exercised by the holder only on its expiry date, not before.",
+  "chapter": 7
+ },
+ {
+  "id": "fixed-rate-exchange-rate",
+  "letter": "F",
+  "term": "Fixed Rate (Exchange Rate)",
+  "def": "An exchange rate that a country's central bank sets and actively maintains at a specific level, rather than letting it move with market forces.",
+  "chapter": 9
+ },
+ {
+  "id": "float-management",
+  "letter": "F",
+  "term": "Float Management",
+  "def": "A cash management technique focused on reducing delays in the availability of funds, such as by speeding up collections and strategically timing payments.",
+  "chapter": 6
+ },
+ {
+  "id": "floating-rate-exchange-rate",
+  "letter": "F",
+  "term": "Floating Rate (Exchange Rate)",
+  "def": "An exchange rate set by supply and demand in the market. Under a managed float, as in India, the central bank still intervenes to curb sharp swings.",
+  "chapter": 9
+ },
+ {
+  "id": "foreign-exchange-forex-market",
+  "letter": "F",
+  "term": "Foreign Exchange (Forex) Market",
+  "def": "A decentralized, global over-the-counter market, operating continuously across major trading centres, where currencies are bought and sold to facilitate international trade and investment.",
+  "chapter": 9
+ },
+ {
+  "id": "forward-rate",
+  "letter": "F",
+  "term": "Forward Rate",
+  "def": "A pre-agreed exchange rate fixed today for a currency transaction that will be settled on a specified future date, commonly used to hedge currency risk.",
+  "chapter": 9
+ },
+ {
+  "id": "futures-contract",
+  "letter": "F",
+  "term": "Futures Contract",
+  "def": "A standardized version of a forward contract, traded on a regulated exchange, that requires margin money and is settled daily on a mark-to-market basis.",
+  "chapter": 7
+ },
+ {
+  "id": "gross-working-capital",
+  "letter": "G",
+  "term": "Gross Working Capital",
+  "def": "The total amount a firm has invested in its current assets, such as cash, inventory, and receivables.",
+  "chapter": 6
+ },
+ {
+  "id": "hedging",
+  "letter": "H",
+  "term": "Hedging",
+  "def": "The use of financial instruments or strategies to lock in prices or offset an existing exposure, protecting against adverse price or currency movements.",
+  "chapter": 7
+ },
+ {
+  "id": "horizontal-merger",
+  "letter": "H",
+  "term": "Horizontal Merger",
+  "def": "A merger between two firms that are direct competitors in the same industry, typically aimed at increasing market share and achieving economies of scale.",
+  "chapter": 8
+ },
+ {
+  "id": "inflation-as-a-reason-for-time-preference",
+  "letter": "I",
+  "term": "Inflation (as a reason for time preference)",
+  "def": "Rising prices reduce what a fixed sum can buy, so future money is worth less than the same sum today.",
+  "chapter": 1
+ },
+ {
+  "id": "interim-dividend",
+  "letter": "I",
+  "term": "Interim Dividend",
+  "def": "A dividend declared and paid to shareholders partway through the financial year, before the company's annual accounts are finalized.",
+  "chapter": 5
+ },
+ {
+  "id": "international-financial-management-ifm",
+  "letter": "I",
+  "term": "International Financial Management (IFM)",
+  "def": "The branch of financial management concerned with the cross-border operations, investments, financing, and currency risks of multinational corporations.",
+  "chapter": 9
+ },
+ {
+  "id": "investment-opportunity",
+  "letter": "I",
+  "term": "Investment Opportunity",
+  "def": "A reason for time preference where money held today can be invested to earn a return, so delaying its receipt means forgoing potential interest or gains.",
+  "chapter": 1
+ },
+ {
+  "id": "liquidating-dividend",
+  "letter": "L",
+  "term": "Liquidating Dividend",
+  "def": "A distribution to shareholders made from a firm's capital rather than its profits, typically paid when the company winds up its operations.",
+  "chapter": 5
+ },
+ {
+  "id": "liquidity-risk",
+  "letter": "L",
+  "term": "Liquidity Risk",
+  "def": "The risk that an asset, such as rare art or small-cap shares, cannot be sold quickly without a significant loss in value.",
+  "chapter": 3
+ },
+ {
+  "id": "mergers-and-acquisitions-m-and-a",
+  "letter": "M",
+  "term": "Mergers and Acquisitions (M&A)",
+  "def": "Strategic transactions in which companies either combine into a new entity or one company takes over another, undertaken to expand market reach or gain competitive advantage.",
+  "chapter": 8
+ },
+ {
+  "id": "modigliani-and-miller-m-m-irrelevance-theory",
+  "letter": "M",
+  "term": "Modigliani & Miller (M-M) Irrelevance Theory",
+  "def": "A theory stating that, under perfect market conditions, a firm's dividend policy has no effect on its value because investors can replicate any dividend pattern themselves by trading shares.",
+  "chapter": 5
+ },
+ {
+  "id": "net-asset-value-nav-method",
+  "letter": "N",
+  "term": "Net Asset Value (NAV) Method",
+  "def": "A share valuation method for asset-heavy firms: (total assets − total liabilities) ÷ number of shares.",
+  "chapter": 2
+ },
+ {
+  "id": "net-working-capital",
+  "letter": "N",
+  "term": "Net Working Capital",
+  "def": "The difference between a firm's current assets and current liabilities, with a positive figure indicating good short-term liquidity.",
+  "chapter": 6
+ },
+ {
+  "id": "nominal-return",
+  "letter": "N",
+  "term": "Nominal Return",
+  "def": "An investment return that has not been adjusted for inflation, and so does not reflect the true change in purchasing power.",
+  "chapter": 1
+ },
+ {
+  "id": "options",
+  "letter": "O",
+  "term": "Options",
+  "def": "Derivative contracts that give the buyer the right, but not the obligation, to buy or sell an underlying asset at a predetermined price.",
+  "chapter": 7
+ },
+ {
+  "id": "overvaluation",
+  "letter": "O",
+  "term": "Overvaluation",
+  "def": "A merger and acquisition risk in which the acquiring company pays more for the target than it is actually worth, preventing the deal from delivering the expected returns.",
+  "chapter": 8
+ },
+ {
+  "id": "payback-period-pbp",
+  "letter": "P",
+  "term": "Payback Period (PBP)",
+  "def": "A traditional capital budgeting method that measures the time required for a project's cash inflows to recover its initial investment.",
+  "chapter": 4
+ },
+ {
+  "id": "permanent-regular-working-capital",
+  "letter": "P",
+  "term": "Permanent (Regular) Working Capital",
+  "def": "The minimum level of working capital a firm must maintain at all times to continue its day-to-day operations, usually funded through long-term sources.",
+  "chapter": 6
+ },
+ {
+  "id": "personal-consumption",
+  "letter": "P",
+  "term": "Personal Consumption",
+  "def": "A reason for time preference where immediate money is required to meet urgent or present-day needs, making it more valuable than money received later.",
+  "chapter": 1
+ },
+ {
+  "id": "post-merger-integration",
+  "letter": "P",
+  "term": "Post-Merger Integration",
+  "def": "The final and often most difficult phase of a merger, focused on successfully aligning the cultures, systems, and employees of the combined organizations.",
+  "chapter": 8
+ },
+ {
+  "id": "premium-bond",
+  "letter": "P",
+  "term": "Premium Bond",
+  "def": "A bond that trades above its face value because its coupon rate is higher than the prevailing market interest rate.",
+  "chapter": 2
+ },
+ {
+  "id": "price-earnings-p-e-ratio-method",
+  "letter": "P",
+  "term": "Price-Earnings (P/E) Ratio Method",
+  "def": "A share valuation method that prices a share as its earnings per share multiplied by a suitable P/E ratio, usually taken from similar firms.",
+  "chapter": 2
+ },
+ {
+  "id": "profitability-index-pi",
+  "letter": "P",
+  "term": "Profitability Index (PI)",
+  "def": "A modern capital budgeting measure, also called the benefit-cost ratio, that shows the present value of returns generated per rupee invested; a project is accepted if the index exceeds one.",
+  "chapter": 4
+ },
+ {
+  "id": "put-option",
+  "letter": "P",
+  "term": "Put Option",
+  "def": "A derivative contract that gives the buyer the right, but not the obligation, to sell an underlying asset at a predetermined price.",
+  "chapter": 7
+ },
+ {
+  "id": "real-return",
+  "letter": "R",
+  "term": "Real Return",
+  "def": "An investment return that has been adjusted for inflation, reflecting the true change in an investor's purchasing power.",
+  "chapter": 1
+ },
+ {
+  "id": "regulatory-issues",
+  "letter": "R",
+  "term": "Regulatory Issues",
+  "def": "A merger and acquisition risk in which government intervention or antitrust concerns over monopoly power delay or block a proposed deal.",
+  "chapter": 8
+ },
+ {
+  "id": "reorder-level",
+  "letter": "R",
+  "term": "Reorder Level",
+  "def": "The specific inventory level at which a firm triggers a fresh order to replenish stock before it runs out.",
+  "chapter": 6
+ },
+ {
+  "id": "return",
+  "letter": "R",
+  "term": "Return",
+  "def": "The total gain from an investment over a period, combining any income received, such as dividends, with capital appreciation.",
+  "chapter": 1
+ },
+ {
+  "id": "reverse-merger",
+  "letter": "R",
+  "term": "Reverse Merger",
+  "def": "A transaction in which a private company merges into an already publicly listed company to gain a stock market listing quickly, bypassing the standard IPO process.",
+  "chapter": 8
+ },
+ {
+  "id": "risk-premium",
+  "letter": "R",
+  "term": "Risk Premium",
+  "def": "The additional return investors demand for taking on higher-risk investments, such as equities, above the risk-free rate.",
+  "chapter": 1
+ },
+ {
+  "id": "risk-free-return",
+  "letter": "R",
+  "term": "Risk-Free Return",
+  "def": "The return earned on a highly secure investment, such as a government bond, that carries virtually no risk of default.",
+  "chapter": 1
+ },
+ {
+  "id": "risk-return-trade-off",
+  "letter": "R",
+  "term": "Risk-Return Trade-Off",
+  "def": "The principle that investments offering higher potential returns typically carry a correspondingly higher level of risk and uncertainty.",
+  "chapter": 3
+ },
+ {
+  "id": "safety-stock",
+  "letter": "S",
+  "term": "Safety Stock",
+  "def": "A buffer quantity of inventory kept on hand to protect against unexpected spikes in demand or delays in the supply chain.",
+  "chapter": 6
+ },
+ {
+  "id": "simple-return",
+  "letter": "S",
+  "term": "Simple Return",
+  "def": "A return calculated only on the original principal invested, without accounting for any interest earned on previously accumulated interest.",
+  "chapter": 1
+ },
+ {
+  "id": "speculating",
+  "letter": "S",
+  "term": "Speculating",
+  "def": "Taking a position in derivatives or other assets in order to profit from an anticipated future movement in their price.",
+  "chapter": 7
+ },
+ {
+  "id": "spot-rate",
+  "letter": "S",
+  "term": "Spot Rate",
+  "def": "The exchange rate applicable to a currency transaction that is settled almost immediately, typically within two working days.",
+  "chapter": 9
+ },
+ {
+  "id": "standard-deviation",
+  "letter": "S",
+  "term": "Standard Deviation",
+  "def": "A statistical measure that quantifies the absolute risk of an investment by capturing how much its returns fluctuate around their average.",
+  "chapter": 3
+ },
+ {
+  "id": "swaps",
+  "letter": "S",
+  "term": "Swaps",
+  "def": "Agreements between two parties to exchange currencies or interest payments over time, used to manage long-term financing mismatches.",
+  "chapter": 7
+ },
+ {
+  "id": "synergy",
+  "letter": "S",
+  "term": "Synergy",
+  "def": "The additional value created when two merged companies perform better together than the sum of what they could achieve separately.",
+  "chapter": 8
+ },
+ {
+  "id": "systematic-risk",
+  "letter": "S",
+  "term": "Systematic Risk",
+  "def": "Market-wide risk arising from uncontrollable macroeconomic factors, such as inflation or recession, that cannot be eliminated through diversification.",
+  "chapter": 3
+ },
+ {
+  "id": "temporary-working-capital",
+  "letter": "T",
+  "term": "Temporary Working Capital",
+  "def": "The extra working capital a firm needs to meet fluctuating seasonal demand or one-off requirements, usually financed through short-term loans.",
+  "chapter": 6
+ },
+ {
+  "id": "time-preference-for-money-tpm",
+  "letter": "T",
+  "term": "Time Preference for Money (TPM)",
+  "def": "The principle that individuals prefer to receive money now rather than later, in order to satisfy present needs and avoid the uncertainty of the future.",
+  "chapter": 1
+ },
+ {
+  "id": "time-value-of-money-tvm",
+  "letter": "T",
+  "term": "Time Value of Money (TVM)",
+  "def": "The concept that money available today is worth more than the same amount received in the future, because of its potential earning capacity.",
+  "chapter": 1
+ },
+ {
+  "id": "transaction-exposure",
+  "letter": "T",
+  "term": "Transaction Exposure",
+  "def": "The risk of a loss in value on a firm's pending cross-border payments or receipts due to currency movements before the transaction is settled.",
+  "chapter": 9
+ },
+ {
+  "id": "translation-exposure",
+  "letter": "T",
+  "term": "Translation Exposure",
+  "def": "The risk of accounting losses arising when a firm converts the assets and liabilities of foreign subsidiaries into the parent company's reporting currency.",
+  "chapter": 9
+ },
+ {
+  "id": "uncertainty-of-the-future",
+  "letter": "U",
+  "term": "Uncertainty of the Future",
+  "def": "A reason for time preference where risks such as business failure or market changes mean that promised future money may never actually be received.",
+  "chapter": 1
+ },
+ {
+  "id": "vertical-merger",
+  "letter": "V",
+  "term": "Vertical Merger",
+  "def": "A merger between companies operating at different stages of the same supply chain, aimed at controlling costs and reducing dependency on external parties.",
+  "chapter": 8
+ }
+]
