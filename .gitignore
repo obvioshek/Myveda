@@ -44,3 +44,6 @@ next-env.d.ts
 node_modules/
 dist/
 .env
+
+# Python bytecode from scripts/learn
+__pycache__/
