@@ -1,0 +1,658 @@
+[
+[
+"Addition Law of Probability",
+"A rule stating that the probability of at least one of two events occurring equals the sum of their individual probabilities minus the probability of both occurring together, written P(A∪B) = P(A) + P(B) − P(A∩B)."
+],
+[
+"ANOVA (Analysis of Variance)",
+"A parametric statistical test that extends the t-Test to compare the means of three or more groups at once by analyzing the variance between and within groups using the F-statistic."
+],
+[
+"Arithmetic Mean (A.M.)",
+"The sum of all observations in a dataset divided by the number of observations; it is the most common average but is heavily affected by extreme values."
+],
+[
+"Backward Scheduling",
+"A scheduling strategy that starts from a job's due date and works backward to schedule operations as late as possible, which minimizes inventory holding costs but needs precise coordination."
+],
+[
+"Balking",
+"A queuing behaviour in which an arriving customer sees the length of a queue and decides not to join it at all."
+],
+[
+"Benchmarking",
+"A quality-management practice of comparing a firm's own processes against those of industry leaders — internally, against direct competitors, or against best-in-class firms in any industry — to identify and adopt better practices."
+],
+[
+"Binomial Distribution",
+"A discrete probability distribution that models the number of successes in a fixed number of independent trials, each with the same probability of success, with mean np and variance npq."
+],
+[
+"Break-Even Analysis",
+"A financial tool used in facility location decisions that identifies the production or sales volume at which total costs equal total revenue."
+],
+[
+"c Chart",
+"A statistical process control chart used to track the number of defects per unit when the sample size stays fixed."
+],
+[
+"Case Study Method",
+"A data-collection technique involving an in-depth exploration of an individual or group over an extended period, typically using multiple sources of evidence."
+],
+[
+"Central Tendency",
+"A statistical concept that identifies the single average value — such as the mean, median, or mode — around which a dataset's values tend to cluster."
+],
+[
+"Centre of Gravity Method",
+"A facility-location technique that calculates the exact coordinates that minimize total weighted transportation costs based on shipment volumes, commonly used to place warehouses."
+],
+[
+"Chi-Square Test",
+"A non-parametric test that uses frequency counts across categories to check goodness-of-fit or independence in discrete, categorical data without assuming normality."
+],
+[
+"Classical (Mathematical) Probability",
+"A type of probability based on equally likely outcomes in a finite sample space, calculated theoretically as the number of favourable outcomes divided by total possible outcomes, without any experimentation."
+],
+[
+"Closed-Ended Question",
+"A questionnaire item that restricts respondents to a set of predetermined answer categories, making responses easier to quantify and analyze."
+],
+[
+"Cluster Sampling",
+"A probability sampling technique in which the population is divided into naturally occurring groups (clusters), and entire clusters are randomly selected for study, suited to large, widely scattered populations."
+],
+[
+"Clustering Effect",
+"A facility-location advantage gained by locating a business near similar firms in the same area, allowing them to share infrastructure, suppliers, and skilled labour."
+],
+[
+"Coefficient of Determination (R²)",
+"A measure ranging from 0 to 1 showing how much of the variation in the dependent variable is explained by the independent variable in a regression; it equals the square of the correlation coefficient."
+],
+[
+"Coefficient of Range",
+"A relative measure of dispersion calculated as the difference between the largest and smallest values divided by their sum."
+],
+[
+"Coefficient of Variation (C.V.)",
+"A relative measure of dispersion that expresses the standard deviation as a percentage of the mean, used to compare variability between datasets with different units or scales."
+],
+[
+"Combined (Hybrid) Layout",
+"A facility layout that blends the sequential flow of a product layout with the grouping flexibility of a process layout, suited to producing several products that share some common characteristics."
+],
+[
+"Combined Standard Deviation",
+"A single standard deviation calculated for two or more merged groups of data, derived from each group's own mean, standard deviation, and size."
+],
+[
+"Conditional Probability",
+"The probability of an event occurring given that another related event has already occurred, calculated as P(A|B) = P(B|A)P(A) / P(B)."
+],
+[
+"Control Chart",
+"A statistical process control tool that plots process data over time against a center line and upper and lower control limits to detect unusual variation needing corrective action."
+],
+[
+"Correlation",
+"A statistical measure of the strength and direction of the relationship between two variables; it is symmetric and does not by itself imply causation."
+],
+[
+"Covariance",
+"A statistical measure showing whether two variables move in the same direction, opposite directions, or show no relationship, based on the average product of their deviations from their respective means."
+],
+[
+"Covert Observation",
+"A data-collection method in which participants are unaware they are being observed, which preserves authentic behaviour but raises ethical and consent concerns."
+],
+[
+"CPM (Critical Path Method)",
+"A project-scheduling technique used for projects with predictable, fixed activity durations, such as construction, that calculates earliest/latest start and finish times to identify the critical path."
+],
+[
+"Critical Path",
+"The longest sequence of dependent activities through a project network, determining the shortest possible project duration; any delay on this path delays the entire project."
+],
+[
+"Critical Ratio (CR) Scheduling",
+"A job-sequencing rule that divides the time remaining until a job's due date by the time still required to finish it, prioritizing jobs with the lowest ratio as most urgent."
+],
+[
+"Degeneracy (Transportation Problem)",
+"A condition in a transportation problem where the number of allocated cells is fewer than the required m+n−1, which is fixed by adding a very small allocation to an otherwise empty cell."
+],
+[
+"Delivery Management",
+"An operations management role focused on overseeing logistics and distribution networks to ensure orders reach customers accurately and on time."
+],
+[
+"Dichotomous Question",
+"A closed-ended survey question offering only two possible response options, such as yes or no."
+],
+[
+"Discrete Random Variable",
+"A random variable that can take only a finite or countable set of values, such as the number of defective items in a batch."
+],
+[
+"Dispersion",
+"A statistical concept describing the degree to which data values vary, scatter, or spread out around a central value such as the mean."
+],
+[
+"DMADV",
+"A Six Sigma framework — Define, Measure, Analyze, Design, Verify — used to design new processes or products to near-perfect quality standards from the outset."
+],
+[
+"DMAIC",
+"A Six Sigma framework — Define, Measure, Analyze, Improve, Control — used to improve existing processes by systematically reducing variation."
+],
+[
+"EDD (Earliest Due Date)",
+"A job-sequencing rule that prioritizes processing jobs in the order of their closest deadlines first."
+],
+[
+"Empirical (Statistical) Probability",
+"A type of probability derived from actual observations or repeated experiments, calculated as the relative frequency of an event approaching its true value as the number of trials grows."
+],
+[
+"Empirical Relationship (Mean, Median, Mode)",
+"An approximate formula linking the three central tendency measures in a moderately skewed distribution, expressed as Mode = 3 Median − 2 Mean."
+],
+[
+"Enterprise Resource Planning (ERP)",
+"Integrated software that unifies a firm's diverse business processes — finance, HR, manufacturing, supply chain, and sales — into a single, centralized database to eliminate data silos."
+],
+[
+"Existent Universe",
+"A universe in statistical sampling made up of tangible, physically countable entities, as opposed to abstract or hypothetical objects."
+],
+[
+"F-Test",
+"A statistical test that compares the variance between groups to the variance within groups to assess the homogeneity of variances, forming the basis of ANOVA."
+],
+[
+"Factor Rating Method",
+"A facility-location technique that brings objectivity to site selection by listing relevant factors, assigning them weights, scoring each candidate site, and calculating a weighted total."
+],
+[
+"FCFS (First Come First Served)",
+"A job-sequencing rule in which jobs are processed strictly in the order they arrive, which is fair but may not be the most efficient approach."
+],
+[
+"Finite Loading",
+"A production-loading approach that assigns work to resources strictly within their available capacity, preventing overloads but potentially delaying demand fulfilment."
+],
+[
+"Finite Population",
+"A population consisting of a definite, countable number of units."
+],
+[
+"Fisher's Exact Test",
+"A non-parametric test that gives an exact p-value for small samples in 2×2 contingency tables, used as an alternative to the Chi-Square test when expected frequencies are low."
+],
+[
+"Fixed Position Layout",
+"A facility layout in which the product stays stationary while tools, machinery, and workers move to it, used for extremely large or bulky items such as ships or aircraft."
+],
+[
+"Forecasting",
+"An operations management role that analyzes historical data and market trends to predict future demand, reducing the risk of stockouts or overproduction."
+],
+[
+"Forward Scheduling",
+"A scheduling strategy that starts jobs as early as possible from the current date, which shortens lead times but can increase inventory holding costs."
+],
+[
+"Free Trade Zones (FTZs)",
+"Designated areas offering tax reliefs and reduced customs duties that influence facility-location decisions by lowering import and export costs."
+],
+[
+"Friedman Test",
+"A non-parametric test used as an alternative to two-way ANOVA for comparing multiple related conditions or repeated measures using a chi-square-based statistic."
+],
+[
+"Geometric Mean (G.M.)",
+"The nth root of the product of n observations, best suited for averaging rates of growth or ratios rather than absolute values."
+],
+[
+"Harmonic Mean (H.M.)",
+"The reciprocal of the average of the reciprocals of a set of observations, best suited for averaging rates such as speed or efficiency."
+],
+[
+"Hawthorne Effect",
+"A behavioural bias in overt observation where participants alter their natural behaviour simply because they know they are being watched."
+],
+[
+"Hypothetical Universe",
+"A universe in statistical sampling composed of abstract objects that do not physically exist, such as the theoretical outcomes of repeatedly rolling a die."
+],
+[
+"Independent t-Test",
+"A parametric test that compares the means of two unrelated groups to determine whether the difference between them is statistically significant."
+],
+[
+"Infinite Loading",
+"A production-loading approach that assigns jobs to a work center without regard to its capacity limits, which exposes bottlenecks but risks overloading resources."
+],
+[
+"Infinite Population",
+"A population too large to be counted exactly, treated as an approximation of a very large or unbounded group."
+],
+[
+"Interquartile Range (I.Q.R.)",
+"A measure of statistical spread calculated as the difference between the third quartile and the first quartile, capturing the middle 50% of a dataset."
+],
+[
+"Jockeying",
+"A queuing behaviour in which a customer switches from one queue to another in the hope of receiving faster service."
+],
+[
+"Johnson's Rule",
+"A sequencing rule used to minimize total completion time for a set of jobs that must each pass through two work centers in the same order."
+],
+[
+"Kaizen",
+"A Japanese philosophy of continuous, incremental, team-based improvement applied to workplace processes, often implemented through the 5S framework."
+],
+[
+"Kolmogorov-Smirnov (K-S) Test",
+"A non-parametric goodness-of-fit test that compares a sample's cumulative distribution to a reference distribution, suited to small or ungrouped continuous datasets."
+],
+[
+"Kruskal-Wallis H Test",
+"A non-parametric alternative to one-way ANOVA that compares medians across three or more independent groups using ranked data."
+],
+[
+"Least Cost Method (LCM)",
+"A technique for finding an initial feasible solution to a transportation problem by repeatedly allocating the maximum possible units to the cell with the lowest shipping cost."
+],
+[
+"Least Slack Time",
+"A job-sequencing rule that prioritizes jobs with the smallest amount of extra time available before their deadline."
+],
+[
+"Line Balancing",
+"A facility-layout technique that distributes work evenly across the stations of an assembly line to eliminate bottlenecks and reduce idle time."
+],
+[
+"Linear Regression",
+"A form of regression analysis that models the relationship between variables as a straight line showing a constant, proportional rate of change."
+],
+[
+"Load-Distance Method",
+"A facility-location technique that selects a site to minimize the total weighted transportation cost, calculated from shipment volumes and distances to multiple destinations."
+],
+[
+"LPT (Longest Processing Time)",
+"A job-sequencing rule that clears the most time-consuming jobs first."
+],
+[
+"Mann-Whitney U Test",
+"A non-parametric alternative to the independent t-Test that compares two independent groups using rank sums rather than means."
+],
+[
+"Mean Deviation (M.D.)",
+"The average of the absolute deviations of each observation from a central value, such as the mean, median, or mode."
+],
+[
+"Median",
+"The middle value of a dataset arranged in order, dividing it into two equal halves; unlike the mean, it is not distorted by extreme values."
+],
+[
+"Mode",
+"The value that occurs with the highest frequency in a dataset; a dataset may have more than one mode or none at all."
+],
+[
+"Multiple Regression",
+"A regression analysis that examines the relationship between a dependent variable and more than two variables simultaneously."
+],
+[
+"Multiplication Law of Probability",
+"A rule stating that the joint probability of two independent events both occurring equals the product of their individual probabilities, written P(A∩B) = P(A) × P(B)."
+],
+[
+"Multistage Sampling",
+"A probability sampling technique that selects a sample through several successive stages, such as states, then districts, then schools, to enhance comprehensiveness across large populations."
+],
+[
+"Naturalistic Observation",
+"A data-collection method in which subjects are studied in their usual, real-world settings without any researcher manipulation."
+],
+[
+"Non-Linear Regression",
+"A form of regression analysis that models the relationship between variables as a curve rather than a straight line, reflecting a varying rate of change."
+],
+[
+"Non-Parametric Tests",
+"Statistical tests, such as the Mann-Whitney or Chi-Square test, used as alternatives to parametric tests when data is ordinal, skewed, or does not meet normality assumptions."
+],
+[
+"Non-Probability Sampling",
+"A sampling approach in which units are selected based on the researcher's judgment rather than random chance, making it quicker but inherently subjective and biased."
+],
+[
+"Non-Sampling Error",
+"A discrepancy in survey results caused by factors within human control, such as flawed planning, ambiguous questionnaires, or data-entry mistakes, rather than by the act of sampling itself."
+],
+[
+"Normal Distribution",
+"A continuous probability distribution forming a symmetric, bell-shaped curve around the mean, where the total area under the curve equals one."
+],
+[
+"Northwest Corner Method (NWC)",
+"A simple technique for finding an initial feasible solution to a transportation problem that allocates units starting at the top-left cell of the cost matrix, moving right or down, without considering shipping costs."
+],
+[
+"np Chart",
+"A statistical process control chart used to track the number of defective items in samples of a fixed size."
+],
+[
+"Observation Method",
+"A data-collection approach that involves systematically watching and recording behaviour, which can be conducted overtly, covertly, naturalistically, or as a participant."
+],
+[
+"Odds in Favor",
+"A way of expressing probability as a ratio of the chances of success to the chances of failure, rather than as a fraction of total outcomes."
+],
+[
+"One-Way ANOVA",
+"A statistical test that compares the means of three or more groups classified by a single factor to determine whether at least one group differs significantly."
+],
+[
+"Open-Ended Question",
+"A questionnaire item answered in the respondent's own words, capturing richer detail but requiring more effort to code and analyze."
+],
+[
+"Operations Management (OM)",
+"The discipline of administering business practices that efficiently transform inputs such as labour and materials into valuable outputs, evaluated primarily by customer satisfaction."
+],
+[
+"Operations Research (O.R.)",
+"A field that uses mathematical methods to transform raw data into actionable insights for optimizing production, scheduling, and logistics decisions."
+],
+[
+"Ordinal Question",
+"A closed-ended survey question that asks respondents to rank or rate responses to measure intensity, such as on a Likert scale."
+],
+[
+"Overt Observation",
+"A data-collection method in which participants know they are being watched, which can cause them to alter their natural behaviour."
+],
+[
+"p Chart",
+"A statistical process control chart used to track the fraction of defective items in samples that may vary in size."
+],
+[
+"Paired t-Test",
+"A parametric test that compares two related sets of measurements, such as the same subjects before and after a treatment, to detect a significant difference."
+],
+[
+"Parameter",
+"A statistical measure, such as the mean or standard deviation, calculated for an entire population rather than a sample."
+],
+[
+"Parametric Tests",
+"Statistical tests, such as the t-Test or ANOVA, that assume the underlying data is normally distributed and measured on a numeric scale."
+],
+[
+"Participant Observation",
+"A data-collection method in which the researcher actively joins the group being studied to gain an insider's perspective."
+],
+[
+"Percentile Range",
+"A measure of spread that captures the gap between two specified percentiles of a dataset, such as the 90th and 10th percentiles."
+],
+[
+"PERT (Program Evaluation & Review Technique)",
+"A project-scheduling technique suited to research or complex projects with uncertain durations, which estimates expected activity time from optimistic, most likely, and pessimistic time estimates."
+],
+[
+"Poisson Distribution",
+"A discrete probability distribution, derived as a limiting case of the binomial distribution, that models the number of rare events occurring in a fixed interval of time or space, where the mean equals the variance."
+],
+[
+"Polytomous Question",
+"A closed-ended survey question that offers respondents more than two possible response categories."
+],
+[
+"Population",
+"The complete, specific set of items or individuals about which information is sought in a study."
+],
+[
+"Primary Data",
+"Data gathered directly from original sources specifically for the current study, offering high relevance and quality control but at greater cost and time."
+],
+[
+"Probability Sampling",
+"A sampling approach, such as simple random or stratified sampling, in which every unit has a known, calculable chance of selection, minimizing selection bias."
+],
+[
+"Process (Functional) Layout",
+"A facility layout that groups similar machines or operations together, offering maximum flexibility for small volumes of varied, customized products."
+],
+[
+"Product (Line) Layout",
+"A facility layout in which machines are arranged sequentially along a line to enable smooth, standardized, high-volume production."
+],
+[
+"Product Design",
+"An operations management role that translates market needs and consumer preferences into tangible, manufacturable, and cost-effective products."
+],
+[
+"Qualitative Data",
+"Data consisting of non-numeric attributes, such as feelings or opinions, analyzed thematically to explore context and depth."
+],
+[
+"Quality Management (QM)",
+"The systematic coordination of policy, planning, assurance, control, and continuous improvement activities to ensure products or processes consistently meet set standards."
+],
+[
+"Quantitative Data",
+"Data consisting of numerical values that quantify variables, analyzed through statistical testing to confirm or refute hypotheses."
+],
+[
+"Quartile Deviation (Q.D.)",
+"Half the interquartile range, calculated as (Q3 − Q1) / 2, used as a measure of spread that is not affected by extreme values."
+],
+[
+"Questionnaire",
+"A written instrument containing specific questions designed to elicit information from respondents in a cost-effective, standardized way."
+],
+[
+"Random Variable",
+"A numerical representation of the outcomes of an experiment, which can be either discrete (finite/countable) or continuous (an infinite range)."
+],
+[
+"Range (R)",
+"The simplest measure of dispersion, calculated as the difference between the largest and smallest values in a dataset."
+],
+[
+"Regression",
+"A statistical technique that explains the form of the relationship between variables and predicts an unknown dependent variable from a known independent variable, identifying a directional, cause-and-effect pattern."
+],
+[
+"Regression Coefficient",
+"A value (denoted b_xy or b_yx) in a regression equation that indicates the rate of change in one variable for a unit change in the other; the two coefficients in a pair always share the same sign."
+],
+[
+"Relative Frequency Probability",
+"A type of probability derived from how often an event actually occurs across repeated trials or experiments."
+],
+[
+"Reneging",
+"A queuing behaviour in which a customer leaves a queue after having already waited for some time."
+],
+[
+"Runs Test",
+"A non-parametric test, using the Z-statistic, that checks whether a sequence of data points shows genuine randomness, often applied to time-series or binary data."
+],
+[
+"Sample",
+"The specific, selected subset of units actually drawn from a population for study."
+],
+[
+"Sampling Error",
+"The inherent deviation between a sample statistic and the true population parameter that arises simply because only a fraction of the population was studied, growing with population variability."
+],
+[
+"Sampling Frame",
+"The foundational list or construction of sampling units from which an actual sample is drawn."
+],
+[
+"Scheduling",
+"The manufacturing function that dictates exactly when and in what order operations execute, bridging resource planning and time management to minimize delays."
+],
+[
+"Scope Creep",
+"An implementation risk, common in ERP projects, in which uncontrolled changes to requirements inflate budgets and delay timelines."
+],
+[
+"Secondary Data",
+"Data originally collected by someone else for a different purpose, which is cost-effective and readily available but may not perfectly match the current study's needs."
+],
+[
+"Sequence Analysis",
+"A computer-assisted facility-layout technique that arranges activities to reduce unnecessary linear or circular movement."
+],
+[
+"Sequencing",
+"The logical ordering of tasks or jobs to reduce confusion, work-in-progress, and overall costs."
+],
+[
+"Sign Test",
+"A simple non-parametric test that compares a sample against a hypothesized value using only the direction (positive or negative) of the differences."
+],
+[
+"Simple Random Sampling",
+"A probability sampling technique in which every unit in the population has an equal chance of selection, typically using lottery methods or random number tables."
+],
+[
+"Six Sigma",
+"A quality-management methodology aiming to reduce process variation to near-perfection, targeting no more than 3.4 defects per million opportunities."
+],
+[
+"Spearman Rank Correlation",
+"A non-parametric measure of the monotonic association between two ranked variables, used as an alternative to Pearson correlation for ordinal or skewed data."
+],
+[
+"SPT (Shortest Processing Time)",
+"A job-sequencing rule that processes the quickest jobs first in order to reduce overall average waiting time."
+],
+[
+"Standard Deviation (S.D.)",
+"The square root of the variance, representing the most widely used measure of how consistently data points are spread around the mean."
+],
+[
+"Standard Error (SE)",
+"A measure of how precisely a sample statistic represents its population, reflecting the variability of that statistic across repeated samples."
+],
+[
+"Standard Error of Estimate (SEE)",
+"A measure of the average deviation between a regression line's predicted values and the actual observed values, where a smaller value indicates better predictive accuracy."
+],
+[
+"Standard Error of Mean (SEM)",
+"A measure of how much sample means are expected to vary around the true population mean, used in building confidence intervals and hypothesis tests."
+],
+[
+"Statistic",
+"A statistical measure, such as the mean or standard deviation, calculated from a sample rather than the whole population."
+],
+[
+"Statistical Process Control (SPC)",
+"The use of statistical methods to monitor, control, and improve a process by identifying variability through tools such as control charts."
+],
+[
+"Stratified Random Sampling",
+"A probability sampling technique in which the population is divided into distinct, homogeneous strata (such as age or income groups), and a random sample is drawn from each."
+],
+[
+"Structured Observation",
+"A data-collection method that focuses on predefined behaviours in a controlled setting, often producing quantified results."
+],
+[
+"Supply Chain Management (SCM)",
+"The coordination of the entire flow of materials from raw-material procurement through to final delivery, aimed at minimizing costs and avoiding production delays."
+],
+[
+"Survey Method",
+"A data-collection approach using structured or unstructured questionnaires administered to respondents to gather standardized information."
+],
+[
+"Systematic Sampling",
+"A probability sampling technique that selects units from a list at fixed, regular intervals, such as every tenth unit, requiring a finite and listable population."
+],
+[
+"t-Test",
+"A parametric test used to compare means when the sample size is small and the population standard deviation is unknown, relying on the flatter, wider Student's t-distribution."
+],
+[
+"Total Quality Management (TQM)",
+"A customer-focused, organization-wide management philosophy involving every employee in continuous quality improvement, often implemented through Deming's Plan-Do-Study-Act cycle."
+],
+[
+"Traffic Intensity",
+"A queuing-theory measure calculated as the arrival rate divided by the service rate, indicating the overall load on a service system."
+],
+[
+"Transformation Process",
+"The core function of operations management that adds value by converting inputs like labour, materials, and technology into finished goods or services."
+],
+[
+"Transportation Problem (TP)",
+"A linear-programming method used to determine the shipping plan that minimizes total cost of moving goods from multiple supply sources to multiple demand destinations."
+],
+[
+"Two-Way ANOVA",
+"A statistical test that extends one-way ANOVA to examine the effect of two independent factors, and their interaction, on a dependent variable."
+],
+[
+"u Chart",
+"A statistical process control chart used to track the frequency of defects per unit when sample sizes vary."
+],
+[
+"Unbalanced Transportation Problem",
+"A transportation problem in which total supply does not equal total demand, resolved by introducing a dummy source or destination with zero shipping cost."
+],
+[
+"Universe",
+"The total set of items within a field of inquiry, which may be hypothetical (abstract) or existent (tangible)."
+],
+[
+"Unstructured Questionnaire",
+"A flexible survey format that allows open exploration of responses, yielding richer understanding but making answers harder to standardize or compare."
+],
+[
+"Upper/Lower Control Limits (UCL/LCL)",
+"The statistical boundaries of normal process variability on a control chart; points falling outside these limits signal a special cause of variation requiring action."
+],
+[
+"Variance (σ²)",
+"The average of the squared deviations of each observation from the mean, expressed in squared units, forming the basis for calculating standard deviation."
+],
+[
+"Vogel's Approximation Method (VAM)",
+"A technique for finding an initial feasible solution to a transportation problem that allocates to the lowest-cost cell in the row or column with the highest penalty cost, often producing a near-optimal solution."
+],
+[
+"Weighted Average (W.M.)",
+"An average in which each observation is multiplied by a weight reflecting its relative importance before being summed and divided by the total of the weights."
+],
+[
+"Weighted Factor Rating",
+"A facility-location method that blends qualitative and quantitative site-selection factors using explicit importance weights assigned to each."
+],
+[
+"Wilcoxon Signed-Rank Test",
+"A non-parametric alternative to the paired t-Test that compares two related samples using the ranked differences between pairs."
+],
+[
+"X-bar and R Chart",
+"A statistical process control chart used to track the process mean and the range within subgroups of continuous, numeric data."
+],
+[
+"Z-Test",
+"A parametric test used to compare means when the sample size is large and the population standard deviation is known, based on the standard normal distribution."
+]
+]

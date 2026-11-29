@@ -12,7 +12,7 @@ import Haptics from "@/components/landing/Haptics";
 // Titles stay under about 60 characters and the description under about 160,
 // which is what search results show before cutting them off.
 const title = "Veda Verse: learn management beside India’s classical texts";
-const description = "Management concepts in plain words, one idea at a time, each read beside a cited passage from India’s classical texts. Free to read, with no account.";
+const description = "Management concepts in plain words, one idea at a time, beside cited passages from India’s classical texts. Free to read, with no account.";
 
 export const viewport: Viewport = {
   themeColor: "#F3F2F2",
