@@ -7,7 +7,7 @@ export const CONTACT_EMAIL = "admin@myvedaverse.in";
 
 // What the site is, in the words every footer uses (the home page's and
 // PageShell's), so the site describes itself the same way everywhere.
-export const SITE_ABOUT = "Management concepts in plain words, each read beside India’s classical texts. Made by an independent team in India.";
+export const SITE_ABOUT = "Management concepts in plain words, read beside India’s classical texts wherever they meet. Made by an independent team in India.";
 
 // The community lives in the app. Signed-in members land on their home;
 // anyone else is sent to sign in first.

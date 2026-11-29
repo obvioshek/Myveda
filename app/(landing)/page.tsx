@@ -61,7 +61,7 @@ export default function LandingPage() {
       {
         "@type": "WebPage", "@id": `${base}/#page`, url: `${base}/`, name: "Veda Verse: learn management beside India’s classical texts",
         isPartOf: { "@id": `${base}/#site` }, about: { "@id": `${base}/#org` }, inLanguage: "en-IN",
-        description: "Management concepts in plain words, one idea at a time, each read beside a cited passage from India’s classical texts, from the Arthashastra and the Thirukkural to Kabir and Basavanna, in their own languages.",
+        description: "Management concepts in plain words, one idea at a time, beside cited passages from India’s classical texts, from the Arthashastra and the Thirukkural to Kabir and Basavanna, in their own languages.",
       },
     ],
   };
@@ -79,7 +79,7 @@ export default function LandingPage() {
         <section className="wrap hero" aria-labelledby="hero-h">
           <h1 id="hero-h"><span>Management is new.</span><span className="red">Its questions are not.</span></h1>
           <div className="split intro">
-            <p className="lede">Read each management concept in plain words, beside a cited passage from India’s classical texts that met the same problem. Then ask about it, in a community where every answer says how the writer knows.</p>
+            <p className="lede">Management in plain words, one idea at a time, with a cited passage beside it wherever India’s classical texts met the same problem. Then ask about it in a community where every answer says how the writer knows.</p>
             <div className="hero-actions">
               <div className="btn-row">
                 <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Start reading<Arrow /></Link>
@@ -99,7 +99,7 @@ export default function LandingPage() {
             <div className="sec-copy">
               <Eyebrow num="१">Read</Eyebrow>
               <h2 id="chapters-h">{CHAPTERS.length} chapters, one idea at a time.</h2>
-              <p className="sub">Each concept takes a few minutes: a question before you read, the core idea in plain words, a check, then the ancient lens.</p>
+              <p className="sub">Each concept takes a few minutes: a question before you read, the core idea in plain words, a quick check, and the Ancient lens wherever a classical text meets it.</p>
             </div>
             <div className="chap-cta">
               <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Open all chapters<Arrow /></Link>
@@ -117,7 +117,7 @@ export default function LandingPage() {
               <Eyebrow num="२">Read two ways</Eyebrow>
               <h2 id="texts-h">Classical texts, read as arguments, not scripture.</h2>
             </div>
-            <p className="sub">Each modern idea sits beside a passage that met the same problem long before: what the passage adds, and where the two differ. Choose a theme.</p>
+            <p className="sub">Each modern idea sits beside a passage that met the same question in its own time: what the passage adds, and where the two differ. Choose a theme.</p>
           </div>
           <ClassicsAdd themes={themes} />
           <p className="ca-walk">New to reading classical texts this way? <Link className="link" href={START_WALK_PATH}>Take the five-step walk</Link><span>About 15 minutes.</span></p>
