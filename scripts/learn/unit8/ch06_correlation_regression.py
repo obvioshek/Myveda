@@ -10,6 +10,18 @@ assert y_at_25 == 34
 r2 = r ** 2
 close(r2, 0.36)
 
+# Pearson's r by the short-cut formula
+xs = [2, 4, 6, 8, 10]
+ys = [5, 9, 10, 15, 16]
+n_ = len(xs)
+sx, sy = sum(xs), sum(ys)
+sxy = sum(a * b for a, b in zip(xs, ys))
+sxx = sum(a * a for a in xs)
+syy = sum(b * b for b in ys)
+assert (sx, sy, sxy, sxx, syy) == (30, 55, 386, 220, 687)
+r_ad = (n_ * sxy - sx * sy) / (((n_ * sxx - sx ** 2) * (n_ * syy - sy ** 2)) ** 0.5)
+close(r_ad, 0.977, 0.001)
+
 CHAPTER = chapter(
     "correlation-and-regression", "Correlation and Regression",
     "Measuring how strongly two variables move together, and using one to predict the other: Pearson’s and Spearman’s coefficients, regression lines and their coefficients, and how well a line fits.",
@@ -28,6 +40,9 @@ CHAPTER = chapter(
             ]),
             b("Spearman example.", f"Two judges rank 5 contestants. The squared differences in their ranks add up to Σd² = 4. ρ = 1 − (6 × 4) ÷ (5 × 24) = 1 − 0.2 = <b>{rho:.1f}</b>: strong agreement."),
             p("Properties of r: it has no units; it is symmetric (r between X and Y = r between Y and X); it is unaffected by a change of origin or scale (except that multiplying one variable by a negative number flips its sign)."),
+            p("<b>Kinds and methods.</b> Correlation may be positive, negative or zero, and linear (a constant rate of change) or non-linear. It can be shown graphically, with a scatter diagram or a correlation table, or measured with Karl Pearson’s coefficient, Spearman’s rank coefficient (with a correction when ranks tie) or the concurrent deviation method."),
+            p(f"<b>Pearson by the short-cut formula.</b> r = [NΣXY − ΣXΣY] ÷ √{{[NΣX² − (ΣX)²][NΣY² − (ΣY)²]}}. For ad spend X = 2, 4, 6, 8, 10 and sales Y = 5, 9, 10, 15, 16 (₹ lakh): ΣX = 30, ΣY = 55, ΣXY = 386, ΣX² = 220, ΣY² = 687, so r = (1,930 − 1,650) ÷ √(200 × 410) = {r_ad:.3f}, a strong positive correlation."),
+            table('Covariance against correlation', ['Basis', 'Covariance', 'Correlation'], [['Formula', 'Σ(x − x̄)(y − ȳ) ÷ N', 'Cov(X, Y) ÷ σₓσᵧ'], ['Shows', 'Direction only', 'Direction and strength'], ['Range', 'Unbounded', '−1 to +1'], ['Units', 'Product of the two units (cm × kg)', 'None'], ['Change of origin', 'Unaffected', 'Unaffected'], ['Change of scale', 'Affected', 'Unaffected (apart from sign)'], ['Relationship measured', 'Linear', 'Linear']]),
             mix("Don’t read correlation as causation.", "Ice-cream sales and drowning deaths rise together because both rise in summer. A third factor, or chance, can create a correlation with no cause between the two."),
             mix("Don’t assume covariance captures any relationship.", "Covariance and Pearson’s r measure only <i>linear</i> association. A perfect U-shaped relation can give a covariance of zero."),
             b("Where it breaks.", "Outliers can create or hide a correlation. Pearson’s r needs interval data; for ranks or non-normal data use Spearman."),
@@ -70,6 +85,8 @@ CHAPTER = chapter(
                 ["Not symmetric", "bᵧₓ ≠ bₓᵧ unless σₓ = σᵧ"],
             ]),
             b("Fit.", f"The coefficient of determination R² = r² = {r2:.2f}: 36% of the variation in sales is explained by ad spend. The standard error of estimate (SEE) measures the typical gap between actual values and the line; smaller is better."),
+            p("Francis Galton coined “regression” in his studies of heredity in the 1870s and 1880s, noticing that children of very tall parents tend to be less extreme in height. Regression is used for estimating, forecasting and studying how variables behave; for example, predicting sales (dependent) from advertising spend (independent). Simple regression uses one predictor, multiple regression several. Adjusted R² corrects R² for the number of predictors, since adding any variable never lowers plain R². The standard error of a mean is s ÷ √n."),
+            mix("Don’t say regression needs normally distributed data to work.", "Some notes say so. The line itself can be fitted to any data; the normality assumption applies to the errors when you test significance or build confidence intervals. What does matter is that the relationship is stable and that you do not predict far outside the data."),
             mix("Don’t use the line of X on Y to predict Y.", "Each line minimises errors in a different variable. To predict sales from spend, use Y on X."),
             b("Where it breaks.", "Predictions outside the range of the data (extrapolation) are unreliable. A line fitted to past data assumes the relation holds in future."),
             b("For exams.", "Correlation measures association; regression measures the average change in Y per unit change in X and allows prediction. Multiple regression uses two or more predictors; non-linear regression fits curves."),

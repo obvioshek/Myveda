@@ -52,6 +52,7 @@ CHAPTER = chapter(
             ]),
             b("Odds.", "Odds in favour of A = P(A) : P(not A). If P(A) = 1/4, the odds in favour are 1 : 3 and against are 3 : 1."),
             b("Random variable.", "A random variable gives a number to each outcome. It is discrete if it takes countable values (number of defects) and continuous if it can take any value in a range (weight of a packet)."),
+            p("Richard von Mises gave the statistical definition: probability is the limit of the relative frequency f ÷ N as the number of trials N grows without end under identical conditions. Conditional probability, P(A | B) = P(A ∩ B) ÷ P(B), updates a probability once B is known to have happened."),
             mix("Don’t treat odds as probability.", "Odds of 1 : 3 mean a probability of 1/4, not 1/3."),
             b("Where it breaks.", "Classical probability needs equally likely outcomes, which real events rarely have. Relative frequency needs many repeatable trials. Subjective probability varies between people."),
             b("For exams.", "Probability lies between 0 (impossible) and 1 (certain). Relative-frequency probability is also called empirical or statistical probability."),
