@@ -23,6 +23,7 @@ CHAPTER = chapter(
                 ["Satisfaction and growth, so they stay", "Higher engagement and commitment"],
             ]),
             p("Examples often cited: Google’s “20% time” (engineers could spend part of their time on own projects; Gmail is linked to it) and Atlassian’s dedicated innovation days."),
+            p("A simple contrast: an entrepreneur launches a new app start-up; an intrapreneur builds new features for an existing app with the company’s resources. A marketing manager who designs a new campaign and persuades management to back it is acting as an intrapreneur."),
             mix("Don’t think intrapreneurs carry no risk.", "They risk little money of their own, but they stake their reputation and career on a project the organisation may cancel."),
             b("Where it breaks.", "Bureaucracy, short-term targets and fear of failure smother intrapreneurs; many firms praise innovation but punish failed attempts."),
             b("For exams.", "Pinchot coined and popularised the term. Key difference: the intrapreneur uses the organisation’s resources and works within its approvals."),
@@ -103,7 +104,7 @@ CHAPTER = chapter(
             b("For exams.", "Two variables: organisational ownership (centralised/focused or distributed/diffused) and resource authority (dedicated or dispersed/ad hoc). Four models."),
             cue("Who owns it, who funds it: four combinations."),
             deeper(
-                b("Indian examples.", "Large Indian firms combine models: some run central innovation labs and corporate venture funds, while also allowing business units to fund their own experiments."),
+                b("Firms cited for intrapreneurship.", "Study notes cite Infosys (innovation labs for prototyping), ITC (internal ventures in new markets; its e-Choupal network of village internet kiosks began in 2000), SAP Labs India (freedom to experiment with tools), Hindustan Unilever (hubs for eco-friendly products) and Google’s 20% time. Large firms often combine models, running central labs while letting business units fund their own experiments."),
                 b("A decision.", "A mid-sized firm wants more innovation but has a tight budget and a strong head office. Which model would you start with?"),
             ),
             lesson=L(
