@@ -8,6 +8,10 @@ oc_eng_wine = eng["wine"] / eng["cloth"]
 close(oc_port_wine, 0.889, 0.001)
 close(oc_eng_wine, 1.2)
 assert oc_port_wine < oc_eng_wine
+# Cars and trucks: output from the same resources
+a_cars, a_trucks, b_cars, b_trucks = 30, 6, 35, 21
+assert a_cars / a_trucks == 5 and abs(b_cars / b_trucks - 5 / 3) < 1e-9
+assert b_cars > a_cars and b_trucks > a_trucks
 
 CHAPTER = chapter(
     "international-trade-theories", "Theories of International Trade",
@@ -25,6 +29,8 @@ CHAPTER = chapter(
             ]),
             p("Portugal is better at both (absolute advantage in both), but its edge is greater in wine. Wine costs Portugal 0.89 units of cloth and England 1.2. So Portugal specialises in wine and England in cloth, and both can consume more than if each made both goods."),
             p("David Hume’s <b>price–specie flow</b> argument undermined mercantilism: a trade surplus brings in gold, raising prices at home until exports fall and the surplus disappears."),
+            p("<b>Two textbook examples.</b> Absolute advantage: Ghana needs 10 units of resources for a tonne of cocoa and 20 for a tonne of rice; South Korea needs 40 and 10. Ghana should grow cocoa and Korea rice, and both gain. Comparative advantage: with the same resources, country A makes 30 cars or 6 trucks and country B 35 cars or 21 trucks. B is better at both, but a truck costs B only 1.67 cars against A’s 5, so B makes trucks and A makes cars."),
+            p("Mercantilist tools included tariffs, subsidies and laws such as England’s Navigation Act of 1651, with colonies serving as sources of raw materials and markets for finished goods. Besides treating trade as zero-sum, it ignored productivity, skills and technology as sources of wealth."),
             mix("Don’t confuse absolute with comparative advantage.", "Absolute advantage compares how many resources each country uses. Comparative advantage compares opportunity costs. Trade can benefit both sides even when one country is better at everything."),
             b("Where it breaks.", "The models assume two countries, two goods, labour as the only cost, full employment and no transport costs. Real specialisation can create losers within each country."),
             b("For exams.", "Mercantilism: trade as a zero-sum game. Smith: absolute advantage. Ricardo: comparative advantage, based on opportunity cost."),
@@ -63,6 +69,7 @@ CHAPTER = chapter(
                 ["Product life cycle (Vernon)", "Stage of the product: new, maturing, standardised", "Televisions: invented in the US, later made in Asia"],
                 ["Country similarity (Linder)", "Similar incomes and tastes", "Germany and France trading cars (intra-industry trade)"],
             ]),
+            p("Further examples: personal computers were pioneered in the US in the 1970s and are now made mostly in Asia and Mexico (Vernon); Japan exports Toyotas to Germany and imports Mercedes cars (Linder). H–O rests on a 2×2×2 model (two countries, two factors, two goods) with identical technology and perfect competition. The product life cycle fits developed-country innovators best, and Linder’s theory fits branded, differentiated goods."),
             mix("Don’t read the Leontief paradox as proof that H–O is wrong.", "Later work explained much of it: US labour was highly skilled (rich in human capital), and land and natural resources mattered too."),
             b("Where it breaks.", "H–O cannot explain why similar countries trade so much in similar goods; that needed Linder and new trade theory. Global supply chains blur the product life cycle."),
             b("For exams.", "H–O = factor endowment theory. Leontief tested it with US data. Vernon’s stages: new, maturing, standardised. Linder explains intra-industry trade."),
@@ -103,6 +110,7 @@ CHAPTER = chapter(
                 ["Government and chance", "Policy and unforeseen events that shape the four", "The Y2K demand surge for Indian IT"],
             ]),
             b("Government intervention.", "Governments use tariffs, quotas, subsidies and local-content rules to protect jobs, strategic industries and <b>infant industries</b> (new industries shielded until they can compete). The risks are retaliation, higher prices for consumers and protected firms that never grow up."),
+            table("Trade theories compared", ["Theory", "Core idea", "Example", "Main limitation"], [["Mercantilism", "Exports good, imports bad", "Colonial trade", "Zero-sum view"], ["Absolute advantage", "Specialise where most efficient", "Ghana cocoa, Korea rice", "Ignores comparative advantage"], ["Comparative advantage", "Specialise by opportunity cost", "Cars and trucks", "Labour only; too simple"], ["Heckscher–Ohlin", "Factor endowments", "Indian textiles, US aircraft", "Leontief paradox"], ["Product life cycle", "Production moves as products mature", "PCs, smartphones", "Not every product follows it"], ["Country similarity", "Similar countries trade more", "Japan–Germany cars", "Mainly branded goods"], ["Global strategic rivalry", "Firms build entry barriers", "Boeing (R&amp;D, patents), Coca-Cola (trade secrets)", "Ignores social costs"], ["New trade theory", "Scale, first move, networks", "Nokia in early mobiles; Tesla in electric cars", "Favours monopolies; poor countries lack scale"], ["Porter’s diamond", "Innovation, rivalry, demand, clusters", "US software, German car clusters", "Underplays foreign demand"], ["Government intervention", "Protect jobs and infant industries", "Tariffs, incentives for FDI", "Trade wars, inefficiency, higher prices"]]),
             mix("Don’t say Porter’s diamond explains trade by natural resources.", "Porter stresses created advantages (skills, rivalry, clusters, demanding customers) more than inherited ones."),
             b("Where it breaks.", "New trade theory can justify picking winners, which governments often do badly. The diamond describes successful clusters better than it predicts new ones."),
             b("For exams.", "Krugman: economies of scale, first-mover advantage, network effects. Porter (1990): four elements plus government and chance. Infant industry argument: temporary protection."),
