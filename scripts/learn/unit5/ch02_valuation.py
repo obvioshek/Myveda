@@ -120,6 +120,7 @@ CHAPTER = chapter(
                 ["Net asset value", "(Assets − liabilities) ÷ shares", f"(₹50 crore − ₹20 crore) ÷ 1 crore shares = ₹{nav_ps:.0f}", "Property, investment and asset-heavy firms"],
             ]),
             p("A full discounted cash flow (DCF) valuation sits behind all of these: the value of any asset is the present value of the cash it will produce. Multiples are a short way of borrowing the market’s DCF for similar firms."),
+            p("The P/E method needs positive, fairly steady earnings. Many start-ups make losses, so their P/E is meaningless; analysts value them on sales multiples (price ÷ sales) or a DCF of expected cash flows instead."),
             mix("Don’t think a low P/E means a share is cheap.", "A low P/E can mean the market expects profits to fall, or sees high risk. Compare like with like: same industry, growth and risk."),
             b("Where it breaks.", "Multiples carry over any mispricing of the peer group. Book values in NAV may be far from what assets would fetch, and NAV ignores brands, people and growth."),
             b("For exams.", "Share price = EPS × P/E. NAV = total assets − total liabilities. DCF values an asset as the present value of expected future cash flows."),

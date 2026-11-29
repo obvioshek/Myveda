@@ -75,6 +75,7 @@ CHAPTER = chapter(
                 ["Share price after", "₹100", "₹90"],
                 ["Total wealth", "₹100", "₹100"],
             ]),
+            p("Some notes list “Proposition II: the cost of equity rises with leverage” under MM’s dividend theory. That proposition belongs to their 1958 paper on capital structure. The dividend irrelevance paper is the 1961 one, and it says nothing about leverage."),
             mix("Don’t take “irrelevant” to mean dividends never matter.", "MM say dividends do not matter <i>under their assumptions</i>. Real markets have taxes, issue costs and information gaps, and these give dividends a role."),
             b("Where it breaks.", "Dividends and capital gains are taxed differently; issuing shares has costs; selling shares to make a homemade dividend has brokerage; and dividends carry information about management’s outlook."),
             b("For exams.", "Proposed by Modigliani and Miller (1961). Assumptions: perfect markets, no taxes, no transaction costs, rational investors, fixed investment policy. Conclusion: dividend policy is irrelevant; value depends on investment decisions."),

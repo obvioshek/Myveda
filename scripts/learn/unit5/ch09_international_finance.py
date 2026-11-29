@@ -57,7 +57,7 @@ CHAPTER = chapter(
             why("An importer must pay $50,000 in three months. Today one dollar costs ₹83; by then it may cost ₹85 or ₹81. She needs to know where currencies are traded, how rates are quoted, and whether she can fix a rate now."),
             defn("The foreign exchange market is where currencies are bought and sold; the exchange rate is the price of one currency in another.",
                  "The forex market is a decentralised, over-the-counter market that operates round the clock on weekdays. The spot rate is for delivery within two business days; the forward rate is agreed today for delivery on a future date."),
-            b("Size and shape.", "Trading moves through banks, brokers and electronic platforms in centres such as London, New York, Singapore and Tokyo. The BIS triennial survey put daily turnover at about $7.5 trillion in April 2022. Participants include commercial banks, central banks, companies, investors and brokers."),
+            b("Size and shape.", "Trading moves through banks, brokers and electronic platforms in centres such as London, New York, Singapore and Tokyo. The BIS triennial survey put daily turnover at about $9.6 trillion in April 2025, up from $7.5 trillion in 2022. Participants include commercial banks, central banks, companies, investors and brokers."),
             table("Ways of setting exchange rates", ["Regime", "How the rate is set", "Example"], [
                 ["Floating", "By supply and demand in the market", "US dollar, euro"],
                 ["Managed float", "Market-set, with central bank intervention to curb swings", "Indian rupee"],
