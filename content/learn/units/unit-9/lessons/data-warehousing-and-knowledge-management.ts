@@ -96,7 +96,7 @@ const lessons: Lesson[] = [
         { label: "No, that is invention", reveal: "Right. Invention, then innovation, then diffusion." },
       ],
     },
-    lead: "Stages: invention, innovation, diffusion. Eight steps: gaps, select, involve, train, pilot, realistic goals, incentives, improve. MVP to learn early; manage resistance.",
+    lead: "Stages: invention, innovation, diffusion. Eight steps: gaps, select, involve, promote acceptance, incentives, training, pilot, manage expectations. MVP to learn early; manage resistance.",
     check: [
       ask("The stage in which a technology spreads and is widely adopted is…", "Diffusion", ["Invention", "Innovation", "Obsolescence"], "Diffusion is the spread of adoption."),
       ask("A basic version of a product released early to learn from users is an…", "MVP (minimum viable product)", ["ETL", "SDR", "EIS"], "It tests ideas cheaply before full investment."),
@@ -107,7 +107,7 @@ const lessons: Lesson[] = [
     summary: {
       points: [
         "Invention → innovation → diffusion.",
-        "Eight steps from gaps to continuous improvement.",
+        "Eight steps from gaps to managing expectations.",
         "MVP; cross-functional teams; manage resistance.",
       ],
       memory: "Invent, innovate, diffuse, adopt.",
