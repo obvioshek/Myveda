@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "micro-small-and-medium-enterprises", "Micro, small and medium enterprises",
             why("India has crores of small enterprises, from a two-person welding shop to a 200-worker auto-parts maker. Together they employ more people than any sector outside farming. Policy treats them differently by size, so the definitions matter."),
-            defn("MSMEs are smaller manufacturing and service enterprises, classified by their investment and turnover.",
-                 "Under the Micro, Small and Medium Enterprises Development (MSMED) Act, 2006, enterprises are classified as micro, small or medium. Since 2020 a composite test of investment in plant, machinery or equipment and annual turnover applies to manufacturing and services alike; the limits were raised with effect from 1 April 2025."),
+            defn("MSMEs are smaller businesses that make goods or provide services and are classed as micro, small or medium according to how much they have invested in plant and equipment and how much they sell each year.",
+                 "Micro, small and medium enterprises (MSMEs) are manufacturing and service enterprises classified as micro, small or medium under the Micro, Small and Medium Enterprises Development (MSMED) Act, 2006. Since 2020 the classification uses a composite test of investment in plant, machinery or equipment and annual turnover, applied alike to manufacturing and services, with the limits raised with effect from 1 April 2025."),
             table("Classification from 1 April 2025", ["Enterprise", "Investment up to", "Turnover up to"], [
                 ["Micro", "₹2.5 crore", "₹10 crore"],
                 ["Small", "₹25 crore", "₹100 crore"],
@@ -63,8 +63,8 @@ CHAPTER = chapter(
         concept(
             "industrial-sickness", "Industrial sickness and its remedies",
             why("A small engineering unit has orders but no working capital, its old machines break down, and the bank account is overdue. Caught early, it could be saved; left alone, it will close and its workers lose their jobs."),
-            defn("A sick unit is one that persistently fails to earn, cannot meet its obligations, and survives only on outside support.",
-                 "Industrial sickness is a state of persistent financial and operational difficulty that threatens a unit’s viability. Older RBI criteria treated a small unit as sick if it had been running for at least two years, a loan repayment was overdue for more than a year, and accumulated losses had eroded 50% or more of its net worth. Since 2016, an RBI framework for revival of MSMEs identifies stress earlier, through incipient sickness and overdue accounts."),
+            defn("A sick industrial unit is one that keeps making losses, cannot pay its debts on time, and can survive only with outside help or restructuring.",
+                 "Industrial sickness is a condition of persistent losses and financial and operational difficulty that impairs an industrial unit’s capacity to meet its obligations and threatens its viability. Under older RBI criteria, a small unit was sick if it had been in commercial production for at least two years and either a loan repayment had been overdue for more than a year or accumulated losses had eroded 50% or more of its net worth; since 2016, an RBI framework for the revival of MSMEs identifies stress earlier, through incipient sickness and overdue accounts."),
             table("Causes of sickness", ["Kind", "Causes"], [
                 ["Financial", "Too little working capital, slow credit, high borrowing costs, poor cash flow"],
                 ["Operational", "Obsolete technology, scarce or costly raw materials, erratic power, low productivity"],

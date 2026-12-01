@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "intrapreneur-and-entrepreneur", "The intrapreneur and the entrepreneur",
             why("An engineer at a large company sees that its customers would pay for a maintenance app. She could leave and start a firm, or build it inside the company with its money, brand and customers. The second path is intrapreneurship."),
-            defn("An intrapreneur is an employee who acts like an entrepreneur inside an existing organisation, using its resources to build something new.",
-                 "Intrapreneurship (from “intra-corporate entrepreneurship”) is the practice of empowering employees to innovate and take ownership of new ventures within an established organisation. The term was popularised by Gifford Pinchot III and Elizabeth S. Pinchot (1978; Intrapreneuring, 1985)."),
+            defn("An intrapreneur is an employee who behaves like an entrepreneur inside an existing organisation, using its resources to develop new products, processes or businesses.",
+                 "Intrapreneurship is entrepreneurial activity carried out within an established organisation, in which employees identify opportunities and develop new products, processes or ventures using the organisation’s resources and within its authority, without bearing the personal financial risk of ownership. The term, a contraction of “intra-corporate entrepreneurship”, was introduced by Gifford Pinchot III and Elizabeth S. Pinchot (1978) and popularised in Pinchot’s <i>Intrapreneuring</i> (1985)."),
             table("Entrepreneur against intrapreneur", ["Basis", "Entrepreneur", "Intrapreneur"], [
                 ["Role", "Starts and runs an independent business", "Innovates as an employee of an existing firm"],
                 ["Ownership and risk", "Full ownership; bears financial risk", "Uses company resources; limited personal financial risk"],
@@ -54,8 +54,8 @@ CHAPTER = chapter(
         concept(
             "intrapreneurs-and-the-process", "Kinds of intrapreneur and the process",
             why("A product idea needs someone to dream it up, someone to turn it into a plan, and someone to deliver it on time. One person rarely does all three well."),
-            defn("Intrapreneurs tend to be creators, doers or implementers, each suited to a different stage of the process.",
-                 "Creators generate new ideas (discovery); doers turn ideas into plans and organised action (incubation); implementers make sure projects are completed and delivered (execution). The intrapreneurship process runs from problem identification to evaluation and scaling."),
+            defn("Intrapreneurs can be grouped as creators, doers or implementers according to the stage of an innovation they handle best, and the intrapreneurship process is the series of steps from spotting a problem to scaling up a successful solution.",
+                 "Intrapreneurs are classified by the stage of innovation to which they are best suited: creators generate new ideas and opportunities (discovery), doers convert ideas into plans and organised action (incubation), and implementers carry projects through to completion and delivery (execution). The intrapreneurship process is the sequence of problem identification, idea generation, project development, resource mobilisation, execution, and evaluation and scaling."),
             table("Three kinds of intrapreneur", ["Kind", "Stage", "Traits", "Challenge"], [
                 ["Creator", "Discovery", "Imaginative, independent, change-oriented", "May struggle with routine and detail"],
                 ["Doer", "Incubation", "Assertive, responsible, communicative", "May resist rigid rules"],
@@ -93,8 +93,8 @@ CHAPTER = chapter(
         concept(
             "wolcott-and-lippitz-models", "Wolcott and Lippitz’s four models",
             why("One company runs a central innovation lab with its own budget. Another lets any team pitch ideas and find money where it can. Both claim to encourage intrapreneurship, but they are organised very differently."),
-            defn("Wolcott and Lippitz classified corporate entrepreneurship by who owns it and where its money comes from.",
-                 "Robert Wolcott and Michael Lippitz (2007) used two dimensions: organisational ownership (focused in a dedicated group, or diffused across the organisation) and resource authority (dedicated funds, or ad hoc funds found case by case). These give four models: the opportunist, the enabler, the advocate and the producer."),
+            defn("Wolcott and Lippitz grouped the ways firms organise internal entrepreneurship into four models, according to who is responsible for new ventures and whether money is set aside for them.",
+                 "Robert Wolcott and Michael Lippitz (2007) classified corporate entrepreneurship along two dimensions, organisational ownership (focused in a designated group, or diffused across the organisation) and resource authority (dedicated funds, or ad hoc allocation case by case). Their combination yields four models: the opportunist (diffused, ad hoc), the enabler (diffused, dedicated), the advocate (focused, ad hoc) and the producer (focused, dedicated)."),
             table("The four models", ["", "Ad hoc (dispersed) resources", "Dedicated resources"], [
                 ["Diffused (distributed) ownership", "<b>Opportunist</b>: no designated owner or budget; relies on champions", "<b>Enabler</b>: dedicated funds and support open to teams across the firm (Google is a cited example)"],
                 ["Focused (centralised) ownership", "<b>Advocate</b>: a small central group champions ventures, but business units fund them (DuPont is a cited example)", "<b>Producer</b>: a dedicated group with its own budget builds new businesses"],

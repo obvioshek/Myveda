@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "danhof-and-cole", "Danhof’s and Cole’s classifications",
             why("When digital payments arrived, some shopkeepers adopted them in the first month, some copied neighbours a year later, some waited until customers refused to pay cash, and some still refuse. Clarence Danhof described exactly these four responses in American farming."),
-            defn("Danhof classified entrepreneurs by how they respond to change; Arthur Cole classified them by how they make decisions.",
-                 "Clarence Danhof (1949): innovative, adoptive (imitative), Fabian and drone entrepreneurs. Arthur H. Cole: empirical, rational and cognitive entrepreneurs."),
+            defn("Danhof’s classification sorts entrepreneurs by how readily they take up change, and Arthur Cole’s classification sorts them by the way they reach decisions.",
+                 "Clarence Danhof (1949) classified entrepreneurs by their attitude to adopting change into innovative, adoptive (imitative), Fabian and drone entrepreneurs. Arthur H. Cole classified them by the basis of their decision-making into empirical, rational and cognitive entrepreneurs."),
             table("Danhof’s classification", ["Type", "Attitude to change", "Example"], [
                 ["Innovative", "Introduces new ideas, products and methods", "The first shop to offer UPI and home delivery"],
                 ["Adoptive (imitative)", "Copies and adapts proven innovations", "Neighbouring shops that follow"],
@@ -51,8 +51,8 @@ CHAPTER = chapter(
         concept(
             "other-types-of-entrepreneurs", "Personality types and specialised forms",
             why("Two founders run successful bakeries. One wants to grow a chain and sell it; the other employs only women from a nearby slum and reinvests profits there. Both are entrepreneurs, of different kinds."),
-            defn("Entrepreneurs can also be grouped by personality and by purpose: profit, social change, or a mix.",
-                 "Personality-based types (from popular study material) include the idealist, optimiser, hard worker, improver, visionary, analyst, juggler, sustainer, superstar, artiste, fireball, advisor, hero and healer. By purpose and form: commercial, social, dual entrepreneurs, copreneurs and ultrapreneurs."),
+            defn("Entrepreneurs can also be grouped by personality, meaning the way they typically think and work, and by purpose and form, such as whether they seek profit, social change or both, and whether they work alone or as a couple.",
+                 "Personality-based typologies classify entrepreneurs by the dominant disposition that shapes how they work: the idealist, optimiser, hard worker, improver, visionary, analyst, juggler, sustainer, superstar, artiste, fireball, advisor, hero and healer. Classified by purpose and form of ownership, they are commercial, social and dual entrepreneurs, copreneurs and ultrapreneurs."),
             table("Specialised forms", ["Form", "Meaning"], [
                 ["Commercial entrepreneurs", "Aim mainly at profit and business growth"],
                 ["Social entrepreneurs", "Aim at social value, such as poverty or health, using business methods"],

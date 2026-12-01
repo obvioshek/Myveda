@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "institutional-finance", "Institutional finance and how it developed",
             why("A start-up cannot sell shares to the public and a small unit’s owner has little property to pledge. Without specialised lenders and refinance, most small industries would depend on moneylenders at very high rates."),
-            defn("Institutional finance is money and support for business provided by organised financial institutions, including specialised development institutions.",
-                 "Institutional finance comprises funds provided by banks and specialised financial institutions to help businesses start, expand and modernise. It channels savings to investment, finances machinery and technology, appraises projects, and offers structured repayment and expert advice."),
+            defn("Institutional finance is money for business that comes from organised financial institutions, such as banks and development finance bodies, rather than from moneylenders, friends or family.",
+                 "Institutional finance is finance supplied through organised, regulated financial institutions, such as banks, non-banking financial companies and specialised development finance institutions, as distinct from informal sources, for the establishment, expansion and modernisation of enterprises. Besides funds, it provides project appraisal, structured repayment terms and expert advice."),
             table("Kinds of financial institution", ["Kind", "Examples"], [
                 ["Commercial and co-operative banks", "Public and private banks, regional rural banks"],
                 ["Non-banking financial companies", "Asset-finance and microfinance NBFCs"],
@@ -68,8 +68,8 @@ CHAPTER = chapter(
         concept(
             "key-institutions", "SIDBI, NABARD, EXIM Bank, NSIC and state institutions",
             why("An exporter of handicrafts needs pre-shipment credit, a rural food-processing unit needs a loan, and a small engineering firm wants to bid for a government contract. Each turns to a different institution."),
-            defn("Each specialised institution serves a part of small industry: finance, rural credit, exports, marketing or state-level development.",
-                 "SIDBI is the principal financial institution for MSMEs; NABARD for agriculture and rural development; EXIM Bank for export-import finance; NSIC for marketing, technology and procurement support; State Financial Corporations and State Industrial Development Corporations work at state level."),
+            defn("Each specialised institution serves one part of small industry’s needs: general finance (SIDBI), rural credit (NABARD), exports (EXIM Bank), marketing and technology (NSIC), or state-level development (SFCs and SIDCs).",
+                 "Specialised institutions for small-industry finance are bodies each assigned a distinct developmental role: SIDBI is the principal development financial institution for MSMEs; NABARD is the apex institution for agricultural and rural credit; EXIM Bank finances foreign trade; NSIC provides marketing, technology and procurement support; and State Financial Corporations and State Industrial Development Corporations finance and promote industry at state level."),
             table("Who does what", ["Institution", "Main role"], [
                 ["SIDBI (1990)", "Direct lending and refinance for MSMEs; Fund of Funds for start-ups; schemes for women (Mahila Udyam Nidhi), ex-servicemen and marginalised groups; marketing and modernisation support"],
                 ["NABARD (1982)", "Refinance for co-operative and rural banks; rural infrastructure; SHGs, Kisan Credit Cards"],

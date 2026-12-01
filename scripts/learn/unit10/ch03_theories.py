@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "economic-theories", "Economic theories: uncertainty and innovation",
             why("Why does anyone leave a salary to start a risky business? Economists answered in terms of what the entrepreneur does for the economy and what the reward is for."),
-            defn("Economic theories see the entrepreneur as the person who bears uncertainty or brings innovation, and profit as the reward.",
-                 "Richard Cantillon: the entrepreneur buys at certain prices to sell at uncertain ones. Frank Knight (1921): profit is the reward for bearing non-insurable uncertainty. Joseph Schumpeter (1911/1934): the entrepreneur is an innovator whose “new combinations” disturb equilibrium and drive development through “creative destruction”."),
+            defn("Economic theories explain entrepreneurship by the economic job the entrepreneur does, bearing uncertainty or introducing innovation, and treat profit as the reward for doing it.",
+                 "Economic theories explain entrepreneurship by the economic function the entrepreneur performs and the reward it earns. For Richard Cantillon, the entrepreneur buys at certain prices in order to sell at uncertain ones; for Frank Knight (1921), profit is the reward for bearing uncertainty that cannot be insured; for Joseph Schumpeter (1911/1934), the entrepreneur is an innovator whose “new combinations” disturb equilibrium and drive economic development, a process he later called “creative destruction”."),
             table("Schumpeter’s five new combinations", ["Combination", "Example"], [
                 ["A new product or a new quality", "An electric two-wheeler"],
                 ["A new method of production", "Robotic assembly"],
@@ -47,8 +47,8 @@ CHAPTER = chapter(
         concept(
             "psychological-and-sociological-theories", "Psychological and sociological theories",
             why("Some communities in India, such as the Marwaris, Parsis and Chettiars, produced far more business founders than others with similar resources. Psychologists and sociologists looked for the reasons in motives, status and values."),
-            defn("Psychological theories trace entrepreneurship to personal motives; sociological theories to a society’s values, status systems and culture.",
-                 "David McClelland (1961): a high need for achievement (n-Ach) drives entrepreneurial behaviour. Everett Hagen (1962): withdrawal of status respect from a group creates frustration that, over generations, can turn into innovative, entrepreneurial activity. Max Weber: religious beliefs such as the Protestant ethic shape attitudes to work and wealth that favour entrepreneurship."),
+            defn("Psychological theories explain entrepreneurship by a person’s inner motives, while sociological theories explain it by a society’s values, status systems and culture.",
+                 "Psychological theories locate the source of entrepreneurship in individual motives, and sociological theories in social values, status and culture. David McClelland (1961): a high need for achievement (n-Ach) drives entrepreneurial behaviour. Everett Hagen (1962): withdrawal of status respect from a group creates frustration that, over generations, can turn into innovative, entrepreneurial activity. Max Weber: religious beliefs such as the Protestant ethic shape attitudes to work and wealth that favour entrepreneurship."),
             table("Theories at a glance", ["Theory", "Thinker", "Driver of entrepreneurship"], [
                 ["Need for achievement", "David McClelland", "A strong personal drive to excel and meet challenging goals"],
                 ["Withdrawal of status respect", "Everett Hagen", "A group that feels its status and purposes are not valued turns to innovation"],

@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "business-plan", "The business plan",
             why("A founder asks a bank for ₹40 lakh to start a cold-chain business. The bank manager asks: what exactly will you do, for whom, against which rivals, with what team, and when will we be repaid? A business plan answers all of these in one document."),
-            defn("A business plan is a written roadmap of what a business will do, how, by when, and with what money.",
-                 "A business plan is a formal written document setting out a business’s objectives, strategies, activities, timelines and financial projections. It clarifies the idea, guides growth, estimates capital needs and helps attract investors and lenders."),
+            defn("A business plan is a written document that sets out what a business aims to achieve, how and by when it will do so, and how much money it needs and expects to earn.",
+                 "A business plan is a formal written document that sets out a venture’s objectives and the strategies, activities, timelines and financial projections by which it intends to achieve them. It serves both to guide management and to secure finance from investors and lenders."),
             table("Ten components of a business plan", ["Section", "Covers"], [
                 ["1. Executive summary", "Mission, vision and a short overview; written last, read first"],
                 ["2. Company description", "Goals, strengths and competitive advantage"],
@@ -53,8 +53,8 @@ CHAPTER = chapter(
         concept(
             "feasibility-analysis", "Feasibility analysis: technical and market",
             why("An entrepreneur plans a bamboo-furniture unit. Can it get the right machines, power and skilled workers where the bamboo grows? And will enough buyers pay enough for the furniture? A feasibility study asks both before money is spent."),
-            defn("Feasibility analysis is an objective check, before major investment, of whether a proposed venture is viable.",
-                 "Feasibility analysis assesses whether a business or project is viable by weighing costs against expected benefits, opportunities, weaknesses and risks. Its primary objective is to assess potential success before significant resources are committed. Technical feasibility asks whether it can be produced and operated; market feasibility asks whether there is enough demand."),
+            defn("Feasibility analysis is an objective check, made before large sums are invested, of whether a proposed business can be built and run and whether enough customers will buy from it.",
+                 "Feasibility analysis is the systematic and objective assessment, made before significant resources are committed, of whether a proposed venture or project is viable, by weighing its expected costs against its expected benefits and examining its opportunities, weaknesses and risks. Technical feasibility asks whether the product can be produced and the unit operated; market feasibility asks whether demand is sufficient at a viable price."),
             table("Technical feasibility: can we make and run it?", ["Parameter", "Questions"], [
                 ["Plant location and site", "Near markets and materials? Labour, infrastructure, land cost, policy?"],
                 ["Plant layout", "Smooth flow, space use, safety, room to expand?"],

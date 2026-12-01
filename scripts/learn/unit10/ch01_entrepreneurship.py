@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "concept-and-functions", "The entrepreneur and what entrepreneurs do",
             why("Two people notice that office workers in Bengaluru skip lunch because canteens are crowded. One complains. The other rents a kitchen, hires two cooks, builds an ordering page and starts delivering. Only the second is an entrepreneur."),
-            defn("An entrepreneur spots an opportunity, gathers the money, people and materials to act on it, and carries the risk of failure.",
-                 "Entrepreneurship is the process of turning innovative ideas into viable ventures by recognising opportunities, organising resources and bearing risk. Joseph Schumpeter saw the entrepreneur as an innovator who carries out “new combinations”: new products, methods, markets, sources of supply or forms of organisation."),
+            defn("An entrepreneur is a person who spots a business opportunity, brings together the money, people and materials needed to pursue it, and accepts the risk that the venture may fail.",
+                 "Entrepreneurship is the process of identifying an opportunity and converting it into a viable venture by organising the necessary resources and bearing the associated risk and uncertainty in expectation of profit or other value. Joseph Schumpeter saw the entrepreneur as an innovator who carries out “new combinations”: new products, methods, markets, sources of supply or forms of organisation."),
             table("Roles of an entrepreneur", ["Role", "What it means", "Example"], [
                 ["Innovator", "Creates new products, services or technologies", "A start-up building a cheaper solar lamp"],
                 ["Organiser", "Brings together finance, people and materials", "Setting up the kitchen, staff and delivery"],
@@ -49,8 +49,8 @@ CHAPTER = chapter(
         concept(
             "traits-and-success-factors", "Traits, success factors, benefits and risks",
             why("Many people have good ideas; few build lasting ventures. Studies and experience point to a recurring set of traits and habits, and to the personal costs that come with the role."),
-            defn("Successful entrepreneurs tend to combine vision, innovation, calculated risk-taking and organising skill, backed by habits of mind and execution.",
-                 "Essential success factors are vision, innovation, calculated risk-taking and organisational skills. The LMRC checklist used in Indian study material groups traits into mindset, execution, adaptability, relationships and lifestyle."),
+            defn("Entrepreneurial success factors are the personal qualities, such as vision, willingness to innovate, sensible risk-taking and organising ability, that help a person build and sustain a venture.",
+                 "Entrepreneurial success factors are the personal qualities and capabilities associated with the survival and growth of a venture, chiefly vision, innovation, calculated risk-taking and organisational skill. Entrepreneurial traits are commonly grouped into five clusters: mindset, execution, adaptability, relationships and lifestyle."),
             table("Traits (the LMRC checklist)", ["Trait", "Meaning"], [
                 ["Mindset", "Passion, goal orientation, self-motivation, positive thinking"],
                 ["Execution", "Discipline, hard work, decisiveness, financial literacy"],
@@ -96,8 +96,8 @@ CHAPTER = chapter(
         concept(
             "entrepreneurship-and-economic-development", "Entrepreneurship and economic development",
             why("A district with one sugar mill and nothing else sees its young people leave for the cities. A few local enterprises in food processing, repairs and crafts can change that, which is why governments promote entrepreneurship."),
-            defn("Entrepreneurs turn savings into productive investment, create jobs, spread industry beyond big cities and drive innovation.",
-                 "Entrepreneurship contributes to economic development by mobilising capital, generating employment, promoting balanced regional development, reducing the concentration of economic power, and raising innovation and productivity."),
+            defn("Entrepreneurship supports a country’s economic development by turning savings into productive investment, creating jobs, spreading industry and ownership beyond a few big cities and firms, and introducing new products and methods.",
+                 "Entrepreneurship contributes to economic development, that is, sustained growth in output accompanied by structural and social change, by mobilising savings into productive capital, generating employment, promoting balanced regional development, reducing the concentration of economic power, and raising innovation and productivity."),
             table("Five contributions", ["Contribution", "How"], [
                 ["Mobilising capital", "Pools savings into productive enterprises"],
                 ["Generating employment", "Creates jobs and higher incomes, including self-employment"],
