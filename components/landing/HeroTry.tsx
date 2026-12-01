@@ -13,7 +13,7 @@ const CHOICES = [
   "They believe acting well matters, whatever the result",
 ];
 
-export default function HeroTry({ href }: { href: string }) {
+export default function HeroTry({ href, chapter }: { href: string; chapter: string }) {
   const [pick, setPick] = useState<number | null>(null);
   const done = pick !== null;
   return (
@@ -48,7 +48,7 @@ export default function HeroTry({ href }: { href: string }) {
           <div className="try-foot">
             <p><b>Where they differ.</b> Vroom makes the expected result the reason to act. The Gītā asks you to act well without making the result the reason.</p>
             <div className="try-links">
-              <Link className="more" href={href} prefetch={false}>Read both in Chapter 1<Arrow /></Link>
+              <Link className="more" href={href} prefetch={false}>Read both in {chapter}<Arrow /></Link>
               <button type="button" className="try-again" onClick={() => setPick(null)}>Answer again</button>
             </div>
           </div>
