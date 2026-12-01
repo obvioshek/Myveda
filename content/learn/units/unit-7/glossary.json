@@ -1,954 +1,954 @@
 [
- {
-  "id": "4as",
-  "letter": "A",
-  "term": "4As",
-  "def": "Sheth and Sisodia's buyer-side view of the marketing mix: acceptability, affordability, accessibility and awareness.",
-  "chapter": 1
- },
- {
-  "id": "advertising",
-  "letter": "A",
-  "term": "Advertising",
-  "def": "Any paid, non-personal presentation of ideas, goods or services by an identified sponsor.",
-  "chapter": 7
- },
- {
-  "id": "aida",
-  "letter": "A",
-  "term": "AIDA",
-  "def": "A response model: attention, interest, desire, action; usually credited to E. St. Elmo Lewis.",
-  "chapter": 7
- },
- {
-  "id": "aio-model",
-  "letter": "A",
-  "term": "AIO Model",
-  "def": "A way of profiling consumer lifestyle through activities, interests and opinions.",
-  "chapter": 8
- },
- {
-  "id": "attitude-consumer",
-  "letter": "A",
-  "term": "Attitude (Consumer)",
-  "def": "A learned predisposition to respond favourably or unfavourably toward a product, brand or idea.",
-  "chapter": 8
- },
- {
-  "id": "augmented-product",
-  "letter": "A",
-  "term": "Augmented Product",
-  "def": "The product level that adds services and benefits such as delivery, warranty and after-sales service.",
-  "chapter": 3
- },
- {
-  "id": "automatic-vending",
-  "letter": "A",
-  "term": "Automatic Vending",
-  "def": "Non-store retailing through unmanned machines that sell around the clock.",
-  "chapter": 11
- },
- {
-  "id": "brand",
-  "letter": "B",
-  "term": "Brand",
-  "def": "A name, term, sign, symbol or design, or a combination, that identifies a seller's goods and differentiates them from competitors'.",
-  "chapter": 4
- },
- {
-  "id": "brand-equity",
-  "letter": "B",
-  "term": "Brand Equity",
-  "def": "The added value a brand gives a product in customers' minds, shown in their perceptions, preferences and behaviour.",
-  "chapter": 4
- },
- {
-  "id": "brand-extension",
-  "letter": "B",
-  "term": "Brand Extension",
-  "def": "Using an established brand name to enter a new product category.",
-  "chapter": 4
- },
- {
-  "id": "brand-portfolio",
-  "letter": "B",
-  "term": "Brand Portfolio",
-  "def": "All the brands and brand lines a firm offers in a category or segment, each with a role such as flanker or prestige brand.",
-  "chapter": 4
- },
- {
-  "id": "brand-resonance-model",
-  "letter": "B",
-  "term": "Brand Resonance Model",
-  "def": "Keller's pyramid of brand building: salience, performance and imagery, judgements and feelings, and resonance.",
-  "chapter": 4
- },
- {
-  "id": "brandasset-valuator",
-  "letter": "B",
-  "term": "BrandAsset Valuator",
-  "def": "Young and Rubicam's brand equity model with four pillars: energised differentiation, relevance, esteem and knowledge.",
-  "chapter": 4
- },
- {
-  "id": "buyclass-framework",
-  "letter": "B",
-  "term": "Buyclass Framework",
-  "def": "Robinson, Faris and Wind's classification of business purchases into straight rebuy, modified rebuy and new task.",
-  "chapter": 8
- },
- {
-  "id": "buyer-persona",
-  "letter": "B",
-  "term": "Buyer Persona",
-  "def": "A fictional profile of an ideal customer, used to target marketing.",
-  "chapter": 10
- },
- {
-  "id": "buygrid-model",
-  "letter": "B",
-  "term": "Buygrid Model",
-  "def": "Robinson, Faris and Wind's grid crossing the three buyclasses with eight stages (buyphases) of the industrial buying process.",
-  "chapter": 8
- },
- {
-  "id": "buying-centre",
-  "letter": "B",
-  "term": "Buying Centre",
-  "def": "Everyone involved in an organisational purchase: users, influencers, buyers, deciders and gatekeepers, with initiators and approvers.",
-  "chapter": 8
- },
- {
-  "id": "4cs",
-  "letter": "C",
-  "term": "4Cs",
-  "def": "Lauterborn's customer-side restatement of the 4Ps: customer solution, cost, convenience and communication.",
-  "chapter": 1
- },
- {
-  "id": "category-extension",
-  "letter": "C",
-  "term": "Category Extension",
-  "def": "Using a brand to enter a product category different from its original one.",
-  "chapter": 4
- },
- {
-  "id": "channel-intermediary",
-  "letter": "C",
-  "term": "Channel Intermediary",
-  "def": "A wholesaler, retailer, agent or broker that helps move a product from producer to consumer.",
-  "chapter": 6
- },
- {
-  "id": "churn",
-  "letter": "C",
-  "term": "Churn",
-  "def": "The rate at which customers stop doing business with a firm over a period.",
-  "chapter": 10
- },
- {
-  "id": "co-branding",
-  "letter": "C",
-  "term": "Co-Branding",
-  "def": "Putting two or more established brand names on one product.",
-  "chapter": 4
- },
- {
-  "id": "cognitive-dissonance",
-  "letter": "C",
-  "term": "Cognitive Dissonance",
-  "def": "Discomfort after a purchase caused by doubt about the choice; ‘buyer's remorse’.",
-  "chapter": 8
- },
- {
-  "id": "common-carrier",
-  "letter": "C",
-  "term": "Common Carrier",
-  "def": "A transport firm serving set routes on a schedule, open to all shippers at standard rates.",
-  "chapter": 6
- },
- {
-  "id": "conjunctive-rule",
-  "letter": "C",
-  "term": "Conjunctive Rule",
-  "def": "A decision rule in which a product must meet a minimum acceptable level on every attribute.",
-  "chapter": 8
- },
- {
-  "id": "core-product",
-  "letter": "C",
-  "term": "Core Product",
-  "def": "The basic benefit or need the customer is really buying.",
-  "chapter": 3
- },
- {
-  "id": "cost-plus-pricing",
-  "letter": "C",
-  "term": "Cost-Plus Pricing",
-  "def": "Setting price by adding a standard mark-up to cost.",
-  "chapter": 5
- },
- {
-  "id": "customer-lifetime-value-clv",
-  "letter": "C",
-  "term": "Customer Lifetime Value (CLV)",
-  "def": "The present value of the profits a customer will bring over the whole relationship.",
-  "chapter": 10
- },
- {
-  "id": "derived-demand",
-  "letter": "D",
-  "term": "Derived Demand",
-  "def": "Demand for business goods that comes from demand for the consumer goods they help produce.",
-  "chapter": 8
- },
- {
-  "id": "direct-marketing",
-  "letter": "D",
-  "term": "Direct Marketing",
-  "def": "One-to-one communication designed to get an immediate, measurable response.",
-  "chapter": 13
- },
- {
-  "id": "discount-store",
-  "letter": "D",
-  "term": "Discount Store",
-  "def": "A retailer selling standard goods at low prices, with low margins and high volume.",
-  "chapter": 11
- },
- {
-  "id": "disjunctive-rule",
-  "letter": "D",
-  "term": "Disjunctive Rule",
-  "def": "A decision rule in which a product is accepted if it meets a high standard on any one key attribute.",
-  "chapter": 8
- },
- {
-  "id": "distribution-channel",
-  "letter": "D",
-  "term": "Distribution Channel",
-  "def": "The set of organisations, direct or through intermediaries, through which a product passes from producer to final consumer.",
-  "chapter": 6
- },
- {
-  "id": "evoked-set",
-  "letter": "E",
-  "term": "Evoked Set",
-  "def": "The brands a buyer actively considers when evaluating alternatives.",
-  "chapter": 8
- },
- {
-  "id": "exchange-theory",
-  "letter": "E",
-  "term": "Exchange Theory",
-  "def": "In social marketing, the idea that a behaviour change must offer benefits that outweigh its perceived costs.",
-  "chapter": 13
- },
- {
-  "id": "exclusive-distribution",
-  "letter": "E",
-  "term": "Exclusive Distribution",
-  "def": "Distribution through one or very few dealers in each area; typical of luxury and specialty goods.",
-  "chapter": 6
- },
- {
-  "id": "exporting",
-  "letter": "E",
-  "term": "Exporting",
-  "def": "Entering a foreign market by selling home-produced goods there, directly or through intermediaries.",
-  "chapter": 12
- },
- {
-  "id": "fdi-foreign-direct-investment",
-  "letter": "F",
-  "term": "FDI (Foreign Direct Investment)",
-  "def": "Entering a foreign market by building or buying production facilities there: the highest risk and full control.",
-  "chapter": 12
- },
- {
-  "id": "flanker-brand",
-  "letter": "F",
-  "term": "Flanker Brand",
-  "def": "A lower-priced ‘fighter’ brand launched to protect a flagship brand from competitors.",
-  "chapter": 4
- },
- {
-  "id": "franchise-organisation",
-  "letter": "F",
-  "term": "Franchise Organisation",
-  "def": "A contractual system of outlets run under a franchisor's brand and system, for a fee.",
-  "chapter": 11
- },
- {
-  "id": "gatekeeper",
-  "letter": "G",
-  "term": "Gatekeeper",
-  "def": "A buying-centre member who controls the flow of information to the others.",
-  "chapter": 8
- },
- {
-  "id": "green-marketing",
-  "letter": "G",
-  "term": "Green Marketing",
-  "def": "Marketing environmentally sustainable products and practices.",
-  "chapter": 13
- },
- {
-  "id": "green-product",
-  "letter": "G",
-  "term": "Green Product",
-  "def": "A product whose making, purchase and use allow economic development without polluting or depleting natural resources.",
-  "chapter": 13
- },
- {
-  "id": "greenwashing",
-  "letter": "G",
-  "term": "Greenwashing",
-  "def": "Making false or exaggerated environmental claims about a product.",
-  "chapter": 13
- },
- {
-  "id": "guerrilla-marketing",
-  "letter": "G",
-  "term": "Guerrilla Marketing",
-  "def": "Unconventional, low-cost tactics designed to surprise audiences and create buzz.",
-  "chapter": 13
- },
- {
-  "id": "habitual-buying",
-  "letter": "H",
-  "term": "Habitual Buying",
-  "def": "Low-involvement buying where brands differ little, needing minimal decision-making; salt is the usual example.",
-  "chapter": 8
- },
- {
-  "id": "heterogeneity-service",
-  "letter": "H",
-  "term": "Heterogeneity (Service)",
-  "def": "The variability of service quality depending on who provides it, when, where and how.",
-  "chapter": 9
- },
- {
-  "id": "holistic-marketing",
-  "letter": "H",
-  "term": "Holistic Marketing",
-  "def": "Kotler and Keller's view of marketing as one connected system: relationship, integrated, internal and performance marketing.",
-  "chapter": 1
- },
- {
-  "id": "horizontal-marketing-system",
-  "letter": "H",
-  "term": "Horizontal Marketing System",
-  "def": "Cooperation between unrelated firms at the same level of a channel to exploit an opportunity.",
-  "chapter": 6
- },
- {
-  "id": "idic-model",
-  "letter": "I",
-  "term": "IDIC Model",
-  "def": "Peppers and Rogers' one-to-one marketing steps: identify, differentiate, interact, customise.",
-  "chapter": 10
- },
- {
-  "id": "industrial-buying-behaviour",
-  "letter": "I",
-  "term": "Industrial Buying Behaviour",
-  "def": "The process by which organisations establish needs and choose among products and suppliers for production, operations or resale.",
-  "chapter": 8
- },
- {
-  "id": "inseparability",
-  "letter": "I",
-  "term": "Inseparability",
-  "def": "The service characteristic that production and consumption happen together.",
-  "chapter": 9
- },
- {
-  "id": "intangibility",
-  "letter": "I",
-  "term": "Intangibility",
-  "def": "The service characteristic that it cannot be seen, touched or tried before purchase.",
-  "chapter": 9
- },
- {
-  "id": "integrated-marketing-communications",
-  "letter": "I",
-  "term": "Integrated Marketing Communications",
-  "def": "Coordinating all promotion tools to deliver one clear, consistent message.",
-  "chapter": 7
- },
- {
-  "id": "intensive-distribution",
-  "letter": "I",
-  "term": "Intensive Distribution",
-  "def": "Placing a product in as many outlets as possible; typical of convenience goods.",
-  "chapter": 6
- },
- {
-  "id": "interactive-marketing",
-  "letter": "I",
-  "term": "Interactive Marketing",
-  "def": "The employee-customer side of the service triangle, where the service is delivered.",
-  "chapter": 9
- },
- {
-  "id": "internal-marketing",
-  "letter": "I",
-  "term": "Internal Marketing",
-  "def": "Hiring, training and motivating employees to serve customers well.",
-  "chapter": 9
- },
- {
-  "id": "inventory-carrying-costs",
-  "letter": "I",
-  "term": "Inventory Carrying Costs",
-  "def": "The costs of holding stock: storage, capital, taxes and insurance, depreciation and obsolescence.",
-  "chapter": 6
- },
- {
-  "id": "joint-venture-market-entry",
-  "letter": "J",
-  "term": "Joint Venture (Market Entry)",
-  "def": "Entering a foreign market in partnership with a local firm, sharing ownership, control and risk.",
-  "chapter": 12
- },
- {
-  "id": "kirana-store",
-  "letter": "K",
-  "term": "Kirana Store",
-  "def": "A traditional Indian neighbourhood store, now modernising with self-service, credit, home delivery and digital ordering.",
-  "chapter": 11
- },
- {
-  "id": "lexicographic-rule",
-  "letter": "L",
-  "term": "Lexicographic Rule",
-  "def": "A decision rule that compares brands on the most important attribute first.",
-  "chapter": 8
- },
- {
-  "id": "licensing",
-  "letter": "L",
-  "term": "Licensing",
-  "def": "Entering a foreign market by letting a local firm use a process, trademark or patent for a royalty.",
-  "chapter": 12
- },
- {
-  "id": "line-extension",
-  "letter": "L",
-  "term": "Line Extension",
-  "def": "A new item in an existing product category under the same brand name, such as a new flavour or size.",
-  "chapter": 4
- },
- {
-  "id": "loyalty-pyramid",
-  "letter": "L",
-  "term": "Loyalty Pyramid",
-  "def": "Aaker's levels of brand loyalty: switchers, habitual buyers, satisfied buyers with switching costs, brand likers, committed buyers.",
-  "chapter": 4
- },
- {
-  "id": "market-logistics",
-  "letter": "M",
-  "term": "Market Logistics",
-  "def": "Planning, implementing and controlling the physical flow of goods and information from origin to point of use, to meet customer needs at a profit; also called physical distribution.",
-  "chapter": 6
- },
- {
-  "id": "market-segmentation",
-  "letter": "M",
-  "term": "Market Segmentation",
-  "def": "Dividing a market into distinct groups of buyers with similar needs, characteristics or behaviour.",
-  "chapter": 2
- },
- {
-  "id": "marketing-automation",
-  "letter": "M",
-  "term": "Marketing Automation",
-  "def": "Software that automates routine marketing tasks such as scheduling posts, nurturing leads and tracking campaigns.",
-  "chapter": 13
- },
- {
-  "id": "marketing-concept",
-  "letter": "M",
-  "term": "Marketing Concept",
-  "def": "The philosophy that success comes from knowing target customers' needs and satisfying them better than competitors.",
-  "chapter": 1
- },
- {
-  "id": "marketing-funnel",
-  "letter": "M",
-  "term": "Marketing Funnel",
-  "def": "The stages from awareness to loyalty, with conversion rates between them that reveal where customers drop out.",
-  "chapter": 10
- },
- {
-  "id": "marketing-mix",
-  "letter": "M",
-  "term": "Marketing Mix",
-  "def": "The controllable tools, product, price, place and promotion, that a firm blends to get the response it wants.",
-  "chapter": 1
- },
- {
-  "id": "marketing-myopia",
-  "letter": "M",
-  "term": "Marketing Myopia",
-  "def": "Levitt's term for defining a business by its product rather than by the need it serves.",
-  "chapter": 1
- },
- {
-  "id": "merchandising-conglomerate",
-  "letter": "M",
-  "term": "Merchandising Conglomerate",
-  "def": "A corporation owning several diversified retail brands and formats.",
-  "chapter": 11
- },
- {
-  "id": "modified-rebuy",
-  "letter": "M",
-  "term": "Modified Rebuy",
-  "def": "A business buying situation in which products, prices or suppliers are re-evaluated because needs have changed.",
-  "chapter": 8
- },
- {
-  "id": "multibrand-strategy",
-  "letter": "M",
-  "term": "Multibrand Strategy",
-  "def": "Launching new brands in an existing category to capture different segments.",
-  "chapter": 4
- },
- {
-  "id": "native-advertising",
-  "letter": "N",
-  "term": "Native Advertising",
-  "def": "Paid content that blends into its surrounding medium and should be labelled as sponsored.",
-  "chapter": 13
- },
- {
-  "id": "new-product-development-npd",
-  "letter": "N",
-  "term": "New Product Development (NPD)",
-  "def": "The process of taking a product from idea generation to commercialisation, in eight steps.",
-  "chapter": 3
- },
- {
-  "id": "new-task-buying",
-  "letter": "N",
-  "term": "New Task Buying",
-  "def": "A first-time organisational purchase needing extensive research and many decision-makers.",
-  "chapter": 8
- },
- {
-  "id": "niche-marketing",
-  "letter": "N",
-  "term": "Niche Marketing",
-  "def": "Focusing on a narrow, well-defined and often underserved group.",
-  "chapter": 2
- },
- {
-  "id": "non-store-retailing",
-  "letter": "N",
-  "term": "Non-Store Retailing",
-  "def": "Selling to consumers outside fixed stores: direct selling, direct marketing, vending and buying services.",
-  "chapter": 11
- },
- {
-  "id": "objective-and-task-method",
-  "letter": "O",
-  "term": "Objective-and-Task Method",
-  "def": "Setting the promotion budget by costing the tasks needed to reach defined objectives; the most logical method.",
-  "chapter": 7
- },
- {
-  "id": "off-price-retailer",
-  "letter": "O",
-  "term": "Off-Price Retailer",
-  "def": "A store selling leftover, surplus or irregular branded goods below regular prices.",
-  "chapter": 11
- },
- {
-  "id": "one-to-one-marketing",
-  "letter": "O",
-  "term": "One-to-One Marketing",
-  "def": "Treating each customer as a segment of one.",
-  "chapter": 10
- },
- {
-  "id": "order-point",
-  "letter": "O",
-  "term": "Order Point",
-  "def": "The stock level at which a new order is placed, balancing the risk of stockout against the cost of overstock.",
-  "chapter": 6
- },
- {
-  "id": "penetration-pricing",
-  "letter": "P",
-  "term": "Penetration Pricing",
-  "def": "Launching at a low price to win market share quickly.",
-  "chapter": 5
- },
- {
-  "id": "performance-marketing",
-  "letter": "P",
-  "term": "Performance Marketing",
-  "def": "Marketing in which the advertiser pays only when a measurable action, such as a click, lead or sale, occurs.",
-  "chapter": 13
- },
- {
-  "id": "perishability",
-  "letter": "P",
-  "term": "Perishability",
-  "def": "The service characteristic that it cannot be stored; unused capacity is lost.",
-  "chapter": 9
- },
- {
-  "id": "permission-marketing",
-  "letter": "P",
-  "term": "Permission Marketing",
-  "def": "Seeking customers' consent before sending them marketing messages.",
-  "chapter": 10
- },
- {
-  "id": "personal-selling",
-  "letter": "P",
-  "term": "Personal Selling",
-  "def": "Face-to-face presentation by a salesperson to make sales and build relationships.",
-  "chapter": 7
- },
- {
-  "id": "points-of-difference-pods",
-  "letter": "P",
-  "term": "Points of Difference (PODs)",
-  "def": "Attributes or benefits customers strongly associate with a brand and believe they could not find to the same extent in competitors.",
-  "chapter": 2
- },
- {
-  "id": "points-of-parity-pops",
-  "letter": "P",
-  "term": "Points of Parity (POPs)",
-  "def": "Associations, not unique to the brand, that it needs to be credible in its category or to neutralise a rival's advantages.",
-  "chapter": 2
- },
- {
-  "id": "positioning",
-  "letter": "P",
-  "term": "Positioning",
-  "def": "Designing an offering and image to occupy a distinct, valued place in the target customer's mind.",
-  "chapter": 2
- },
- {
-  "id": "private-label",
-  "letter": "P",
-  "term": "Private Label",
-  "def": "A brand created and owned by a retailer or wholesaler; a store brand.",
-  "chapter": 11
- },
- {
-  "id": "product-life-cycle",
-  "letter": "P",
-  "term": "Product Life Cycle",
-  "def": "The stages a product's sales and profits pass through: introduction, growth, maturity and decline.",
-  "chapter": 3
- },
- {
-  "id": "product-line",
-  "letter": "P",
-  "term": "Product Line",
-  "def": "A group of closely related products made or sold by the same firm.",
-  "chapter": 3
- },
- {
-  "id": "product-mix",
-  "letter": "P",
-  "term": "Product Mix",
-  "def": "All the product lines and items a firm offers, measured by width, length, depth and consistency.",
-  "chapter": 3
- },
- {
-  "id": "promotion-mix",
-  "letter": "P",
-  "term": "Promotion Mix",
-  "def": "The blend of advertising, sales promotion, personal selling, public relations and direct marketing.",
-  "chapter": 7
- },
- {
-  "id": "psychic-proximity",
-  "letter": "P",
-  "term": "Psychic Proximity",
-  "def": "A preference for entering countries with a similar language, culture and legal system.",
-  "chapter": 12
- },
- {
-  "id": "psychological-pricing",
-  "letter": "P",
-  "term": "Psychological Pricing",
-  "def": "Pricing that works on perceptions, such as odd prices, reference prices and price as a signal of quality.",
-  "chapter": 5
- },
- {
-  "id": "pull-strategy",
-  "letter": "P",
-  "term": "Pull Strategy",
-  "def": "Promoting to final consumers so that they ask channel members for the product.",
-  "chapter": 7
- },
- {
-  "id": "push-strategy",
-  "letter": "P",
-  "term": "Push Strategy",
-  "def": "Promoting to channel members, who then promote to final buyers.",
-  "chapter": 7
- },
- {
-  "id": "reach-and-frequency",
-  "letter": "R",
-  "term": "Reach and Frequency",
-  "def": "In media planning, how many people see an ad at least once, and how often the average person sees it.",
-  "chapter": 7
- },
- {
-  "id": "relationship-marketing",
-  "letter": "R",
-  "term": "Relationship Marketing",
-  "def": "Building long-term relationships with customers, employees and partners rather than focusing on single transactions.",
-  "chapter": 10
- },
- {
-  "id": "retailer-cooperative",
-  "letter": "R",
-  "term": "Retailer Cooperative",
-  "def": "Independent retailers who set up a joint buying organisation and run joint promotions.",
-  "chapter": 11
- },
- {
-  "id": "reverse-logistics",
-  "letter": "R",
-  "term": "Reverse Logistics",
-  "def": "Managing returns, recalls, repairs, recycling and excess stock back through the supply chain.",
-  "chapter": 6
- },
- {
-  "id": "roadblock-marketing",
-  "letter": "R",
-  "term": "Roadblock Marketing",
-  "def": "Advertising on many channels at the same time so the audience meets the message wherever it turns.",
-  "chapter": 13
- },
- {
-  "id": "rural-marketing",
-  "letter": "R",
-  "term": "Rural Marketing",
-  "def": "Marketing designed for rural consumers, often framed by availability, affordability, acceptability and awareness.",
-  "chapter": 13
- },
- {
-  "id": "sales-promotion",
-  "letter": "S",
-  "term": "Sales Promotion",
-  "def": "Short-term incentives to encourage trial or purchase, aimed at consumers, the trade or the sales force.",
-  "chapter": 7
- },
- {
-  "id": "selective-distribution",
-  "letter": "S",
-  "term": "Selective Distribution",
-  "def": "Distribution through more than one but fewer than all willing outlets; typical of shopping goods.",
-  "chapter": 6
- },
- {
-  "id": "service-brand",
-  "letter": "S",
-  "term": "Service Brand",
-  "def": "A brand built mainly on delivering a service, which depends on consistently high service delivery.",
-  "chapter": 9
- },
- {
-  "id": "service-triangle",
-  "letter": "S",
-  "term": "Service Triangle",
-  "def": "The links between company, employees and customers: internal, external and interactive marketing.",
-  "chapter": 9
- },
- {
-  "id": "servqual",
-  "letter": "S",
-  "term": "SERVQUAL",
-  "def": "A model measuring the gap between expected and perceived service on five dimensions: reliability, assurance, tangibles, empathy, responsiveness.",
-  "chapter": 9
- },
- {
-  "id": "seven-ps-of-services",
-  "letter": "S",
-  "term": "Seven Ps of Services",
-  "def": "Booms and Bitner's services mix: product, price, place, promotion, people, process and physical evidence.",
-  "chapter": 9
- },
- {
-  "id": "shopper-marketing",
-  "letter": "S",
-  "term": "Shopper Marketing",
-  "def": "Influencing buyers at the point of purchase, where most purchase decisions are made.",
-  "chapter": 11
- },
- {
-  "id": "skimming-pricing",
-  "letter": "S",
-  "term": "Skimming Pricing",
-  "def": "Launching at a high price for buyers who value novelty, then lowering it over time.",
-  "chapter": 5
- },
- {
-  "id": "social-marketing",
-  "letter": "S",
-  "term": "Social Marketing",
-  "def": "Using marketing techniques to influence behaviour that benefits individuals and society.",
-  "chapter": 13
- },
- {
-  "id": "societal-marketing-concept",
-  "letter": "S",
-  "term": "Societal Marketing Concept",
-  "def": "The philosophy that a firm should serve both customers' wants and society's long-term well-being.",
-  "chapter": 1
- },
- {
-  "id": "sprinkler-approach",
-  "letter": "S",
-  "term": "Sprinkler Approach",
-  "def": "Entering many countries at the same time to gain first-mover advantage.",
-  "chapter": 12
- },
- {
-  "id": "stp",
-  "letter": "S",
-  "term": "STP",
-  "def": "Segmentation, targeting and positioning: the sequence at the heart of marketing strategy.",
-  "chapter": 2
- },
- {
-  "id": "straight-rebuy",
-  "letter": "S",
-  "term": "Straight Rebuy",
-  "def": "A routine business purchase from an established supplier with little evaluation.",
-  "chapter": 8
- },
- {
-  "id": "sub-brand",
-  "letter": "S",
-  "term": "Sub-brand",
-  "def": "A brand formed by combining a new name with an existing brand name, as in Cadbury Dairy Milk Silk.",
-  "chapter": 4
- },
- {
-  "id": "supply-chain-management",
-  "letter": "S",
-  "term": "Supply Chain Management",
-  "def": "Managing the whole chain from procurement through manufacturing to delivery, across organisations.",
-  "chapter": 6
- },
- {
-  "id": "targeting",
-  "letter": "T",
-  "term": "Targeting",
-  "def": "Evaluating segments and choosing which to serve.",
-  "chapter": 2
- },
- {
-  "id": "trade-off-logistics",
-  "letter": "T",
-  "term": "Trade-off (Logistics)",
-  "def": "The tension between customer service level and total logistics cost: more of one usually means more of the other.",
-  "chapter": 6
- },
- {
-  "id": "upselling",
-  "letter": "U",
-  "term": "Upselling",
-  "def": "Persuading a customer to buy a higher-value version or an add-on.",
-  "chapter": 10
- },
- {
-  "id": "utility-marketing",
-  "letter": "U",
-  "term": "Utility (Marketing)",
-  "def": "The value that makes a product able to satisfy a want: form, place, time, possession or information utility.",
-  "chapter": 1
- },
- {
-  "id": "value-proposition",
-  "letter": "V",
-  "term": "Value Proposition",
-  "def": "The full set of benefits on which a brand is positioned and that it promises to deliver.",
-  "chapter": 2
- },
- {
-  "id": "value-based-pricing",
-  "letter": "V",
-  "term": "Value-Based Pricing",
-  "def": "Setting price by the customer's perceived value rather than by cost.",
-  "chapter": 5
- },
- {
-  "id": "variety-seeking-buying",
-  "letter": "V",
-  "term": "Variety-Seeking Buying",
-  "def": "Low-involvement buying where buyers switch among clearly different brands for variety.",
-  "chapter": 8
- },
- {
-  "id": "vertical-marketing-system",
-  "letter": "V",
-  "term": "Vertical Marketing System",
-  "def": "A channel in which producer, wholesaler and retailer act as one unified system: corporate, contractual or administered.",
-  "chapter": 6
- },
- {
-  "id": "voluntary-chain",
-  "letter": "V",
-  "term": "Voluntary Chain",
-  "def": "Independent retailers organised by a wholesaler for group buying and common merchandising.",
-  "chapter": 11
- },
- {
-  "id": "waterfall-approach",
-  "letter": "W",
-  "term": "Waterfall Approach",
-  "def": "Entering foreign markets one at a time, in sequence, for controlled expansion and learning.",
-  "chapter": 12
- },
- {
-  "id": "webster-and-wind-model",
-  "letter": "W",
-  "term": "Webster and Wind Model",
-  "def": "A model of organisational buying in which environmental, organisational, interpersonal and individual factors influence the buying centre.",
-  "chapter": 8
- },
- {
-  "id": "wholesaler",
-  "letter": "W",
-  "term": "Wholesaler",
-  "def": "An intermediary that buys in bulk from producers and resells to retailers or other businesses.",
-  "chapter": 6
- },
- {
-  "id": "yield-management",
-  "letter": "Y",
-  "term": "Yield Management",
-  "def": "Managing demand and capacity so the right services reach the right customers at the right places, times and prices.",
-  "chapter": 9
- },
- {
-  "id": "zero-level-channel",
-  "letter": "Z",
-  "term": "Zero-Level Channel",
-  "def": "A direct channel in which the producer sells straight to the consumer.",
-  "chapter": 6
- },
- {
-  "id": "zone-of-tolerance",
-  "letter": "Z",
-  "term": "Zone of Tolerance",
-  "def": "The range between desired and adequate service within which variations in service go largely unnoticed.",
-  "chapter": 9
- }
+  {
+    "id": "4as",
+    "letter": "A",
+    "term": "4As",
+    "def": "A buyer-side restatement of the marketing mix, proposed by Sheth and Sisodia, comprising the acceptability, affordability, accessibility and awareness of an offering.",
+    "chapter": 1
+  },
+  {
+    "id": "advertising",
+    "letter": "A",
+    "term": "Advertising",
+    "def": "A paid form of non-personal presentation and promotion of ideas, goods or services by an identified sponsor, carried through media such as print, broadcast, outdoor and online channels.",
+    "chapter": 7
+  },
+  {
+    "id": "aida",
+    "letter": "A",
+    "term": "AIDA",
+    "def": "A hierarchy-of-effects model holding that buyers respond to marketing communication in four successive stages: attention, interest, desire and action; it is usually credited to E. St. Elmo Lewis.",
+    "chapter": 7
+  },
+  {
+    "id": "aio-model",
+    "letter": "A",
+    "term": "AIO Model",
+    "def": "A psychographic technique that profiles consumers' lifestyles by measuring their activities, interests and opinions, so that markets can be segmented and targeted by way of life.",
+    "chapter": 8
+  },
+  {
+    "id": "attitude-consumer",
+    "letter": "A",
+    "term": "Attitude (Consumer)",
+    "def": "A learned, relatively enduring predisposition to respond consistently favourably or unfavourably toward an object such as a product, brand or idea.",
+    "chapter": 8
+  },
+  {
+    "id": "augmented-product",
+    "letter": "A",
+    "term": "Augmented Product",
+    "def": "The product level that adds services and benefits, such as delivery, installation, warranty and after-sales service, around the core benefit and the actual product.",
+    "chapter": 3
+  },
+  {
+    "id": "automatic-vending",
+    "letter": "A",
+    "term": "Automatic Vending",
+    "def": "A form of non-store retailing in which goods, typically convenience and impulse items, are sold through unmanned machines that operate around the clock.",
+    "chapter": 11
+  },
+  {
+    "id": "brand",
+    "letter": "B",
+    "term": "Brand",
+    "def": "A name, term, sign, symbol or design, or a combination of these, intended to identify the goods or services of one seller and to differentiate them from those of competitors.",
+    "chapter": 4
+  },
+  {
+    "id": "brand-equity",
+    "letter": "B",
+    "term": "Brand Equity",
+    "def": "The added value a brand gives a product or service, reflected in how customers think, feel and act towards the brand and in the prices, market share and profitability it commands.",
+    "chapter": 4
+  },
+  {
+    "id": "brand-extension",
+    "letter": "B",
+    "term": "Brand Extension",
+    "def": "A branding strategy that uses an established brand name to introduce a new product, either within the brand's existing category (line extension) or in a new category (category extension).",
+    "chapter": 4
+  },
+  {
+    "id": "brand-portfolio",
+    "letter": "B",
+    "term": "Brand Portfolio",
+    "def": "The set of all brands and brand lines a firm offers in a particular category or market segment, each brand assigned a role such as flanker or prestige brand.",
+    "chapter": 4
+  },
+  {
+    "id": "brand-resonance-model",
+    "letter": "B",
+    "term": "Brand Resonance Model",
+    "def": "A model of brand building, developed by Kevin Lane Keller, that arranges it as a pyramid of four steps: salience; performance and imagery; judgements and feelings; and resonance.",
+    "chapter": 4
+  },
+  {
+    "id": "brandasset-valuator",
+    "letter": "B",
+    "term": "BrandAsset Valuator",
+    "def": "A brand equity model, developed by the advertising agency Young and Rubicam, that assesses brand strength on four pillars: energised differentiation, relevance, esteem and knowledge.",
+    "chapter": 4
+  },
+  {
+    "id": "buyclass-framework",
+    "letter": "B",
+    "term": "Buyclass Framework",
+    "def": "A classification of organisational buying situations, proposed by Robinson, Faris and Wind, into straight rebuy, modified rebuy and new task, according to the novelty and complexity of the purchase.",
+    "chapter": 8
+  },
+  {
+    "id": "buyer-persona",
+    "letter": "B",
+    "term": "Buyer Persona",
+    "def": "A semi-fictional profile of a representative ideal customer, built from research on demographics, goals, needs and behaviour, used to guide targeting, messages and product decisions.",
+    "chapter": 10
+  },
+  {
+    "id": "buygrid-model",
+    "letter": "B",
+    "term": "Buygrid Model",
+    "def": "An analytical framework, proposed by Robinson, Faris and Wind, that crosses the three buyclasses with the eight stages (buyphases) of the industrial buying process.",
+    "chapter": 8
+  },
+  {
+    "id": "buying-centre",
+    "letter": "B",
+    "term": "Buying Centre",
+    "def": "The group of all individuals who take part in an organisational buying decision, in the roles of initiators, users, influencers, deciders, approvers, buyers and gatekeepers.",
+    "chapter": 8
+  },
+  {
+    "id": "4cs",
+    "letter": "C",
+    "term": "4Cs",
+    "def": "A customer-side restatement of the 4Ps, proposed by Robert Lauterborn, comprising consumer wants and needs, cost, convenience and communication.",
+    "chapter": 1
+  },
+  {
+    "id": "category-extension",
+    "letter": "C",
+    "term": "Category Extension",
+    "def": "A form of brand extension in which an established brand name is used to enter a product category different from the one in which the brand is currently established.",
+    "chapter": 4
+  },
+  {
+    "id": "channel-intermediary",
+    "letter": "C",
+    "term": "Channel Intermediary",
+    "def": "An independent firm, such as a wholesaler, retailer, agent or broker, that helps move a product from producer to final user by performing channel functions.",
+    "chapter": 6
+  },
+  {
+    "id": "churn",
+    "letter": "C",
+    "term": "Churn",
+    "def": "The proportion of a firm's customers who stop doing business with it during a given period, usually expressed as a percentage of the customers held at the start of that period.",
+    "chapter": 10
+  },
+  {
+    "id": "co-branding",
+    "letter": "C",
+    "term": "Co-Branding",
+    "def": "A branding strategy in which two or more established brand names, usually of different companies, are combined on a single product or service.",
+    "chapter": 4
+  },
+  {
+    "id": "cognitive-dissonance",
+    "letter": "C",
+    "term": "Cognitive Dissonance",
+    "def": "A state of psychological discomfort after a purchase, arising from doubt about whether the right choice was made; also called post-purchase dissonance or buyer's remorse.",
+    "chapter": 8
+  },
+  {
+    "id": "common-carrier",
+    "letter": "C",
+    "term": "Common Carrier",
+    "def": "A transport firm that offers its services to all shippers, between scheduled points and on a regular schedule, at published standard rates.",
+    "chapter": 6
+  },
+  {
+    "id": "conjunctive-rule",
+    "letter": "C",
+    "term": "Conjunctive Rule",
+    "def": "A non-compensatory decision rule in which the buyer sets a minimum acceptable level for every attribute and chooses the first brand that meets all of these minimums.",
+    "chapter": 8
+  },
+  {
+    "id": "core-product",
+    "letter": "C",
+    "term": "Core Product",
+    "def": "The innermost product level: the fundamental benefit or problem-solving service that the customer is really buying.",
+    "chapter": 3
+  },
+  {
+    "id": "cost-plus-pricing",
+    "letter": "C",
+    "term": "Cost-Plus Pricing",
+    "def": "A cost-based pricing method that sets price by adding a standard mark-up, as a percentage or a fixed amount, to the unit cost of the product.",
+    "chapter": 5
+  },
+  {
+    "id": "customer-lifetime-value-clv",
+    "letter": "C",
+    "term": "Customer Lifetime Value (CLV)",
+    "def": "The present value of the stream of future profits a firm expects to earn from a customer over the whole relationship, net of the costs of acquiring and serving that customer.",
+    "chapter": 10
+  },
+  {
+    "id": "derived-demand",
+    "letter": "D",
+    "term": "Derived Demand",
+    "def": "Demand for business goods and services that arises from, and depends on, demand for the consumer goods and services they help to produce.",
+    "chapter": 8
+  },
+  {
+    "id": "direct-marketing",
+    "letter": "D",
+    "term": "Direct Marketing",
+    "def": "An interactive marketing system that uses one or more media to communicate with individually targeted customers and obtain a measurable response or transaction at any location.",
+    "chapter": 13
+  },
+  {
+    "id": "discount-store",
+    "letter": "D",
+    "term": "Discount Store",
+    "def": "A retail store that sells standard merchandise below conventional prices by accepting lower margins and relying on high sales volume.",
+    "chapter": 11
+  },
+  {
+    "id": "disjunctive-rule",
+    "letter": "D",
+    "term": "Disjunctive Rule",
+    "def": "A non-compensatory decision rule in which the buyer sets a high standard on one or a few key attributes and accepts a brand that meets any one of them.",
+    "chapter": 8
+  },
+  {
+    "id": "distribution-channel",
+    "letter": "D",
+    "term": "Distribution Channel",
+    "def": "A set of interdependent organisations that make a product or service available for use or consumption, moving it from producer to final user directly or through intermediaries.",
+    "chapter": 6
+  },
+  {
+    "id": "evoked-set",
+    "letter": "E",
+    "term": "Evoked Set",
+    "def": "The subset of brands, out of all those the buyer knows, that the buyer actively considers when evaluating alternatives for a particular purchase.",
+    "chapter": 8
+  },
+  {
+    "id": "exchange-theory",
+    "letter": "E",
+    "term": "Exchange Theory",
+    "def": "In social marketing, the principle that people adopt a recommended behaviour only when they perceive its benefits to outweigh its costs in money, time, effort or comfort.",
+    "chapter": 13
+  },
+  {
+    "id": "exclusive-distribution",
+    "letter": "E",
+    "term": "Exclusive Distribution",
+    "def": "A distribution strategy that gives one or very few dealers the exclusive right to sell a product in a given area; typical of luxury and speciality goods.",
+    "chapter": 6
+  },
+  {
+    "id": "exporting",
+    "letter": "E",
+    "term": "Exporting",
+    "def": "A foreign-market entry mode in which a firm produces goods in its home country and sells them abroad, either directly or through intermediaries.",
+    "chapter": 12
+  },
+  {
+    "id": "fdi-foreign-direct-investment",
+    "letter": "F",
+    "term": "FDI (Foreign Direct Investment)",
+    "def": "A foreign-market entry mode in which a firm owns production or other facilities abroad, built or acquired, involving the highest commitment and risk but giving the greatest control.",
+    "chapter": 12
+  },
+  {
+    "id": "flanker-brand",
+    "letter": "F",
+    "term": "Flanker Brand",
+    "def": "A lower-priced ‘fighter’ brand positioned against competitors' brands so that the firm's more important and more profitable flagship brand can keep its desired position.",
+    "chapter": 4
+  },
+  {
+    "id": "franchise-organisation",
+    "letter": "F",
+    "term": "Franchise Organisation",
+    "def": "A contractual marketing system in which a franchisor licenses independent franchisees to run outlets under its brand name and business system in return for fees and royalties.",
+    "chapter": 11
+  },
+  {
+    "id": "gatekeeper",
+    "letter": "G",
+    "term": "Gatekeeper",
+    "def": "A buying-centre member, such as a purchasing agent or secretary, who controls the flow of information and the access of salespeople to the other members.",
+    "chapter": 8
+  },
+  {
+    "id": "green-marketing",
+    "letter": "G",
+    "term": "Green Marketing",
+    "def": "The marketing of products and practices on the strength of their environmental benefits, through product changes, cleaner processes, sustainable packaging and environmental communication.",
+    "chapter": 13
+  },
+  {
+    "id": "green-product",
+    "letter": "G",
+    "term": "Green Product",
+    "def": "A product whose making, use and disposal neither pollute the environment nor deplete natural resources, allowing economic development while conserving resources for future generations.",
+    "chapter": 13
+  },
+  {
+    "id": "greenwashing",
+    "letter": "G",
+    "term": "Greenwashing",
+    "def": "The practice of making false, misleading or exaggerated claims about the environmental benefits of a product, service or company.",
+    "chapter": 13
+  },
+  {
+    "id": "guerrilla-marketing",
+    "letter": "G",
+    "term": "Guerrilla Marketing",
+    "def": "A promotional approach that uses unconventional, low-cost and often surprising tactics, such as street and experiential marketing, to win attention and create buzz.",
+    "chapter": 13
+  },
+  {
+    "id": "habitual-buying",
+    "letter": "H",
+    "term": "Habitual Buying",
+    "def": "A type of buying behaviour, found under low involvement and few perceived differences between brands, in which consumers buy out of habit with little search or evaluation.",
+    "chapter": 8
+  },
+  {
+    "id": "heterogeneity-service",
+    "letter": "H",
+    "term": "Heterogeneity (Service)",
+    "def": "The service characteristic that quality varies with who provides the service and when, where and how it is provided; also called variability.",
+    "chapter": 9
+  },
+  {
+    "id": "holistic-marketing",
+    "letter": "H",
+    "term": "Holistic Marketing",
+    "def": "A marketing philosophy, described by Kotler and Keller, that treats marketing as one connected system integrating relationship, integrated, internal and performance marketing.",
+    "chapter": 1
+  },
+  {
+    "id": "horizontal-marketing-system",
+    "letter": "H",
+    "term": "Horizontal Marketing System",
+    "def": "A channel arrangement in which two or more unrelated firms at the same channel level combine resources or programmes to exploit an emerging marketing opportunity.",
+    "chapter": 6
+  },
+  {
+    "id": "idic-model",
+    "letter": "I",
+    "term": "IDIC Model",
+    "def": "A four-step framework for one-to-one marketing, proposed by Peppers and Rogers: identify customers, differentiate them by value and needs, interact with them, and customise offerings for each.",
+    "chapter": 10
+  },
+  {
+    "id": "industrial-buying-behaviour",
+    "letter": "I",
+    "term": "Industrial Buying Behaviour",
+    "def": "The decision-making process by which organisations establish the need for purchased goods and services, then identify, evaluate and choose among alternative brands and suppliers.",
+    "chapter": 8
+  },
+  {
+    "id": "inseparability",
+    "letter": "I",
+    "term": "Inseparability",
+    "def": "The service characteristic that a service is produced and consumed at the same time, so that the provider, and often the customer, form part of the service.",
+    "chapter": 9
+  },
+  {
+    "id": "intangibility",
+    "letter": "I",
+    "term": "Intangibility",
+    "def": "The service characteristic that a service cannot be seen, tasted, felt, heard or smelled before it is bought, which makes its quality hard to judge in advance.",
+    "chapter": 9
+  },
+  {
+    "id": "integrated-marketing-communications",
+    "letter": "I",
+    "term": "Integrated Marketing Communications",
+    "def": "A planning approach that coordinates all of a firm's communication tools and channels so that together they deliver one clear, consistent message about the organisation and its brands.",
+    "chapter": 7
+  },
+  {
+    "id": "intensive-distribution",
+    "letter": "I",
+    "term": "Intensive Distribution",
+    "def": "A distribution strategy that places a product in as many outlets as possible; typical of convenience goods that buyers expect to find everywhere.",
+    "chapter": 6
+  },
+  {
+    "id": "interactive-marketing",
+    "letter": "I",
+    "term": "Interactive Marketing",
+    "def": "The side of the services marketing triangle that links employees and customers, referring to employees' skill in serving customers during the service encounter.",
+    "chapter": 9
+  },
+  {
+    "id": "internal-marketing",
+    "letter": "I",
+    "term": "Internal Marketing",
+    "def": "The side of the services marketing triangle that links the company and its employees: hiring, training and motivating employees so that they serve customers well.",
+    "chapter": 9
+  },
+  {
+    "id": "inventory-carrying-costs",
+    "letter": "I",
+    "term": "Inventory Carrying Costs",
+    "def": "The costs of holding stock over time, including storage, cost of capital, taxes and insurance, depreciation and obsolescence.",
+    "chapter": 6
+  },
+  {
+    "id": "joint-venture-market-entry",
+    "letter": "J",
+    "term": "Joint Venture (Market Entry)",
+    "def": "A foreign-market entry mode in which a firm joins a local partner to create a jointly owned business, sharing ownership, control, risk and returns.",
+    "chapter": 12
+  },
+  {
+    "id": "kirana-store",
+    "letter": "K",
+    "term": "Kirana Store",
+    "def": "A small, traditional, family-run neighbourhood store in India selling groceries and daily necessities, increasingly modernising through self-service, home delivery and digital ordering.",
+    "chapter": 11
+  },
+  {
+    "id": "lexicographic-rule",
+    "letter": "L",
+    "term": "Lexicographic Rule",
+    "def": "A non-compensatory decision rule in which the buyer ranks attributes by importance and chooses the brand that is best on the most important one, using the next only to break ties.",
+    "chapter": 8
+  },
+  {
+    "id": "licensing",
+    "letter": "L",
+    "term": "Licensing",
+    "def": "A foreign-market entry mode in which a firm allows a foreign company to use its manufacturing process, trademark, patent or other asset in return for a fee or royalty.",
+    "chapter": 12
+  },
+  {
+    "id": "line-extension",
+    "letter": "L",
+    "term": "Line Extension",
+    "def": "A brand extension within an existing product category, introducing new items such as flavours, forms, sizes or packaging under the same brand name.",
+    "chapter": 4
+  },
+  {
+    "id": "loyalty-pyramid",
+    "letter": "L",
+    "term": "Loyalty Pyramid",
+    "def": "A model, proposed by David Aaker, of five levels of brand loyalty, from switchers at the base through habitual buyers, satisfied buyers with switching costs and brand likers to committed buyers.",
+    "chapter": 4
+  },
+  {
+    "id": "market-logistics",
+    "letter": "M",
+    "term": "Market Logistics",
+    "def": "The planning, implementation and control of the physical flow of materials, final goods and related information from points of origin to points of use, to meet customer requirements at a profit.",
+    "chapter": 6
+  },
+  {
+    "id": "market-segmentation",
+    "letter": "M",
+    "term": "Market Segmentation",
+    "def": "The process of dividing a market into distinct groups of buyers whose needs, characteristics or behaviour differ, so that each group may be served by its own product or marketing programme.",
+    "chapter": 2
+  },
+  {
+    "id": "marketing-automation",
+    "letter": "M",
+    "term": "Marketing Automation",
+    "def": "The use of software to carry out routine marketing tasks automatically, such as scheduling posts, sending emails, nurturing leads and tracking campaign results.",
+    "chapter": 13
+  },
+  {
+    "id": "marketing-concept",
+    "letter": "M",
+    "term": "Marketing Concept",
+    "def": "A marketing management philosophy holding that achieving organisational goals depends on knowing target markets' needs and wants and satisfying them better than competitors do.",
+    "chapter": 1
+  },
+  {
+    "id": "marketing-funnel",
+    "letter": "M",
+    "term": "Marketing Funnel",
+    "def": "A model of the stages through which customers pass from awareness to purchase and loyalty, whose conversion rates between stages show where prospective customers drop out.",
+    "chapter": 10
+  },
+  {
+    "id": "marketing-mix",
+    "letter": "M",
+    "term": "Marketing Mix",
+    "def": "The set of controllable, tactical marketing tools that a firm blends to produce the response it wants in its target market: product, price, place and promotion.",
+    "chapter": 1
+  },
+  {
+    "id": "marketing-myopia",
+    "letter": "M",
+    "term": "Marketing Myopia",
+    "def": "A management error, so named by Theodore Levitt, of defining a business by the product it makes rather than by the customer need it serves.",
+    "chapter": 1
+  },
+  {
+    "id": "merchandising-conglomerate",
+    "letter": "M",
+    "term": "Merchandising Conglomerate",
+    "def": "A corporate retail organisation that combines several diversified retailing lines and formats under central ownership, with some integration of distribution and management.",
+    "chapter": 11
+  },
+  {
+    "id": "modified-rebuy",
+    "letter": "M",
+    "term": "Modified Rebuy",
+    "def": "A business buying situation in which the buyer wants to change product specifications, prices, terms or suppliers, so the purchase is re-evaluated with moderate effort.",
+    "chapter": 8
+  },
+  {
+    "id": "multibrand-strategy",
+    "letter": "M",
+    "term": "Multibrand Strategy",
+    "def": "A branding strategy in which a firm introduces additional brands in the same product category to serve different segments or buying motives.",
+    "chapter": 4
+  },
+  {
+    "id": "native-advertising",
+    "letter": "N",
+    "term": "Native Advertising",
+    "def": "Paid advertising content designed to match the form and style of the medium in which it appears, which should be clearly labelled as sponsored.",
+    "chapter": 13
+  },
+  {
+    "id": "new-product-development-npd",
+    "letter": "N",
+    "term": "New Product Development (NPD)",
+    "def": "The process by which a firm develops original products, product improvements, product modifications and new brands, moving in eight stages from idea generation to commercialisation.",
+    "chapter": 3
+  },
+  {
+    "id": "new-task-buying",
+    "letter": "N",
+    "term": "New Task Buying",
+    "def": "A business buying situation in which an organisation buys a product or service for the first time, involving high risk, extensive information search and many decision participants.",
+    "chapter": 8
+  },
+  {
+    "id": "niche-marketing",
+    "letter": "N",
+    "term": "Niche Marketing",
+    "def": "A targeting strategy that concentrates on a narrowly defined customer group with a distinctive set of needs, often one that larger competitors underserve.",
+    "chapter": 2
+  },
+  {
+    "id": "non-store-retailing",
+    "letter": "N",
+    "term": "Non-Store Retailing",
+    "def": "Retail selling to final consumers outside fixed stores, chiefly through direct selling, direct marketing, automatic vending and buying services.",
+    "chapter": 11
+  },
+  {
+    "id": "objective-and-task-method",
+    "letter": "O",
+    "term": "Objective-and-Task Method",
+    "def": "A promotion budgeting method that defines specific objectives, determines the tasks needed to achieve them and costs those tasks, the total forming the budget; widely regarded as the most logical method.",
+    "chapter": 7
+  },
+  {
+    "id": "off-price-retailer",
+    "letter": "O",
+    "term": "Off-Price Retailer",
+    "def": "A retailer that buys manufacturers' surplus, leftover or irregular branded goods at reduced cost and sells them below regular retail prices.",
+    "chapter": 11
+  },
+  {
+    "id": "one-to-one-marketing",
+    "letter": "O",
+    "term": "One-to-One Marketing",
+    "def": "A marketing approach that treats each customer as a segment of one, tailoring products, services and communication to that individual's needs and value to the firm.",
+    "chapter": 10
+  },
+  {
+    "id": "order-point",
+    "letter": "O",
+    "term": "Order Point",
+    "def": "The inventory level at which a new order should be placed, set to balance the risk of a stockout against the cost of carrying excess stock.",
+    "chapter": 6
+  },
+  {
+    "id": "penetration-pricing",
+    "letter": "P",
+    "term": "Penetration Pricing",
+    "def": "A new-product pricing strategy that sets a low initial price to attract a large number of buyers quickly and win a large market share.",
+    "chapter": 5
+  },
+  {
+    "id": "performance-marketing",
+    "letter": "P",
+    "term": "Performance Marketing",
+    "def": "A form of online advertising in which the advertiser pays only when a specified measurable action, such as a click, lead or sale, occurs.",
+    "chapter": 13
+  },
+  {
+    "id": "perishability",
+    "letter": "P",
+    "term": "Perishability",
+    "def": "The service characteristic that a service cannot be stored for later sale or use, so that capacity left unused at a given time is lost.",
+    "chapter": 9
+  },
+  {
+    "id": "permission-marketing",
+    "letter": "P",
+    "term": "Permission Marketing",
+    "def": "A marketing approach in which a firm sends messages only to people who have agreed in advance to receive them, so that communication is anticipated, personal and relevant.",
+    "chapter": 10
+  },
+  {
+    "id": "personal-selling",
+    "letter": "P",
+    "term": "Personal Selling",
+    "def": "A promotion tool in which a firm's salespeople present an offer personally to prospective buyers, usually face to face, to make sales and build customer relationships.",
+    "chapter": 7
+  },
+  {
+    "id": "points-of-difference-pods",
+    "letter": "P",
+    "term": "Points of Difference (PODs)",
+    "def": "Attributes or benefits that customers strongly associate with a brand, evaluate positively and believe they could not find to the same extent in a competing brand.",
+    "chapter": 2
+  },
+  {
+    "id": "points-of-parity-pops",
+    "letter": "P",
+    "term": "Points of Parity (POPs)",
+    "def": "Brand associations that are not unique to the brand but are needed for it to be credible in its category or to neutralise competitors' points of difference.",
+    "chapter": 2
+  },
+  {
+    "id": "positioning",
+    "letter": "P",
+    "term": "Positioning",
+    "def": "The act of designing a firm's offering and image so that it occupies a distinctive and valued place in the minds of the target market.",
+    "chapter": 2
+  },
+  {
+    "id": "private-label",
+    "letter": "P",
+    "term": "Private Label",
+    "def": "A brand created and owned by a retailer or wholesaler rather than by the manufacturer; also called a store brand or own brand.",
+    "chapter": 11
+  },
+  {
+    "id": "product-life-cycle",
+    "letter": "P",
+    "term": "Product Life Cycle",
+    "def": "The course of a product's sales and profits over its lifetime, conventionally divided into introduction, growth, maturity and decline, after a stage of product development.",
+    "chapter": 3
+  },
+  {
+    "id": "product-line",
+    "letter": "P",
+    "term": "Product Line",
+    "def": "A group of closely related products, made or sold by the same firm, that perform similar functions or are sold to the same customer groups, through similar outlets or within set price ranges.",
+    "chapter": 3
+  },
+  {
+    "id": "product-mix",
+    "letter": "P",
+    "term": "Product Mix",
+    "def": "The set of all product lines and items a particular seller offers for sale, described by its width, length, depth and consistency.",
+    "chapter": 3
+  },
+  {
+    "id": "promotion-mix",
+    "letter": "P",
+    "term": "Promotion Mix",
+    "def": "The specific blend of communication tools, chiefly advertising, sales promotion, personal selling, public relations and direct marketing, that a firm uses to communicate with its markets.",
+    "chapter": 7
+  },
+  {
+    "id": "psychic-proximity",
+    "letter": "P",
+    "term": "Psychic Proximity",
+    "def": "The perceived closeness between a firm's home market and a foreign market in language, culture, legal system and business practice, which leads many firms to enter such markets first.",
+    "chapter": 12
+  },
+  {
+    "id": "psychological-pricing",
+    "letter": "P",
+    "term": "Psychological Pricing",
+    "def": "A pricing approach that considers the psychology of prices, not simply their economics, using devices such as odd prices, reference prices and price as a signal of quality.",
+    "chapter": 5
+  },
+  {
+    "id": "pull-strategy",
+    "letter": "P",
+    "term": "Pull Strategy",
+    "def": "A promotion strategy in which the producer directs marketing, chiefly advertising and consumer promotion, at final consumers so that they ask channel members for the product.",
+    "chapter": 7
+  },
+  {
+    "id": "push-strategy",
+    "letter": "P",
+    "term": "Push Strategy",
+    "def": "A promotion strategy in which the producer directs marketing, chiefly personal selling and trade promotion, at channel members, who then carry the product and promote it to final buyers.",
+    "chapter": 7
+  },
+  {
+    "id": "reach-and-frequency",
+    "letter": "R",
+    "term": "Reach and Frequency",
+    "def": "Two media-planning measures: reach, the share of the target audience exposed to an advertisement at least once in a period, and frequency, the average number of exposures per person reached.",
+    "chapter": 7
+  },
+  {
+    "id": "relationship-marketing",
+    "letter": "R",
+    "term": "Relationship Marketing",
+    "def": "A marketing approach that aims to attract, maintain and enhance long-term relationships with customers, employees and partners, rather than focusing on single transactions.",
+    "chapter": 10
+  },
+  {
+    "id": "retailer-cooperative",
+    "letter": "R",
+    "term": "Retailer Cooperative",
+    "def": "A contractual retail organisation in which independent retailers set up a jointly owned central buying organisation and carry out joint merchandising and promotion.",
+    "chapter": 11
+  },
+  {
+    "id": "reverse-logistics",
+    "letter": "R",
+    "term": "Reverse Logistics",
+    "def": "The management of the backward flow of goods from customers through the supply chain, covering returns, recalls, repairs, recycling and the disposal of excess stock.",
+    "chapter": 6
+  },
+  {
+    "id": "roadblock-marketing",
+    "letter": "R",
+    "term": "Roadblock Marketing",
+    "def": "A media-scheduling technique that runs the same advertisement on many channels or platforms at the same time, so that the audience meets it wherever it turns.",
+    "chapter": 13
+  },
+  {
+    "id": "rural-marketing",
+    "letter": "R",
+    "term": "Rural Marketing",
+    "def": "The planning, pricing, promotion and distribution of products and services for rural consumers, often framed by the four As: availability, affordability, acceptability and awareness.",
+    "chapter": 13
+  },
+  {
+    "id": "sales-promotion",
+    "letter": "S",
+    "term": "Sales Promotion",
+    "def": "A collection of mostly short-term incentive tools designed to stimulate trial or quicker and greater purchase, aimed at consumers, the trade or a firm's own sales force.",
+    "chapter": 7
+  },
+  {
+    "id": "selective-distribution",
+    "letter": "S",
+    "term": "Selective Distribution",
+    "def": "A distribution strategy that uses more than one but fewer than all of the intermediaries willing to carry a product; typical of shopping goods.",
+    "chapter": 6
+  },
+  {
+    "id": "service-brand",
+    "letter": "S",
+    "term": "Service Brand",
+    "def": "A brand whose value rests mainly on the services it delivers, so that its strength depends on consistently high quality in every service encounter.",
+    "chapter": 9
+  },
+  {
+    "id": "service-triangle",
+    "letter": "S",
+    "term": "Service Triangle",
+    "def": "A model of services marketing that links the company, its employees and its customers through external, internal and interactive marketing.",
+    "chapter": 9
+  },
+  {
+    "id": "servqual",
+    "letter": "S",
+    "term": "SERVQUAL",
+    "def": "A multiple-item scale that measures service quality as the gap between customers' expectations and perceptions on five dimensions: reliability, assurance, tangibles, empathy and responsiveness.",
+    "chapter": 9
+  },
+  {
+    "id": "seven-ps-of-services",
+    "letter": "S",
+    "term": "Seven Ps of Services",
+    "def": "The services marketing mix proposed by Booms and Bitner, which adds people, process and physical evidence to the traditional product, price, place and promotion.",
+    "chapter": 9
+  },
+  {
+    "id": "shopper-marketing",
+    "letter": "S",
+    "term": "Shopper Marketing",
+    "def": "The use of marketing activities at and around the point of purchase to influence buyers while they shop, since many purchase decisions are made in the store.",
+    "chapter": 11
+  },
+  {
+    "id": "skimming-pricing",
+    "letter": "S",
+    "term": "Skimming Pricing",
+    "def": "A new-product pricing strategy that sets a high initial price to earn maximum revenue from the segments willing to pay it, then lowers the price over time to reach more price-sensitive buyers.",
+    "chapter": 5
+  },
+  {
+    "id": "social-marketing",
+    "letter": "S",
+    "term": "Social Marketing",
+    "def": "The application of commercial marketing techniques to influence voluntary behaviour that benefits individuals and society, such as health, safety or environmental behaviour.",
+    "chapter": 13
+  },
+  {
+    "id": "societal-marketing-concept",
+    "letter": "S",
+    "term": "Societal Marketing Concept",
+    "def": "A marketing philosophy holding that a firm should satisfy target markets' needs and wants in ways that preserve or enhance both consumers' and society's long-term well-being.",
+    "chapter": 1
+  },
+  {
+    "id": "sprinkler-approach",
+    "letter": "S",
+    "term": "Sprinkler Approach",
+    "def": "A market-expansion strategy in which a firm enters many foreign markets at the same time, chiefly to gain first-mover advantage.",
+    "chapter": 12
+  },
+  {
+    "id": "stp",
+    "letter": "S",
+    "term": "STP",
+    "def": "The three-step sequence at the heart of marketing strategy: segmenting a market, selecting target segments, and positioning the offering in the minds of target customers.",
+    "chapter": 2
+  },
+  {
+    "id": "straight-rebuy",
+    "letter": "S",
+    "term": "Straight Rebuy",
+    "def": "A business buying situation in which the buyer routinely reorders an item from an established supplier, without modification and with little evaluation.",
+    "chapter": 8
+  },
+  {
+    "id": "sub-brand",
+    "letter": "S",
+    "term": "Sub-brand",
+    "def": "A brand formed by combining a new brand name with an existing parent brand name, so that a new product draws on the parent's equity while having its own identity.",
+    "chapter": 4
+  },
+  {
+    "id": "supply-chain-management",
+    "letter": "S",
+    "term": "Supply Chain Management",
+    "def": "The coordination of procurement, manufacturing and distribution activities across all the organisations in a supply chain, to maximise customer value and gain competitive advantage.",
+    "chapter": 6
+  },
+  {
+    "id": "targeting",
+    "letter": "T",
+    "term": "Targeting",
+    "def": "The process of evaluating the attractiveness of each market segment and selecting one or more segments for the firm to enter and serve.",
+    "chapter": 2
+  },
+  {
+    "id": "trade-off-logistics",
+    "letter": "T",
+    "term": "Trade-off (Logistics)",
+    "def": "The balance a firm must strike between customer service level and total logistics cost, since raising the service level usually raises cost and cutting cost usually lowers service.",
+    "chapter": 6
+  },
+  {
+    "id": "upselling",
+    "letter": "U",
+    "term": "Upselling",
+    "def": "A sales technique that persuades a customer to buy a higher-value version of a product, or an upgrade, in place of the one first considered.",
+    "chapter": 10
+  },
+  {
+    "id": "utility-marketing",
+    "letter": "U",
+    "term": "Utility (Marketing)",
+    "def": "The want-satisfying capacity of a product, which arises in five forms: form, place, time, possession and information utility.",
+    "chapter": 1
+  },
+  {
+    "id": "value-proposition",
+    "letter": "V",
+    "term": "Value Proposition",
+    "def": "The full set of benefits on which a brand is positioned and which it promises to deliver to its target customers.",
+    "chapter": 2
+  },
+  {
+    "id": "value-based-pricing",
+    "letter": "V",
+    "term": "Value-Based Pricing",
+    "def": "A pricing method that sets price according to buyers' perceived value of the offering rather than according to the seller's cost.",
+    "chapter": 5
+  },
+  {
+    "id": "variety-seeking-buying",
+    "letter": "V",
+    "term": "Variety-Seeking Buying",
+    "def": "A type of buying behaviour, found under low involvement and significant perceived differences between brands, in which consumers switch brands for the sake of variety rather than dissatisfaction.",
+    "chapter": 8
+  },
+  {
+    "id": "vertical-marketing-system",
+    "letter": "V",
+    "term": "Vertical Marketing System",
+    "def": "A distribution channel in which producer, wholesalers and retailers act as one unified system, held together by ownership (corporate), contract (contractual) or one member's power (administered).",
+    "chapter": 6
+  },
+  {
+    "id": "voluntary-chain",
+    "letter": "V",
+    "term": "Voluntary Chain",
+    "def": "A contractual retail organisation in which a wholesaler sponsors a group of independent retailers for group buying and common merchandising.",
+    "chapter": 11
+  },
+  {
+    "id": "waterfall-approach",
+    "letter": "W",
+    "term": "Waterfall Approach",
+    "def": "A market-expansion strategy in which a firm enters foreign markets one at a time, in sequence, allowing controlled expansion and learning from each market before the next.",
+    "chapter": 12
+  },
+  {
+    "id": "webster-and-wind-model",
+    "letter": "W",
+    "term": "Webster and Wind Model",
+    "def": "A model of organisational buying, proposed by Webster and Wind, in which environmental, organisational, interpersonal and individual factors shape the decisions of the buying centre.",
+    "chapter": 8
+  },
+  {
+    "id": "wholesaler",
+    "letter": "W",
+    "term": "Wholesaler",
+    "def": "An intermediary that buys goods in bulk from producers and resells them to retailers, other businesses or institutions rather than to final consumers.",
+    "chapter": 6
+  },
+  {
+    "id": "yield-management",
+    "letter": "Y",
+    "term": "Yield Management",
+    "def": "A pricing and capacity-management technique, used where capacity is fixed and perishable, that varies prices and allocates capacity across customer segments and times to maximise revenue.",
+    "chapter": 9
+  },
+  {
+    "id": "zero-level-channel",
+    "letter": "Z",
+    "term": "Zero-Level Channel",
+    "def": "A direct marketing channel in which the producer sells straight to final consumers, with no intermediary levels.",
+    "chapter": 6
+  },
+  {
+    "id": "zone-of-tolerance",
+    "letter": "Z",
+    "term": "Zone of Tolerance",
+    "def": "The range between the level of service customers desire and the level they consider adequate, within which variations in performance are accepted and largely unnoticed.",
+    "chapter": 9
+  }
 ]
