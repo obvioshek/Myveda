@@ -14,9 +14,12 @@ const html = (__html: string) => ({ __html });
 export default function PassageQuote({ quote, except, at }: { quote: string; except?: string; at?: { slug: string; n: number } }) {
   const texts = textsCited(quote).filter(t => t.id !== except);
   const p = at && chapterBySlug(at.slug)?.pairings[at.n];
+  // A passage told in our own words cites its source without quoting it; that
+  // reference reads as a source line, not as an empty quotation.
+  const refOnly = !quote.replace(/<span class="ref">.*?<\/span>/g, "").trim();
   return (
     <div className="lp-qw">
-      <blockquote className="lp-q" dangerouslySetInnerHTML={html(quote)} />
+      <blockquote className={refOnly ? "lp-q ref-only" : "lp-q"} dangerouslySetInnerHTML={html(quote)} />
       <p className="lp-about">
         {texts.length > 0 && (
           <span>

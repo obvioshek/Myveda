@@ -48,7 +48,7 @@ const lessons: Lesson[] = [
       ask("A bank wants new staff to handle angry customers better. Which method fits best?", "Role play, because trainees practise the exchange and can review their own performance", ["A lecture, because it reaches the whole group at once", "A case study, because it trains analysis of written facts", "A conference, because everyone shares views"], "Role play builds interpersonal skill through practice and review. A lecture is tempting for reaching many people, but it gives little practice."),
     ],
     lens: [
-      { pairing: 2, adds: "Knowing the words is not the same as being able to act on them.", differs: "The couplet only states the gap. These methods are ways to close it, and the block compares what each method builds." },
+      { pairing: 2, adds: "Knowing the words is not the same as being able to act on them.", differs: "The couplet only states the gap. These methods are ways to close it, and the concept compares what each method builds." },
     ],
     reflect: "Which of these methods would help you most with a decision you face at work?",
     summary: {
