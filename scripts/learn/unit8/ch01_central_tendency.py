@@ -47,8 +47,8 @@ CHAPTER = chapter(
         concept(
             "arithmetic-and-weighted-mean", "Arithmetic mean and weighted mean",
             why("A tea stall owner sold 120, 150, 130, 170 and 180 cups over five days. Her supplier asks, “How many do you sell a day?” She needs one figure that represents all five."),
-            defn("The arithmetic mean is the total divided by the number of values; a weighted mean lets more important values count more.",
-                 "Arithmetic mean x̄ = Σx ÷ n (for a frequency distribution, Σfx ÷ Σf). Weighted mean x̄w = Σwx ÷ Σw, where w is the weight of each value."),
+            defn("The arithmetic mean is the sum of all the values divided by the number of values; a weighted mean is an average in which each value counts in proportion to the weight, or importance, given to it.",
+                 "The arithmetic mean is the measure of central tendency obtained by dividing the sum of the observations by their number: x̄ = Σx ÷ n, or x̄ = Σfx ÷ Σf for a frequency distribution. The weighted mean is an arithmetic mean in which each value x is multiplied by a weight w reflecting its relative importance: x̄<sub>w</sub> = Σwx ÷ Σw."),
             b("Arithmetic mean.", f"(120 + 150 + 130 + 170 + 180) ÷ 5 = 750 ÷ 5 = <b>{mean:.0f} cups</b> a day."),
             b("Weighted mean.", f"A course gives 70 marks in a 4-credit paper, 60 in a 3-credit paper and 80 in a 3-credit paper. Weighted mean = (70×4 + 60×3 + 80×3) ÷ 10 = 700 ÷ 10 = <b>{wm:.0f}</b>. The simple mean, 70, happens to match here, but would not if the 60 carried more credits."),
             table("Properties of the arithmetic mean", ["Property", "Meaning"], [
@@ -90,8 +90,8 @@ CHAPTER = chapter(
         concept(
             "median-and-mode", "Median and mode",
             why(f"Seven workers earn ₹12, 14, 15, 16, 18 and 20 thousand a month, and the owner’s relative on the payroll earns ₹95 thousand. The mean wage is about ₹{w_mean:.1f} thousand, more than six of the seven earn. A better “typical” wage is needed."),
-            defn("The median is the middle value when data are sorted; the mode is the value that occurs most often.",
-                 "Median: the value that divides an ordered series into two equal halves (the 50th percentile). For n values it is the (n + 1) ÷ 2-th item. Mode: the value with the highest frequency. For grouped data, Mode = L + (f₁ − f₀) ÷ (2f₁ − f₀ − f₂) × h."),
+            defn("The median is the middle value of data arranged in order of size; the mode is the value that occurs most often.",
+                 "The median is the positional average that divides a series arranged in order of magnitude into two equal parts (the 50th percentile); for n ungrouped values it is the value of the (n + 1) ÷ 2-th item. The mode is the value with the highest frequency; for grouped data, Mode = L + (f₁ − f₀) ÷ (2f₁ − f₀ − f₂) × h, where L is the lower limit of the modal class, f₁, f₀ and f₂ are the frequencies of the modal, preceding and following classes, and h is the class width."),
             b("Median.", f"Sorted wages: 12, 14, 15, 16, 18, 20, 95. The 4th value, <b>₹{w_median} thousand</b>, is the median. The outlier does not move it."),
             b("Mode.", "Shoe sizes sold in a day: 7, 8, 8, 9, 8, 10, 7. Size 8 appears most, so the mode is 8. A shop stocks by mode, not by mean."),
             eq("Empirical relation (moderately skewed data): Mode ≈ 3 Median − 2 Mean"),
@@ -133,8 +133,8 @@ CHAPTER = chapter(
         concept(
             "geometric-and-harmonic-mean", "Geometric and harmonic mean",
             why("A start-up’s sales grew 20% in one year and 50% the next. A delivery rider goes out at 40 km/h and returns at 60 km/h. In both cases the obvious average, 35% and 50 km/h, is wrong."),
-            defn("The geometric mean averages growth rates and ratios; the harmonic mean averages rates such as speeds over a fixed distance.",
-                 "Geometric mean GM = (x₁ × x₂ × … × xₙ)^(1/n). Harmonic mean HM = n ÷ Σ(1/x). For any set of positive values AM ≥ GM ≥ HM, with equality only when all values are equal."),
+            defn("The geometric mean is the average suited to growth rates and ratios, found by multiplying the values and taking the n-th root; the harmonic mean is the average suited to rates such as speeds over equal distances, found from the reciprocals of the values.",
+                 "The geometric mean of n positive values is the n-th root of their product, GM = (x₁ × x₂ × … × xₙ)^(1/n); the harmonic mean is the reciprocal of the arithmetic mean of the reciprocals of the values, HM = n ÷ Σ(1/x). For any set of positive values AM ≥ GM ≥ HM, with equality only when all the values are equal."),
             b("Geometric mean.", f"Growth factors are 1.2 and 1.5. GM = √(1.2 × 1.5) = √1.8 = {gm_growth:.4f}, an average growth of <b>{(gm_growth - 1) * 100:.1f}%</b> a year, not 35%. Two years at 34.2% give exactly the same result as 20% then 50%."),
             b("Harmonic mean.", f"Same distance out and back at 40 and 60 km/h: HM = 2 ÷ (1/40 + 1/60) = <b>{hm:.0f} km/h</b>. The rider spends longer at the slower speed, so the average is below 50."),
             table("AM, GM and HM of 40 and 60", ["Mean", "Value"], [

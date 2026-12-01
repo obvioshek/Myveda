@@ -16,8 +16,8 @@ CHAPTER = chapter(
         concept(
             "kinds-of-merger", "Mergers, acquisitions and their kinds",
             why("Vodafone India and Idea Cellular were each losing money in a price war. In 2018 they combined into Vodafone Idea. Elsewhere, Facebook bought WhatsApp outright. Both are “M&amp;A”, but they are different deals."),
-            defn("In a merger two firms combine into one; in an acquisition one firm buys control of another.",
-                 "A merger is the combination of two or more companies into a single entity, either a new one (consolidation) or one of the existing firms (absorption). An acquisition (takeover) is the purchase of a controlling interest in another company, which may continue as a separate entity."),
+            defn("In a merger two or more firms combine into one; in an acquisition one firm buys control of another.",
+                 "A merger is the combination of two or more companies into a single entity, either a new company (consolidation) or one of the existing companies (absorption), and is commonly classified as horizontal, vertical, conglomerate or reverse. An acquisition (takeover) is the purchase by one company of a controlling interest in another, which may continue as a separate legal entity."),
             table("Kinds of merger", ["Kind", "Who combines", "Aim", "Example"], [
                 ["Horizontal", "Firms at the same stage in the same industry", "Market share, economies of scale", "Vodafone India and Idea Cellular (2018)"],
                 ["Vertical", "Firms at different stages of one supply chain", "Control of inputs or outlets, lower cost", "A car maker buying a tyre maker"],
@@ -56,8 +56,8 @@ CHAPTER = chapter(
         concept(
             "motives-and-process", "Why firms combine, and the steps of a deal",
             why("A buyer pays ₹260 crore for a company the market values at ₹200 crore. That looks like overpaying, unless the two together will be worth more than they are apart."),
-            defn("Firms combine mainly to create synergy: a combined value greater than the sum of the parts.",
-                 "Synergy = V(AB) − [V(A) + V(B)]. It may come from cost savings (cost synergy) or higher sales (revenue synergy). Other motives are market expansion, diversification, tax benefits, and access to technology and talent."),
+            defn("Synergy is the extra value created when two firms combine, so that together they are worth more than the two separately; it is the main reason firms merge.",
+                 "Synergy is the amount by which the value of a combined firm exceeds the sum of the values of the firms as separate entities: Synergy = V(AB) − [V(A) + V(B)]. It may arise from cost savings (cost synergy) or higher revenues (revenue synergy); other motives for combination include market expansion, diversification, tax benefits and access to technology and talent."),
             eq("Synergy = Value of combined firm − (Value of A + Value of B)"),
             b("Worked example.", f"Firm A is worth ₹{va} crore and Firm B ₹{vb} crore. Together they would be worth ₹{vab} crore, a synergy of ₹{synergy} crore. If A pays ₹{price} crore for B, B’s shareholders get a premium of ₹{premium} crore and A’s shareholders keep the remaining ₹{acq_gain} crore."),
             flow(["Strategy|and targets", "Due|diligence", "Valuation and|negotiation", "Agreement and|financing", "Post-merger|integration"],
@@ -100,8 +100,8 @@ CHAPTER = chapter(
         concept(
             "valuation-and-risks-in-m-and-a", "Valuing a target, and why deals fail",
             why("Daimler-Benz and Chrysler merged in 1998 as a “merger of equals”. Within a decade the deal was undone, with much of the value lost. The numbers had looked right; something else went wrong."),
-            defn("A target is valued by its future cash flows, by what similar firms sell for, or by its net assets; deals fail most often on overpayment and poor integration.",
-                 "Common M&amp;A valuation methods are discounted cash flow (present value of expected free cash flows), comparable company analysis (multiples such as P/E or EV/EBITDA of similar firms) and asset-based valuation (net assets = total assets − total liabilities)."),
+            defn("A target firm is valued by its expected future cash flows, by the prices of similar firms, or by its net assets; deals commonly fail through overpayment, cultural misfit and poor integration.",
+                 "Target valuation is the estimation of a target company’s value in a merger or acquisition, commonly by discounted cash flow analysis (present value of expected free cash flows), comparable company analysis (multiples such as P/E or EV/EBITDA of similar listed firms) or asset-based valuation (total assets − total liabilities)."),
             table("Valuation methods in M&A", ["Method", "Basis", "Best for"], [
                 ["Discounted cash flow", "PV of expected future cash flows", "Firms with forecastable cash flows"],
                 ["Comparable company analysis", "Multiples of similar listed firms", "Quick checks, active sectors"],

@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "invention-and-innovation", "Invention, innovation and the innovation cycle",
             why("The telephone was an invention. The smartphone, which put the internet, a camera and apps into it, was an innovation that changed how a billion Indians shop, bank and talk. The value came from the application, not the first idea."),
-            defn("Innovation is putting a new or improved idea, product, service or process to practical use so it creates value.",
-                 "Innovation is the practical application of new or improved ideas, products, services or processes to create value. Invention is the creation of something entirely new; innovation turns it, or an existing idea, into practical and market value."),
+            defn("Innovation is turning a new or improved idea into a product, service or way of working that is actually used and creates value, whereas invention is simply creating something new.",
+                 "Innovation is the practical application of new or improved ideas, products, services or processes so as to create economic or social value. It differs from invention, which is the creation of something new that need not be put to practical or commercial use."),
             table("Invention against innovation", ["", "Invention", "Innovation"], [
                 ["What", "Creating something new", "Applying or improving an idea to create value"],
                 ["Focus", "Creation", "Practical use and market value"],
@@ -55,8 +55,8 @@ CHAPTER = chapter(
         concept(
             "types-of-innovation", "Kinds of innovation",
             why("Netflix moved film rental online and then into streaming; a soap maker reduces packaging waste; a bank adds UPI to its app. All three innovate, in very different ways."),
-            defn("Innovations differ by what changes (product, process, business model, marketing), by how big the change is (incremental to radical), and by who takes part (open or closed).",
-                 "Common kinds include product, process, business model, marketing, social, technical and value innovation; incremental, radical, breakthrough and disruptive innovation; and open versus closed innovation."),
+            defn("Innovations can be sorted by what changes (a product, a process, a business model, marketing), by how large the change is (from small improvements to radical change), and by whether outsiders take part (open) or not (closed).",
+                 "Innovation is classified by its object (product, process, business model, marketing, social, technical and value innovation), by its degree of novelty and market impact (incremental, radical, breakthrough and disruptive innovation), and by the source of the knowledge it uses (open innovation, which draws on external partners, and closed innovation, which relies only on internal research and development)."),
             table("Kinds of innovation", ["Kind", "Meaning", "Example"], [
                 ["Product", "New or improved products", "Electric two-wheelers"],
                 ["Process", "Better ways of producing or delivering", "Robotic assembly; automated warehouses; Toyota’s lean production"],
@@ -101,8 +101,8 @@ CHAPTER = chapter(
         concept(
             "idea-generation-and-screening", "Finding, generating and screening ideas",
             why("Meal-delivery apps grew from a simple observation: busy people wanted restaurant food at home. Good business ideas often start with a problem noticed, then many ideas, then a hard filter."),
-            defn("Business opportunities come from noticing problems and trends; idea-generation techniques widen the options; screening filters out weak ideas early.",
-                 "Opportunities are identified by observing market trends, solving customer problems, tracking resource and investment patterns, using customer feedback, and collaborating. Ideas are generated through brainstorming and related techniques, then screened against market, product, feasibility, organisational fit, financial viability and probability of success."),
+            defn("Finding opportunities means noticing unmet needs and trends; idea generation uses group and visual techniques to produce many possible solutions; and screening tests each idea against set criteria so that weak ones are dropped early.",
+                 "Opportunity identification is the recognition of unmet needs or market openings through observation of market trends, customer problems, resource and investment patterns, customer feedback and collaboration, and idea generation is the deliberate production of candidate solutions through techniques such as brainstorming. Idea screening is the early evaluation of those ideas against market, product, feasibility, organisational fit, financial viability and probability of success, so that weak ideas are rejected before resources are committed."),
             table("Idea-generation techniques", ["Technique", "How it works"], [
                 ["Brainstorming", "Free sharing of ideas in a group; even “crazy” ideas are welcome"],
                 ["Reverse brainstorming", "List how the idea could fail, to find risks to fix"],

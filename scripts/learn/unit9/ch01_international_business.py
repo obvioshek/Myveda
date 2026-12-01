@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "scope-of-international-business", "International business and how firms enter markets",
             why("A Ludhiana knitwear maker gets an order from a German retailer. Later it licenses its brand in Nepal, then sets up a factory in Bangladesh. Each step takes it further into international business, with more control and more risk."),
-            defn("International business is any business activity that crosses national borders: trade in goods and services, investment, and the people and know-how that move with them.",
-                 "International business covers all commercial transactions, private and governmental, between two or more countries, including merchandise trade, service (invisible) trade, licensing and franchising, and foreign investment (direct and portfolio)."),
+            defn("International business is any commercial activity, by private firms or governments, that crosses national borders, such as trade in goods and services, licensing and franchising, and investment abroad.",
+                 "International business comprises all commercial transactions, private and governmental, between two or more countries, including merchandise trade, service (invisible) trade, licensing and franchising, and foreign direct and portfolio investment. A mode of entry is the arrangement by which a firm takes its products, technology or capital into a foreign market, ranging from exporting through licensing and joint ventures to wholly owned subsidiaries, with control, risk and investment rising in that order."),
             table("What crosses borders", ["Form", "Example"], [
                 ["Merchandise trade", "Exporting textiles, importing machinery"],
                 ["Service (invisible) trade", "IT services, consulting, tourism, banking"],
@@ -57,8 +57,8 @@ CHAPTER = chapter(
         concept(
             "environment-and-kinds-of-firm", "The international environment and kinds of firm",
             why("McDonald’s in India sells no beef and offers vegetarian burgers; Coca-Cola sells nearly the same drink everywhere. Both are global giants, yet they treat foreign markets very differently."),
-            defn("Firms abroad face different political, economic, cultural and technological conditions, and organise themselves differently to cope.",
-                 "The international business environment comprises the political, economic, socio-cultural, technological and competitive conditions of foreign markets. Firms range from domestic to international, multinational (multi-domestic), global and transnational, depending on how much they integrate worldwide and adapt locally."),
+            defn("The international business environment is the set of political, economic, cultural, technological and competitive conditions a firm faces in foreign markets; firms differ in how far they standardise their operations worldwide or adapt them to each country.",
+                 "The international business environment is the set of external political-legal, economic, socio-cultural, technological and competitive conditions in foreign markets that affect a firm's operations and lie largely outside its control. By strategic orientation, firms are classified as domestic, international, multinational (multi-domestic), global or transnational, according to the degree of global integration and local responsiveness they pursue."),
             table("Environments abroad", ["Environment", "What it includes"], [
                 ["Political and legal", "Government stability, trade rules, licensing, political risk"],
                 ["Economic", "GDP, incomes, taxes, infrastructure, currency"],
@@ -105,8 +105,8 @@ CHAPTER = chapter(
         concept(
             "drivers-of-globalisation", "Drivers of globalisation",
             why("Thirty years ago, an Indian start-up could not easily sell software in Europe, raise money from Singapore or hire designers in Brazil. Today all three are routine. Several forces pushed the world economy together."),
-            defn("Globalisation is the growing integration of markets, production and finance across countries; its drivers are the forces that push it along.",
-                 "Globalisation drivers (after George Yip) are market, cost, government and competitive drivers; technology underlies them all. Together they raise the gains from operating as one global business."),
+            defn("Globalisation is the growing integration of markets, production and finance across countries; its drivers are the forces, such as new technology, freer trade, cost pressures, converging tastes and global competition, that push firms to operate as one worldwide business.",
+                 "Globalisation drivers are the industry and environmental conditions that increase the potential gains from a globally integrated strategy; George Yip grouped them as market, cost, government and competitive drivers. Advances in technology, especially in communication and transport, underlie all four."),
             table("Drivers of globalisation", ["Driver", "Examples"], [
                 ["Technological", "Internet, smartphones, container shipping, cheap air travel, AI and automation"],
                 ["Political and government", "Trade agreements (WTO, ASEAN, EU), lower tariffs, fewer limits on investment, privatisation"],

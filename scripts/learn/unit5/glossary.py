@@ -36,14 +36,14 @@ RENAME = {"Inflation": "Inflation (as a reason for time preference)", "Black-Sch
 _WHERE.update({RENAME[k]: _WHERE[k] for k in RENAME})
 
 FIX = {
-    "Employee Resistance": "A post-merger risk in which changes create job insecurity and unrest among staff, often leading key people to leave.",
-    "Net Asset Value (NAV) Method": "A share valuation method for asset-heavy firms: (total assets − total liabilities) ÷ number of shares.",
+    "Employee Resistance": "A post-merger risk in which uncertainty about jobs and changes in roles cause unrest and low morale among staff, often leading key employees to leave.",
+    "Net Asset Value (NAV) Method": "A share valuation method that divides net assets (total assets less total liabilities) by the number of equity shares, suited to property, investment and other asset-heavy firms.",
     "Price-Earnings (P/E) Ratio Method": "A share valuation method that prices a share as its earnings per share multiplied by a suitable P/E ratio, usually taken from similar firms.",
-    "Black–Scholes Pricing Model": "A model (1973) that gives the theoretical value of a European option from the share price, strike price, risk-free rate, time to expiry and volatility.",
-    "Floating Rate (Exchange Rate)": "An exchange rate set by supply and demand in the market. Under a managed float, as in India, the central bank still intervenes to curb sharp swings.",
-    "Bird-in-the-Hand Theory": "The view of Myron Gordon and John Lintner that investors prefer certain current dividends to uncertain future capital gains, so a higher payout raises share value.",
-    "Credit Risk": "The risk that a borrower or bond issuer fails to pay interest or principal on time.",
-    "Inflation (as a reason for time preference)": "Rising prices reduce what a fixed sum can buy, so future money is worth less than the same sum today.",
+    "Black–Scholes Pricing Model": "A model (1973) that gives the theoretical price of a European option on a non-dividend-paying share from the share price, strike price, risk-free rate, time to expiry and volatility.",
+    "Floating Rate (Exchange Rate)": "An exchange rate determined by supply and demand in the foreign exchange market; under a managed float, as in India, the central bank intervenes to curb sharp swings.",
+    "Bird-in-the-Hand Theory": "A dividend relevance theory, associated with Myron Gordon and John Lintner, holding that risk-averse investors value certain current dividends above uncertain future capital gains, so a higher payout raises share value.",
+    "Credit Risk": "The risk that a borrower or bond issuer will fail to pay interest or repay principal in full and on time, causing a loss to the lender or investor.",
+    "Inflation (as a reason for time preference)": "A reason for time preference for money: a rise in the general price level reduces the purchasing power of a fixed sum, so future money buys less than the same sum today.",
 }
 
 

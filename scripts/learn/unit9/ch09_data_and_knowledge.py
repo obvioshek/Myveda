@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "data-warehousing", "Data warehousing and ETL",
             why("A retailer’s sales system knows today’s orders, its HR system knows staff rosters and its loyalty app knows customers. Nobody can ask, “How did weekend staffing affect sales to loyal customers over three years?” The data live in separate places."),
-            defn("A data warehouse is a central store of cleaned, integrated, historical data from many sources, built for analysis rather than daily transactions.",
-                 "A data warehouse is a subject-oriented, integrated, time-variant and non-volatile collection of data that supports management decisions (W. H. Inmon). Data are loaded through ETL: extract from source systems, transform (clean and standardise), and load into the warehouse, then refreshed periodically."),
+            defn("A data warehouse is a central store of cleaned, integrated, historical data drawn from many sources, built for analysis and decision-making rather than for recording daily transactions.",
+                 "A data warehouse is a subject-oriented, integrated, time-variant and non-volatile collection of data in support of management's decisions (W. H. Inmon). Data enter it through ETL: extraction from source systems, transformation (cleaning, standardising and integrating) and loading into the warehouse, which is then refreshed periodically."),
             flow(["Extract|from sources", "Clean and|transform", "Load|and index", "Refresh|periodically"],
                  "The ETL process", "ETL: extract, transform and load, then refresh as source systems change."),
             table("Operational database against data warehouse", ["", "Operational database", "Data warehouse"], [
@@ -50,8 +50,8 @@ CHAPTER = chapter(
         concept(
             "data-mining", "Data mining",
             why("A card company notices that a customer who usually spends in Pune suddenly makes five purchases in another country within an hour. Spotting that pattern among crores of transactions is data mining."),
-            defn("Data mining uses statistics and machine learning to find hidden patterns, relationships and trends in large data sets.",
-                 "Data mining applies algorithms (classification, clustering, association rules, anomaly detection) to large, well-organised data, usually from a data warehouse, to discover useful patterns. Its steps: collect, store, prepare, mine and present results."),
+            defn("Data mining is the use of statistics and machine learning to find hidden patterns, relationships and trends in large data sets.",
+                 "Data mining is the process of discovering previously unknown, valid and useful patterns, relationships and trends in large data sets, usually drawn from a data warehouse, by applying statistical and machine-learning techniques such as classification, clustering, association rules and anomaly detection. It proceeds through collecting, storing, preparing and mining the data and presenting the results."),
             flow(["Collect", "Store", "Prepare|clean, format", "Mine|apply algorithms", "Present|visualise"],
                  "Five steps of data mining", "The five steps of data mining, from gathering data to presenting findings."),
             table("Uses", ["Application", "What is found"], [
@@ -91,8 +91,8 @@ CHAPTER = chapter(
         concept(
             "knowledge-management", "Knowledge management",
             why("A consulting firm’s best project manager retires, and with her goes years of know-how about difficult clients. The next team repeats her early mistakes. Knowledge that lived only in her head was lost."),
-            defn("Knowledge management is the deliberate effort to capture, organise, share and use what an organisation knows.",
-                 "Knowledge management (KM) systematically discovers, captures, organises, shares and applies organisational knowledge, turning individual expertise into collective capability. Knowledge is tacit (personal, experience-based, hard to write down) or explicit (documented in manuals and procedures); Nonaka and Takeuchi described how organisations convert one into the other."),
+            defn("Knowledge management is the deliberate effort to capture, organise, share and use what an organisation and its people know.",
+                 "Knowledge management is the systematic process of discovering, capturing, organising, sharing and applying an organisation's knowledge so that individual expertise becomes a collective capability. Knowledge is either tacit (personal, experience-based and difficult to articulate) or explicit (codified in documents, manuals and procedures), and Nonaka and Takeuchi described how organisations create knowledge by converting each form into the other."),
             flow(["Discover|identify", "Capture|record, store", "Organise|classify", "Share and|apply"], "The knowledge management process", "The KM process."),
             table("Tacit against explicit knowledge", ["", "Tacit", "Explicit"], [
                 ["Nature", "Personal skill and experience", "Written, coded, documented"],
@@ -131,8 +131,8 @@ CHAPTER = chapter(
         concept(
             "technological-change", "Technological change and its management",
             why("A bank introduces a new loan-processing system. It works in testing, but branch staff keep using the old paper forms. The technology was ready; the organisation was not."),
-            defn("Technological change is the development and spread of new products and processes that raise output or efficiency; managing it means getting people to adopt them.",
-                 "Technological change develops or improves products and processes so that more output is produced from the same or fewer inputs. It runs through three stages (Schumpeter): invention (creating a new technology), innovation (applying it commercially) and diffusion (its spread and adoption)."),
+            defn("Technological change is the creation and spread of new or better products and methods that let more be produced from the same resources; managing it means planning how an organisation adopts such changes and helping its people accept them.",
+                 "Technological change is the process by which new or improved products and production processes are created and adopted, so that more or better output is obtained from the same or fewer inputs. Following Schumpeter, it is divided into three stages: invention (the creation of a new idea or technology), innovation (its first commercial application) and diffusion (its spread through adoption by firms and users)."),
             flow(["Invention|create", "Innovation|apply", "Diffusion|spread"], "Three stages of technological change", "Invention, innovation and diffusion."),
             ol([
                 "Identify current gaps and obsolete technology.",

@@ -1,11 +1,11 @@
 [
 [
 "ABC Analysis",
-"An inventory-control technique that classifies stock into A (high value), B (moderate value), and C (low value) categories so that the tightest control is applied to the most valuable items."
+"An inventory-control technique that classifies items by annual consumption value into A (few items, high value), B (moderate) and C (many items, low value) categories, so that the tightest control falls on A items."
 ],
 [
 "Accounting Rate of Return (ARR)",
-"A traditional capital budgeting method that expresses a project's average annual accounting profit as a percentage of the average investment made in it."
+"A non-discounting capital budgeting technique that expresses a project's average annual accounting profit after depreciation and tax as a percentage of the average investment in it."
 ],
 [
 "American Option",
@@ -13,11 +13,11 @@
 ],
 [
 "Arbitrage",
-"The simultaneous purchase and sale of an asset in different markets to profit from a temporary difference in its price."
+"The simultaneous purchase and sale of the same or an equivalent asset in different markets to earn a riskless or nearly riskless profit from a temporary difference in its price."
 ],
 [
 "Asset-Based Valuation",
-"A method of valuing a business that calculates its worth as total assets minus total liabilities, based entirely on net assets."
+"A method of valuing a business at the net value of its assets, that is, total assets less total liabilities, generally suited to asset-heavy firms and break-ups."
 ],
 [
 "Baumol's Model of Cash Management",
@@ -25,7 +25,7 @@
 ],
 [
 "Beta (β)",
-"A measure of how much a stock's returns move relative to the overall market, used to gauge the stock's systematic risk."
+"A measure of a security's systematic risk, equal to the covariance of its returns with market returns divided by the variance of market returns, showing how strongly it moves with the market."
 ],
 [
 "Bird-in-the-Hand Theory",
@@ -41,7 +41,7 @@
 ],
 [
 "Call Option",
-"A derivative contract that gives the buyer the right, but not the obligation, to purchase an underlying asset at a predetermined price."
+"A derivative contract that gives its holder the right, but not the obligation, to buy an underlying asset at a specified strike price on or before expiry, in return for a premium."
 ],
 [
 "Capital Asset Pricing Model (CAPM)",
@@ -49,11 +49,11 @@
 ],
 [
 "Capital Budgeting Techniques",
-"Methods used to evaluate and select long-term investment projects, broadly classified into traditional (non-discounting) and modern (discounting) approaches."
+"Methods of evaluating and selecting long-term investment projects, classified as non-discounting (payback period, accounting rate of return) or discounting (net present value, internal rate of return, profitability index, discounted payback)."
 ],
 [
 "Comparable Company Analysis (CCA)",
-"A valuation method that estimates a firm's worth by comparing its size, growth, and financial metrics, such as the P/E ratio, against similar companies in its industry."
+"A relative valuation method that estimates a firm's value by applying valuation multiples, such as P/E or EV/EBITDA, observed for similar listed companies to the firm's own financial measures."
 ],
 [
 "Compound Return",
@@ -65,23 +65,23 @@
 ],
 [
 "Cultural Misfit",
-"A risk in mergers and acquisitions where differences in organizational culture between the merging firms cause friction, poor integration, and reduced post-merger performance."
+"A risk in mergers and acquisitions in which differences in the values and working practices of the combining firms cause friction, poor integration and weaker post-merger performance."
 ],
 [
 "Derivatives",
-"Financial contracts, such as forwards, futures, options, and swaps, whose value is derived from an underlying asset like a stock, commodity, currency, or interest rate."
+"Financial contracts, such as forwards, futures, options and swaps, whose value is derived from an underlying asset, rate or index, such as a share, commodity, currency or interest rate."
 ],
 [
 "Discount Bond",
-"A bond that trades below its face value because its coupon rate is lower than the prevailing market interest rate."
+"A bond that trades below its face value because its coupon rate is lower than the yield currently required by the market."
 ],
 [
 "Discounted Cash Flow (DCF)",
-"A valuation technique that estimates the worth of an asset or business by discounting its projected future cash flows back to their present value."
+"A valuation technique that estimates the value of an asset or business as the present value of its expected future cash flows, discounted at a rate reflecting their risk."
 ],
 [
 "Discounted Payback Period",
-"A modern capital budgeting technique measuring the time needed to recover a project's initial investment using cash inflows that have first been discounted at the firm's cost of capital."
+"A capital budgeting technique that measures the time needed for a project's cumulative cash inflows, each first discounted at the cost of capital, to recover its initial investment."
 ],
 [
 "Diversification",
@@ -93,19 +93,19 @@
 ],
 [
 "Dividend Discount Model (DDM)",
-"A share valuation method, best suited to stable dividend-paying companies, that prices a stock as the present value of its expected future dividends."
+"A share valuation method that values a share as the present value of its expected future dividends, discounted at the investor's required rate of return; best suited to stable dividend-paying companies."
 ],
 [
 "Due Diligence",
-"An in-depth investigation carried out during a merger or acquisition into a target company's finances, legal obligations, hidden liabilities, and other risks."
+"A detailed investigation of a target company's finances, legal obligations, operations, hidden liabilities and other risks, carried out by the buyer before completing a merger or acquisition."
 ],
 [
 "Economic Exposure",
-"The long-term risk that unpredictable currency movements will permanently affect a firm's competitive position, market value, and export earnings."
+"The sensitivity of a firm's future operating cash flows, competitive position and market value to unexpected changes in exchange rates; also called operating exposure."
 ],
 [
 "Economic Order Quantity (EOQ)",
-"The order size that minimizes a firm's combined inventory ordering and holding costs."
+"The order size that minimises the combined annual ordering and carrying costs of inventory, given by √(2AO ÷ C) when demand is constant and known."
 ],
 [
 "Employee Resistance",
@@ -117,11 +117,11 @@
 ],
 [
 "Fixed Rate (Exchange Rate)",
-"An exchange rate that a country's central bank sets and actively maintains at a specific level, rather than letting it move with market forces."
+"An exchange rate that a country's central bank holds at an official level, usually pegged to another currency or a basket of currencies, rather than letting market forces determine it."
 ],
 [
 "Float Management",
-"A cash management technique focused on reducing delays in the availability of funds, such as by speeding up collections and strategically timing payments."
+"A cash management technique that controls the time lag between a payment being made and the funds becoming available, mainly by speeding up collections and timing disbursements within agreed credit terms."
 ],
 [
 "Floating Rate (Exchange Rate)",
@@ -129,15 +129,15 @@
 ],
 [
 "Foreign Exchange (Forex) Market",
-"A decentralized, global over-the-counter market, operating continuously across major trading centres, where currencies are bought and sold to facilitate international trade and investment."
+"A decentralised, global over-the-counter market, operating round the clock on weekdays across major trading centres, in which currencies are bought and sold and exchange rates are determined."
 ],
 [
 "Forward Rate",
-"A pre-agreed exchange rate fixed today for a currency transaction that will be settled on a specified future date, commonly used to hedge currency risk."
+"An exchange rate agreed today for a currency transaction to be settled on a specified future date, commonly used to hedge foreign exchange risk."
 ],
 [
 "Futures Contract",
-"A standardized version of a forward contract, traded on a regulated exchange, that requires margin money and is settled daily on a mark-to-market basis."
+"A standardised forward contract traded on a regulated exchange, for which the parties deposit margin and which is settled daily on a mark-to-market basis through a clearing house."
 ],
 [
 "Gross Working Capital",
@@ -145,11 +145,11 @@
 ],
 [
 "Hedging",
-"The use of financial instruments or strategies to lock in prices or offset an existing exposure, protecting against adverse price or currency movements."
+"The taking of an offsetting position, through financial instruments or other strategies, to reduce or eliminate the risk of loss from adverse movements in prices, interest rates or exchange rates."
 ],
 [
 "Horizontal Merger",
-"A merger between two firms that are direct competitors in the same industry, typically aimed at increasing market share and achieving economies of scale."
+"A merger between firms at the same stage of production in the same industry, usually competitors, aimed at increasing market share and achieving economies of scale."
 ],
 [
 "Inflation",
@@ -157,7 +157,7 @@
 ],
 [
 "Interim Dividend",
-"A dividend declared and paid to shareholders partway through the financial year, before the company's annual accounts are finalized."
+"A dividend declared by the board of directors and paid during the financial year, before the final dividend for that year is declared."
 ],
 [
 "Internal Rate of Return (IRR)",
@@ -165,11 +165,11 @@
 ],
 [
 "International Financial Management (IFM)",
-"The branch of financial management concerned with the cross-border operations, investments, financing, and currency risks of multinational corporations."
+"The branch of financial management concerned with the investment, financing and dividend decisions of firms operating across borders, including the management of foreign exchange and political risk."
 ],
 [
 "Investment Opportunity",
-"A reason for time preference where money held today can be invested to earn a return, so delaying its receipt means forgoing potential interest or gains."
+"A reason for time preference for money: money received now can be invested to earn a return, so delaying its receipt means forgoing that return."
 ],
 [
 "Just-In-Time (JIT)",
@@ -177,15 +177,15 @@
 ],
 [
 "Liquidating Dividend",
-"A distribution to shareholders made from a firm's capital rather than its profits, typically paid when the company winds up its operations."
+"A distribution to shareholders that returns part of the firm's capital rather than its profits, usually made when the company winds up or reduces its capital."
 ],
 [
 "Liquidity Risk",
-"The risk that an asset, such as rare art or small-cap shares, cannot be sold quickly without a significant loss in value."
+"The risk that an asset cannot be sold quickly enough, or in sufficient quantity, without a significant reduction in its price."
 ],
 [
 "Mergers and Acquisitions (M&A)",
-"Strategic transactions in which companies either combine into a new entity or one company takes over another, undertaken to expand market reach or gain competitive advantage."
+"Transactions in which companies combine into a single entity or one company acquires control of another, undertaken to achieve synergy, growth, market power or diversification."
 ],
 [
 "Modigliani & Miller (M-M) Irrelevance Theory",
@@ -201,7 +201,7 @@
 ],
 [
 "Net Working Capital",
-"The difference between a firm's current assets and current liabilities, with a positive figure indicating good short-term liquidity."
+"The excess of a firm's current assets over its current liabilities, showing the part of current assets financed by long-term funds and the firm's short-term liquidity cushion."
 ],
 [
 "Nominal Return",
@@ -209,11 +209,11 @@
 ],
 [
 "Options",
-"Derivative contracts that give the buyer the right, but not the obligation, to buy or sell an underlying asset at a predetermined price."
+"Derivative contracts that give the holder the right, but not the obligation, to buy (call) or sell (put) an underlying asset at a specified price on or before a specified date, in return for a premium."
 ],
 [
 "Overvaluation",
-"A merger and acquisition risk in which the acquiring company pays more for the target than it is actually worth, preventing the deal from delivering the expected returns."
+"A risk in mergers and acquisitions in which the acquirer pays more for the target than its value, including expected synergy, so the deal destroys value for the acquirer's shareholders."
 ],
 [
 "Payback Period (PBP)",
@@ -225,7 +225,7 @@
 ],
 [
 "Personal Consumption",
-"A reason for time preference where immediate money is required to meet urgent or present-day needs, making it more valuable than money received later."
+"A reason for time preference for money: people need or wish to spend on present wants, so money available now is valued more than the same sum later."
 ],
 [
 "Post-Merger Integration",
@@ -233,7 +233,7 @@
 ],
 [
 "Premium Bond",
-"A bond that trades above its face value because its coupon rate is higher than the prevailing market interest rate."
+"A bond that trades above its face value because its coupon rate is higher than the yield currently required by the market."
 ],
 [
 "Price-Earnings (P/E) Ratio Method",
@@ -241,11 +241,11 @@
 ],
 [
 "Profitability Index (PI)",
-"A modern capital budgeting measure, also called the benefit-cost ratio, that shows the present value of returns generated per rupee invested; a project is accepted if the index exceeds one."
+"A discounting capital budgeting measure, also called the benefit-cost ratio, equal to the present value of cash inflows divided by the initial investment; a project is acceptable if it exceeds one."
 ],
 [
 "Put Option",
-"A derivative contract that gives the buyer the right, but not the obligation, to sell an underlying asset at a predetermined price."
+"A derivative contract that gives its holder the right, but not the obligation, to sell an underlying asset at a specified strike price on or before expiry, in return for a premium."
 ],
 [
 "Real Return",
@@ -253,15 +253,15 @@
 ],
 [
 "Regulatory Issues",
-"A merger and acquisition risk in which government intervention or antitrust concerns over monopoly power delay or block a proposed deal."
+"A risk in mergers and acquisitions in which competition authorities or other regulators delay, impose conditions on or block a deal, for example over concerns about market power."
 ],
 [
 "Reorder Level",
-"The specific inventory level at which a firm triggers a fresh order to replenish stock before it runs out."
+"The inventory level at which a fresh order is placed so that stock arrives before it runs out, equal to usage during the lead time plus safety stock."
 ],
 [
 "Return",
-"The total gain from an investment over a period, combining any income received, such as dividends, with capital appreciation."
+"The total gain or loss on an investment over a period, comprising income received, such as interest or dividends, and the change in its market value, usually expressed as a percentage."
 ],
 [
 "Reverse Merger",
@@ -269,15 +269,15 @@
 ],
 [
 "Risk-Free Return",
-"The return earned on a highly secure investment, such as a government bond, that carries virtually no risk of default."
+"The return on an investment that carries virtually no risk of default, such as a short-term government treasury bill, used as the base rate for pricing risky assets."
 ],
 [
 "Risk Premium",
-"The additional return investors demand for taking on higher-risk investments, such as equities, above the risk-free rate."
+"The additional return that investors require, above the risk-free rate, as compensation for bearing the risk of an investment."
 ],
 [
 "Risk-Return Trade-Off",
-"The principle that investments offering higher potential returns typically carry a correspondingly higher level of risk and uncertainty."
+"The principle that investors will accept higher risk only in return for a higher expected return, so that riskier assets must offer higher expected, but not guaranteed, returns."
 ],
 [
 "Safety Stock",
@@ -289,7 +289,7 @@
 ],
 [
 "Speculating",
-"Taking a position in derivatives or other assets in order to profit from an anticipated future movement in their price."
+"The practice of taking a position in derivatives or other assets to profit from an expected movement in their price, accepting the risk of loss if that movement does not occur."
 ],
 [
 "Spot Rate",
@@ -297,15 +297,15 @@
 ],
 [
 "Standard Deviation",
-"A statistical measure that quantifies the absolute risk of an investment by capturing how much its returns fluctuate around their average."
+"A statistical measure of the dispersion of returns around their expected or mean value, used in finance as a measure of an investment's total risk."
 ],
 [
 "Swaps",
-"Agreements between two parties to exchange currencies or interest payments over time, used to manage long-term financing mismatches."
+"Derivative contracts in which two parties agree to exchange streams of cash flows over a period, such as fixed for floating interest payments or payments in different currencies."
 ],
 [
 "Synergy",
-"The additional value created when two merged companies perform better together than the sum of what they could achieve separately."
+"The additional value created when two firms combine, measured as the value of the combined firm minus the sum of their values as separate firms."
 ],
 [
 "Systematic Risk",
@@ -317,23 +317,23 @@
 ],
 [
 "Time Preference for Money (TPM)",
-"The principle that individuals prefer to receive money now rather than later, in order to satisfy present needs and avoid the uncertainty of the future."
+"The preference of individuals and firms for a given sum of money now over an equal sum in future, arising from investment opportunities, inflation, uncertainty and the wish for present consumption."
 ],
 [
 "Time Value of Money (TVM)",
-"The concept that money available today is worth more than the same amount received in the future, because of its potential earning capacity."
+"The principle that a sum of money available now is worth more than the same sum received in future, because money now can be invested to earn a return."
 ],
 [
 "Transaction Exposure",
-"The risk of a loss in value on a firm's pending cross-border payments or receipts due to currency movements before the transaction is settled."
+"The risk that exchange-rate changes between the date of a contract and its settlement alter the home-currency value of a firm's contracted foreign-currency receipts or payments."
 ],
 [
 "Translation Exposure",
-"The risk of accounting losses arising when a firm converts the assets and liabilities of foreign subsidiaries into the parent company's reporting currency."
+"The risk that converting a foreign subsidiary's assets, liabilities and results into the parent's reporting currency changes the figures shown in the consolidated accounts; also called accounting exposure."
 ],
 [
 "Uncertainty of the Future",
-"A reason for time preference where risks such as business failure or market changes mean that promised future money may never actually be received."
+"A reason for time preference for money: a promised future payment may never be received, owing to default, business failure or other risks, so certain present money is preferred."
 ],
 [
 "Vertical Merger",

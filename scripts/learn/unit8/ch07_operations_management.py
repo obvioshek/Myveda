@@ -11,8 +11,8 @@ CHAPTER = chapter(
         concept(
             "transformation-process", "Operations and the transformation process",
             why("A hospital, a car plant and a bank branch look nothing alike. Yet each takes in people, materials and information, does something to them, and sends out something more valuable. Managing that conversion is operations management."),
-            defn("Operations management runs the process that turns inputs into the goods and services customers want, efficiently and to the right quality.",
-                 "Operations management is the design, operation and improvement of the systems that create and deliver an organisation’s products and services. It manages the transformation of inputs (materials, labour, capital, information, technology) into outputs, with feedback for control."),
+            defn("Operations management is the management of the process that turns inputs into the goods and services customers want, efficiently and at the right quality.",
+                 "Operations management is the management function responsible for the design, operation and improvement of the systems that create and deliver an organisation’s goods and services. It plans and controls the transformation process, in which inputs (materials, labour, capital, information and technology) are converted into outputs, with feedback used to keep performance on target."),
             flow(["Inputs|men, materials, money", "Transformation|value is added", "Outputs|goods, services"],
                  "The transformation process: inputs are transformed into outputs, with feedback for control",
                  "Every operation converts inputs to outputs; feedback from customers and measurement controls the process."),
@@ -54,8 +54,8 @@ CHAPTER = chapter(
         concept(
             "decision-areas-in-operations", "Decisions operations managers make",
             why("A new electric-scooter maker must decide whether to compete on price or on design, whether to make batteries or buy them, where to build, how big, and how to keep quality high. These choices fall into a few recurring areas."),
-            defn("Operations decisions range from long-term choices about how to compete to day-to-day choices about schedules and stock.",
-                 "Operations decisions are commonly grouped into five areas: strategic (how operations support competitive priorities), process (how the product is made, make or buy, automation), quality (standards, control and improvement), capacity, location and layout, and operational (scheduling, inventory, supply chain and workforce)."),
+            defn("Operations decisions are the choices operations managers make, ranging from long-term choices about how to compete to day-to-day choices about schedules and stock.",
+                 "Operations decisions are the choices through which managers plan, organise and control the transformation process, commonly grouped into five areas: strategic (how operations support competitive priorities such as cost, quality, speed and flexibility), process (technology, make or buy, degree of automation), quality (standards, control and improvement), capacity, location and layout, and operational (scheduling, inventory, supply and workforce). The strategic and process decisions are long-term, while operational decisions are short-term."),
             table("Five decision areas", ["Area", "Typical questions", "Time horizon"], [
                 ["Strategic", "Compete on cost, quality, speed or flexibility?", "Long"],
                 ["Process", "What technology? Make or buy? How much automation?", "Long"],

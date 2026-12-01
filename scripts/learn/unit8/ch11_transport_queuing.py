@@ -76,8 +76,8 @@ CHAPTER = chapter(
         concept(
             "transportation-problem", "The transportation problem",
             why("A cement company has three plants and three warehouses. Freight costs differ for every plant–warehouse pair. Shipping the wrong way could add lakhs to the monthly bill."),
-            defn("The transportation problem finds how much to send from each source to each destination so that all demand is met at the lowest total cost.",
-                 "A special linear programming problem with m sources and n destinations. A basic feasible solution has m + n − 1 occupied cells. Initial solutions are found by the North-West Corner method (NWC), the Least Cost Method (LCM) or Vogel’s Approximation Method (VAM); optimality is then tested, for example by the MODI method."),
+            defn("The transportation problem is the problem of deciding how much to send from each source to each destination so that all demand is met at the lowest total cost.",
+                 "The transportation problem is a special class of linear programming problem that seeks the shipping plan minimising the total cost of moving a product from m sources with given supplies to n destinations with given demands. A non-degenerate basic feasible solution has exactly m + n − 1 occupied cells; an initial solution is found by the North-West Corner method (NWC), the Least Cost Method (LCM) or Vogel’s Approximation Method (VAM), and optimality is then tested, for example by the modified distribution (MODI) method."),
             p("Plants F1, F2 and F3 supply 50, 60 and 40 tonnes; warehouses W1, W2 and W3 need 30, 70 and 50. Supply equals demand (150), so the problem is <b>balanced</b>."),
             table("North-West Corner solution", ["", "W1", "W2", "W3", "Supply"], grid(A1)),
             p(f"Start at the top-left cell and allocate as much as possible, moving right or down as supply or demand runs out. Cost = ₹{cost1}."),
@@ -115,8 +115,8 @@ CHAPTER = chapter(
         concept(
             "queuing-theory", "Queuing theory",
             why("A bank branch has one teller. Customers arrive about 8 an hour and the teller serves about 10 an hour. The manager is surprised that queues still form. Queuing theory explains why, and how long people wait."),
-            defn("Queuing theory studies waiting lines to balance the cost of service against the cost of customers waiting.",
-                 "A queuing system has arrivals (rate λ), a queue with a discipline (FIFO, LIFO, priority), and service (rate μ) by one or more servers. Traffic intensity (utilisation) ρ = λ ÷ μ; the queue is stable only if ρ &lt; 1. For a single server with Poisson arrivals and exponential service (M/M/1): L = ρ ÷ (1 − ρ), Lq = ρ² ÷ (1 − ρ), W = 1 ÷ (μ − λ), Wq = ρ ÷ (μ − λ)."),
+            defn("Queuing theory is the study of waiting lines, used to balance the cost of providing service against the cost of customers waiting.",
+                 "Queuing theory is the mathematical study of waiting lines, in which a system is described by its arrival process (mean rate λ), its queue discipline (FIFO, LIFO, priority) and its service mechanism (mean rate μ, one or more servers). Traffic intensity (utilisation) ρ = λ ÷ μ, and a single-server queue is stable only if ρ &lt; 1; for one server with Poisson arrivals and exponential service times (M/M/1), L = ρ ÷ (1 − ρ), Lq = ρ² ÷ (1 − ρ), W = 1 ÷ (μ − λ) and Wq = ρ ÷ (μ − λ)."),
             table("The bank teller: λ = 8, μ = 10 an hour", ["Measure", "Formula", "Value"], [
                 ["Utilisation ρ", "λ ÷ μ", f"{rho:.1f}"],
                 ["Average number in system L", "ρ ÷ (1 − ρ)", f"{L_:.0f}"],

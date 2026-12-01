@@ -16,8 +16,8 @@ CHAPTER = chapter(
         concept(
             "scope-of-international-finance", "International financial management",
             why("An Indian pharma company sells medicines in the US, buys chemicals from China and has a plant in Brazil. Its profits now depend on three currencies, two tax systems and politics abroad, as well as its own costs."),
-            defn("International financial management is financial management for a firm that earns, spends, borrows or invests in more than one currency.",
-                 "International financial management (IFM) applies the investment, financing and dividend decisions to firms operating across borders, adding the management of foreign exchange risk, political (country) risk, and differences in taxes, regulation and capital markets."),
+            defn("International financial management is financial management for a firm that earns, spends, borrows or invests in more than one currency or country.",
+                 "International financial management is the branch of financial management that applies the investment, financing and dividend decisions to firms operating across national borders, with the added tasks of managing foreign exchange risk, political (country) risk and differences in taxation, regulation and capital markets."),
             table("What is different abroad", ["Feature", "Domestic finance", "International finance"], [
                 ["Currency", "One", "Several; exchange rates change"],
                 ["Risk", "Business and financial", "Also currency and political risk"],
@@ -55,8 +55,8 @@ CHAPTER = chapter(
         concept(
             "foreign-exchange-market", "The foreign exchange market and exchange rates",
             why("An importer must pay $50,000 in three months. Today one dollar costs ₹83; by then it may cost ₹85 or ₹81. She needs to know where currencies are traded, how rates are quoted, and whether she can fix a rate now."),
-            defn("The foreign exchange market is where currencies are bought and sold; the exchange rate is the price of one currency in another.",
-                 "The forex market is a decentralised, over-the-counter market that operates round the clock on weekdays. The spot rate is for delivery within two business days; the forward rate is agreed today for delivery on a future date."),
+            defn("The foreign exchange market is where currencies are bought and sold; the exchange rate is the price of one currency in terms of another.",
+                 "The foreign exchange market is the decentralised, over-the-counter market, operating round the clock on weekdays, in which currencies are traded and the exchange rate, the price of one currency in terms of another, is determined. The spot rate is the rate for delivery within two business days; the forward rate is the rate agreed today for delivery on a specified future date."),
             b("Size and shape.", "Trading moves through banks, brokers and electronic platforms in centres such as London, New York, Singapore and Tokyo. The BIS triennial survey put daily turnover at about $9.6 trillion in April 2025, up from $7.5 trillion in 2022. Participants include commercial banks, central banks, companies, investors and brokers."),
             table("Ways of setting exchange rates", ["Regime", "How the rate is set", "Example"], [
                 ["Floating", "By supply and demand in the market", "US dollar, euro"],
@@ -95,8 +95,8 @@ CHAPTER = chapter(
         concept(
             "exchange-rate-exposure-and-hedging", "Currency exposure and hedging",
             why("An exporter shipped goods worth $1,00,000 and will be paid in three months. If the rupee strengthens from ₹83.60 to ₹81.50 a dollar, she receives ₹2.1 lakh less, which may be her whole profit on the order."),
-            defn("Exposure is how much a firm’s cash, accounts or value would change when exchange rates move; hedging reduces that change.",
-                 "Transaction exposure affects contracted foreign-currency receipts and payments; translation (accounting) exposure affects the consolidated accounts when foreign subsidiaries’ figures are converted; economic (operating) exposure affects the present value of future cash flows and competitive position."),
+            defn("Currency exposure is the extent to which a firm’s cash flows, accounts or value would change when exchange rates move; hedging is action taken to reduce that change.",
+                 "Foreign exchange exposure is the sensitivity of a firm’s cash flows, reported accounts or value to changes in exchange rates, classified as transaction exposure (on contracted foreign-currency receipts and payments), translation or accounting exposure (on consolidated accounts when foreign subsidiaries’ figures are converted into the reporting currency) and economic or operating exposure (on the present value of future cash flows and competitive position). Hedging is the use of offsetting positions, such as forwards, futures, options or swaps, to reduce this exposure."),
             table("Three kinds of exposure", ["Exposure", "What it affects", "Example"], [
                 ["Transaction", "Cash from contracts already made", "An export bill due in 3 months"],
                 ["Translation", "Reported figures in consolidated accounts", "A UK subsidiary’s profits shown in rupees"],

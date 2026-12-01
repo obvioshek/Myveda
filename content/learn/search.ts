@@ -22,6 +22,8 @@ export type SearchEntry = {
   x: string;
   /** Other names for it, matched as strongly as its title ("mock test" for Practice). */
   a?: string;
+  /** Key terms: for a concept, the words set in bold on its page ("Hawthorne effect", "Maslow's hierarchy of needs"). */
+  w?: string;
 };
 
 // Things on the site that are not a page of their own: a setting in every
@@ -37,6 +39,19 @@ const EXTRA: SearchEntry[] = [
 const plain = (html: string) =>
   html.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&gt;/g, ">").replace(/&lt;/g, "<").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
 const cut = (s: string, n: number) => (s.length <= n ? s : `${s.slice(0, n - 1).trimEnd()}…`);
+// The terms a concept sets in bold, once each, so a search finds the concept
+// that teaches a term even when the term is far down its page.
+// The lead-ins every concept shares ("Where it breaks", "In practice") and
+// sums of money are left out: they would match every page alike.
+const LEAD_INS = /^(where it breaks|for exams|a decision|in practice|links|an? (worked )?example|worked example|example|an illustration|why it matters|the example worked out|the project used throughout|back to the|where the idea came from|working it out|don.t confuse|total$)/i;
+const boldTerms = (html: string) => {
+  const seen = new Set<string>();
+  for (const m of html.matchAll(/<b>(.*?)<\/b>/g)) {
+    const t = plain(m[1]).replace(/[.:,;]+$/, "").trim();
+    if (t.length > 1 && t.length <= 80 && !LEAD_INS.test(t) && !/^[₹$\d.,\s%-]+$/.test(t)) seen.add(t);
+  }
+  return [...seen].join(" · ");
+};
 
 export function buildSearchIndex(): SearchEntry[] {
   const out: SearchEntry[] = [];
@@ -56,7 +71,7 @@ export function buildSearchIndex(): SearchEntry[] {
     const lessons = lessonsFor(c.slug);
     out.push({ k: "chapter", t: c.title, s: `${where(c)} · ${cut(c.scope, 100)}`, h: path, x: `${c.scope} ${c.blocks.map(b => b.title ?? "").join(" ")}` });
     for (const b of c.blocks) {
-      if (b.title) out.push({ k: "concept", t: b.title, s: `${where(c)} · ${c.title}`, h: `${path}#${b.id}`, x: cut(plain(b.html), 300) });
+      if (b.title) out.push({ k: "concept", t: b.title, s: `${where(c)} · ${c.title}`, h: `${path}#${b.id}`, x: cut(plain(b.html), 300), w: boldTerms(b.html) });
     }
     c.pairings.forEach((p, i) => {
       const lesson = lessons?.find(l => l.lens.some(n => n.pairing === i));

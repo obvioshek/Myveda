@@ -43,8 +43,8 @@ CHAPTER = chapter(
         concept(
             "approaches-to-probability", "What probability is: three approaches",
             why("An insurer must price a policy before knowing who will claim. A quiz master knows a fair die gives a six one time in six. A venture capitalist guesses a start-up’s chance of success. All three are talking about probability, but they get their numbers differently."),
-            defn("Probability is a number from 0 to 1 that measures how likely an event is.",
-                 "Classical (a priori): P(A) = favourable outcomes ÷ total equally likely outcomes. Relative frequency (empirical): P(A) = limit of (times A occurs ÷ number of trials) as trials grow. Subjective: a person’s degree of belief. Axiomatic (Kolmogorov): 0 ≤ P(A) ≤ 1, P(S) = 1, and probabilities of mutually exclusive events add."),
+            defn("Probability is a number from 0 to 1 that measures how likely an event is to occur, where 0 means the event is impossible and 1 means it is certain.",
+                 "Probability is a numerical measure, from 0 to 1, of the likelihood that an event will occur. It is defined by four approaches: classical (a priori), P(A) = number of favourable outcomes ÷ total number of equally likely, mutually exclusive and exhaustive outcomes; relative frequency (empirical), the limit of the proportion of trials in which A occurs as the number of trials becomes very large; subjective, a person’s degree of belief based on judgement and experience; and axiomatic (Kolmogorov), under which 0 ≤ P(A) ≤ 1, P(S) = 1 and the probability of a union of mutually exclusive events is the sum of their probabilities."),
             table("Three approaches", ["Approach", "Based on", "Example"], [
                 ["Classical", "Equally likely outcomes, known in advance", "P(six on a fair die) = 1/6"],
                 ["Relative frequency", "Observed results of many trials", "120 claims in 10,000 policies: P ≈ 0.012"],
@@ -83,8 +83,8 @@ CHAPTER = chapter(
         concept(
             "laws-of-probability-and-bayes", "Addition, multiplication and Bayes’ theorem",
             why("A factory buys the same part from two suppliers. A defective part turns up on the line. Which supplier most likely made it? Answering needs the rules for combining probabilities."),
-            defn("The addition law finds the chance of either event; the multiplication law the chance of both; Bayes’ theorem updates a probability after new evidence.",
-                 "Addition: P(A ∪ B) = P(A) + P(B) − P(A ∩ B). Multiplication: P(A ∩ B) = P(A) × P(B | A); for independent events P(A ∩ B) = P(A) × P(B). Bayes: P(A | D) = P(A)P(D | A) ÷ Σ P(Aᵢ)P(D | Aᵢ)."),
+            defn("The addition law gives the probability that at least one of two events occurs, the multiplication law gives the probability that both occur, and Bayes’ theorem revises a probability in the light of new evidence.",
+                 "The addition law states that P(A ∪ B) = P(A) + P(B) − P(A ∩ B), the last term being zero for mutually exclusive events; the multiplication law states that P(A ∩ B) = P(A) × P(B | A), which reduces to P(A) × P(B) for independent events. Bayes’ theorem gives the revised (posterior) probability of an event Aₖ, one of a set of mutually exclusive and exhaustive events, after evidence D is observed: P(Aₖ | D) = P(Aₖ)P(D | Aₖ) ÷ Σ P(Aᵢ)P(D | Aᵢ)."),
             b("Addition.", "From a pack of 52 cards, P(king or heart) = 4/52 + 13/52 − 1/52 = 16/52 = <b>4/13</b>. The king of hearts is subtracted once because it was counted twice."),
             b("Multiplication.", "Two independent machines each work with probability 0.9. P(both work) = 0.9 × 0.9 = 0.81."),
             b("Bayes.", "Machine A makes 60% of output with 2% defective; B makes 40% with 5% defective."),
@@ -124,8 +124,8 @@ CHAPTER = chapter(
         concept(
             "binomial-poisson-and-normal", "Binomial, Poisson and normal distributions",
             why("A call centre wants to know how often more than five calls arrive in a minute. A quality inspector asks how many of 20 bulbs will be faulty. A packing line wants the share of packets under 490 g. Each question fits a standard distribution."),
-            defn("A probability distribution lists every possible value of a random variable and its probability.",
-                 "Binomial: P(X = x) = ⁿCₓ pˣ qⁿ⁻ˣ, mean np, variance npq. Poisson: P(X = x) = e^(−m) mˣ ÷ x!, mean = variance = m. Normal: a continuous, symmetric, bell-shaped distribution with mean μ and SD σ; Z = (X − μ) ÷ σ converts it to the standard normal N(0, 1)."),
+            defn("A probability distribution shows the probabilities with which a random variable takes its possible values; the binomial and Poisson distributions count events, while the normal distribution describes measurements that cluster symmetrically around a mean.",
+                 "The binomial distribution is the discrete distribution of the number of successes in n independent trials with a constant probability of success p: P(X = x) = ⁿCₓ pˣ qⁿ⁻ˣ, with mean np and variance npq (q = 1 − p); the Poisson distribution is the discrete distribution of the number of occurrences of a rare event in a fixed interval of time or space: P(X = x) = e^(−m) mˣ ÷ x!, with mean = variance = m. The normal distribution is the continuous, symmetric, bell-shaped distribution defined by its mean μ and standard deviation σ, which the transformation Z = (X − μ) ÷ σ converts to the standard normal distribution N(0, 1)."),
             table("Three distributions", ["", "Binomial", "Poisson", "Normal"], [
                 ["Type", "Discrete", "Discrete", "Continuous"],
                 ["Use", "Fixed n trials, success or failure", "Rare events in a fixed time or space", "Measurements that cluster round a mean"],

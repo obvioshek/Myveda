@@ -45,8 +45,8 @@ CHAPTER = chapter(
         concept(
             "critical-path-method", "Networks, the critical path and float",
             why("A firm is opening a new showroom: lease, interiors, staff hiring, stock, launch. Some tasks can run side by side; others must wait. The owner wants to know the earliest opening date and which tasks cannot slip."),
-            defn("The critical path is the longest chain of dependent activities; it sets the shortest time in which the project can finish.",
-                 "The Critical Path Method (CPM), developed at DuPont in the late 1950s, models a project as a network of activities with known durations. A forward pass gives earliest start and finish (ES, EF); a backward pass gives latest start and finish (LS, LF). Total float = LS − ES; activities with zero total float form the critical path."),
+            defn("The critical path is the longest chain of dependent activities in a project network; its length is the shortest time in which the project can be completed.",
+                 "The Critical Path Method (CPM), developed at DuPont in the late 1950s, is a network-based project scheduling technique for activities with known (deterministic) durations, in which a forward pass gives the earliest start and finish times (ES, EF) and a backward pass the latest start and finish times (LS, LF). Total float is LS − ES (or LF − EF), and the activities with zero total float form the critical path, the longest path through the network, whose length is the minimum project duration."),
             net,
             table("Forward and backward pass (days)", ["Activity", "Duration", "ES", "EF", "LS", "LF", "Total float"],
                   [[a, str(acts[a][0]), str(ES[a]), str(EF[a]), str(LS[a]), str(LF[a]), str(TF[a])] for a in "ABCDE"]),
@@ -86,8 +86,8 @@ CHAPTER = chapter(
         concept(
             "pert-time-estimates", "PERT and three time estimates",
             why("A software team cannot say exactly how long a new feature will take. It might be 4 days if all goes well, 6 days most likely, or 14 days if things go wrong. A plan needs to work with that uncertainty."),
-            defn("PERT plans projects whose activity times are uncertain, using three estimates for each activity.",
-                 "The Programme Evaluation and Review Technique (PERT), developed for the US Navy’s Polaris programme in 1958, uses optimistic (tₒ), most likely (tₘ) and pessimistic (tₚ) times. Expected time tₑ = (tₒ + 4tₘ + tₚ) ÷ 6; variance σ² = [(tₚ − tₒ) ÷ 6]². Project variance is the sum of the variances of activities on the critical path."),
+            defn("PERT is a method of planning and scheduling projects whose activity times are uncertain, using three time estimates for each activity.",
+                 "The Programme Evaluation and Review Technique (PERT), developed for the US Navy’s Polaris programme in 1958, is a probabilistic network technique that uses optimistic (tₒ), most likely (tₘ) and pessimistic (tₚ) time estimates for each activity, assuming a beta distribution of activity times. Expected time tₑ = (tₒ + 4tₘ + tₚ) ÷ 6 and variance σ² = [(tₚ − tₒ) ÷ 6]²; project variance is the sum of the variances of the activities on the critical path, and project duration is treated as approximately normally distributed."),
             eq("tₑ = (tₒ + 4tₘ + tₚ) ÷ 6 &nbsp;&nbsp;|&nbsp;&nbsp; σ² = [(tₚ − tₒ) ÷ 6]²"),
             b("Worked example.", f"tₒ = 4, tₘ = 6, tₚ = 14 days. tₑ = (4 + 24 + 14) ÷ 6 = <b>{te:.0f} days</b>; σ² = (10 ÷ 6)² = {var:.2f}. The expected time is above the most likely time because the pessimistic tail is long."),
             table("PERT against CPM", ["", "PERT", "CPM"], [

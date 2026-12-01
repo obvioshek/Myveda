@@ -21,8 +21,8 @@ CHAPTER = chapter(
         concept(
             "structure-of-the-bop", "The accounts in the balance of payments",
             why("Newspapers say India has a large trade deficit, yet its foreign exchange reserves often rise. Both can be true at once, and the balance of payments shows why."),
-            defn("The balance of payments records every economic transaction between a country’s residents and the rest of the world over a period.",
-                 "The BoP is a systematic, double-entry record of a country’s transactions with non-residents over a period, usually a year. It is a flow concept. Under the IMF’s format it has a current account, a capital account and a financial account; because every transaction has two sides, it always balances in accounting terms."),
+            defn("The balance of payments is a country's record of all economic transactions between its residents and the rest of the world over a period, usually a year.",
+                 "The balance of payments is a systematic, double-entry statement of all economic transactions between the residents of a country and non-residents during a given period, usually a year, and is therefore a flow concept. In the IMF's standard presentation it comprises the current account, the capital account and the financial account; because every transaction is entered as both a credit and a debit, the accounts always balance in accounting terms, apart from net errors and omissions."),
             table("The main accounts", ["Account", "Records", "Examples"], [
                 ["Current account", "Goods, services, primary income and transfers", "Exports, IT services, dividends paid abroad, remittances"],
                 ["Capital account", "Capital transfers and non-produced, non-financial assets", "Debt forgiveness, purchase of patents or land rights"],
@@ -72,8 +72,8 @@ CHAPTER = chapter(
         concept(
             "bop-disequilibrium", "Disequilibrium and its correction",
             why("In 1991 India had barely enough foreign exchange to pay for three weeks of imports. Its BoP still “balanced” on paper, yet the country was in crisis. That is what disequilibrium looks like."),
-            defn("BoP disequilibrium is a persistent gap between a country’s autonomous receipts and payments, financed by running down reserves or borrowing.",
-                 "Disequilibrium may be a deficit (payments exceed receipts) or a surplus. Types: cyclical (trade cycles), structural (long-term shifts in demand, technology or resources), short-run, long-run, and exchange-rate disequilibrium (an over- or undervalued currency)."),
+            defn("BoP disequilibrium is a gap between what a country receives from and pays to the rest of the world in its ordinary (autonomous) transactions, which has to be covered by using reserves or borrowing.",
+                 "Balance-of-payments disequilibrium is a situation in which a country's autonomous receipts and payments are unequal, so that accommodating transactions, such as the use of reserves or official borrowing, are needed to close the gap; it takes the form of a deficit when autonomous payments exceed autonomous receipts and a surplus when the reverse holds. By cause and duration it is classified as cyclical (trade cycles), structural (long-term shifts in demand, technology or resource supply), short-run, long-run and exchange-rate disequilibrium (an overvalued or undervalued currency)."),
             table("Causes of disequilibrium", ["Kind", "Causes"], [
                 ["Economic", "Recession abroad, high inflation at home, heavy imports of machinery for development, crop failure, debt servicing, an overvalued currency"],
                 ["Social", "Demonstration effect (copying foreign lifestyles raises imports), changing tastes, population growth"],
@@ -118,8 +118,8 @@ CHAPTER = chapter(
         concept(
             "exchange-rate-regimes", "Exchange-rate regimes, depreciation and devaluation",
             why("The rupee floats but the RBI steps in when it swings. Hong Kong’s dollar is tied tightly to the US dollar. More than twenty European countries share the euro. Each choice trades stability against independence."),
-            defn("An exchange-rate regime is how a country sets the value of its currency, from letting the market decide to giving up its own currency altogether.",
-                 "Regimes range from floating (market-determined) through soft pegs (managed or crawling) and hard pegs (fixed rates, currency boards) to merged currencies (a currency union). Depreciation is a market-driven fall in a floating currency; devaluation is a deliberate official cut in a pegged rate."),
+            defn("An exchange-rate regime is the system by which a country determines the value of its currency, ranging from leaving it to the market to sharing a common currency with other countries.",
+                 "An exchange-rate regime is the set of arrangements by which a country's monetary authority determines the external value of its currency; regimes range from floating (market-determined) through soft pegs (managed or crawling) and hard pegs (fixed rates and currency boards) to merged currencies (a currency union). Depreciation is a market-driven fall in the value of a floating currency, whereas devaluation is a deliberate official reduction in the value of a fixed or pegged currency."),
             table("From flexibility to stability", ["Regime", "How the rate is set", "Policy independence", "Reserves needed", "Example"], [
                 ["Floating", "Supply and demand", "High", "Low", "US dollar"],
                 ["Soft peg (managed float)", "Market, with central bank intervention", "Moderate", "Moderate", "Indian rupee"],

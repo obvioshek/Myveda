@@ -39,8 +39,8 @@ CHAPTER = chapter(
         concept(
             "range-and-quartile-deviation", "Range and quartile deviation",
             why("Two machines both fill 500 g packets on average. One fills between 498 and 502 g; the other between 470 and 530 g. The average hides the difference that matters most to a quality manager."),
-            defn("Dispersion is how widely values scatter around the average. The range is the gap between the largest and smallest values; the quartile deviation is half the spread of the middle 50%.",
-                 "Range R = L − S; coefficient of range = (L − S) ÷ (L + S). Interquartile range = Q₃ − Q₁. Quartile deviation (semi-interquartile range) QD = (Q₃ − Q₁) ÷ 2; coefficient of QD = (Q₃ − Q₁) ÷ (Q₃ + Q₁)."),
+            defn("Dispersion is the extent to which values are spread around their average. The range is the gap between the largest and smallest values, and the quartile deviation is half the spread of the middle 50% of the values.",
+                 "The range is the absolute measure of dispersion given by the difference between the largest (L) and smallest (S) values, R = L − S, and its relative form is the coefficient of range, (L − S) ÷ (L + S). The quartile deviation, or semi-interquartile range, is half the interquartile range Q₃ − Q₁, that is QD = (Q₃ − Q₁) ÷ 2, and its relative form is the coefficient of QD, (Q₃ − Q₁) ÷ (Q₃ + Q₁)."),
             b("Range.", f"For 2, 4, 6, 8 and 10, R = 10 − 2 = {rng}; coefficient of range = 8 ÷ 12 = {coef_range:.3f}."),
             b("Quartile deviation.", f"If Q₁ = 20 and Q₃ = 40, IQR = 20, QD = {qd:.0f}, and coefficient of QD = 20 ÷ 60 = {cqd:.3f}. Q₁ is the (n + 1) ÷ 4-th item and Q₃ the 3(n + 1) ÷ 4-th item of the sorted data."),
             p("A <b>percentile range</b>, such as P₉₀ − P₁₀, measures the spread of the central 80% and is used in income and test-score data."),
@@ -74,8 +74,8 @@ CHAPTER = chapter(
         concept(
             "mean-deviation-and-standard-deviation", "Mean deviation, variance and standard deviation",
             why("A cricket selector wants to know which batsman scores most consistently. Range and quartiles use only a few scores. She needs a measure built from every innings."),
-            defn("Mean deviation averages the distances from the average; standard deviation does the same with squared distances, then takes the square root.",
-                 "Mean deviation MD = Σ|x − A| ÷ n, where A is the mean, median or mode. Variance σ² = Σ(x − x̄)² ÷ n. Standard deviation σ = √variance (Karl Pearson, 1893)."),
+            defn("Mean deviation is the average distance of the values from their average, ignoring signs; variance is the average of the squared distances from the mean, and standard deviation is the square root of the variance.",
+                 "Mean deviation is the arithmetic mean of the absolute deviations of the observations from a central value A (the mean, median or mode): MD = Σ|x − A| ÷ n. Variance is the arithmetic mean of the squared deviations of the observations from their arithmetic mean, σ² = Σ(x − x̄)² ÷ n, and the standard deviation, a term introduced by Karl Pearson, is its positive square root, σ = √[Σ(x − x̄)² ÷ n]."),
             table("Working for 2, 4, 6, 8, 10 (mean 6)", ["x", "x − x̄", "|x − x̄|", "(x − x̄)²"], [
                 [str(x), num(x - m, 0), num(abs(x - m), 0), num((x - m) ** 2, 0)] for x in a
             ] + [["<b>Total</b>", "0", "12", "40"]]),
@@ -119,8 +119,8 @@ CHAPTER = chapter(
         concept(
             "coefficient-of-variation", "Coefficient of variation",
             why("Batsman A averages 50 runs with an SD of 10. Batsman B averages 40 with an SD of 6. A has the larger spread, but also the larger average. Which is more consistent?"),
-            defn("The coefficient of variation is the standard deviation as a percentage of the mean, so spreads of different-sized data can be compared.",
-                 "Coefficient of variation CV = (σ ÷ x̄) × 100. It is a relative, unit-free measure of dispersion (Karl Pearson). The series with the lower CV is more consistent, stable or uniform."),
+            defn("The coefficient of variation is the standard deviation expressed as a percentage of the mean, so that the spread of data with different averages or units can be compared.",
+                 "The coefficient of variation is a relative, unit-free measure of dispersion, introduced by Karl Pearson, that expresses the standard deviation as a percentage of the arithmetic mean: CV = (σ ÷ x̄) × 100, meaningful for data with a positive mean. Of two or more series, the one with the lower CV is the more consistent, stable or uniform."),
             table("Who is more consistent?", ["Batsman", "Mean", "SD", "CV"], [
                 ["A", "50", "10", f"{cv_a:.0f}%"],
                 ["B", "40", "6", f"{cv_b:.0f}%"],

@@ -25,8 +25,8 @@ CHAPTER = chapter(
         concept(
             "facility-location", "Facility location",
             why("A biscuit maker wants a new plant to serve western India. Pune has skilled labour; a town in Gujarat has cheaper land and a tax holiday; a site near Nashik is closer to wheat supplies. The choice will shape its costs for decades."),
-            defn("Facility location is the long-term choice of where to place a plant, warehouse or outlet.",
-                 "Facility location is a strategic decision that fixes a firm’s cost structure, service levels and access to markets, materials and labour. Methods include factor rating, the load-distance method, the centre of gravity method and locational break-even analysis."),
+            defn("Facility location is the long-term decision about where to place a plant, warehouse, office or outlet.",
+                 "Facility location is the strategic, long-term decision on the geographic site of a plant, warehouse or service outlet, which fixes much of a firm’s cost structure, service level and access to markets, materials and labour. Methods for evaluating sites include factor rating, the load-distance method, the centre of gravity method and locational break-even analysis."),
             p("Factors: nearness to raw materials and to customers, labour availability and skills, land and building costs, infrastructure (power, water, roads, ports), government policy and incentives (such as special economic zones and free trade zones), clustering with similar firms, and environmental rules and community acceptance."),
             table("Factor rating for two sites", ["Factor", "Weight", "Site A score", "Site B score"],
                   [[f, f"{w:.2f}", str(a), str(b)] for f, w, a, b in factors]
@@ -65,8 +65,8 @@ CHAPTER = chapter(
         concept(
             "facility-layout", "Facility layout",
             why("In a small engineering workshop, a part travels 400 metres between machines before it is finished. Rearranging the same machines could cut that to 60 metres, along with the waiting, handling and damage."),
-            defn("Layout is the arrangement of machines, workstations and storage inside a facility so work flows smoothly and safely.",
-                 "Facility layout is the physical arrangement of equipment, workstations and space to optimise the flow of materials and people. The main types are process (functional), product (line), fixed-position and cellular (combination) layouts."),
+            defn("Facility layout is the arrangement of machines, workstations and storage within a facility so that work flows smoothly and safely.",
+                 "Facility layout is the physical arrangement of departments, equipment, workstations and storage space within a facility, designed to achieve an efficient flow of materials, people and information. Its main types are the process (functional), product (line), fixed-position and cellular (group technology) layouts, and combined (hybrid) layouts mix features of these."),
             table("Kinds of layout", ["Layout", "Arrangement", "Suits", "Example"], [
                 ["Process (functional)", "Similar machines grouped together", "Low volume, high variety", "Hospital departments, machine shops"],
                 ["Product (line)", "Machines in the sequence of operations", "High volume, standard products", "Car assembly line"],

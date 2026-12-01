@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "mis-and-tps", "Transaction processing and management information systems",
             why("A supermarket chain records lakhs of sales every day at its tills. Its store managers do not want that flood; they want a weekly report showing which products are falling behind. Turning one into the other is what information systems do."),
-            defn("A TPS records routine transactions; an MIS turns that data into regular reports that help managers plan and control.",
-                 "A management information system is an integrated user–machine system of hardware, software, data, people and procedures that collects, processes, stores and distributes information for managerial decision-making. A transaction processing system (TPS) records day-to-day transactions accurately and fast, and supplies the data that higher-level systems use."),
+            defn("A transaction processing system records an organisation's routine transactions; a management information system turns that data into regular reports that help managers plan and control.",
+                 "A management information system is an integrated user–machine system of hardware, software, data, people and procedures that collects, processes, stores and distributes information, chiefly as periodic and exception reports, to support managerial planning, control and decision-making. A transaction processing system (TPS) is the operational-level system that records and processes an organisation's routine day-to-day transactions accurately and promptly and supplies the data used by higher-level systems."),
             flow(["TPS data|sales, payroll", "Summarise|and analyse", "MIS reports|weekly, exceptions", "Better|decisions"],
                  "From transaction data to decisions", "The TPS feeds the MIS, which turns raw transactions into reports for managers."),
             table("Parts and qualities of an MIS", ["Aspect", "Content"], [
@@ -50,8 +50,8 @@ CHAPTER = chapter(
         concept(
             "decision-support-systems", "Decision levels, DSS and EIS",
             why("A bank teller follows rules to process a deposit. A branch manager decides how to staff the counters next month. The CEO decides whether to enter a new state. Each needs a different kind of information system."),
-            defn("Decisions range from structured to unstructured as one moves up the management levels; DSS and EIS support the harder decisions at higher levels.",
-                 "A decision support system (DSS) is an interactive system that combines data, analytical models and the user’s judgement to support semi-structured and unstructured decisions. An executive information system (EIS) gives senior managers a quick view of key indicators."),
+            defn("Decisions range from structured to unstructured as one moves up the levels of management; a DSS and an EIS are computer systems that support the harder, less routine decisions at the higher levels.",
+                 "A decision support system (DSS) is an interactive computer-based system that combines data, analytical models and the user's judgement to support, rather than replace, managers in making semi-structured and unstructured decisions. An executive information system (EIS) is a system for senior managers that presents key internal and external performance indicators in summarised, readily accessible form, usually with drill-down, to support strategic decisions."),
             table("Levels and decisions", ["Level", "Decision type", "Example", "System"], [
                 ["Operational", "Structured: routine, rule-based", "Approve a standard loan", "TPS"],
                 ["Tactical", "Semi-structured", "Allocate a department’s budget", "MIS, DSS"],
@@ -95,8 +95,8 @@ CHAPTER = chapter(
         concept(
             "ai-and-big-data", "Artificial intelligence and big data",
             why("An e-commerce firm records every click, search and return by crores of users. No spreadsheet can hold it, and no analyst can read it. Big data tools store it; AI finds patterns in it."),
-            defn("Big data are data sets too large, fast or varied for traditional tools; AI is software that performs tasks needing human-like intelligence, such as learning and prediction.",
-                 "Big data is commonly defined by its Vs: volume (sheer size), velocity (speed of arrival), variety (structured and unstructured forms) and veracity (reliability); value is often added. Artificial intelligence enables machines to learn from data, recognise patterns, make predictions and support or automate decisions."),
+            defn("Big data are data sets too large, fast-moving or varied for traditional tools to handle; artificial intelligence is software that performs tasks normally needing human intelligence, such as learning, recognising patterns and making predictions.",
+                 "Big data are data sets whose volume (size), velocity (speed of generation and arrival) and variety (structured and unstructured forms) exceed the capacity of conventional database tools to capture, store and analyse; veracity (uncertain reliability) and value are often added as further characteristics. Artificial intelligence is the branch of computing concerned with systems that perform tasks normally requiring human intelligence, such as learning from data, recognising patterns, making predictions and supporting or automating decisions."),
             table("The Vs of big data", ["V", "Meaning", "Example"], [
                 ["Volume", "Huge quantity", "Billions of UPI transactions a month"],
                 ["Velocity", "Arrives fast, often in real time", "Sensor data from machines"],

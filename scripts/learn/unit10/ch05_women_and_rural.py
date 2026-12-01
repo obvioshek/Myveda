@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "women-entrepreneurship", "Women entrepreneurs and their barriers",
             why("Women are nearly half of India’s population but own a far smaller share of its enterprises, and those they own are mostly very small. Understanding the gap is the first step to closing it."),
-            defn("A woman entrepreneur is a woman, or a group of women, who starts, organises and runs a business venture.",
-                 "An older Government of India definition treats an enterprise as owned by women if a woman or women hold at least 51% of the capital and give at least 51% of its jobs to women; the employment condition is widely criticised. In the Schumpeterian view, women entrepreneurs are innovators who create, adapt or improve business ideas."),
+            defn("A woman entrepreneur is a woman, or a group of women, who starts, organises and runs a business enterprise.",
+                 "A woman entrepreneur is a woman, or a group of women, who initiates, organises and operates a business enterprise. Under an older Government of India definition, a women’s enterprise is one owned and controlled by women holding a minimum financial interest of 51% of the capital and giving at least 51% of the employment it generates to women; the employment condition has been widely criticised."),
             b("The picture in India.", "Women are about 48% of the population, but their share in paid work and enterprise ownership is much lower. In the World Economic Forum’s Global Gender Gap Report 2024, India ranked 129th of 146 countries. Women hold a larger share of senior management roles in Indian firms than many expect, but few lead large companies."),
             table("Some prominent women entrepreneurs", ["Entrepreneur", "Enterprise"], [
                 ["Kiran Mazumdar-Shaw", "Biocon (biotechnology)"],
@@ -62,8 +62,8 @@ CHAPTER = chapter(
         concept(
             "support-for-women-entrepreneurs", "Schemes for women entrepreneurs",
             why("A woman in Indore wants ₹3 lakh to expand her tailoring unit but has no property to pledge. Several government schemes were designed for exactly her case."),
-            defn("Government and bank schemes offer women entrepreneurs credit, subsidies, training and networks.",
-                 "Key schemes include the Women Entrepreneurship Platform (NITI Aayog), Pradhan Mantri MUDRA Yojana (collateral-free micro-loans), TREAD, Mahila Udyam Nidhi and bank schemes such as Cent Kalyani, along with Stand-Up India."),
+            defn("Schemes for women entrepreneurs are government and bank programmes that give women-run businesses easier credit, subsidies or grants, training and access to networks.",
+                 "Support schemes for women entrepreneurs are government and bank programmes that provide credit, subsidies or grants, training and networking to enterprises owned or run by women. They include the Women Entrepreneurship Platform (NITI Aayog), Pradhan Mantri MUDRA Yojana (collateral-free micro-loans), TREAD, Mahila Udyam Nidhi, Stand-Up India and bank schemes such as Cent Kalyani."),
             table("Main schemes", ["Scheme", "What it offers"], [
                 ["Women Entrepreneurship Platform (WEP)", "Three pillars: Iccha Shakti (motivation), Gyaan Shakti (knowledge), Karma Shakti (practical support)"],
                 ["MUDRA Yojana (2015)", "Shishu up to ₹50,000; Kishor ₹50,000–₹5 lakh; Tarun ₹5–10 lakh (Tarun Plus up to ₹20 lakh for repeat borrowers who repaid)"],
@@ -103,8 +103,8 @@ CHAPTER = chapter(
         concept(
             "rural-entrepreneurship", "Rural entrepreneurship",
             why("In many villages, most families depend on one or two crops. A bad monsoon hits everyone at once, and young people leave for city jobs. Rural enterprises in food processing, crafts and repairs spread the risk and keep incomes local."),
-            defn("Rural entrepreneurship is the setting up of enterprises in rural areas that use local resources to create jobs and income.",
-                 "Rural entrepreneurship establishes industrial and business units in rural areas, using local resources and labour, to diversify livelihoods, reduce migration and promote balanced regional development. The Khadi and Village Industries Commission (KVIC) promotes small, labour-intensive rural industries."),
+            defn("Rural entrepreneurship is the setting up of businesses in villages and small towns that use local materials and workers to create jobs and income there.",
+                 "Rural entrepreneurship is entrepreneurial activity that establishes industrial and business units in rural areas, using predominantly local resources and labour, in order to diversify rural livelihoods, reduce migration to cities and promote balanced regional development. In India it is promoted chiefly through the Khadi and Village Industries Commission (KVIC), which supports small, labour-intensive village industries."),
             table("KVIC categories of rural industry", ["Category", "Examples"], [
                 ["Mineral-based", "Stone crushing, cement products"],
                 ["Forest-based", "Bamboo crafts, honey"],

@@ -46,8 +46,8 @@ CHAPTER = chapter(
         concept(
             "payback-and-arr", "Payback period and accounting rate of return",
             why("A manufacturer can buy a ₹1 lakh machine. The owner asks two simple questions: how soon will I get my money back, and what profit does it earn on what I put in? The two oldest methods answer exactly these."),
-            defn("Payback counts the years needed to recover the cost; ARR expresses average accounting profit as a percentage of the money invested.",
-                 "Capital budgeting is the process of evaluating and selecting long-term investment projects. The payback period is the time needed for cash inflows to recover the initial investment. The accounting rate of return = average annual profit after depreciation ÷ average investment × 100."),
+            defn("The payback period is the number of years a project takes to earn back its cost; the accounting rate of return is its average yearly accounting profit as a percentage of the money invested.",
+                 "The payback period is the time required for a project’s cumulative net cash inflows to recover its initial investment; the accounting rate of return is the average annual accounting profit after depreciation and tax expressed as a percentage of the average investment (ARR = average annual profit ÷ average investment × 100). Both are non-discounting capital budgeting techniques, as they ignore the time value of money."),
             EXAMPLE,
             b("Payback.", f"After 2 years the machine has returned ₹70,000. The remaining ₹30,000 comes from year 3’s ₹50,000, which takes 30 ÷ 50 = 0.6 of a year. Payback = <b>{payback} years</b>."),
             b("ARR.", f"Depreciation is ₹1,00,000 ÷ 4 = ₹25,000 a year, so yearly profits are ₹5,000, ₹15,000, ₹25,000 and −₹5,000. Average profit = ₹10,000. Average investment = (₹1,00,000 + 0) ÷ 2 = ₹50,000. ARR = 10,000 ÷ 50,000 = <b>{arr:.0f}%</b>."),
@@ -88,8 +88,8 @@ CHAPTER = chapter(
         concept(
             "npv-and-discounted-payback", "Net present value and discounted payback",
             why("The machine returns ₹1,40,000 in total on a ₹1,00,000 cost. But ₹20,000 arriving in year 4 is worth less than ₹20,000 today. The firm needs to know what the project adds after allowing for when the money arrives."),
-            defn("NPV is what a project is worth today after paying for itself and the cost of the money tied up in it.",
-                 "Net present value NPV = Σ CFₜ ÷ (1 + r)ᵗ − I₀, where r is the cost of capital. Accept if NPV &gt; 0, reject if NPV &lt; 0. The discounted payback period is the time needed for discounted cash inflows to recover the investment."),
+            defn("Net present value is the amount by which the present value of a project’s future cash inflows exceeds its cost; discounted payback is the time a project takes to earn back its cost when each inflow is first converted to its value today.",
+                 "Net present value is the sum of the present values of a project’s expected net cash flows, discounted at the cost of capital r, less the initial investment: NPV = Σ CFₜ ÷ (1 + r)ᵗ − I₀; a project is accepted if NPV &gt; 0 and rejected if NPV &lt; 0. The discounted payback period is the time required for a project’s cumulative discounted cash inflows to recover its initial investment."),
             EXAMPLE,
             table("Present values at 10%", ["Year", "Cash inflow", "Factor at 10%", "Present value", "Cumulative PV"], pv_rows),
             eq(f"NPV = {inr(sum(pv))} − {inr(I)} = <b>{inr(npv)}</b>"),
@@ -124,8 +124,8 @@ CHAPTER = chapter(
         concept(
             "irr-and-profitability-index", "IRR and the profitability index",
             why("A board member does not want a rupee figure. She asks, “What rate of return does this machine earn?” Another wants to know how much value each rupee invested creates. IRR and the profitability index answer these."),
-            defn("IRR is the rate a project earns; the profitability index is the present value returned per rupee invested.",
-                 "The internal rate of return is the discount rate at which NPV = 0, that is, PV of inflows = initial investment. Accept if IRR &gt; cost of capital. Profitability index PI = PV of inflows ÷ initial investment; accept if PI &gt; 1."),
+            defn("The internal rate of return is the rate of return at which a project just breaks even in today’s money; the profitability index is the present value a project returns for each rupee invested.",
+                 "The internal rate of return is the discount rate at which the present value of a project’s cash inflows equals its initial investment, so that NPV = 0; a project is accepted if IRR &gt; cost of capital. The profitability index is the ratio of the present value of cash inflows to the initial investment (PI = PV of inflows ÷ initial investment); a project is accepted if PI &gt; 1."),
             EXAMPLE,
             p(f"<b>IRR.</b> Try rates until the NPV is zero. At 10% NPV is {inr(npv)}; at 16% it turns negative. Solving gives IRR ≈ <b>{irr:.1f}%</b>, above the 10% cost of capital, so accept."),
             p(f"<b>PI.</b> PI = {inr(sum(pv))} ÷ {inr(I)} = <b>{pi:.2f}</b>. Each rupee invested returns ₹{pi:.2f} in present value."),

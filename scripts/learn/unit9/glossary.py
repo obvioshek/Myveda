@@ -56,10 +56,10 @@ _WHERE = {t: s for s, ts in CHAPTERS.items() for t in ts}
 
 DROP = set()
 ADD = [
-    ("Most-favoured-nation (MFN) Treatment", "The WTO principle that a trade advantage given to one member must be given to all members."),
-    ("National Treatment", "The WTO principle that imported goods, once inside a country, must be treated no worse than locally made goods."),
-    ("Impossible Trinity", "A country cannot have a fixed exchange rate, free capital movement and an independent monetary policy all at once."),
-    ("Documents against Acceptance (D/A)", "A payment term under which shipping documents are released when the importer accepts a bill of exchange payable at a later date."),
+    ("Most-favoured-nation (MFN) Treatment", "The WTO non-discrimination principle requiring that any trade advantage a member grants to one country be extended immediately and unconditionally to all other members."),
+    ("National Treatment", "The WTO non-discrimination principle requiring that imported goods, services and intellectual property, once inside a market, be treated no less favourably than their domestic equivalents."),
+    ("Impossible Trinity", "The proposition that a country cannot simultaneously maintain a fixed exchange rate, free movement of capital and an independent monetary policy, and must give up at least one."),
+    ("Documents against Acceptance (D/A)", "A documentary collection term under which the shipping documents are released to the importer on acceptance of a bill of exchange payable at a future date."),
 ]
 _WHERE.update({"Most-favoured-nation (MFN) Treatment": "world-trade-organization", "National Treatment": "world-trade-organization",
                "Impossible Trinity": "balance-of-payments", "Documents against Acceptance (D/A)": "export-import-procedures"})
@@ -74,22 +74,22 @@ for k, v in RENAME.items():
         _WHERE[v] = _WHERE[k]
 
 FIX = {
-    "Porter’s National Competitive Advantage (Diamond Model)": "Michael Porter’s 1990 theory that national competitiveness rests on factor conditions, demand conditions, related and supporting industries, and firm strategy, structure and rivalry.",
-    "Vs of Big Data": "The features that define big data: volume, velocity, variety and veracity, with value often added.",
-    "Conglomerate FDI": "Investment abroad in a business unrelated to the investor’s existing business at home, usually to diversify.",
-    "International Companies": "Firms that extend home-country products and know-how to foreign markets with little adaptation, keeping key decisions at headquarters.",
-    "Multinational Corporations (MNCs)": "In Bartlett and Ghoshal’s sense, firms whose fairly independent national subsidiaries adapt products and strategies to each local market (multi-domestic).",
-    "Global Companies": "Firms that sell standardised products worldwide with central control, treating the world as one market, as Coca-Cola largely does.",
-    "Transnational Companies (TNCs)": "Firms that seek global efficiency and local responsiveness at once, sharing knowledge across a network of units.",
-    "Big Data": "Data sets too large, fast-moving or varied for traditional tools, analysed to find patterns and insights.",
-    "Management Levels and Decision Types": "Operational managers take structured (routine) decisions, tactical managers semi-structured ones, and strategic managers unstructured ones.",
-    "International Monetary Fund (IMF)": "The body planned at Bretton Woods (1944), set up in 1945 and operating from 1947 in Washington, D.C., to promote monetary stability and give temporary BoP support.",
-    "World Bank Group": "Five institutions (IBRD, IDA, IFC, MIGA, ICSID), founded from 1944 and based in Washington, D.C., that finance development and poverty reduction.",
-    "World Trade Organization (WTO)": "The permanent body, set up in 1995 in Geneva, that sets rules for trade in goods, services and intellectual property and settles disputes between members.",
-    "UNCTAD": "The UN Conference on Trade and Development, set up in 1964 in Geneva, which works on trade, investment and development for developing countries.",
-    "Artificial Intelligence (AI)": "Software that performs tasks needing human-like intelligence, such as learning, prediction and decision-making.",
-    "Foreign Direct Investment (FDI)": "Cross-border investment that gives a lasting interest and significant influence over an enterprise abroad, usually 10% or more of voting power.",
-    "Foreign Portfolio Investment (FPI)": "Investment in foreign shares, bonds and funds without management control; more liquid and more volatile than FDI.",
+    "Porter’s National Competitive Advantage (Diamond Model)": "Michael Porter's 1990 theory that a nation's competitive advantage in an industry rests on factor conditions, demand conditions, related and supporting industries, and firm strategy, structure and rivalry.",
+    "Vs of Big Data": "The characteristics used to define big data: volume, velocity and variety, together with veracity and, often, value.",
+    "Conglomerate FDI": "Foreign direct investment in a business unrelated to the investor's existing activities at home, usually undertaken to diversify risk or enter new industries.",
+    "International Companies": "Firms that exploit home-country products and know-how in foreign markets with little local adaptation, keeping key decisions and innovation at headquarters.",
+    "Multinational Corporations (MNCs)": "In Bartlett and Ghoshal's sense, firms whose largely independent national subsidiaries adapt products and strategies to each local market, giving priority to local responsiveness (a multi-domestic strategy).",
+    "Global Companies": "Firms that treat the world as a single market, selling largely standardised products worldwide under centralised control in order to maximise global efficiency.",
+    "Transnational Companies (TNCs)": "Firms that pursue global efficiency, local responsiveness and worldwide learning at the same time, through an integrated network of interdependent units that share knowledge.",
+    "Big Data": "Data sets so large, fast-moving or varied that conventional database tools cannot capture, store and analyse them, so specialised methods are used to extract patterns and insights.",
+    "Management Levels and Decision Types": "The classification linking management levels to decision types: operational managers make structured decisions, tactical managers semi-structured ones and strategic managers unstructured ones.",
+    "International Monetary Fund (IMF)": "An intergovernmental institution, conceived at Bretton Woods in 1944 and based in Washington, D.C., that promotes international monetary co-operation and lends to members with balance-of-payments difficulties.",
+    "World Bank Group": "A family of five international institutions (IBRD, IDA, IFC, MIGA and ICSID), based in Washington, D.C., that provide finance, guarantees, insurance and advice for development and poverty reduction.",
+    "World Trade Organization (WTO)": "The permanent intergovernmental organisation, established in 1995 and based in Geneva, that administers multilateral trade rules on goods, services and intellectual property and settles disputes between members.",
+    "UNCTAD": "The United Nations Conference on Trade and Development, a permanent UN intergovernmental body established in 1964 and based in Geneva, that works on trade, investment and development for developing countries.",
+    "Artificial Intelligence (AI)": "The branch of computing concerned with systems that perform tasks normally requiring human intelligence, such as learning from data, recognising patterns, making predictions and supporting or automating decisions.",
+    "Foreign Direct Investment (FDI)": "Cross-border investment by which an investor acquires a lasting interest in, and significant influence over the management of, an enterprise abroad, conventionally 10% or more of voting power.",
+    "Foreign Portfolio Investment (FPI)": "Cross-border investment in foreign shares, bonds and fund units that confers no management control; it is more liquid and more volatile than FDI.",
 }
 
 

@@ -34,8 +34,8 @@ CHAPTER = chapter(
         concept(
             "time-preference-for-money", "Time preference for money",
             why("A customer offers to pay you ₹1,00,000 today or ₹1,00,000 a year from now. Almost everyone takes the money today. The reasons behind that choice are the base of all of finance."),
-            defn("Money in hand now is worth more than the same amount later, because it can earn, it holds its buying power, and it is certain.",
-                 "Time preference for money is the preference of individuals and firms for present money over an equal sum of future money, arising from investment opportunities, inflation, uncertainty of the future and the wish for present consumption."),
+            defn("Time preference for money is the preference for a sum of money now over the same sum later, because money now can be invested, keeps its buying power, is certain and can be spent at once.",
+                 "Time preference for money is the preference of individuals and firms for a given sum of money at present over an equal sum receivable in the future, arising from investment opportunities, inflation, uncertainty of future receipts and the desire for present consumption."),
             p("There are four reasons for the preference."),
             table("Reasons for preferring money today", ["Reason", "What it means", "Example"], [
                 ["Investment opportunity", "Money received now can be invested and earn a return", "₹1,00,000 in a 7% fixed deposit becomes ₹1,07,000 in a year"],
@@ -74,8 +74,8 @@ CHAPTER = chapter(
         concept(
             "compounding-and-discounting", "Compounding and discounting",
             why("A parent wants to know what ₹1,00,000 saved today will grow to by the time a child starts college. A lender wants to know what a payment due in three years is worth now. Both need the same tool, run in opposite directions."),
-            defn("Compounding finds what money today will grow to; discounting finds what future money is worth today.",
-                 "Future value FV = PV × (1 + r)ⁿ and present value PV = FV ÷ (1 + r)ⁿ, where r is the rate per period and n the number of periods. Discounting is the reverse of compounding."),
+            defn("Compounding is working out what a sum of money today will grow to in future; discounting is working out what a sum due in future is worth today.",
+                 "Compounding is the process of finding the future value of a present sum when interest is earned on both the principal and the interest already accumulated: FV = PV × (1 + r)ⁿ. Discounting is the inverse process of finding the present value of a future sum: PV = FV ÷ (1 + r)ⁿ, where r is the interest rate per period and n the number of periods."),
             fig_tvm,
             b("Compounding.", f"₹1,00,000 invested at 8% a year for 5 years grows to ₹1,00,000 × (1.08)⁵ = {inr(fv5)}. Interest earns interest, so the growth speeds up over time."),
             b("Discounting.", f"₹2,00,000 due in 3 years, at a 10% discount rate, is worth ₹2,00,000 ÷ (1.10)³ = {inr(pv3)} today."),
@@ -112,8 +112,8 @@ CHAPTER = chapter(
         concept(
             "types-of-return", "Kinds of return",
             why("A fixed deposit pays 8%, but prices rise 6% a year. A share is expected to return 13% while a government bond pays 7%. To compare these offers you need to know which kind of return each figure is."),
-            defn("Return is what an investment earns, measured as a share of what was put in.",
-                 "Return is the gain on an investment over a period, made up of income (interest or dividend) and the change in its price (capital gain or loss), expressed as a percentage of the amount invested."),
+            defn("Return is what an investment earns over a period, from income and any change in its price, shown as a percentage of the amount invested.",
+                 "Return is the total gain or loss on an investment over a period, comprising income received (interest or dividend) and the change in the investment’s market value (capital gain or loss), expressed as a percentage of the amount invested at the start of the period. It may be measured as simple or compound and as nominal or real, and the return investors require equals the risk-free return plus a risk premium."),
             table("Kinds of return", ["Kind", "Meaning", "Example"], [
                 ["Simple", "Interest only on the original sum", f"₹1,000 at 10% for 3 years grows to {inr(simple)}"],
                 ["Compound", "Interest on the sum plus earlier interest", f"₹1,000 at 10% for 3 years grows to {inr(comp)}"],

@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "framework-and-export-procedure", "The legal framework and the export procedure",
             why("A handloom co-operative in Kerala receives its first order from a buyer in Dubai. Before a single sari ships, it needs a code, a contract, finance, inspection, customs clearance and a way to make sure it gets paid."),
-            defn("Exporting follows a legal framework and a sequence of steps that move goods, documents and money between seller and buyer.",
-                 "In India, foreign trade is governed by the Foreign Trade (Development and Regulation) Act, 1992. The Directorate General of Foreign Trade (DGFT) implements the Foreign Trade Policy and issues the Importer Exporter Code (IEC), which is needed for most export and import transactions."),
+            defn("The export procedure is the legally governed series of steps, from finding a buyer to receiving payment, by which goods, documents and money pass between an exporter and a foreign buyer.",
+                 "The export procedure is the prescribed sequence of commercial, regulatory, logistical and financial steps by which an exporter secures and confirms an order, obtains clearances, ships the goods and realises payment. In India it operates under the Foreign Trade (Development and Regulation) Act, 1992, and the Foreign Trade Policy administered by the Directorate General of Foreign Trade (DGFT), which issues the Importer Exporter Code (IEC) required for most export and import transactions."),
             flow(["Research|and buyer", "Register|IEC, licences", "Contract|price, terms", "Finance and|production", "Customs and|shipment", "Documents|and payment"],
                  "Six steps of the export procedure", "The export procedure, from finding a buyer to collecting payment.", w=700, box_h=58),
             ol([
@@ -56,8 +56,8 @@ CHAPTER = chapter(
         concept(
             "import-procedure", "The import procedure",
             why("A Chennai hospital orders a scanner from Germany. It must find a supplier, check whether the item needs a licence, arrange foreign exchange, open a letter of credit, collect documents and clear customs before the scanner reaches the ward."),
-            defn("The import procedure takes goods from a foreign supplier through payment and customs into the importer’s hands.",
-                 "Importing involves a trade enquiry, any licence needed for restricted goods, arranging foreign exchange through an authorised dealer bank, placing the order, opening a letter of credit, receiving shipment advice, retiring documents against payment or acceptance, and clearing customs by filing a bill of entry and paying duty."),
+            defn("The import procedure is the sequence of steps by which goods ordered from a foreign supplier are paid for, cleared through customs and delivered to the importer.",
+                 "The import procedure is the prescribed sequence of steps by which an importer obtains goods from a foreign supplier: a trade enquiry, an import licence where the goods are restricted, arrangement of foreign exchange through an authorised dealer bank, placing the order, opening a letter of credit, receipt of shipment advice, retirement of the shipping documents against payment or acceptance, and customs clearance by filing a bill of entry and paying the applicable duty."),
             flow(["Enquiry", "Licence|if needed", "Forex|and order", "Letter of|credit", "Shipment|advice", "Retire|documents", "Customs|bill of entry"],
                  "Seven steps of the import procedure", "The import procedure ends with the bill of entry and payment of customs duty.", w=700, box_h=58),
             table("Payment terms, safest first for the exporter", ["Term", "How it works"], [
@@ -98,8 +98,8 @@ CHAPTER = chapter(
         concept(
             "export-import-documents", "The essential documents",
             why("A consignment of spices is held at Rotterdam because the certificate of origin is missing. The goods are fine; one document is not. Trade runs on paper, or its electronic equivalent."),
-            defn("Trade documents describe the goods, prove shipment and insurance, certify origin and quality, and allow customs clearance and payment.",
-                 "The main export documents are the commercial invoice, bill of lading, consular invoice, certificate of origin, inspection certificate, insurance certificate, packing list and export licence (where needed), together with the shipping bill and mate’s receipt."),
+            defn("Trade documents are the papers that describe the goods, prove their shipment, insurance, origin and quality, and allow customs clearance and payment.",
+                 "Export–import documents are the commercial, transport, regulatory and financial instruments that describe a consignment, evidence its shipment, insurance, origin and quality, and enable customs clearance and payment; the principal ones are the commercial invoice, packing list, shipping bill, mate's receipt, bill of lading, certificate of origin, consular invoice, inspection certificate, insurance certificate and, for restricted goods, an export licence."),
             table("Key documents", ["Document", "Purpose"], [
                 ["Pro forma invoice", "A quotation sent before the order, stating price and terms"],
                 ["Commercial invoice", "The seller’s bill: goods, price and terms of sale"],

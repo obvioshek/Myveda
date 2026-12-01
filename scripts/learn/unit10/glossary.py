@@ -51,10 +51,10 @@ _WHERE = {t: s for s, ts in CHAPTERS.items() for t in ts}
 
 DROP = {"LMROP", "Prominent Women Entrepreneurs in India", "Types of Entrepreneurs (Personality-based)", "Feasibility vs Marketing Plan"}
 ADD = [
-    ("Need for Achievement (n-Ach)", "David McClelland’s concept: a strong drive to excel and meet challenging goals, which he linked to entrepreneurial behaviour."),
-    ("Creative Destruction", "Schumpeter’s term for the way new products and firms replace old ones, driving economic development."),
-    ("Stand-Up India", "A 2016 scheme for bank loans of ₹10 lakh to ₹1 crore to women and SC/ST entrepreneurs for new enterprises."),
-    ("Opportunist, Enabler, Advocate and Producer", "Wolcott and Lippitz’s four models of corporate entrepreneurship, formed by combining focused or diffused ownership with dedicated or ad hoc resources."),
+    ("Need for Achievement (n-Ach)", "A motive, identified by David McClelland, consisting of a strong drive to excel and meet challenging goals, which he linked to entrepreneurial behaviour."),
+    ("Creative Destruction", "Schumpeter's term for the process by which innovations displace existing products, methods and firms, destroying old economic structures while creating new ones and so driving development."),
+    ("Stand-Up India", "A 2016 scheme facilitating bank loans of ₹10 lakh to ₹1 crore to women and SC/ST entrepreneurs for setting up new enterprises."),
+    ("Opportunist, Enabler, Advocate and Producer", "The four models of corporate entrepreneurship identified by Wolcott and Lippitz, formed by combining focused or diffused organisational ownership with dedicated or ad hoc resource authority."),
 ]
 _WHERE.update({"Need for Achievement (n-Ach)": "theories-of-entrepreneurship", "Creative Destruction": "theories-of-entrepreneurship",
                "Stand-Up India": "women-and-rural-entrepreneurship", "Opportunist, Enabler, Advocate and Producer": "intrapreneurship"})
@@ -70,19 +70,19 @@ for k, v in RENAME.items():
         _WHERE[v] = _WHERE[k]
 
 FIX = {
-    "Bharatiya Mahila Bank Loan": "Business loans for women from the Bharatiya Mahila Bank, set up in 2013 and merged into the State Bank of India in 2017.",
-    "MUDRA Yojana": "A 2015 scheme of collateral-free micro-loans: Shishu up to ₹50,000, Kishor ₹50,000–₹5 lakh, Tarun ₹5–10 lakh, and Tarun Plus up to ₹20 lakh for repeat borrowers.",
-    "MSMEs": "Micro, small and medium enterprises, classified under the MSMED Act, 2006 by investment and turnover (from 2025: micro up to ₹2.5 crore and ₹10 crore).",
-    "RBI Criteria for Sickness (Historical)": "Older criteria for a sick small unit: running for at least two years, a loan overdue for over a year, and net worth eroded by 50% or more.",
-    "CLCSS": "Credit Linked Capital Subsidy Scheme, which gave small units a capital subsidy to upgrade their technology.",
-    "ICICI": "Industrial Credit and Investment Corporation of India, set up in 1955 to finance private industry; it became ICICI Bank in 2002.",
-    "IDBI": "Industrial Development Bank of India, formed in 1964 for industrial term finance and refinance; it later became a commercial bank.",
-    "IFCI": "Industrial Finance Corporation of India, set up in 1948, India’s first development finance institution for industry.",
-    "Hagen’s Theory of Entrepreneurship": "Everett Hagen’s view that a group that loses status respect, feeling its efforts are not valued, may over generations turn to innovation and entrepreneurship.",
-    "Pioneers of Intrapreneurship": "Gifford Pinchot III and Elizabeth Pinchot, who coined and popularised the idea of intrapreneurship.",
-    "Wolcott and Lippitz Models": "Four models of corporate entrepreneurship (opportunist, enabler, advocate, producer) based on ownership (focused or diffused) and resources (dedicated or ad hoc).",
-    "Women Entrepreneur (Government of India Definition)": "An older definition: an enterprise owned by women with at least 51% of the capital and giving at least 51% of its jobs to women. The employment condition is contested.",
-    "Ancillary Industries": "Small units that supply parts or machinery to larger firms, traditionally selling at least half of their output to parent units.",
+    "Bharatiya Mahila Bank Loan": "Business loans for women offered by the Bharatiya Mahila Bank, a public-sector bank for women set up in 2013 and merged into the State Bank of India in 2017.",
+    "MUDRA Yojana": "A 2015 scheme of collateral-free micro-loans in tiers: Shishu up to ₹50,000, Kishor ₹50,000–₹5 lakh, Tarun ₹5–10 lakh, and Tarun Plus up to ₹20 lakh for repeat borrowers.",
+    "MSMEs": "Manufacturing and service enterprises classified under the MSMED Act, 2006 as micro, small or medium by investment and turnover (from 2025, micro: up to ₹2.5 crore and ₹10 crore).",
+    "RBI Criteria for Sickness (Historical)": "Older criteria for a sick small unit: in production for at least two years, and either a loan overdue for over a year or net worth eroded by 50% or more.",
+    "CLCSS": "A government scheme (Credit Linked Capital Subsidy Scheme) that gave small enterprises a capital subsidy on institutional loans taken to upgrade their technology.",
+    "ICICI": "A development financial institution (Industrial Credit and Investment Corporation of India) set up in 1955 to finance private industry, which merged into ICICI Bank in 2002.",
+    "IDBI": "A development financial institution (Industrial Development Bank of India) formed in 1964 to provide term finance and refinance to industry, later converted into a commercial bank.",
+    "IFCI": "India's first development financial institution for industry (Industrial Finance Corporation of India), set up in 1948 to provide medium- and long-term industrial finance.",
+    "Hagen’s Theory of Entrepreneurship": "A theory, proposed by Everett Hagen, holding that a social group whose status respect is withdrawn may, over several generations, develop innovative personalities that turn to entrepreneurship.",
+    "Pioneers of Intrapreneurship": "The writers Gifford Pinchot III and Elizabeth Pinchot, who introduced the idea of the intrapreneur, or intra-corporate entrepreneur, and popularised it in the management literature.",
+    "Wolcott and Lippitz Models": "Four models of corporate entrepreneurship (opportunist, enabler, advocate and producer) defined by focused or diffused ownership and dedicated or ad hoc resource authority.",
+    "Women Entrepreneur (Government of India Definition)": "An older official definition of a women's enterprise: one owned and controlled by women holding at least 51% of the capital and giving at least 51% of its employment to women.",
+    "Ancillary Industries": "Small industrial units that make parts, components or sub-assemblies for larger parent firms, traditionally supplying at least half of their output to one or more such firms.",
 }
 
 

@@ -1,1444 +1,1444 @@
 [
- {
-  "id": "aptitude-test",
-  "letter": "A",
-  "term": "Aptitude Test",
-  "def": "A selection test assessing a candidate's capacity to learn specific job-related skills.",
-  "chapter": 3
- },
- {
-  "id": "critical-incident-technique",
-  "letter": "C",
-  "term": "Critical Incident Technique",
-  "def": "A job analysis method documenting extreme examples of good or poor performance to uncover key job behaviours.",
-  "chapter": 5
- },
- {
-  "id": "development-hr",
-  "letter": "D",
-  "term": "Development (HR)",
-  "def": "Long-term, broad career-oriented growth activities that prepare employees for future roles.",
-  "chapter": 4
- },
- {
-  "id": "direct-observation",
-  "letter": "D",
-  "term": "Direct Observation",
-  "def": "A job analysis method of watching an employee perform routine or physical tasks in real time.",
-  "chapter": 5
- },
- {
-  "id": "employer-branding",
-  "letter": "E",
-  "term": "Employer Branding",
-  "def": "An organisation's reputation and image as an employer, used to attract quality candidates.",
-  "chapter": 7
- },
- {
-  "id": "evidence-based-hrm",
-  "letter": "E",
-  "term": "Evidence-Based HRM",
-  "def": "An HR approach that utilises hard data and analytics to drive scientific decision-making.",
-  "chapter": 1
- },
- {
-  "id": "external-recruitment",
-  "letter": "E",
-  "term": "External Recruitment",
-  "def": "Sourcing candidates from outside the organisation to inject fresh skills and perspectives.",
-  "chapter": 3
- },
- {
-  "id": "factor-comparison",
-  "letter": "F",
-  "term": "Factor Comparison",
-  "def": "A quantitative job evaluation method that compares jobs, factor by factor, with benchmark jobs whose pay rates are agreed.",
-  "chapter": 5
- },
- {
-  "id": "grading-classification",
-  "letter": "G",
-  "term": "Grading/Classification",
-  "def": "A non-quantitative job evaluation method grouping jobs into predefined salary grades.",
-  "chapter": 5
- },
- {
-  "id": "high-performance-work-system-hpws",
-  "letter": "H",
-  "term": "High-Performance Work System (HPWS)",
-  "def": "An HR approach integrating strategy with teamwork, empowerment and performance-linked rewards.",
-  "chapter": 1
- },
- {
-  "id": "human-resource-management-hrm",
-  "letter": "H",
-  "term": "Human Resource Management (HRM)",
-  "def": "The systematic process of acquiring, developing, motivating and retaining employees to achieve organisational goals.",
-  "chapter": 1
- },
- {
-  "id": "human-resource-planning-hrp",
-  "letter": "H",
-  "term": "Human Resource Planning (HRP)",
-  "def": "The systematic process of forecasting and managing the demand and supply of human resources.",
-  "chapter": 2
- },
- {
-  "id": "internal-recruitment",
-  "letter": "I",
-  "term": "Internal Recruitment",
-  "def": "Filling vacancies from within the organisation's existing network, chiefly through job posting, promotions and transfers, and also by rehiring former employees or reconsidering previous applicants.",
-  "chapter": 3
- },
- {
-  "id": "job-analysis",
-  "letter": "J",
-  "term": "Job Analysis",
-  "def": "A systematic diagnostic process of studying the tasks, methods, skills and attitudes required for a specific job.",
-  "chapter": 5
- },
- {
-  "id": "job-description",
-  "letter": "J",
-  "term": "Job Description",
-  "def": "A document detailing a job's title, duties and working conditions to reduce ambiguity for applicants.",
-  "chapter": 5
- },
- {
-  "id": "job-enlargement",
-  "letter": "J",
-  "term": "Job Enlargement",
-  "def": "Increasing the variety and number of tasks at the same responsibility level — horizontal expansion.",
-  "chapter": 5
- },
- {
-  "id": "job-enrichment",
-  "letter": "J",
-  "term": "Job Enrichment",
-  "def": "Adding greater autonomy and decision-making power to a job to boost intrinsic motivation — vertical expansion.",
-  "chapter": 5
- },
- {
-  "id": "job-evaluation",
-  "letter": "J",
-  "term": "Job Evaluation",
-  "def": "A systematic process assessing the relative value of one job compared to all others in an organisation.",
-  "chapter": 5
- },
- {
-  "id": "job-rotation",
-  "letter": "J",
-  "term": "Job Rotation",
-  "def": "Periodically moving employees across different tasks to reduce boredom and build cross-functional skills.",
-  "chapter": 5
- },
- {
-  "id": "job-simplification",
-  "letter": "J",
-  "term": "Job Simplification",
-  "def": "Creating highly repetitive, specialised tasks to maximise efficiency, which can cause monotony.",
-  "chapter": 5
- },
- {
-  "id": "job-specification",
-  "letter": "J",
-  "term": "Job Specification",
-  "def": "A document defining the ideal candidate profile — education, experience and traits — required for a job.",
-  "chapter": 5
- },
- {
-  "id": "mentoring",
-  "letter": "M",
-  "term": "Mentoring",
-  "def": "A development method pairing an employee with an experienced guide to support long-term career growth.",
-  "chapter": 4
- },
- {
-  "id": "off-the-job-training",
-  "letter": "O",
-  "term": "Off-the-Job Training",
-  "def": "Training conducted outside the normal work environment, focused on theoretical or simulated learning.",
-  "chapter": 4
- },
- {
-  "id": "onboarding",
-  "letter": "O",
-  "term": "Onboarding",
-  "def": "The process of introducing new hires to company culture and policies after a job offer.",
-  "chapter": 3
- },
- {
-  "id": "on-the-job-training-ojt",
-  "letter": "O",
-  "term": "On-the-Job Training (OJT)",
-  "def": "Learning through hands-on experience while performing actual duties under supervision.",
-  "chapter": 4
- },
- {
-  "id": "points-system",
-  "letter": "P",
-  "term": "Points System",
-  "def": "A quantitative job evaluation method assigning weighted points to compensable factors that convert into salary bands.",
-  "chapter": 5
- },
- {
-  "id": "ranking-system",
-  "letter": "R",
-  "term": "Ranking System",
-  "def": "A simple, non-quantitative job evaluation method that compares and ranks whole jobs by their overall worth.",
-  "chapter": 5
- },
- {
-  "id": "recruitment",
-  "letter": "R",
-  "term": "Recruitment",
-  "def": "The process of searching for, identifying and attracting qualified candidates to fill job vacancies.",
-  "chapter": 3
- },
- {
-  "id": "reference-background-check",
-  "letter": "R",
-  "term": "Reference & Background Check",
-  "def": "A selection step verifying a candidate's history and credentials before an offer is made.",
-  "chapter": 3
- },
- {
-  "id": "resource-based-view-hr",
-  "letter": "R",
-  "term": "Resource-Based View (HR)",
-  "def": "An HR approach viewing employees as valuable assets crucial to sustainable competitive advantage.",
-  "chapter": 1
- },
- {
-  "id": "scenario-planning",
-  "letter": "S",
-  "term": "Scenario Planning",
-  "def": "An HR supply-analysis method anticipating multiple possible workforce futures.",
-  "chapter": 2
- },
- {
-  "id": "selection",
-  "letter": "S",
-  "term": "Selection",
-  "def": "The process of choosing the most suitable candidate from the recruitment pool to minimise turnover.",
-  "chapter": 3
- },
- {
-  "id": "shortlisting",
-  "letter": "S",
-  "term": "Shortlisting",
-  "def": "The selection stage of filtering applicants who meet minimum criteria for further evaluation.",
-  "chapter": 3
- },
- {
-  "id": "skills-gap-analysis",
-  "letter": "S",
-  "term": "Skills Gap Analysis",
-  "def": "Identifying the precise difference between an organisation's existing and required skills.",
-  "chapter": 2
- },
- {
-  "id": "strategic-hrm",
-  "letter": "S",
-  "term": "Strategic HRM",
-  "def": "An approach integrating HR practices directly with overall corporate strategy.",
-  "chapter": 7
- },
- {
-  "id": "succession-planning",
-  "letter": "S",
-  "term": "Succession Planning",
-  "def": "Identifying and preparing future leaders for critical roles to ensure leadership continuity.",
-  "chapter": 2
- },
- {
-  "id": "talent-pool",
-  "letter": "T",
-  "term": "Talent Pool",
-  "def": "A curated group of potential candidates built through ongoing recruitment efforts.",
-  "chapter": 3
- },
- {
-  "id": "training",
-  "letter": "T",
-  "term": "Training",
-  "def": "Short-term activities that enhance an employee's practical skills for their current job.",
-  "chapter": 4
- },
- {
-  "id": "turnover-analysis",
-  "letter": "T",
-  "term": "Turnover Analysis",
-  "def": "Examining historical employee exit patterns to predict future manpower needs.",
-  "chapter": 2
- },
- {
-  "id": "achievement-test",
-  "letter": "A",
-  "term": "Achievement Test",
-  "def": "A psychometric test of what a person has already learned, such as mathematics or language; aptitude tests show what a person can learn.",
-  "chapter": 8
- },
- {
-  "id": "assessment-centre",
-  "letter": "A",
-  "term": "Assessment Centre",
-  "def": "A method, not a building: candidates do simulations such as in-basket exercises, role-play and group discussion while trained assessors observe their behaviour.",
-  "chapter": 8
- },
- {
-  "id": "competency",
-  "letter": "C",
-  "term": "Competency",
-  "def": "A mix of knowledge, skills, attitudes and traits that shows up as good performance in a role; a demonstrable individual characteristic enabling effective job performance.",
-  "chapter": 8
- },
- {
-  "id": "competency-mapping",
-  "letter": "C",
-  "term": "Competency Mapping",
-  "def": "Deciding which competencies each job needs, writing them down, and using them in recruitment, training, appraisal and promotion.",
-  "chapter": 8
- },
- {
-  "id": "core-competency-employee",
-  "letter": "C",
-  "term": "Core Competency (Employee)",
-  "def": "A competency everyone in the organisation needs, tied to its aims, such as teamwork or integrity. Not the same as a firm's strategic core competence.",
-  "chapter": 8
- },
- {
-  "id": "critical-success-factor",
-  "letter": "C",
-  "term": "Critical Success Factor",
-  "def": "One of the few things that must go right for a job to succeed; found when designing the competency-mapping questionnaire.",
-  "chapter": 8
- },
- {
-  "id": "cross-functional-competency",
-  "letter": "C",
-  "term": "Cross-Functional Competency",
-  "def": "A competency many jobs in many departments need, such as computer skills or budgeting; it makes staff versatile and cuts training cost.",
-  "chapter": 8
- },
- {
-  "id": "functional-competency",
-  "letter": "F",
-  "term": "Functional Competency",
-  "def": "A technical competency needed by one job or job family, such as data analysis or software development; it gives task proficiency and specialisation.",
-  "chapter": 8
- },
- {
-  "id": "functional-job-analysis-fja",
-  "letter": "F",
-  "term": "Functional Job Analysis (FJA)",
-  "def": "Sidney Fine's job analysis method, rating what a worker does in relation to data, people and things; a method, not a form.",
-  "chapter": 8
- },
- {
-  "id": "hr-scorecard",
-  "letter": "H",
-  "term": "HR Scorecard",
-  "def": "Becker, Huselid and Ulrich's (2001) adaptation of the balanced scorecard to the HR function, showing how HR practices support strategy.",
-  "chapter": 8
- },
- {
-  "id": "key-result-area-kra",
-  "letter": "K",
-  "term": "Key Result Area (KRA)",
-  "def": "An outcome a job is judged on; in competency mapping each one is broken down into key activities.",
-  "chapter": 8
- },
- {
-  "id": "learning-and-growth-perspective",
-  "letter": "L",
-  "term": "Learning and Growth Perspective",
-  "def": "The balanced scorecard view of the organisation's own capability: employee skills and training, information systems and culture. Customer retention is not part of it.",
-  "chapter": 8
- },
- {
-  "id": "position-analysis-questionnaire-paq",
-  "letter": "P",
-  "term": "Position Analysis Questionnaire (PAQ)",
-  "def": "A standard job analysis questionnaire linking job characteristics to human characteristics; mapping borrows it, but it does not assess a person.",
-  "chapter": 8
- },
- {
-  "id": "psychometric-test",
-  "letter": "P",
-  "term": "Psychometric Test",
-  "def": "A standardised test of aptitude or achievement giving a consistent, objective measure of a sample of attributes, not the whole person.",
-  "chapter": 8
- },
- {
-  "id": "behaviourally-anchored-rating-scale-bars",
-  "letter": "B",
-  "term": "Behaviourally Anchored Rating Scale (BARS)",
-  "def": "Smith and Kendall's 1963 scale in which each point is described by an example of observable behaviour, not a word like average.",
-  "chapter": 9
- },
- {
-  "id": "central-tendency",
-  "letter": "C",
-  "term": "Central Tendency",
-  "def": "A rater error in which everyone is placed in the middle of the scale, playing safe, so the rating tells the firm nothing.",
-  "chapter": 9
- },
- {
-  "id": "confidential-report",
-  "letter": "C",
-  "term": "Confidential Report",
-  "def": "A superior's private report on conduct, strengths and weaknesses, common in government service; in its classic form the employee does not see it.",
-  "chapter": 9
- },
- {
-  "id": "forced-distribution",
-  "letter": "F",
-  "term": "Forced Distribution",
-  "def": "The rater must spread employees across the scale in fixed shares, assuming a bell curve; it stops all-high ratings but is unfair to a strong team.",
-  "chapter": 9
- },
- {
-  "id": "graphic-rating-scale",
-  "letter": "G",
-  "term": "Graphic Rating Scale",
-  "def": "The rater scores traits such as punctuality and teamwork on a scale from poor to excellent and the scores are added; cheap, but vague.",
-  "chapter": 9
- },
- {
-  "id": "human-resource-accounting",
-  "letter": "H",
-  "term": "Human Resource Accounting",
-  "def": "An appraisal method that sets the cost of recruiting, training and keeping an employee against the value they generate, in money.",
-  "chapter": 9
- },
- {
-  "id": "key-performance-indicator-kpi",
-  "letter": "K",
-  "term": "Key Performance Indicator (KPI)",
-  "def": "A specific, measurable figure used to track performance, such as the percentage of parts rejected.",
-  "chapter": 9
- },
- {
-  "id": "management-by-objectives-mbo",
-  "letter": "M",
-  "term": "Management by Objectives (MBO)",
-  "def": "Peter Drucker's 1954 method: manager and employee set goals jointly, then compare actual results with them and set new goals.",
-  "chapter": 9
- },
- {
-  "id": "multi-source-feedback-360-degree",
-  "letter": "M",
-  "term": "Multi-Source Feedback (360-Degree)",
-  "def": "Ratings from supervisor, peers, subordinates, customers and the person themself, put together and fed back; many firms use it for development, not pay.",
-  "chapter": 9
- },
- {
-  "id": "paired-comparison",
-  "letter": "P",
-  "term": "Paired Comparison",
-  "def": "Each employee is compared with every other, one pair at a time; the one with most wins ranks first. Pairs number N × (N − 1) ÷ 2.",
-  "chapter": 9
- },
- {
-  "id": "performance-appraisal",
-  "letter": "P",
-  "term": "Performance Appraisal",
-  "def": "A formal, periodic evaluation of how well a person did in the period just ended; one step within performance management.",
-  "chapter": 9
- },
- {
-  "id": "performance-improvement-plan-pip",
-  "letter": "P",
-  "term": "Performance Improvement Plan (PIP)",
-  "def": "A structured, time-limited plan, for example coaching with regular checks, to bring an underperformer up to the standard.",
-  "chapter": 9
- },
- {
-  "id": "performance-management",
-  "letter": "P",
-  "term": "Performance Management",
-  "def": "A continuous, strategic yearly routine of agreeing goals, monitoring, giving feedback, reviewing and rewarding, aligning employees' work with organisational goals.",
-  "chapter": 9
- },
- {
-  "id": "recency-effect",
-  "letter": "R",
-  "term": "Recency Effect",
-  "def": "A rater error in which the latest events outweigh the whole period, so one recent mistake can cancel months of good work.",
-  "chapter": 9
- },
- {
-  "id": "career",
-  "letter": "C",
-  "term": "Career",
-  "def": "The series of jobs and roles a person holds over a working life; Hall: an individually perceived sequence of attitudes and behaviours linked to work experiences.",
-  "chapter": 10
- },
- {
-  "id": "career-anchor",
-  "letter": "C",
-  "term": "Career Anchor",
-  "def": "Schein's term for the self-image of talents, motives and values, formed through work experience, that a person will not give up when forced to choose.",
-  "chapter": 10
- },
- {
-  "id": "career-cone",
-  "letter": "C",
-  "term": "Career Cone",
-  "def": "Schein's picture of an organisation as a cone in which a career can move in three directions: vertical, circumferential and radial.",
-  "chapter": 10
- },
- {
-  "id": "career-development",
-  "letter": "C",
-  "term": "Career Development",
-  "def": "The personal improvements a person makes to carry out a career plan, helped by the organisation; in a broader sense, an ongoing move through career stages.",
-  "chapter": 10
- },
- {
-  "id": "career-management",
-  "letter": "C",
-  "term": "Career Management",
-  "def": "The organisation's work, with the individual, of designing and carrying out goals, plans and strategies so employees' needs and the organisation's needs are both met.",
-  "chapter": 10
- },
- {
-  "id": "career-mobility",
-  "letter": "C",
-  "term": "Career Mobility",
-  "def": "Movement across grades and positions, upward or downward, or a complete change of occupation, started by the employee or the employer.",
-  "chapter": 10
- },
- {
-  "id": "career-path",
-  "letter": "C",
-  "term": "Career Path",
-  "def": "The sequential pattern of jobs that forms a career (Werther and Davis); used interchangeably with career ladder.",
-  "chapter": 10
- },
- {
-  "id": "career-planning",
-  "letter": "C",
-  "term": "Career Planning",
-  "def": "The process by which a person selects career goals and the path to those goals (Werther and Davis); the individual's own work.",
-  "chapter": 10
- },
- {
-  "id": "career-plateau",
-  "letter": "C",
-  "term": "Career Plateau",
-  "def": "A point in the career path where the chance of promotion is low and the work becomes repetitive; it may be structural or content-based.",
-  "chapter": 10
- },
- {
-  "id": "circumferential-movement",
-  "letter": "C",
-  "term": "Circumferential Movement",
-  "def": "In Schein's cone, a move across a functional boundary at the same level, such as from a loans desk to a treasury desk.",
-  "chapter": 10
- },
- {
-  "id": "nine-box-grid",
-  "letter": "N",
-  "term": "Nine-Box Grid",
-  "def": "A grid plotting performance against potential for each candidate; a high performer with limited potential is not necessarily a successor.",
-  "chapter": 10
- },
- {
-  "id": "personal-development-plan-pdp",
-  "letter": "P",
-  "term": "Personal Development Plan (PDP)",
-  "def": "A written plan of the skills and experience a person will build, with dates, so progress can be tracked.",
-  "chapter": 10
- },
- {
-  "id": "radial-movement",
-  "letter": "R",
-  "term": "Radial Movement",
-  "def": "In Schein's cone, a move towards the centre, bringing more trust, influence and access to decisions, without any promotion.",
-  "chapter": 10
- },
- {
-  "id": "replacement-chart",
-  "letter": "R",
-  "term": "Replacement Chart",
-  "def": "A simple form of succession planning that names likely successors for each key post and shows how ready each one is.",
-  "chapter": 10
- },
- {
-  "id": "elite-talent-hiring",
-  "letter": "E",
-  "term": "Elite Talent Hiring",
-  "def": "Buying ready expertise: it arrives at once and sets a high benchmark, but is costly and may unsettle insiders who were passed over.",
-  "chapter": 11
- },
- {
-  "id": "emerging-talent-nurturing",
-  "letter": "E",
-  "term": "Emerging Talent Nurturing",
-  "def": "Growing promising people: cheaper per head and builds loyalty, but slower to deliver, and trained people may leave.",
-  "chapter": 11
- },
- {
-  "id": "five-phase-talent-cycle",
-  "letter": "F",
-  "term": "Five-Phase Talent Cycle",
-  "def": "Planning, attracting, developing, retaining and transitioning; the last phase passes on knowledge and readiness, feeding the next round of planning.",
-  "chapter": 11
- },
- {
-  "id": "functional-skills",
-  "letter": "F",
-  "term": "Functional Skills",
-  "def": "Technical knowledge needed to run operations and solve problems, such as budgeting or spreadsheet modelling; one of three skill pillars, also called hard skills.",
-  "chapter": 11
- },
- {
-  "id": "internal-gig-platform",
-  "letter": "I",
-  "term": "Internal Gig Platform",
-  "def": "A system listing short projects that any employee can take on.",
-  "chapter": 11
- },
- {
-  "id": "job-crafting",
-  "letter": "J",
-  "term": "Job Crafting",
-  "def": "Employees reshaping parts of their own tasks or working relationships.",
-  "chapter": 11
- },
- {
-  "id": "knowledge-management",
-  "letter": "K",
-  "term": "Knowledge Management",
-  "def": "Capturing and sharing what people know so that it stays in the organisation when they move on; the aim of the transitioning phase.",
-  "chapter": 11
- },
- {
-  "id": "learning-experience-platform",
-  "letter": "L",
-  "term": "Learning Experience Platform",
-  "def": "An online system that recommends learning content to each person; one example of a development method, not a requirement.",
-  "chapter": 11
- },
- {
-  "id": "passive-candidate",
-  "letter": "P",
-  "term": "Passive Candidate",
-  "def": "Someone who has a job and is not searching, but might move for a good offer.",
-  "chapter": 11
- },
- {
-  "id": "pulse-survey",
-  "letter": "P",
-  "term": "Pulse Survey",
-  "def": "A short questionnaire repeated often; it is wasted if nobody acts on the answers.",
-  "chapter": 11
- },
- {
-  "id": "seven-step-talent-framework",
-  "letter": "S",
-  "term": "Seven-Step Talent Framework",
-  "def": "A checklist for talent management: specify skills, attract, onboard, learn and develop, appraise, retain, then plan succession.",
-  "chapter": 11
- },
- {
-  "id": "skill-development",
-  "letter": "S",
-  "term": "Skill Development",
-  "def": "Intentional effort to build ability to perform, adapt and evolve: first identify skill gaps, then develop and hone the skills.",
-  "chapter": 11
- },
- {
-  "id": "soft-skills",
-  "letter": "S",
-  "term": "Soft Skills",
-  "def": "Behavioural skills such as emotional intelligence, negotiation, empathy and communication, which matter most in client handling, leadership and influencing others.",
-  "chapter": 11
- },
- {
-  "id": "talent-management",
-  "letter": "T",
-  "term": "Talent Management",
-  "def": "Joined-up HR processes to attract, onboard, develop, motivate and retain high-performing employees, from forecasting need to preparing replacements.",
-  "chapter": 11
- },
- {
-  "id": "burnout",
-  "letter": "B",
-  "term": "Burnout",
-  "def": "A syndrome from chronic workplace stress not successfully managed (WHO, ICD-11), marked by exhaustion, cynicism towards the job and reduced effectiveness.",
-  "chapter": 12
- },
- {
-  "id": "compressed-work-week",
-  "letter": "C",
-  "term": "Compressed Work Week",
-  "def": "Five 8-hour days become four 10-hour days: the total stays 40 hours and the team gains a free day, but days are longer and more tiring.",
-  "chapter": 12
- },
- {
-  "id": "employee-engagement",
-  "letter": "E",
-  "term": "Employee Engagement",
-  "def": "The level of enthusiasm and dedication a person feels towards the job; the energy, attention and care put in beyond the minimum.",
-  "chapter": 12
- },
- {
-  "id": "employee-net-promoter-score-enps",
-  "letter": "E",
-  "term": "Employee Net Promoter Score (eNPS)",
-  "def": "From one recommend-us question scored 0 to 10: percentage of promoters (9–10) minus percentage of detractors (0–6); it runs from −100 to +100.",
-  "chapter": 12
- },
- {
-  "id": "engagement-cycle",
-  "letter": "E",
-  "term": "Engagement Cycle",
-  "def": "The five-step process of diagnose and design, survey, analyse, act and follow up; follow-up feeds the next round.",
-  "chapter": 12
- },
- {
-  "id": "engagement-score",
-  "letter": "E",
-  "term": "Engagement Score",
-  "def": "A summary of survey answers, usually an average or a share of favourable answers; compare a team with its own past score.",
-  "chapter": 12
- },
- {
-  "id": "gallup-engagement-groups",
-  "letter": "G",
-  "term": "Gallup Engagement Groups",
-  "def": "Gallup's three groups: engaged, not engaged (time but no energy or passion) and actively disengaged (unhappy and working against colleagues' efforts).",
-  "chapter": 12
- },
- {
-  "id": "job-demands-resources-model",
-  "letter": "J",
-  "term": "Job Demands–Resources Model",
-  "def": "High demands with few resources wear people down towards burnout; resources such as support, control and feedback lead towards engagement.",
-  "chapter": 12
- },
- {
-  "id": "kahns-dimensions-of-engagement",
-  "letter": "K",
-  "term": "Kahn's Dimensions of Engagement",
-  "def": "William Kahn's (1990) three ways people bring themselves to work roles: physically, cognitively and emotionally.",
-  "chapter": 12
- },
- {
-  "id": "kahns-psychological-conditions",
-  "letter": "K",
-  "term": "Kahn's Psychological Conditions",
-  "def": "Kahn's three conditions for engagement: meaningfulness (a return on effort), safety (showing oneself without fear) and availability (resources to invest).",
-  "chapter": 12
- },
- {
-  "id": "work-engagement",
-  "letter": "W",
-  "term": "Work Engagement",
-  "def": "Schaufeli and colleagues' (2002) positive, fulfilling state of mind marked by vigour, dedication and absorption; a state of energy, not a trait.",
-  "chapter": 12
- },
- {
-  "id": "work-life-balance",
-  "letter": "W",
-  "term": "Work-Life Balance",
-  "def": "The relationship between work and other commitments in life, and how they affect each other; both get the time and energy they need.",
-  "chapter": 12
- },
- {
-  "id": "work-life-imbalance",
-  "letter": "W",
-  "term": "Work-Life Imbalance",
-  "def": "When work takes so much time and energy that health or the rest of life begins to suffer; often grows when the boundary is blurred.",
-  "chapter": 12
- },
- {
-  "id": "work-family-conflict",
-  "letter": "W",
-  "term": "Work–Family Conflict",
-  "def": "Greenhaus and Beutell's (1985) three forms: time-based, strain-based and behaviour-based conflict between work and family roles.",
-  "chapter": 12
- },
- {
-  "id": "action-research",
-  "letter": "A",
-  "term": "Action Research",
-  "def": "Kurt Lewin's cycle of research whose findings go straight into action and whose results are then studied in turn; the classic form of the OD process.",
-  "chapter": 13
- },
- {
-  "id": "business-process-re-engineering-bpr",
-  "letter": "B",
-  "term": "Business Process Re-engineering (BPR)",
-  "def": "Hammer and Champy's (1993) radical redesign of a process, starting from what the customer needs, to gain sharply in cost, quality, service and speed.",
-  "chapter": 13
- },
- {
-  "id": "change-agent",
-  "letter": "C",
-  "term": "Change Agent",
-  "def": "An OD consultant, inside or outside the organisation, who leads a planned change effort.",
-  "chapter": 13
- },
- {
-  "id": "double-loop-learning",
-  "letter": "D",
-  "term": "Double-Loop Learning",
-  "def": "Argyris and Schön's learning that questions the rules and goals themselves; single-loop learning only corrects an error within the current rules.",
-  "chapter": 13
- },
- {
-  "id": "force-field-analysis",
-  "letter": "F",
-  "term": "Force-Field Analysis",
-  "def": "Lewin's picture of any present level as a balance between driving forces for change and restraining forces against it; change happens when the balance tips.",
-  "chapter": 13
- },
- {
-  "id": "lewins-three-stage-model",
-  "letter": "L",
-  "term": "Lewin's Three-Stage Model",
-  "def": "Kurt Lewin's 1947 model of planned change: unfreezing, changing (moving) and refreezing.",
-  "chapter": 13
- },
- {
-  "id": "organisation-development-od",
-  "letter": "O",
-  "term": "Organisation Development (OD)",
-  "def": "A planned, long-term, data-driven effort to improve an organisation's effectiveness, adaptability and health, using behavioural-science knowledge and the involvement of the people concerned.",
-  "chapter": 13
- },
- {
-  "id": "organisational-change",
-  "letter": "O",
-  "term": "Organisational Change",
-  "def": "Any modification in an organisation's structure, processes, culture or strategy, planned or unplanned.",
-  "chapter": 13
- },
- {
-  "id": "process-consultation",
-  "letter": "P",
-  "term": "Process Consultation",
-  "def": "Edgar Schein's 1969 intervention: a consultant watches how a group communicates and decides, and helps members see and fix it themselves.",
-  "chapter": 13
- },
- {
-  "id": "refreezing",
-  "letter": "R",
-  "term": "Refreezing",
-  "def": "Lewin's third stage: reinforcing the new behaviour, for example through targets and appraisal, until it becomes the norm. It does not mean frozen for ever.",
-  "chapter": 13
- },
- {
-  "id": "resistance-to-change",
-  "letter": "R",
-  "term": "Resistance to Change",
-  "def": "Opposition to a change, open or quiet, arising from habit, fear of the unknown or fear of losing pay, status or skills.",
-  "chapter": 13
- },
- {
-  "id": "sensitivity-training",
-  "letter": "S",
-  "term": "Sensitivity Training",
-  "def": "Unstructured group sessions (a T-group) where members give and receive frank feedback on how they come across, building self-awareness and empathy.",
-  "chapter": 13
- },
- {
-  "id": "survey-feedback",
-  "letter": "S",
-  "term": "Survey Feedback",
-  "def": "A questionnaire goes to all; results return to each work group, which discusses them and plans action.",
-  "chapter": 13
- },
- {
-  "id": "unfreezing",
-  "letter": "U",
-  "term": "Unfreezing",
-  "def": "Lewin's first stage: preparing people to accept the need for change by showing why the old way no longer works and lowering fear.",
-  "chapter": 13
- },
- {
-  "id": "adjudication",
-  "letter": "A",
-  "term": "Adjudication",
-  "def": "A labour court or industrial tribunal hears both sides and gives a binding decision.",
-  "chapter": 14
- },
- {
-  "id": "conciliation",
-  "letter": "C",
-  "term": "Conciliation",
-  "def": "A neutral officer helps the parties find an agreement in a dispute but cannot force one.",
-  "chapter": 14
- },
- {
-  "id": "dunlops-systems-approach",
-  "letter": "D",
-  "term": "Dunlop's Systems Approach",
-  "def": "John Dunlop's (1958) view of IR as a system of actors, contexts and ideology that produces a web of substantive and procedural rules.",
-  "chapter": 14
- },
- {
-  "id": "gandhian-approach",
-  "letter": "G",
-  "term": "Gandhian Approach",
-  "def": "Peace through trusteeship, non-violence and moral persuasion; a strike is allowed only as a last resort, for a just cause and without violence.",
-  "chapter": 14
- },
- {
-  "id": "gherao",
-  "letter": "G",
-  "term": "Gherao",
-  "def": "Workers surround managers and stop them leaving; confining people against their will can break criminal law.",
-  "chapter": 14
- },
- {
-  "id": "grievance",
-  "letter": "G",
-  "term": "Grievance",
-  "def": "An employee's sense of dissatisfaction or injustice about something connected with the job; it may or may not be justified.",
-  "chapter": 14
- },
- {
-  "id": "industrial-dispute",
-  "letter": "I",
-  "term": "Industrial Dispute",
-  "def": "Under the 1947 Act, a dispute between employers and employers, employers and workmen, or workmen and workmen, connected with employment, terms of employment or conditions of labour.",
-  "chapter": 14
- },
- {
-  "id": "industrial-relations-ir",
-  "letter": "I",
-  "term": "Industrial Relations (IR)",
-  "def": "The management of relationships among employers, employees, trade unions and government, aiming at industrial harmony and productivity.",
-  "chapter": 14
- },
- {
-  "id": "lockout",
-  "letter": "L",
-  "term": "Lockout",
-  "def": "The employer shuts the workplace, or refuses to employ workers, until they accept its terms.",
-  "chapter": 14
- },
- {
-  "id": "oxford-approach",
-  "letter": "O",
-  "term": "Oxford Approach",
-  "def": "Allan Flanders's view of IR as the study of the institutions, above all collective bargaining, that regulate jobs and make the rules.",
-  "chapter": 14
- },
- {
-  "id": "picketing",
-  "letter": "P",
-  "term": "Picketing",
-  "def": "Workers stand at the gate to persuade others not to work and to draw public attention; peaceful picketing is usually treated as lawful, violence is not.",
-  "chapter": 14
- },
- {
-  "id": "pluralist-approach",
-  "letter": "P",
-  "term": "Pluralist Approach",
-  "def": "The view that the organisation holds several groups with different aims, so conflict between management and workers is normal and is managed through bargaining.",
-  "chapter": 14
- },
- {
-  "id": "strike",
-  "letter": "S",
-  "term": "Strike",
-  "def": "A group of workers stop work together to press their demands.",
-  "chapter": 14
- },
- {
-  "id": "unitary-approach",
-  "letter": "U",
-  "term": "Unitary Approach",
-  "def": "The view that the organisation is one team with one source of authority, management; conflict is rare and comes from poor communication or troublemakers.",
-  "chapter": 14
- },
- {
-  "id": "agency-shop",
-  "letter": "A",
-  "term": "Agency Shop",
-  "def": "Workers need not join the union, but all must pay it a fee for bargaining on their behalf.",
-  "chapter": 15
- },
- {
-  "id": "arbitration",
-  "letter": "A",
-  "term": "Arbitration",
-  "def": "Settlement of a dispute by a neutral third party whose decision the parties have agreed, or are required, to accept.",
-  "chapter": 15
- },
- {
-  "id": "closed-shop",
-  "letter": "C",
-  "term": "Closed Shop",
-  "def": "The employer may hire only union members; in one form, workers must be members before they are hired.",
-  "chapter": 15
- },
- {
-  "id": "collective-bargaining",
-  "letter": "C",
-  "term": "Collective Bargaining",
-  "def": "Negotiation between employee representatives, usually a union, and the employer to settle terms and conditions of employment such as wages, benefits and job security.",
-  "chapter": 15
- },
- {
-  "id": "collective-bargaining-agreement-cba",
-  "letter": "C",
-  "term": "Collective Bargaining Agreement (CBA)",
-  "def": "The written, signed terms reached through bargaining, running for a fixed period, often a few years.",
-  "chapter": 15
- },
- {
-  "id": "craft-union",
-  "letter": "C",
-  "term": "Craft Union",
-  "def": "A union of workers with the same craft, skill or occupation, whatever industry they work in.",
-  "chapter": 15
- },
- {
-  "id": "distributive-bargaining",
-  "letter": "D",
-  "term": "Distributive Bargaining",
-  "def": "Win-lose negotiation over a fixed sum, where one side's gain is the other's loss.",
-  "chapter": 15
- },
- {
-  "id": "economic-strike",
-  "letter": "E",
-  "term": "Economic Strike",
-  "def": "A strike because talks failed to agree terms of a contract, such as wages, benefits and other conditions of employment.",
-  "chapter": 15
- },
- {
-  "id": "industrial-union",
-  "letter": "I",
-  "term": "Industrial Union",
-  "def": "A union of workers of one industry, whatever their craft.",
-  "chapter": 15
- },
- {
-  "id": "integrative-bargaining",
-  "letter": "I",
-  "term": "Integrative Bargaining",
-  "def": "Win-win negotiation in which both sides work on shared interests to make the gain bigger.",
-  "chapter": 15
- },
- {
-  "id": "sympathy-strike",
-  "letter": "S",
-  "term": "Sympathy Strike",
-  "def": "One union strikes in support of another union's strike.",
-  "chapter": 15
- },
- {
-  "id": "trade-union",
-  "letter": "T",
-  "term": "Trade Union",
-  "def": "An organised group of workers formed to protect and promote their collective interests, such as wages, working hours, job security and safe conditions.",
-  "chapter": 15
- },
- {
-  "id": "unfair-labour-practice-strike",
-  "letter": "U",
-  "term": "Unfair Labour Practice Strike",
-  "def": "A strike to protest illegal conduct by the employer.",
-  "chapter": 15
- },
- {
-  "id": "wildcat-strike",
-  "letter": "W",
-  "term": "Wildcat Strike",
-  "def": "A sudden strike without the union's approval, such as one that breaks out while an agreement is still running.",
-  "chapter": 15
- },
- {
-  "id": "code-on-social-security-2020",
-  "letter": "C",
-  "term": "Code on Social Security, 2020",
-  "def": "In force from 21 November 2025, it consolidates the older social security laws into one Code and reaches gig and platform workers.",
-  "chapter": 16
- },
- {
-  "id": "employees-state-insurance",
-  "letter": "E",
-  "term": "Employees' State Insurance",
-  "def": "Medical care and cash benefits for insured employees in sickness, maternity and employment injury.",
-  "chapter": 16
- },
- {
-  "id": "extra-mural-facilities",
-  "letter": "E",
-  "term": "Extra-Mural Facilities",
-  "def": "Welfare facilities outside the workplace, such as housing, recreation and sports, and education for workers and their children.",
-  "chapter": 16
- },
- {
-  "id": "functional-theory",
-  "letter": "F",
-  "term": "Functional Theory",
-  "def": "Welfare as an investment in output: a healthy, contented worker is more productive.",
-  "chapter": 16
- },
- {
-  "id": "gratuity",
-  "letter": "G",
-  "term": "Gratuity",
-  "def": "A lump sum the employer alone pays in recognition of long service.",
-  "chapter": 16
- },
- {
-  "id": "intra-mural-facilities",
-  "letter": "I",
-  "term": "Intra-Mural Facilities",
-  "def": "Welfare facilities inside the workplace, such as drinking water, washing facilities, canteen, rest rooms, crèche and first-aid room.",
-  "chapter": 16
- },
- {
-  "id": "labour-welfare",
-  "letter": "L",
-  "term": "Labour Welfare",
-  "def": "Services, facilities and amenities provided for workers, at or near the workplace, by employers, unions, government and others, over and above wages.",
-  "chapter": 16
- },
- {
-  "id": "mutual-welfare-facilities",
-  "letter": "M",
-  "term": "Mutual Welfare Facilities",
-  "def": "Facilities organised by the workers themselves, such as a credit society or a consumer store run by workers or their union.",
-  "chapter": 16
- },
- {
-  "id": "paternalistic-theory",
-  "letter": "P",
-  "term": "Paternalistic Theory",
-  "def": "Also called trusteeship: the employer holds the business in trust and looks after workers as a guardian looks after wards.",
-  "chapter": 16
- },
- {
-  "id": "placating-theory",
-  "letter": "P",
-  "term": "Placating Theory",
-  "def": "Welfare as a peace offering: timely gestures to calm organised, demanding workers before they press further.",
-  "chapter": 16
- },
- {
-  "id": "policing-theory",
-  "letter": "P",
-  "term": "Policing Theory",
-  "def": "Welfare as a legal minimum: employers will not act unless forced and can exploit workers, so the state fixes a minimum standard.",
-  "chapter": 16
- },
- {
-  "id": "provident-fund",
-  "letter": "P",
-  "term": "Provident Fund",
-  "def": "Retirement savings built from contributions by both employee and employer during working life, protecting against old age.",
-  "chapter": 16
- },
- {
-  "id": "social-security",
-  "letter": "S",
-  "term": "Social Security",
-  "def": "Protection society provides through public arrangements against economic distress when earnings stop or fall because of sickness, maternity, injury, old age or unemployment.",
-  "chapter": 16
- },
- {
-  "id": "statutory-welfare-facilities",
-  "letter": "S",
-  "term": "Statutory Welfare Facilities",
-  "def": "Facilities the employer must provide by law, such as the basic amenities in the Factories Act; which factories must provide which depends on the law's conditions.",
-  "chapter": 16
- },
- {
-  "id": "bedaux-plan",
-  "letter": "B",
-  "term": "Bedaux Plan",
-  "def": "Pays for time taken plus 75% of the value of time saved against a standard counted in B points; guarantees a time wage.",
-  "chapter": 17
- },
- {
-  "id": "code-on-wages-2019",
-  "letter": "C",
-  "term": "Code on Wages, 2019",
-  "def": "In force from 21 November 2025, it consolidates four older laws on payment of wages, minimum wages, bonus and equal remuneration.",
-  "chapter": 17
- },
- {
-  "id": "fair-wage",
-  "letter": "F",
-  "term": "Fair Wage",
-  "def": "A wage above the minimum wage but below the living wage; its upper limit is the industry's capacity to pay.",
-  "chapter": 17
- },
- {
-  "id": "living-wage",
-  "letter": "L",
-  "term": "Living Wage",
-  "def": "A wage covering essentials plus frugal comfort, such as children's education and insurance against misfortunes; an aim, not a legal floor.",
-  "chapter": 17
- },
- {
-  "id": "marginal-productivity-theory",
-  "letter": "M",
-  "term": "Marginal Productivity Theory",
-  "def": "Clark and Wicksteed: a firm hires workers until the value of the last worker's extra output equals the wage.",
-  "chapter": 17
- },
- {
-  "id": "merricks-multiple-piece-rate",
-  "letter": "M",
-  "term": "Merrick's Multiple Piece Rate",
-  "def": "Three piece rates: basic rate below 83% of standard output, 110% of it from 83% to 100%, and 120% above 100%; no guaranteed wage.",
-  "chapter": 17
- },
- {
-  "id": "minimum-wage",
-  "letter": "M",
-  "term": "Minimum Wage",
-  "def": "The lowest rung of the wage ladder: it covers the worker's family needs and efficiency, and is owed regardless of the industry's capacity to pay.",
-  "chapter": 17
- },
- {
-  "id": "priestmans-plan",
-  "letter": "P",
-  "term": "Priestman's Plan",
-  "def": "A group plan in which bonus as a percentage of wages equals the percentage increase in the group's output over the standard; no bonus below standard.",
-  "chapter": 17
- },
- {
-  "id": "profit-sharing",
-  "letter": "P",
-  "term": "Profit Sharing",
-  "def": "An agreement by which employees receive a share of profit, fixed in advance, on top of regular wages; paid as cash, company shares or deferred.",
-  "chapter": 17
- },
- {
-  "id": "residual-claimant-theory",
-  "letter": "R",
-  "term": "Residual Claimant Theory",
-  "def": "Francis Walker's theory: output is shared among land, labour, capital and enterprise; rent, interest and profit are settled first and wages are what remains.",
-  "chapter": 17
- },
- {
-  "id": "scanlon-plan",
-  "letter": "S",
-  "term": "Scanlon Plan",
-  "def": "A group plan: when labour cost falls below a norm share of the sales value of output, the saving is split between employees and company; committees collect suggestions.",
-  "chapter": 17
- },
- {
-  "id": "subsistence-wage-theory",
-  "letter": "S",
-  "term": "Subsistence Wage Theory",
-  "def": "Associated with Ricardo: wages settle at the natural price of labour, enough to keep workers alive and numbers steady. Later called the iron law of wages.",
-  "chapter": 17
- },
- {
-  "id": "surplus-value-theory",
-  "letter": "S",
-  "term": "Surplus Value Theory",
-  "def": "Karl Marx's theory: labour power is bought at about the cost of keeping the worker going, and the employer keeps the extra value the worker adds.",
-  "chapter": 17
- },
- {
-  "id": "wage-fund-theory",
-  "letter": "W",
-  "term": "Wage Fund Theory",
-  "def": "J. S. Mill's (1848) theory that employers hold a fixed fund for wages, so the average wage is the fund divided by the number of workers.",
-  "chapter": 17
- },
- {
-  "id": "balance-sheet-approach",
-  "letter": "B",
-  "term": "Balance-Sheet Approach",
-  "def": "An expatriate pay method that aims to keep the home standard of living by paying the gaps in income tax, housing, goods and services, and savings, plus incentives.",
-  "chapter": 18
- },
- {
-  "id": "ethnocentric-approach",
-  "letter": "E",
-  "term": "Ethnocentric Approach",
-  "def": "Key posts at head office and in subsidiaries go to PCNs, and head office takes the main decisions; subsidiaries have little autonomy.",
-  "chapter": 18
- },
- {
-  "id": "expatriate",
-  "letter": "E",
-  "term": "Expatriate",
-  "def": "An employee sent by the firm to work in a country that is not their own, on a long-term or short-term assignment.",
-  "chapter": 18
- },
- {
-  "id": "geocentric-approach",
-  "letter": "G",
-  "term": "Geocentric Approach",
-  "def": "Key posts anywhere, head office included, go to the best person whether PCN, HCN or TCN; the firm works as one global network.",
-  "chapter": 18
- },
- {
-  "id": "host-country-national-hcn",
-  "letter": "H",
-  "term": "Host Country National (HCN)",
-  "def": "A citizen of the country where a subsidiary operates.",
-  "chapter": 18
- },
- {
-  "id": "international-hrm-ihrm",
-  "letter": "I",
-  "term": "International HRM (IHRM)",
-  "def": "The set of HR activities a firm carries out at the international level to meet its objectives and gain an advantage over competitors at home and abroad.",
-  "chapter": 18
- },
- {
-  "id": "morgans-model",
-  "letter": "M",
-  "term": "Morgan's Model",
-  "def": "P. V. Morgan's (1986) three-dimensional model of IHRM: three HR activities (procurement, allocation, utilisation), three country categories and three types of employee.",
-  "chapter": 18
- },
- {
-  "id": "multinational-company-mnc",
-  "letter": "M",
-  "term": "Multinational Company (MNC)",
-  "def": "A firm that owns and runs operations in more than one country; the main setting for international HRM.",
-  "chapter": 18
- },
- {
-  "id": "parent-country-national-pcn",
-  "letter": "P",
-  "term": "Parent Country National (PCN)",
-  "def": "A citizen of the country where the firm's head office stands; also called a home country employee.",
-  "chapter": 18
- },
- {
-  "id": "polycentric-approach",
-  "letter": "P",
-  "term": "Polycentric Approach",
-  "def": "Each subsidiary is run by HCNs as a distinct national unit, with more local autonomy; PCNs hold the key posts at head office.",
-  "chapter": 18
- },
- {
-  "id": "regiocentric-approach",
-  "letter": "R",
-  "term": "Regiocentric Approach",
-  "def": "Key posts go to managers from the same geographic region as the unit; staff move within the region but seldom to head office.",
-  "chapter": 18
- },
- {
-  "id": "repatriation",
-  "letter": "R",
-  "term": "Repatriation",
-  "def": "Bringing an expatriate home at the end of an assignment and helping them settle back in; four stages: preparation, physical relocation, transition and readjustment.",
-  "chapter": 18
- },
- {
-  "id": "reverse-culture-shock",
-  "letter": "R",
-  "term": "Reverse Culture Shock",
-  "def": "The stress of coming home to a place that has changed, and of being a changed person; it belongs to the readjustment stage.",
-  "chapter": 18
- },
- {
-  "id": "third-country-national-tcn",
-  "letter": "T",
-  "term": "Third Country National (TCN)",
-  "def": "A citizen of neither the head-office country nor the country where the unit operates.",
-  "chapter": 18
- },
- {
-  "id": "adaptive-reuse",
-  "letter": "A",
-  "term": "Adaptive Reuse",
-  "def": "Finding a new use for old materials or products; one item under green products and services.",
-  "chapter": 19
- },
- {
-  "id": "amo-model",
-  "letter": "A",
-  "term": "AMO Model",
-  "def": "Ability, motivation and opportunity: green behaviour needs people who are able, motivated and given the opportunity to act.",
-  "chapter": 19
- },
- {
-  "id": "five-dimensions-of-green-hrm",
-  "letter": "F",
-  "term": "Five Dimensions of Green HRM",
-  "def": "A teaching framework of five areas: green products and services, workforce, workplace, function or process model, and management and governance. Its author is rarely named.",
-  "chapter": 19
- },
- {
-  "id": "green-commuting",
-  "letter": "G",
-  "term": "Green Commuting",
-  "def": "Carpools, public transport for business travel, cycling or walking to work, and loans for low-emission vehicles, to burn less fuel on journeys.",
-  "chapter": 19
- },
- {
-  "id": "green-hrm",
-  "letter": "G",
-  "term": "Green HRM",
-  "def": "HR policies, practices and systems that encourage green behaviour among employees, to create an environmentally sensitive, resource-efficient and socially responsible organisation.",
-  "chapter": 19
- },
- {
-  "id": "green-kpi",
-  "letter": "G",
-  "term": "Green KPI",
-  "def": "A measurable number showing whether people are making the firm greener, such as electricity used per employee.",
-  "chapter": 19
- },
- {
-  "id": "green-policy",
-  "letter": "G",
-  "term": "Green Policy",
-  "def": "The stated rule or aim, such as interviews online wherever possible; unlike a green practice, it need not be what people actually do.",
-  "chapter": 19
- },
- {
-  "id": "green-practice",
-  "letter": "G",
-  "term": "Green Practice",
-  "def": "What managers and staff actually do; the gap between policy and practice is where green claims go wrong.",
-  "chapter": 19
- },
- {
-  "id": "green-rewards",
-  "letter": "G",
-  "term": "Green Rewards",
-  "def": "Recognition, awards, bonuses linked to green goals, and free bicycles or transport benefits that motivate green behaviour.",
-  "chapter": 19
- },
- {
-  "id": "paperless-hr",
-  "letter": "P",
-  "term": "Paperless HR",
-  "def": "Online applications, e-offer letters, digital appraisal forms and payslips, giving less paper and printing.",
-  "chapter": 19
- },
- {
-  "id": "sustainable-development-goals-sdgs",
-  "letter": "S",
-  "term": "Sustainable Development Goals (SDGs)",
-  "def": "The 17 goals adopted by UN member states in 2015, to be met by 2030; green HRM bears most on goals 12, 13 and 7.",
-  "chapter": 19
- },
- {
-  "id": "sustainable-hrm",
-  "letter": "S",
-  "term": "Sustainable HRM",
-  "def": "A fuller idea than green HRM that adds fair treatment, wellbeing and steady employment for staff, families and communities.",
-  "chapter": 19
- },
- {
-  "id": "triple-bottom-line",
-  "letter": "T",
-  "term": "Triple Bottom Line",
-  "def": "People, planet and profit, used with the sustainability goals as a common language for reporting.",
-  "chapter": 19
- }
+  {
+    "id": "aptitude-test",
+    "letter": "A",
+    "term": "Aptitude Test",
+    "def": "A selection test that measures a candidate's potential to learn and perform the skills of a particular job, as distinct from knowledge or skill already acquired.",
+    "chapter": 3
+  },
+  {
+    "id": "critical-incident-technique",
+    "letter": "C",
+    "term": "Critical Incident Technique",
+    "def": "A job analysis method that collects specific instances of notably effective or ineffective performance and groups them to identify the behaviours critical to success in the job.",
+    "chapter": 5
+  },
+  {
+    "id": "development-hr",
+    "letter": "D",
+    "term": "Development (HR)",
+    "def": "A long-term, future-oriented process of building employees' knowledge, skills and abilities to prepare them for higher responsibilities and career growth, not only for their present job.",
+    "chapter": 4
+  },
+  {
+    "id": "direct-observation",
+    "letter": "D",
+    "term": "Direct Observation",
+    "def": "A job analysis method in which the analyst watches employees at work in real time and records what they do, best suited to routine, repetitive or physical tasks.",
+    "chapter": 5
+  },
+  {
+    "id": "employer-branding",
+    "letter": "E",
+    "term": "Employer Branding",
+    "def": "The process of building and communicating an organisation's reputation and image as a place to work, so as to attract and retain capable employees.",
+    "chapter": 7
+  },
+  {
+    "id": "evidence-based-hrm",
+    "letter": "E",
+    "term": "Evidence-Based HRM",
+    "def": "An approach to HR decision-making that relies on systematic data, analytics and research findings, rather than intuition or custom, to choose and evaluate people practices.",
+    "chapter": 1
+  },
+  {
+    "id": "external-recruitment",
+    "letter": "E",
+    "term": "External Recruitment",
+    "def": "The search for candidates in the labour market outside the organisation, through channels such as advertisements, agencies, campuses and job portals, to bring in new skills and perspectives.",
+    "chapter": 3
+  },
+  {
+    "id": "factor-comparison",
+    "letter": "F",
+    "term": "Factor Comparison",
+    "def": "A quantitative job evaluation method that compares jobs, factor by factor, with benchmark jobs whose pay rates are agreed, and builds each job's rate from its factor values.",
+    "chapter": 5
+  },
+  {
+    "id": "grading-classification",
+    "letter": "G",
+    "term": "Grading/Classification",
+    "def": "A non-quantitative job evaluation method that places each whole job in one of a set of predefined grades by comparing it with written grade descriptions.",
+    "chapter": 5
+  },
+  {
+    "id": "high-performance-work-system-hpws",
+    "letter": "H",
+    "term": "High-Performance Work System (HPWS)",
+    "def": "A bundle of mutually reinforcing HR practices, such as selective hiring, extensive training, teamwork, empowerment and performance-linked rewards, designed to raise employee capability, commitment and organisational performance.",
+    "chapter": 1
+  },
+  {
+    "id": "human-resource-management-hrm",
+    "letter": "H",
+    "term": "Human Resource Management (HRM)",
+    "def": "The managerial process of acquiring, developing, motivating and retaining employees so that the organisation achieves its goals.",
+    "chapter": 1
+  },
+  {
+    "id": "human-resource-planning-hrp",
+    "letter": "H",
+    "term": "Human Resource Planning (HRP)",
+    "def": "The process of forecasting an organisation's future demand for and supply of human resources and planning action so that the right number and kind of people are available when needed.",
+    "chapter": 2
+  },
+  {
+    "id": "internal-recruitment",
+    "letter": "I",
+    "term": "Internal Recruitment",
+    "def": "The filling of vacancies from within the organisation's existing network, chiefly through job posting, promotions and transfers, and also by rehiring former employees or reconsidering earlier applicants.",
+    "chapter": 3
+  },
+  {
+    "id": "job-analysis",
+    "letter": "J",
+    "term": "Job Analysis",
+    "def": "A systematic process of collecting and studying information about a job to determine its tasks, methods and conditions and the skills, knowledge and attitudes needed to perform it.",
+    "chapter": 5
+  },
+  {
+    "id": "job-description",
+    "letter": "J",
+    "term": "Job Description",
+    "def": "A written statement, derived from job analysis, of a job's title, purpose, duties, responsibilities, reporting relationships and working conditions.",
+    "chapter": 5
+  },
+  {
+    "id": "job-enlargement",
+    "letter": "J",
+    "term": "Job Enlargement",
+    "def": "A job design method that adds more tasks of a similar level to a job, widening it horizontally without increasing responsibility or autonomy.",
+    "chapter": 5
+  },
+  {
+    "id": "job-enrichment",
+    "letter": "J",
+    "term": "Job Enrichment",
+    "def": "A job design method that adds responsibility, autonomy and decision-making authority to a job, deepening it vertically so as to raise intrinsic motivation.",
+    "chapter": 5
+  },
+  {
+    "id": "job-evaluation",
+    "letter": "J",
+    "term": "Job Evaluation",
+    "def": "A systematic, comparative process of determining the relative worth of jobs within an organisation as the basis of a fair pay structure; it rates the job, not the jobholder.",
+    "chapter": 5
+  },
+  {
+    "id": "job-rotation",
+    "letter": "J",
+    "term": "Job Rotation",
+    "def": "A job design and development method that moves employees between different jobs or tasks at intervals, to reduce monotony and build a wider range of skills.",
+    "chapter": 5
+  },
+  {
+    "id": "job-simplification",
+    "letter": "J",
+    "term": "Job Simplification",
+    "def": "A job design method that breaks work into a few narrow, repetitive tasks to raise efficiency, at the risk of monotony and low motivation.",
+    "chapter": 5
+  },
+  {
+    "id": "job-specification",
+    "letter": "J",
+    "term": "Job Specification",
+    "def": "A written statement, derived from job analysis, of the minimum qualifications, experience, skills and personal qualities a person needs to perform a particular job.",
+    "chapter": 5
+  },
+  {
+    "id": "mentoring",
+    "letter": "M",
+    "term": "Mentoring",
+    "def": "A development relationship in which an experienced person guides, advises and supports a less experienced employee, with a focus on long-term career growth.",
+    "chapter": 4
+  },
+  {
+    "id": "off-the-job-training",
+    "letter": "O",
+    "term": "Off-the-Job Training",
+    "def": "Training conducted away from the immediate workplace, through methods such as lectures, case studies, role-play and simulations, so that learning takes place free from production pressure.",
+    "chapter": 4
+  },
+  {
+    "id": "onboarding",
+    "letter": "O",
+    "term": "Onboarding",
+    "def": "The process of integrating a new employee into the organisation after the job offer is accepted, covering its culture, policies, people and expectations, so that the person becomes productive quickly.",
+    "chapter": 3
+  },
+  {
+    "id": "on-the-job-training-ojt",
+    "letter": "O",
+    "term": "On-the-Job Training (OJT)",
+    "def": "Training given at the workplace while the employee performs actual duties, under the guidance of a supervisor or experienced colleague, through methods such as coaching and job instruction.",
+    "chapter": 4
+  },
+  {
+    "id": "points-system",
+    "letter": "P",
+    "term": "Points System",
+    "def": "A quantitative job evaluation method that rates each job on defined compensable factors, assigns weighted points to each factor, and converts the total into a pay grade.",
+    "chapter": 5
+  },
+  {
+    "id": "ranking-system",
+    "letter": "R",
+    "term": "Ranking System",
+    "def": "A non-quantitative job evaluation method that compares whole jobs with one another and arranges them in order of overall worth, without measuring how far apart they are.",
+    "chapter": 5
+  },
+  {
+    "id": "recruitment",
+    "letter": "R",
+    "term": "Recruitment",
+    "def": "The process of searching for prospective employees and stimulating them to apply for jobs, so as to build a pool of qualified candidates for current and future vacancies.",
+    "chapter": 3
+  },
+  {
+    "id": "reference-background-check",
+    "letter": "R",
+    "term": "Reference & Background Check",
+    "def": "A selection step that verifies a candidate's employment history, qualifications and conduct with referees and records before a job offer is confirmed.",
+    "chapter": 3
+  },
+  {
+    "id": "resource-based-view-hr",
+    "letter": "R",
+    "term": "Resource-Based View (HR)",
+    "def": "A strategic perspective holding that employees' skills and knowledge, when valuable, rare and hard to imitate, are a source of sustained competitive advantage for the firm.",
+    "chapter": 1
+  },
+  {
+    "id": "scenario-planning",
+    "letter": "S",
+    "term": "Scenario Planning",
+    "def": "A planning method that constructs several plausible futures and estimates the workforce each would require or supply, so that HR plans can adapt to uncertainty.",
+    "chapter": 2
+  },
+  {
+    "id": "selection",
+    "letter": "S",
+    "term": "Selection",
+    "def": "The process of evaluating applicants through successive steps and choosing the candidate whose skills, attitudes and values best match the job and the organisation.",
+    "chapter": 3
+  },
+  {
+    "id": "shortlisting",
+    "letter": "S",
+    "term": "Shortlisting",
+    "def": "The stage of selection in which applications are screened against minimum criteria and the candidates who meet them are chosen for further assessment.",
+    "chapter": 3
+  },
+  {
+    "id": "skills-gap-analysis",
+    "letter": "S",
+    "term": "Skills Gap Analysis",
+    "def": "An assessment that compares the skills an organisation or employee currently has with those required now or in future, to identify the shortfall that must be closed.",
+    "chapter": 2
+  },
+  {
+    "id": "strategic-hrm",
+    "letter": "S",
+    "term": "Strategic HRM",
+    "def": "An approach to HRM that integrates HR policies and practices with the organisation's overall strategy, so that people management helps achieve long-term goals and competitive advantage.",
+    "chapter": 7
+  },
+  {
+    "id": "succession-planning",
+    "letter": "S",
+    "term": "Succession Planning",
+    "def": "A systematic process of identifying and developing potential successors for key positions, chiefly from within the organisation, to ensure continuity of leadership.",
+    "chapter": 2
+  },
+  {
+    "id": "talent-pool",
+    "letter": "T",
+    "term": "Talent Pool",
+    "def": "A maintained group of potential candidates, internal or external, identified through ongoing recruitment efforts for current and future vacancies.",
+    "chapter": 3
+  },
+  {
+    "id": "training",
+    "letter": "T",
+    "term": "Training",
+    "def": "A planned, usually short-term process of improving employees' knowledge and practical skills for the job they currently hold.",
+    "chapter": 4
+  },
+  {
+    "id": "turnover-analysis",
+    "letter": "T",
+    "term": "Turnover Analysis",
+    "def": "A study of past patterns of employee exits, by rate, cause and group, used to predict future losses and the replacements the organisation will need.",
+    "chapter": 2
+  },
+  {
+    "id": "achievement-test",
+    "letter": "A",
+    "term": "Achievement Test",
+    "def": "A psychometric test that measures knowledge or skill a person has already acquired, such as in mathematics or language, as distinct from an aptitude test, which measures capacity to learn.",
+    "chapter": 8
+  },
+  {
+    "id": "assessment-centre",
+    "letter": "A",
+    "term": "Assessment Centre",
+    "def": "An assessment method, not a place, in which candidates take part in simulations such as in-basket exercises, role-plays and group discussions while trained assessors observe and rate their behaviour.",
+    "chapter": 8
+  },
+  {
+    "id": "competency",
+    "letter": "C",
+    "term": "Competency",
+    "def": "A demonstrable individual characteristic, made up of knowledge, skills, attitudes and traits, that enables effective performance in a job or role.",
+    "chapter": 8
+  },
+  {
+    "id": "competency-mapping",
+    "letter": "C",
+    "term": "Competency Mapping",
+    "def": "The process of identifying the competencies each job requires, recording them, and building them into recruitment, training, appraisal and promotion.",
+    "chapter": 8
+  },
+  {
+    "id": "core-competency-employee",
+    "letter": "C",
+    "term": "Core Competency (Employee)",
+    "def": "A competency required of every employee because it reflects the organisation's values and aims, such as integrity or teamwork; distinct from a firm's strategic core competence.",
+    "chapter": 8
+  },
+  {
+    "id": "critical-success-factor",
+    "letter": "C",
+    "term": "Critical Success Factor",
+    "def": "One of the few conditions that must be met for a job to succeed, identified when designing the questionnaire used in competency mapping.",
+    "chapter": 8
+  },
+  {
+    "id": "cross-functional-competency",
+    "letter": "C",
+    "term": "Cross-Functional Competency",
+    "def": "A competency needed by many jobs across departments, such as budgeting or computer use, which makes employees versatile and lowers training cost.",
+    "chapter": 8
+  },
+  {
+    "id": "functional-competency",
+    "letter": "F",
+    "term": "Functional Competency",
+    "def": "A technical competency specific to one job or job family, such as data analysis or software development, that underpins proficiency and specialisation in its tasks.",
+    "chapter": 8
+  },
+  {
+    "id": "functional-job-analysis-fja",
+    "letter": "F",
+    "term": "Functional Job Analysis (FJA)",
+    "def": "A job analysis method, developed by Sidney Fine, that describes and rates what a worker does in relation to data, people and things.",
+    "chapter": 8
+  },
+  {
+    "id": "hr-scorecard",
+    "letter": "H",
+    "term": "HR Scorecard",
+    "def": "An adaptation of the balanced scorecard to the HR function, by Becker, Huselid and Ulrich (2001), that shows and measures how HR practices support the implementation of strategy.",
+    "chapter": 8
+  },
+  {
+    "id": "key-result-area-kra",
+    "letter": "K",
+    "term": "Key Result Area (KRA)",
+    "def": "A broad area of outcomes for which a jobholder is accountable and on which performance is judged; in competency mapping each is broken down into key activities.",
+    "chapter": 8
+  },
+  {
+    "id": "learning-and-growth-perspective",
+    "letter": "L",
+    "term": "Learning and Growth Perspective",
+    "def": "The balanced scorecard perspective that measures the organisation's capacity to improve through employee skills and training, information systems and culture; customer retention belongs to the customer perspective instead.",
+    "chapter": 8
+  },
+  {
+    "id": "position-analysis-questionnaire-paq",
+    "letter": "P",
+    "term": "Position Analysis Questionnaire (PAQ)",
+    "def": "A standardised, structured job analysis questionnaire that relates job characteristics to the human characteristics they require; competency mapping borrows it, but it describes the job, not the person.",
+    "chapter": 8
+  },
+  {
+    "id": "psychometric-test",
+    "letter": "P",
+    "term": "Psychometric Test",
+    "def": "A standardised test of aptitude or achievement that gives a consistent, objective measure of a sample of a person's attributes, not of the whole person.",
+    "chapter": 8
+  },
+  {
+    "id": "behaviourally-anchored-rating-scale-bars",
+    "letter": "B",
+    "term": "Behaviourally Anchored Rating Scale (BARS)",
+    "def": "A rating scale, developed by Smith and Kendall (1963), in which each point is anchored to a description of observable job behaviour rather than to a general word such as average.",
+    "chapter": 9
+  },
+  {
+    "id": "central-tendency",
+    "letter": "C",
+    "term": "Central Tendency",
+    "def": "A rater error in which the rater places most employees near the middle of the scale to play safe, so that the ratings fail to distinguish levels of performance.",
+    "chapter": 9
+  },
+  {
+    "id": "confidential-report",
+    "letter": "C",
+    "term": "Confidential Report",
+    "def": "A traditional appraisal method in which a superior writes a private report on a subordinate's conduct, strengths and weaknesses; common in government service and, in its classic form, not shown to the employee.",
+    "chapter": 9
+  },
+  {
+    "id": "forced-distribution",
+    "letter": "F",
+    "term": "Forced Distribution",
+    "def": "An appraisal method that requires the rater to place fixed shares of employees in each performance category, assuming a normal distribution; it prevents uniformly high ratings but can be unfair to strong teams.",
+    "chapter": 9
+  },
+  {
+    "id": "graphic-rating-scale",
+    "letter": "G",
+    "term": "Graphic Rating Scale",
+    "def": "A traditional appraisal method in which the rater scores an employee on listed traits, such as punctuality and teamwork, along a scale from poor to excellent and adds the scores.",
+    "chapter": 9
+  },
+  {
+    "id": "human-resource-accounting",
+    "letter": "H",
+    "term": "Human Resource Accounting",
+    "def": "An appraisal and measurement method that values employees in money terms by setting the cost of recruiting, training and retaining them against the value they generate.",
+    "chapter": 9
+  },
+  {
+    "id": "key-performance-indicator-kpi",
+    "letter": "K",
+    "term": "Key Performance Indicator (KPI)",
+    "def": "A specific, quantifiable measure used to track progress towards a key objective, such as the percentage of parts rejected.",
+    "chapter": 9
+  },
+  {
+    "id": "management-by-objectives-mbo",
+    "letter": "M",
+    "term": "Management by Objectives (MBO)",
+    "def": "A goal-setting and appraisal method, set out by Peter Drucker in 1954, in which manager and employee agree objectives jointly, then compare actual results with them and set new objectives.",
+    "chapter": 9
+  },
+  {
+    "id": "multi-source-feedback-360-degree",
+    "letter": "M",
+    "term": "Multi-Source Feedback (360-Degree)",
+    "def": "An appraisal method that gathers ratings of a person from supervisor, peers, subordinates, customers and the person themself, combines them and feeds them back, often for development rather than pay.",
+    "chapter": 9
+  },
+  {
+    "id": "paired-comparison",
+    "letter": "P",
+    "term": "Paired Comparison",
+    "def": "A ranking method of appraisal that compares each employee with every other, one pair at a time, and ranks them by the number of times each is preferred; N employees give N × (N − 1) ÷ 2 pairs.",
+    "chapter": 9
+  },
+  {
+    "id": "performance-appraisal",
+    "letter": "P",
+    "term": "Performance Appraisal",
+    "def": "A formal, periodic evaluation of how well an employee performed during the period just ended, forming one step within the wider performance management process.",
+    "chapter": 9
+  },
+  {
+    "id": "performance-improvement-plan-pip",
+    "letter": "P",
+    "term": "Performance Improvement Plan (PIP)",
+    "def": "A structured, time-limited plan, with agreed targets, support such as coaching, and regular reviews, intended to bring an underperforming employee up to the required standard.",
+    "chapter": 9
+  },
+  {
+    "id": "performance-management",
+    "letter": "P",
+    "term": "Performance Management",
+    "def": "A continuous, strategic process of setting goals, monitoring, giving feedback, reviewing and rewarding performance, so that employees' work stays aligned with organisational goals.",
+    "chapter": 9
+  },
+  {
+    "id": "recency-effect",
+    "letter": "R",
+    "term": "Recency Effect",
+    "def": "A rater error in which recent events outweigh performance over the whole review period, so that one late mistake or success distorts the rating.",
+    "chapter": 9
+  },
+  {
+    "id": "career",
+    "letter": "C",
+    "term": "Career",
+    "def": "The sequence of jobs and roles a person holds over a working life; in Douglas T. Hall's definition, the individually perceived sequence of attitudes and behaviours associated with work-related experiences and activities over a person's life.",
+    "chapter": 10
+  },
+  {
+    "id": "career-anchor",
+    "letter": "C",
+    "term": "Career Anchor",
+    "def": "A self-image of talents, motives and values, formed through work experience, that a person will not give up when forced to make a career choice, as described by Edgar Schein.",
+    "chapter": 10
+  },
+  {
+    "id": "career-cone",
+    "letter": "C",
+    "term": "Career Cone",
+    "def": "A model, by Edgar Schein, that pictures the organisation as a cone in which a career can move in three directions: vertical (up the hierarchy), radial (towards the centre) and circumferential (across functions).",
+    "chapter": 10
+  },
+  {
+    "id": "career-development",
+    "letter": "C",
+    "term": "Career Development",
+    "def": "The personal improvements a person makes, with the organisation's support, to carry out a career plan; more broadly, the continuing progression through career stages over a working life.",
+    "chapter": 10
+  },
+  {
+    "id": "career-management",
+    "letter": "C",
+    "term": "Career Management",
+    "def": "The organisational process, carried out with the individual, of designing and implementing career goals, plans and strategies so that both employees' needs and the organisation's needs are met.",
+    "chapter": 10
+  },
+  {
+    "id": "career-mobility",
+    "letter": "C",
+    "term": "Career Mobility",
+    "def": "Movement of a person across grades, positions or occupations, upward, lateral or downward, including a complete change of occupation, initiated by the employee or the employer.",
+    "chapter": 10
+  },
+  {
+    "id": "career-path",
+    "letter": "C",
+    "term": "Career Path",
+    "def": "The sequential pattern of jobs that forms a career (Werther and Davis); the term is often used interchangeably with career ladder.",
+    "chapter": 10
+  },
+  {
+    "id": "career-planning",
+    "letter": "C",
+    "term": "Career Planning",
+    "def": "The process by which a person selects career goals and the path to those goals (Werther and Davis); it is primarily the individual's own work.",
+    "chapter": 10
+  },
+  {
+    "id": "career-plateau",
+    "letter": "C",
+    "term": "Career Plateau",
+    "def": "A point in a career at which the likelihood of further promotion is low (a structural plateau) or the work has become repetitive and unchallenging (a content plateau).",
+    "chapter": 10
+  },
+  {
+    "id": "circumferential-movement",
+    "letter": "C",
+    "term": "Circumferential Movement",
+    "def": "A career move, in Schein's cone, across a functional or technical boundary at the same level of the hierarchy, such as from a loans desk to a treasury desk.",
+    "chapter": 10
+  },
+  {
+    "id": "nine-box-grid",
+    "letter": "N",
+    "term": "Nine-Box Grid",
+    "def": "A talent assessment grid that plots each person's current performance against future potential; a high performer with limited potential is not necessarily a suitable successor.",
+    "chapter": 10
+  },
+  {
+    "id": "personal-development-plan-pdp",
+    "letter": "P",
+    "term": "Personal Development Plan (PDP)",
+    "def": "A written plan of the skills and experience a person intends to build, with actions and target dates, so that progress can be tracked.",
+    "chapter": 10
+  },
+  {
+    "id": "radial-movement",
+    "letter": "R",
+    "term": "Radial Movement",
+    "def": "A career move, in Schein's cone, towards the inner circle of the organisation, bringing more trust, influence and access to decisions without any promotion in rank.",
+    "chapter": 10
+  },
+  {
+    "id": "replacement-chart",
+    "letter": "R",
+    "term": "Replacement Chart",
+    "def": "A simple succession-planning tool that names the likely successors for each key post and shows how ready each one is to take it over.",
+    "chapter": 10
+  },
+  {
+    "id": "elite-talent-hiring",
+    "letter": "E",
+    "term": "Elite Talent Hiring",
+    "def": "A talent acquisition strategy of buying in proven experts, who contribute at once and set a high benchmark but are costly and may unsettle insiders passed over.",
+    "chapter": 11
+  },
+  {
+    "id": "emerging-talent-nurturing",
+    "letter": "E",
+    "term": "Emerging Talent Nurturing",
+    "def": "A talent strategy of developing promising people, which costs less per head and builds loyalty but delivers results more slowly and risks losing trained staff.",
+    "chapter": 11
+  },
+  {
+    "id": "five-phase-talent-cycle",
+    "letter": "F",
+    "term": "Five-Phase Talent Cycle",
+    "def": "A model of talent management as a cycle of planning, attracting, developing, retaining and transitioning, in which the transition phase passes on knowledge and readiness to the next round of planning.",
+    "chapter": 11
+  },
+  {
+    "id": "functional-skills",
+    "letter": "F",
+    "term": "Functional Skills",
+    "def": "Technical knowledge and abilities, also called hard skills, needed to run operations and solve job-specific problems, such as budgeting or spreadsheet modelling; one of the three pillars of skill development.",
+    "chapter": 11
+  },
+  {
+    "id": "internal-gig-platform",
+    "letter": "I",
+    "term": "Internal Gig Platform",
+    "def": "An internal online marketplace that lists short-term projects open to any employee, letting people use and develop skills beyond their regular roles.",
+    "chapter": 11
+  },
+  {
+    "id": "job-crafting",
+    "letter": "J",
+    "term": "Job Crafting",
+    "def": "The process by which employees themselves reshape the tasks or working relationships of their jobs to fit their strengths, interests and values better.",
+    "chapter": 11
+  },
+  {
+    "id": "knowledge-management",
+    "letter": "K",
+    "term": "Knowledge Management",
+    "def": "The systematic capture, storage and sharing of what employees know, so that the knowledge stays in the organisation when they move on; the main aim of the transitioning phase.",
+    "chapter": 11
+  },
+  {
+    "id": "learning-experience-platform",
+    "letter": "L",
+    "term": "Learning Experience Platform",
+    "def": "An online learning system that recommends personalised learning content to each user; one possible development tool rather than a required one.",
+    "chapter": 11
+  },
+  {
+    "id": "passive-candidate",
+    "letter": "P",
+    "term": "Passive Candidate",
+    "def": "A person who is currently employed and not looking for a job, but who might move for an attractive offer.",
+    "chapter": 11
+  },
+  {
+    "id": "pulse-survey",
+    "letter": "P",
+    "term": "Pulse Survey",
+    "def": "A short employee questionnaire repeated at frequent intervals to track engagement or opinion; it is of little value unless its results lead to action.",
+    "chapter": 11
+  },
+  {
+    "id": "seven-step-talent-framework",
+    "letter": "S",
+    "term": "Seven-Step Talent Framework",
+    "def": "A sequential talent management model of seven steps: specify the skills needed, attract, onboard, develop, appraise, retain, and plan for succession.",
+    "chapter": 11
+  },
+  {
+    "id": "skill-development",
+    "letter": "S",
+    "term": "Skill Development",
+    "def": "The deliberate process of enhancing an individual's ability to perform, adapt and grow, by first identifying skill gaps and then developing and refining the required skills.",
+    "chapter": 11
+  },
+  {
+    "id": "soft-skills",
+    "letter": "S",
+    "term": "Soft Skills",
+    "def": "Behavioural and interpersonal abilities, such as emotional intelligence, communication, negotiation and empathy, that matter most in client handling, leadership and influencing others; one of the three pillars of skill development.",
+    "chapter": 11
+  },
+  {
+    "id": "talent-management",
+    "letter": "T",
+    "term": "Talent Management",
+    "def": "An integrated set of HR processes for attracting, onboarding, developing, motivating and retaining high-performing employees, extending from forecasting need to preparing successors.",
+    "chapter": 11
+  },
+  {
+    "id": "burnout",
+    "letter": "B",
+    "term": "Burnout",
+    "def": "A syndrome resulting from chronic workplace stress that has not been successfully managed (WHO, ICD-11), characterised by exhaustion, mental distance or cynicism towards the job, and reduced professional efficacy.",
+    "chapter": 12
+  },
+  {
+    "id": "compressed-work-week",
+    "letter": "C",
+    "term": "Compressed Work Week",
+    "def": "A flexible work arrangement in which the standard weekly hours are worked in fewer, longer days, such as four 10-hour days in place of five 8-hour days.",
+    "chapter": 12
+  },
+  {
+    "id": "employee-engagement",
+    "letter": "E",
+    "term": "Employee Engagement",
+    "def": "The degree of enthusiasm and dedication an employee feels towards the job, shown in the energy, attention and care invested beyond the minimum required.",
+    "chapter": 12
+  },
+  {
+    "id": "employee-net-promoter-score-enps",
+    "letter": "E",
+    "term": "Employee Net Promoter Score (eNPS)",
+    "def": "An engagement measure based on one question about recommending the employer, scored 0 to 10: the percentage of promoters (9 or 10) minus the percentage of detractors (0 to 6), ranging from −100 to +100.",
+    "chapter": 12
+  },
+  {
+    "id": "engagement-cycle",
+    "letter": "E",
+    "term": "Engagement Cycle",
+    "def": "A repeating five-step process for improving engagement: diagnose and design, survey, analyse, act and follow up, with the follow-up feeding the next round.",
+    "chapter": 12
+  },
+  {
+    "id": "engagement-score",
+    "letter": "E",
+    "term": "Engagement Score",
+    "def": "A summary measure of engagement survey responses, usually an average or the share of favourable answers, best compared with the same team's past scores.",
+    "chapter": 12
+  },
+  {
+    "id": "gallup-engagement-groups",
+    "letter": "G",
+    "term": "Gallup Engagement Groups",
+    "def": "A classification of employees by Gallup into three groups: engaged, not engaged (giving time but not energy or passion) and actively disengaged (unhappy and undermining colleagues' efforts).",
+    "chapter": 12
+  },
+  {
+    "id": "job-demands-resources-model",
+    "letter": "J",
+    "term": "Job Demands–Resources Model",
+    "def": "A model holding that high job demands combined with scarce resources lead towards strain and burnout, while job resources such as support, control and feedback lead towards engagement.",
+    "chapter": 12
+  },
+  {
+    "id": "kahns-dimensions-of-engagement",
+    "letter": "K",
+    "term": "Kahn's Dimensions of Engagement",
+    "def": "The three ways, identified by William Kahn (1990), in which people employ and express themselves in their work roles: physically, cognitively and emotionally.",
+    "chapter": 12
+  },
+  {
+    "id": "kahns-psychological-conditions",
+    "letter": "K",
+    "term": "Kahn's Psychological Conditions",
+    "def": "The three psychological conditions that Kahn identified as necessary for engagement: meaningfulness (a return on investing oneself), safety (showing oneself without fear) and availability (having the resources to invest).",
+    "chapter": 12
+  },
+  {
+    "id": "work-engagement",
+    "letter": "W",
+    "term": "Work Engagement",
+    "def": "A positive, fulfilling, work-related state of mind characterised by vigour, dedication and absorption, as defined by Schaufeli and colleagues (2002).",
+    "chapter": 12
+  },
+  {
+    "id": "work-life-balance",
+    "letter": "W",
+    "term": "Work-Life Balance",
+    "def": "The relationship between paid work and a person's other commitments, and the degree to which each receives the time and energy it needs without harming the other.",
+    "chapter": 12
+  },
+  {
+    "id": "work-life-imbalance",
+    "letter": "W",
+    "term": "Work-Life Imbalance",
+    "def": "A condition in which work takes so much time and energy that health or the rest of life suffers; it often grows when the boundary between work and personal life is blurred.",
+    "chapter": 12
+  },
+  {
+    "id": "work-family-conflict",
+    "letter": "W",
+    "term": "Work–Family Conflict",
+    "def": "A form of inter-role conflict in which work and family demands are incompatible, classified by Greenhaus and Beutell (1985) as time-based, strain-based or behaviour-based.",
+    "chapter": 12
+  },
+  {
+    "id": "action-research",
+    "letter": "A",
+    "term": "Action Research",
+    "def": "A cyclical change method, developed by Kurt Lewin, in which data are collected and fed back, action is taken, and its results are studied to start the next cycle; the classic model of the OD process.",
+    "chapter": 13
+  },
+  {
+    "id": "business-process-re-engineering-bpr",
+    "letter": "B",
+    "term": "Business Process Re-engineering (BPR)",
+    "def": "The fundamental rethinking and radical redesign of business processes to achieve dramatic improvements in measures such as cost, quality, service and speed, as set out by Hammer and Champy (1993).",
+    "chapter": 13
+  },
+  {
+    "id": "change-agent",
+    "letter": "C",
+    "term": "Change Agent",
+    "def": "A person, from inside or outside the organisation and often an OD consultant, who initiates, guides and manages a planned change effort.",
+    "chapter": 13
+  },
+  {
+    "id": "double-loop-learning",
+    "letter": "D",
+    "term": "Double-Loop Learning",
+    "def": "A form of learning, described by Argyris and Schön, that questions and revises the underlying norms, goals and assumptions, unlike single-loop learning, which only corrects errors within existing rules.",
+    "chapter": 13
+  },
+  {
+    "id": "force-field-analysis",
+    "letter": "F",
+    "term": "Force-Field Analysis",
+    "def": "A diagnostic technique, devised by Kurt Lewin, that treats any present situation as a balance between driving forces for change and restraining forces against it; change occurs when the balance shifts.",
+    "chapter": 13
+  },
+  {
+    "id": "lewins-three-stage-model",
+    "letter": "L",
+    "term": "Lewin's Three-Stage Model",
+    "def": "A model of planned change proposed by Kurt Lewin (1947), in which change proceeds through three stages: unfreezing, changing (moving) and refreezing.",
+    "chapter": 13
+  },
+  {
+    "id": "organisation-development-od",
+    "letter": "O",
+    "term": "Organisation Development (OD)",
+    "def": "A planned, long-term, organisation-wide and data-based effort to improve an organisation's effectiveness, adaptability and health, using behavioural-science knowledge and the involvement of its members.",
+    "chapter": 13
+  },
+  {
+    "id": "organisational-change",
+    "letter": "O",
+    "term": "Organisational Change",
+    "def": "Any alteration in an organisation's structure, processes, technology, culture or strategy, whether planned in advance or forced by unforeseen events.",
+    "chapter": 13
+  },
+  {
+    "id": "process-consultation",
+    "letter": "P",
+    "term": "Process Consultation",
+    "def": "An OD intervention, described by Edgar Schein (1969), in which a consultant helps a group observe and understand its own processes of communication and decision-making so that members can improve them themselves.",
+    "chapter": 13
+  },
+  {
+    "id": "refreezing",
+    "letter": "R",
+    "term": "Refreezing",
+    "def": "The third stage of Lewin's change model, in which the new behaviour is reinforced through means such as targets, appraisal and rewards until it becomes the stable norm, though not fixed for ever.",
+    "chapter": 13
+  },
+  {
+    "id": "resistance-to-change",
+    "letter": "R",
+    "term": "Resistance to Change",
+    "def": "Open or hidden opposition to a change by individuals or groups, arising from habit, fear of the unknown, or fear of losing pay, status or skills.",
+    "chapter": 13
+  },
+  {
+    "id": "sensitivity-training",
+    "letter": "S",
+    "term": "Sensitivity Training",
+    "def": "An OD intervention using unstructured small groups (T-groups) in which members give and receive frank feedback on their behaviour, to build self-awareness, empathy and interpersonal skill.",
+    "chapter": 13
+  },
+  {
+    "id": "survey-feedback",
+    "letter": "S",
+    "term": "Survey Feedback",
+    "def": "An OD intervention in which a questionnaire is given to all members and the results are fed back to each work group, which discusses them and plans action.",
+    "chapter": 13
+  },
+  {
+    "id": "unfreezing",
+    "letter": "U",
+    "term": "Unfreezing",
+    "def": "The first stage of Lewin's change model, in which people are prepared to accept change by being shown why the present way no longer works and by having their fears reduced.",
+    "chapter": 13
+  },
+  {
+    "id": "adjudication",
+    "letter": "A",
+    "term": "Adjudication",
+    "def": "A method of settling industrial disputes in which a labour court or industrial tribunal hears both parties and gives a legally binding award.",
+    "chapter": 14
+  },
+  {
+    "id": "conciliation",
+    "letter": "C",
+    "term": "Conciliation",
+    "def": "A method of settling industrial disputes in which a neutral conciliation officer or board helps the parties reach agreement but has no power to impose one.",
+    "chapter": 14
+  },
+  {
+    "id": "dunlops-systems-approach",
+    "letter": "D",
+    "term": "Dunlop's Systems Approach",
+    "def": "A theory of industrial relations, by John Dunlop (1958), that treats IR as a system of actors, contexts and a shared ideology which produces a web of substantive and procedural rules.",
+    "chapter": 14
+  },
+  {
+    "id": "gandhian-approach",
+    "letter": "G",
+    "term": "Gandhian Approach",
+    "def": "An approach to industrial relations based on trusteeship, non-violence and moral persuasion, which permits a strike only as a last resort, for a just cause and without violence.",
+    "chapter": 14
+  },
+  {
+    "id": "gherao",
+    "letter": "G",
+    "term": "Gherao",
+    "def": "A form of industrial protest in which workers surround managers and prevent them from leaving; confining people against their will can be a criminal offence.",
+    "chapter": 14
+  },
+  {
+    "id": "grievance",
+    "letter": "G",
+    "term": "Grievance",
+    "def": "A feeling of dissatisfaction or injustice that an employee has about any matter connected with the job, whether or not the complaint is justified.",
+    "chapter": 14
+  },
+  {
+    "id": "industrial-dispute",
+    "letter": "I",
+    "term": "Industrial Dispute",
+    "def": "A dispute or difference, as defined in the Industrial Disputes Act, 1947, between employers and employers, employers and workmen, or workmen and workmen, connected with employment, non-employment, terms of employment or conditions of labour.",
+    "chapter": 14
+  },
+  {
+    "id": "industrial-relations-ir",
+    "letter": "I",
+    "term": "Industrial Relations (IR)",
+    "def": "The system of relationships among employers, employees, trade unions and the state concerning terms of employment and the handling of conflict, aimed at industrial harmony and productivity.",
+    "chapter": 14
+  },
+  {
+    "id": "lockout",
+    "letter": "L",
+    "term": "Lockout",
+    "def": "The temporary closing of a place of employment, suspension of work, or refusal to continue employing workers by an employer, to press them to accept its terms.",
+    "chapter": 14
+  },
+  {
+    "id": "oxford-approach",
+    "letter": "O",
+    "term": "Oxford Approach",
+    "def": "A view of industrial relations, associated with Allan Flanders, as the study of the institutions of job regulation, above all collective bargaining, that make and administer employment rules.",
+    "chapter": 14
+  },
+  {
+    "id": "picketing",
+    "letter": "P",
+    "term": "Picketing",
+    "def": "A form of industrial action in which workers stand at the workplace entrance to persuade others not to work and to draw public attention; peaceful picketing is generally lawful, violent picketing is not.",
+    "chapter": 14
+  },
+  {
+    "id": "pluralist-approach",
+    "letter": "P",
+    "term": "Pluralist Approach",
+    "def": "A view of the organisation as a coalition of groups with different interests, in which conflict between management and workers is normal and is managed through collective bargaining.",
+    "chapter": 14
+  },
+  {
+    "id": "strike",
+    "letter": "S",
+    "term": "Strike",
+    "def": "A collective stoppage of work, or refusal to work, by a group of employees acting together to press their demands on the employer.",
+    "chapter": 14
+  },
+  {
+    "id": "unitary-approach",
+    "letter": "U",
+    "term": "Unitary Approach",
+    "def": "A view of the organisation as one team with a common purpose and a single source of authority, management, in which conflict is rare and blamed on poor communication or troublemakers.",
+    "chapter": 14
+  },
+  {
+    "id": "agency-shop",
+    "letter": "A",
+    "term": "Agency Shop",
+    "def": "A union security arrangement under which employees need not join the union but must all pay it a fee for bargaining on their behalf.",
+    "chapter": 15
+  },
+  {
+    "id": "arbitration",
+    "letter": "A",
+    "term": "Arbitration",
+    "def": "A method of settling a dispute in which a neutral third party gives a decision that the parties have agreed, or are required by law, to accept as binding.",
+    "chapter": 15
+  },
+  {
+    "id": "closed-shop",
+    "letter": "C",
+    "term": "Closed Shop",
+    "def": "A union security arrangement under which the employer may hire only union members; in its strict form, workers must be members before they are hired.",
+    "chapter": 15
+  },
+  {
+    "id": "collective-bargaining",
+    "letter": "C",
+    "term": "Collective Bargaining",
+    "def": "A process of negotiation between an employer and employees' representatives, usually a trade union, to settle terms and conditions of employment such as wages, benefits and job security.",
+    "chapter": 15
+  },
+  {
+    "id": "collective-bargaining-agreement-cba",
+    "letter": "C",
+    "term": "Collective Bargaining Agreement (CBA)",
+    "def": "A written, signed agreement recording the terms and conditions reached through collective bargaining, binding on both parties for a fixed period, often a few years.",
+    "chapter": 15
+  },
+  {
+    "id": "craft-union",
+    "letter": "C",
+    "term": "Craft Union",
+    "def": "A trade union whose members share the same craft, skill or occupation, whatever industry they work in.",
+    "chapter": 15
+  },
+  {
+    "id": "distributive-bargaining",
+    "letter": "D",
+    "term": "Distributive Bargaining",
+    "def": "A win-lose form of negotiation over a fixed sum of resources, in which any gain to one side is an equal loss to the other.",
+    "chapter": 15
+  },
+  {
+    "id": "economic-strike",
+    "letter": "E",
+    "term": "Economic Strike",
+    "def": "A strike called because negotiations have failed to agree contract terms such as wages, benefits or other conditions of employment.",
+    "chapter": 15
+  },
+  {
+    "id": "industrial-union",
+    "letter": "I",
+    "term": "Industrial Union",
+    "def": "A trade union that admits all workers of one industry, whatever their craft or occupation.",
+    "chapter": 15
+  },
+  {
+    "id": "integrative-bargaining",
+    "letter": "I",
+    "term": "Integrative Bargaining",
+    "def": "A win-win form of negotiation in which both sides explore shared and underlying interests to enlarge the total gain rather than merely divide it.",
+    "chapter": 15
+  },
+  {
+    "id": "sympathy-strike",
+    "letter": "S",
+    "term": "Sympathy Strike",
+    "def": "A strike by workers of one union, who have no dispute of their own, in support of another union's strike.",
+    "chapter": 15
+  },
+  {
+    "id": "trade-union",
+    "letter": "T",
+    "term": "Trade Union",
+    "def": "A continuing, voluntary association of workers formed to protect and promote their collective interests in wages, working hours, job security and safe working conditions.",
+    "chapter": 15
+  },
+  {
+    "id": "unfair-labour-practice-strike",
+    "letter": "U",
+    "term": "Unfair Labour Practice Strike",
+    "def": "A strike called in protest against unlawful conduct by the employer, known as an unfair labour practice.",
+    "chapter": 15
+  },
+  {
+    "id": "wildcat-strike",
+    "letter": "W",
+    "term": "Wildcat Strike",
+    "def": "A sudden strike called without the union's authorisation, such as one that breaks out while a collective agreement is still in force.",
+    "chapter": 15
+  },
+  {
+    "id": "code-on-social-security-2020",
+    "letter": "C",
+    "term": "Code on Social Security, 2020",
+    "def": "An Indian labour code, in force from 21 November 2025, that consolidates the earlier social security laws into a single statute and extends coverage to gig and platform workers.",
+    "chapter": 16
+  },
+  {
+    "id": "employees-state-insurance",
+    "letter": "E",
+    "term": "Employees' State Insurance",
+    "def": "A contributory social insurance scheme under which insured employees receive medical care and cash benefits in sickness, maternity and employment injury.",
+    "chapter": 16
+  },
+  {
+    "id": "extra-mural-facilities",
+    "letter": "E",
+    "term": "Extra-Mural Facilities",
+    "def": "Welfare facilities provided outside the workplace, such as housing, recreation and sports, and education for workers and their children.",
+    "chapter": 16
+  },
+  {
+    "id": "functional-theory",
+    "letter": "F",
+    "term": "Functional Theory",
+    "def": "A theory of labour welfare that treats welfare as an investment in efficiency, on the reasoning that a healthy, contented worker is more productive.",
+    "chapter": 16
+  },
+  {
+    "id": "gratuity",
+    "letter": "G",
+    "term": "Gratuity",
+    "def": "A lump-sum benefit paid wholly by the employer to an employee in recognition of long and continuous service, usually on retirement, resignation, death or disablement.",
+    "chapter": 16
+  },
+  {
+    "id": "intra-mural-facilities",
+    "letter": "I",
+    "term": "Intra-Mural Facilities",
+    "def": "Welfare facilities provided inside the workplace, such as drinking water, washing facilities, canteens, rest rooms, crèches and first-aid rooms.",
+    "chapter": 16
+  },
+  {
+    "id": "labour-welfare",
+    "letter": "L",
+    "term": "Labour Welfare",
+    "def": "The services, facilities and amenities provided for workers, at or near the workplace, by employers, trade unions, government and other bodies, over and above wages.",
+    "chapter": 16
+  },
+  {
+    "id": "mutual-welfare-facilities",
+    "letter": "M",
+    "term": "Mutual Welfare Facilities",
+    "def": "Welfare facilities organised by the workers themselves or their union, such as a co-operative credit society or a consumer store.",
+    "chapter": 16
+  },
+  {
+    "id": "paternalistic-theory",
+    "letter": "P",
+    "term": "Paternalistic Theory",
+    "def": "A theory of labour welfare, also called the trusteeship theory, holding that the employer holds the business in trust and should care for workers as a guardian cares for wards.",
+    "chapter": 16
+  },
+  {
+    "id": "placating-theory",
+    "letter": "P",
+    "term": "Placating Theory",
+    "def": "A theory of labour welfare holding that timely welfare measures are offered to pacify organised, demanding workers before they press further claims.",
+    "chapter": 16
+  },
+  {
+    "id": "policing-theory",
+    "letter": "P",
+    "term": "Policing Theory",
+    "def": "A theory of labour welfare holding that employers will not provide welfare unless compelled and may exploit workers, so the state must enforce minimum standards.",
+    "chapter": 16
+  },
+  {
+    "id": "provident-fund",
+    "letter": "P",
+    "term": "Provident Fund",
+    "def": "A retirement savings fund built from regular contributions by both employee and employer during working life, protecting the worker in old age.",
+    "chapter": 16
+  },
+  {
+    "id": "social-security",
+    "letter": "S",
+    "term": "Social Security",
+    "def": "The protection that society provides, through public arrangements, against economic distress caused by the loss or reduction of earnings through sickness, maternity, employment injury, old age or unemployment.",
+    "chapter": 16
+  },
+  {
+    "id": "statutory-welfare-facilities",
+    "letter": "S",
+    "term": "Statutory Welfare Facilities",
+    "def": "Welfare facilities that employers are required by law to provide, such as the basic amenities prescribed for factories, with the obligation depending on the conditions the law sets.",
+    "chapter": 16
+  },
+  {
+    "id": "bedaux-plan",
+    "letter": "B",
+    "term": "Bedaux Plan",
+    "def": "A time-based incentive plan in which the worker receives the time wage plus 75 per cent of the value of time saved against a standard expressed in Bedaux points; the time wage is guaranteed.",
+    "chapter": 17
+  },
+  {
+    "id": "code-on-wages-2019",
+    "letter": "C",
+    "term": "Code on Wages, 2019",
+    "def": "An Indian labour code, in force from 21 November 2025, that consolidates four earlier laws on the payment of wages, minimum wages, bonus and equal remuneration.",
+    "chapter": 17
+  },
+  {
+    "id": "fair-wage",
+    "letter": "F",
+    "term": "Fair Wage",
+    "def": "A wage level above the minimum wage and below the living wage, whose upper limit is set by the industry's capacity to pay.",
+    "chapter": 17
+  },
+  {
+    "id": "living-wage",
+    "letter": "L",
+    "term": "Living Wage",
+    "def": "The highest of the three wage concepts, covering not only essentials but a measure of frugal comfort, such as children's education and insurance against misfortune; an aim rather than a legal floor.",
+    "chapter": 17
+  },
+  {
+    "id": "marginal-productivity-theory",
+    "letter": "M",
+    "term": "Marginal Productivity Theory",
+    "def": "A theory of wages, associated with Clark and Wicksteed, holding that a firm employs workers up to the point where the value of the last worker's extra output equals the wage.",
+    "chapter": 17
+  },
+  {
+    "id": "merricks-multiple-piece-rate",
+    "letter": "M",
+    "term": "Merrick's Multiple Piece Rate",
+    "def": "A piece-rate incentive plan with three rates: the basic rate below 83 per cent of standard output, 110 per cent of it from 83 to 100 per cent, and 120 per cent above standard; no wage is guaranteed.",
+    "chapter": 17
+  },
+  {
+    "id": "minimum-wage",
+    "letter": "M",
+    "term": "Minimum Wage",
+    "def": "The lowest of the three wage concepts, covering the basic needs of the worker's family and the worker's efficiency, and payable regardless of the industry's capacity to pay.",
+    "chapter": 17
+  },
+  {
+    "id": "priestmans-plan",
+    "letter": "P",
+    "term": "Priestman's Plan",
+    "def": "A group incentive plan in which the bonus, as a percentage of wages, equals the percentage by which the group's output exceeds the standard; no bonus is paid below standard.",
+    "chapter": 17
+  },
+  {
+    "id": "profit-sharing",
+    "letter": "P",
+    "term": "Profit Sharing",
+    "def": "An agreement, freely entered into, by which employees receive a share of profits fixed in advance, in addition to regular wages, paid as cash, company shares or a deferred sum.",
+    "chapter": 17
+  },
+  {
+    "id": "residual-claimant-theory",
+    "letter": "R",
+    "term": "Residual Claimant Theory",
+    "def": "A theory of wages, associated with Francis Walker, holding that rent, interest and profit are paid first out of output and that wages are the residue that remains.",
+    "chapter": 17
+  },
+  {
+    "id": "scanlon-plan",
+    "letter": "S",
+    "term": "Scanlon Plan",
+    "def": "A group incentive plan in which, when labour cost falls below a norm share of the sales value of output, the saving is split between employees and company, with committees collecting suggestions.",
+    "chapter": 17
+  },
+  {
+    "id": "subsistence-wage-theory",
+    "letter": "S",
+    "term": "Subsistence Wage Theory",
+    "def": "A theory of wages, associated with David Ricardo, holding that wages settle at the natural price of labour, just enough to keep workers alive and their numbers steady; later called the iron law of wages.",
+    "chapter": 17
+  },
+  {
+    "id": "surplus-value-theory",
+    "letter": "S",
+    "term": "Surplus Value Theory",
+    "def": "A theory of wages, from Karl Marx, holding that labour power is bought at about the cost of maintaining the worker, while the employer keeps the surplus value the worker produces above that cost.",
+    "chapter": 17
+  },
+  {
+    "id": "wage-fund-theory",
+    "letter": "W",
+    "term": "Wage Fund Theory",
+    "def": "A theory of wages, associated with J. S. Mill (1848), holding that employers set aside a fixed fund for wages, so that the average wage equals the fund divided by the number of workers.",
+    "chapter": 17
+  },
+  {
+    "id": "balance-sheet-approach",
+    "letter": "B",
+    "term": "Balance-Sheet Approach",
+    "def": "A method of expatriate compensation that aims to preserve the home standard of living by paying the differences in income tax, housing, goods and services, and savings, plus incentives for moving.",
+    "chapter": 18
+  },
+  {
+    "id": "ethnocentric-approach",
+    "letter": "E",
+    "term": "Ethnocentric Approach",
+    "def": "A staffing approach in which key posts at head office and in subsidiaries go to parent country nationals and head office takes the main decisions, leaving subsidiaries little autonomy.",
+    "chapter": 18
+  },
+  {
+    "id": "expatriate",
+    "letter": "E",
+    "term": "Expatriate",
+    "def": "An employee sent by the organisation to work in a country other than their own, on a long-term or short-term assignment.",
+    "chapter": 18
+  },
+  {
+    "id": "geocentric-approach",
+    "letter": "G",
+    "term": "Geocentric Approach",
+    "def": "A staffing approach in which key posts anywhere, head office included, go to the best person regardless of nationality, so that the firm operates as one global network.",
+    "chapter": 18
+  },
+  {
+    "id": "host-country-national-hcn",
+    "letter": "H",
+    "term": "Host Country National (HCN)",
+    "def": "A citizen of the country in which a multinational's subsidiary operates, employed in that subsidiary.",
+    "chapter": 18
+  },
+  {
+    "id": "international-hrm-ihrm",
+    "letter": "I",
+    "term": "International HRM (IHRM)",
+    "def": "The set of HR activities that a firm operating in more than one country carries out to meet its objectives and gain competitive advantage at home and abroad.",
+    "chapter": 18
+  },
+  {
+    "id": "morgans-model",
+    "letter": "M",
+    "term": "Morgan's Model",
+    "def": "A three-dimensional model of international HRM, by P. V. Morgan (1986), combining three HR activities (procurement, allocation and utilisation), three country categories and three types of employee.",
+    "chapter": 18
+  },
+  {
+    "id": "multinational-company-mnc",
+    "letter": "M",
+    "term": "Multinational Company (MNC)",
+    "def": "A firm that owns and operates business units in more than one country, directed from a head office in its home country; the main setting of international HRM.",
+    "chapter": 18
+  },
+  {
+    "id": "parent-country-national-pcn",
+    "letter": "P",
+    "term": "Parent Country National (PCN)",
+    "def": "A citizen of the country where a multinational's head office is located, whether working at head office or in a subsidiary abroad; also called a home country employee.",
+    "chapter": 18
+  },
+  {
+    "id": "polycentric-approach",
+    "letter": "P",
+    "term": "Polycentric Approach",
+    "def": "A staffing approach in which each subsidiary is managed by host country nationals as a distinct national unit with more local autonomy, while parent country nationals hold the key posts at head office.",
+    "chapter": 18
+  },
+  {
+    "id": "regiocentric-approach",
+    "letter": "R",
+    "term": "Regiocentric Approach",
+    "def": "A staffing approach in which key posts go to managers from the region where the unit operates; staff move within the region but seldom to head office.",
+    "chapter": 18
+  },
+  {
+    "id": "repatriation",
+    "letter": "R",
+    "term": "Repatriation",
+    "def": "The process of returning an expatriate to the home country at the end of an assignment and reintegrating the person, in four stages: preparation, physical relocation, transition and readjustment.",
+    "chapter": 18
+  },
+  {
+    "id": "reverse-culture-shock",
+    "letter": "R",
+    "term": "Reverse Culture Shock",
+    "def": "The stress of returning home to a place that has changed, as a person who has also changed; it arises in the readjustment stage of repatriation.",
+    "chapter": 18
+  },
+  {
+    "id": "third-country-national-tcn",
+    "letter": "T",
+    "term": "Third Country National (TCN)",
+    "def": "A citizen of a country that is neither the multinational's head-office country nor the country where the employing unit operates.",
+    "chapter": 18
+  },
+  {
+    "id": "adaptive-reuse",
+    "letter": "A",
+    "term": "Adaptive Reuse",
+    "def": "The practice of finding a new use for old materials or products instead of discarding them; one item under green products and services in green HRM.",
+    "chapter": 19
+  },
+  {
+    "id": "amo-model",
+    "letter": "A",
+    "term": "AMO Model",
+    "def": "A model holding that performance, here green behaviour, depends on employees having the ability, the motivation and the opportunity to act.",
+    "chapter": 19
+  },
+  {
+    "id": "five-dimensions-of-green-hrm",
+    "letter": "F",
+    "term": "Five Dimensions of Green HRM",
+    "def": "A teaching framework that groups green HRM into five areas: green products and services, workforce, workplace, function or process model, and management and governance.",
+    "chapter": 19
+  },
+  {
+    "id": "green-commuting",
+    "letter": "G",
+    "term": "Green Commuting",
+    "def": "Travel practices that reduce fuel use on journeys to and for work, such as carpooling, public transport, cycling and walking, supported by loans for low-emission vehicles.",
+    "chapter": 19
+  },
+  {
+    "id": "green-hrm",
+    "letter": "G",
+    "term": "Green HRM",
+    "def": "The set of HR policies, practices and systems that encourage environmentally responsible behaviour among employees, to create an environmentally sensitive, resource-efficient and socially responsible organisation.",
+    "chapter": 19
+  },
+  {
+    "id": "green-kpi",
+    "letter": "G",
+    "term": "Green KPI",
+    "def": "A key performance indicator that measures progress towards an environmental objective, such as electricity used per employee.",
+    "chapter": 19
+  },
+  {
+    "id": "green-policy",
+    "letter": "G",
+    "term": "Green Policy",
+    "def": "A formal statement of an environmental rule or aim, such as holding interviews online wherever possible; unlike a green practice, it need not reflect what people actually do.",
+    "chapter": 19
+  },
+  {
+    "id": "green-practice",
+    "letter": "G",
+    "term": "Green Practice",
+    "def": "The environmental behaviour that managers and staff actually show at work, as distinct from stated policy; the gap between the two is where green claims go wrong.",
+    "chapter": 19
+  },
+  {
+    "id": "green-rewards",
+    "letter": "G",
+    "term": "Green Rewards",
+    "def": "Reward measures, such as recognition, awards, bonuses linked to green goals, and transport benefits like free bicycles, used to encourage environmentally responsible behaviour.",
+    "chapter": 19
+  },
+  {
+    "id": "paperless-hr",
+    "letter": "P",
+    "term": "Paperless HR",
+    "def": "The conduct of HR processes in digital form, through online applications, e-offer letters, digital appraisal forms and payslips, to reduce paper use and printing.",
+    "chapter": 19
+  },
+  {
+    "id": "sustainable-development-goals-sdgs",
+    "letter": "S",
+    "term": "Sustainable Development Goals (SDGs)",
+    "def": "A set of 17 global goals adopted by UN member states in 2015 for achievement by 2030; green HRM bears most directly on goals 12, 13 and 7.",
+    "chapter": 19
+  },
+  {
+    "id": "sustainable-hrm",
+    "letter": "S",
+    "term": "Sustainable HRM",
+    "def": "An approach to HRM, broader than green HRM, that adds fair treatment, well-being and steady employment for staff, their families and communities to environmental aims.",
+    "chapter": 19
+  },
+  {
+    "id": "triple-bottom-line",
+    "letter": "T",
+    "term": "Triple Bottom Line",
+    "def": "A framework that judges organisational performance on three dimensions, people, planet and profit, rather than on profit alone; used with the sustainability goals as a common language for reporting.",
+    "chapter": 19
+  }
 ]

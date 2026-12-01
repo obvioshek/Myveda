@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "international-monetary-fund", "The International Monetary Fund",
             why("In 1991 India needed foreign exchange urgently to keep paying for imports. It turned to the IMF, which lent money on condition of reforms. That is the IMF’s core role: a lender to countries in balance-of-payments trouble."),
-            defn("The IMF promotes a stable international monetary system and lends to member countries facing balance-of-payments problems, usually with conditions.",
-                 "The International Monetary Fund was conceived at the Bretton Woods conference (1944), established in December 1945 and began operations in 1947; it is headquartered in Washington, D.C. Each member’s quota sets its contribution, voting power and access to finance."),
+            defn("The IMF is an international organisation that promotes a stable world monetary system and lends to member countries facing balance-of-payments problems, usually on conditions.",
+                 "The International Monetary Fund is an intergovernmental financial institution, conceived at the Bretton Woods conference (1944), established in December 1945, operational from 1947 and headquartered in Washington, D.C., that promotes international monetary co-operation and exchange-rate stability and provides temporary financing, usually subject to policy conditions, to members facing balance-of-payments difficulties. Each member's quota determines its subscription, voting power and access to Fund resources."),
             table("IMF at a glance", ["Feature", "Detail"], [
                 ["Purpose", "Exchange-rate stability, monetary co-operation, temporary BoP support"],
                 ["Quota", "Decides a member’s contribution, votes and borrowing access"],
@@ -53,8 +53,8 @@ CHAPTER = chapter(
         concept(
             "world-bank-group", "The World Bank Group",
             why("A state wants to build rural roads, a poor country needs a cheap long-term loan for schools, and a private firm wants to build a power plant in a risky country. Different arms of the World Bank Group serve each."),
-            defn("The World Bank Group provides long-term finance, advice and guarantees for development and poverty reduction.",
-                 "The World Bank was founded in 1944 at Bretton Woods and is headquartered in Washington, D.C. The Group has five institutions: IBRD, IDA, IFC, MIGA and ICSID."),
+            defn("The World Bank Group is a family of five international institutions that provide long-term finance, guarantees, insurance and advice for development and poverty reduction.",
+                 "The World Bank Group is a family of five international development institutions, headquartered in Washington, D.C., that provide long-term finance, guarantees, political-risk insurance, investment-dispute settlement and policy advice for development and poverty reduction: the IBRD (founded at Bretton Woods in 1944), IDA, IFC, MIGA and ICSID. The IBRD and IDA together constitute the World Bank in the narrow sense."),
             table("Five institutions", ["Institution", "Role"], [
                 ["IBRD (1944)", "Long-term loans to middle-income and creditworthy low-income countries"],
                 ["IDA (1960)", "Concessional loans and grants to the poorest countries"],
@@ -94,8 +94,8 @@ CHAPTER = chapter(
         concept(
             "unctad", "UNCTAD",
             why("In the 1960s developing countries argued that free trade rules written by rich countries kept them as suppliers of cheap raw materials. They wanted a forum of their own on trade and development."),
-            defn("UNCTAD is the UN body that works on trade, investment and development from the viewpoint of developing countries.",
-                 "The United Nations Conference on Trade and Development was set up in 1964 as a permanent intergovernmental body, headquartered in Geneva. Its first Secretary-General was Raúl Prebisch."),
+            defn("UNCTAD is the United Nations body that works on trade, investment and development from the point of view of developing countries.",
+                 "The United Nations Conference on Trade and Development is a permanent intergovernmental body of the United Nations, established in 1964 and headquartered in Geneva, that promotes the integration of developing countries into the world economy through research, policy analysis, technical assistance and intergovernmental deliberation on trade, investment and development. Its first Secretary-General was Raúl Prebisch."),
             table("UNCTAD at a glance", ["Feature", "Detail"], [
                 ["Structure", "Conference (meets about every four years), Trade and Development Board, Secretariat"],
                 ["Achievements", "Generalised System of Preferences (GSP); advocacy for debt relief; commodity-price stabilisation; technology transfer"],

@@ -30,8 +30,8 @@ CHAPTER = chapter(
         concept(
             "correlation", "Correlation: Pearson and Spearman",
             why("A marketing head notices that months with more advertising spend seem to have higher sales. Before asking for a bigger budget, she wants to know how strong the link is, and whether it is a link at all."),
-            defn("Correlation measures how closely two variables move together in a straight-line pattern, and in which direction.",
-                 "Karl Pearson’s coefficient r = Cov(X, Y) ÷ (σₓσᵧ), ranging from −1 to +1. Spearman’s rank correlation ρ = 1 − 6Σd² ÷ [n(n² − 1)], where d is the difference between paired ranks. Covariance Cov(X, Y) = Σ(x − x̄)(y − ȳ) ÷ n shows the direction of linear co-movement but depends on units."),
+            defn("Correlation is the degree to which two variables move together in a straight-line pattern, expressed as a number from −1 to +1 whose sign shows the direction.",
+                 "Correlation is the degree and direction of linear association between two variables. Karl Pearson’s coefficient r = Cov(X, Y) ÷ (σₓσᵧ), where the covariance Cov(X, Y) = Σ(x − x̄)(y − ȳ) ÷ n shows the direction of co-movement but depends on units, lies between −1 and +1; Spearman’s rank correlation coefficient ρ = 1 − 6Σd² ÷ [n(n² − 1)], where d is the difference between paired ranks, measures the same association for ranked data."),
             table("Reading r", ["Value of r", "Meaning"], [
                 ["+1", "Perfect positive linear relation"],
                 ["0.7 to 0.99", "Strong positive"],
@@ -74,8 +74,8 @@ CHAPTER = chapter(
         concept(
             "regression", "Regression lines and coefficients",
             why("Knowing that ad spend and sales are correlated is not enough. The finance team asks: if we spend ₹25 lakh next quarter, what sales should we plan for? That needs an equation, not a coefficient."),
-            defn("Regression fits a line that predicts one variable from another, using the relation seen in past data.",
-                 "The regression line of Y on X is Y − Ȳ = bᵧₓ(X − X̄), where bᵧₓ = r(σᵧ ÷ σₓ) is the regression coefficient (slope). The line of X on Y is X − X̄ = bₓᵧ(Y − Ȳ). The two lines cross at (X̄, Ȳ), and r = ±√(bᵧₓ × bₓᵧ)."),
+            defn("Regression is a method of estimating the average value of one variable from known values of another, using a line fitted to past data.",
+                 "Regression is the statistical technique that estimates, usually by the method of least squares, the average relationship between a dependent and an independent variable so that one can be predicted from the other. The regression line of Y on X is Y − Ȳ = bᵧₓ(X − X̄), where bᵧₓ = r(σᵧ ÷ σₓ) is the regression coefficient (slope), and the line of X on Y is X − X̄ = bₓᵧ(Y − Ȳ), where bₓᵧ = r(σₓ ÷ σᵧ); the two lines intersect at (X̄, Ȳ), and r = ±√(bᵧₓ × bₓᵧ), taking the common sign of the two coefficients."),
             b("Worked example.", f"Ad spend X has mean ₹20 lakh and sales Y mean ₹30 crore; bᵧₓ = 0.8 and bₓᵧ = 0.45. Then r = √(0.8 × 0.45) = √0.36 = <b>{r:.1f}</b>. The line of Y on X is Y − 30 = 0.8(X − 20). At X = 25, Y = 30 + 0.8 × 5 = <b>{y_at_25:.0f}</b>."),
             table("Properties of regression coefficients", ["Property", "What it says"], [
                 ["Same sign", "bᵧₓ, bₓᵧ and r all have the same sign"],

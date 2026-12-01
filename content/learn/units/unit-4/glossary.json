@@ -1,1542 +1,1542 @@
 [
- {
-  "id": "absorption-costing",
-  "letter": "A",
-  "term": "Absorption Costing",
-  "def": "Includes fixed manufacturing overhead in the cost of each unit.",
-  "chapter": 10
- },
- {
-  "id": "accounting-equation",
-  "letter": "A",
-  "term": "Accounting Equation",
-  "def": "Assets = Liabilities + Equity, the identity that every double entry preserves.",
-  "chapter": 1
- },
- {
-  "id": "accounting-standards-as",
-  "letter": "A",
-  "term": "Accounting Standards (AS)",
-  "def": "The older set of Indian accounting standards, which apply to companies not covered by Ind AS.",
-  "chapter": 3
- },
- {
-  "id": "accrual-concept",
-  "letter": "A",
-  "term": "Accrual Concept",
-  "def": "Revenues and expenses are recorded when earned or incurred, not when cash is received or paid.",
-  "chapter": 1
- },
- {
-  "id": "accrued-income",
-  "letter": "A",
-  "term": "Accrued Income",
-  "def": "Income earned in the period but not yet received.",
-  "chapter": 2
- },
- {
-  "id": "activity",
-  "letter": "A",
-  "term": "Activity",
-  "def": "A group of tasks tied to a cost object, such as scheduling, set-ups, purchasing or inspection.",
-  "chapter": 8
- },
- {
-  "id": "activity-based-costing-abc",
-  "letter": "A",
-  "term": "Activity-Based Costing (ABC)",
-  "def": "Allocates overhead to products according to the activities that cause it.",
-  "chapter": 8
- },
- {
-  "id": "actual-cost",
-  "letter": "A",
-  "term": "Actual Cost",
-  "def": "The cost actually incurred, compared with the standard.",
-  "chapter": 11
- },
- {
-  "id": "agency-cost-theory",
-  "letter": "A",
-  "term": "Agency Cost Theory",
-  "def": "Debt disciplines managers through fixed payments, at the price of monitoring costs and conflicts with lenders.",
-  "chapter": 16
- },
- {
-  "id": "angle-of-incidence",
-  "letter": "A",
-  "term": "Angle of Incidence",
-  "def": "The angle at which the sales line cuts the total cost line at break-even; a wide angle means profit builds fast.",
-  "chapter": 10
- },
- {
-  "id": "application-of-funds",
-  "letter": "A",
-  "term": "Application of Funds",
-  "def": "A long-term outflow that uses funds, such as buying assets, repaying loans or paying dividends.",
-  "chapter": 5
- },
- {
-  "id": "asset-turnover-ratio",
-  "letter": "A",
-  "term": "Asset Turnover Ratio",
-  "def": "Net sales divided by total assets; the sales earned from each rupee of assets.",
-  "chapter": 4
- },
- {
-  "id": "balance-sheet",
-  "letter": "B",
-  "term": "Balance Sheet",
-  "def": "A statement of what a business owns, owes and has put in by its owners on a single date.",
-  "chapter": 2
- },
- {
-  "id": "basic-standard",
-  "letter": "B",
-  "term": "Basic Standard",
-  "def": "A standard fixed for a base year and not revised.",
-  "chapter": 11
- },
- {
-  "id": "batch-costing",
-  "letter": "B",
-  "term": "Batch Costing",
-  "def": "A costing method for goods made in distinct lots.",
-  "chapter": 7
- },
- {
-  "id": "batch-level-activity",
-  "letter": "B",
-  "term": "Batch-Level Activity",
-  "def": "An activity done once per batch, such as ordering, set-ups or inspecting a lot.",
-  "chapter": 8
- },
- {
-  "id": "behavioural-finance",
-  "letter": "B",
-  "term": "Behavioural Finance",
-  "def": "The study of how psychological biases influence financial decisions.",
-  "chapter": 13
- },
- {
-  "id": "beta",
-  "letter": "B",
-  "term": "Beta",
-  "def": "A measure of how much a share’s return moves with the market.",
-  "chapter": 15
- },
- {
-  "id": "bills-discounting",
-  "letter": "B",
-  "term": "Bills Discounting",
-  "def": "Selling a bill to a bank before it is due, at a discount.",
-  "chapter": 14
- },
- {
-  "id": "borrowed-capital",
-  "letter": "B",
-  "term": "Borrowed Capital",
-  "def": "Funds raised from outsiders, repayable with interest.",
-  "chapter": 14
- },
- {
-  "id": "break-even-chart",
-  "letter": "B",
-  "term": "Break-Even Chart",
-  "def": "A graph of sales and costs showing the level of activity where there is no profit or loss.",
-  "chapter": 10
- },
- {
-  "id": "break-even-point",
-  "letter": "B",
-  "term": "Break-Even Point",
-  "def": "The sales level at which contribution equals fixed costs, so there is no profit and no loss.",
-  "chapter": 10
- },
- {
-  "id": "budgetary-control",
-  "letter": "B",
-  "term": "Budgetary Control",
-  "def": "Continually comparing actual results with budgets, finding variances and acting on them.",
-  "chapter": 12
- },
- {
-  "id": "budgeting",
-  "letter": "B",
-  "term": "Budgeting",
-  "def": "Preparing a quantitative financial plan for a period.",
-  "chapter": 12
- },
- {
-  "id": "business-entity-concept",
-  "letter": "B",
-  "term": "Business Entity Concept",
-  "def": "The business is treated as separate from its owner, so the owner’s private affairs stay out of its books.",
-  "chapter": 1
- },
- {
-  "id": "business-process-re-engineering",
-  "letter": "B",
-  "term": "Business Process Re-engineering",
-  "def": "A radical, one-off redesign of processes, in contrast to the small steps of continuous improvement.",
-  "chapter": 9
- },
- {
-  "id": "capital-asset-pricing-model-capm",
-  "letter": "C",
-  "term": "Capital Asset Pricing Model (CAPM)",
-  "def": "Estimates the cost of equity as the risk-free rate plus beta times the market risk premium.",
-  "chapter": 15
- },
- {
-  "id": "capital-budgeting",
-  "letter": "C",
-  "term": "Capital Budgeting",
-  "def": "Evaluating long-term investment projects using tools such as NPV, IRR and payback.",
-  "chapter": 13
- },
- {
-  "id": "capital-employed",
-  "letter": "C",
-  "term": "Capital Employed",
-  "def": "The long-term funds in the business: debt plus equity, or fixed assets plus working capital.",
-  "chapter": 4
- },
- {
-  "id": "capital-gearing-ratio",
-  "letter": "C",
-  "term": "Capital Gearing Ratio",
-  "def": "Funds carrying a fixed interest or dividend divided by equity funds.",
-  "chapter": 4
- },
- {
-  "id": "capital-structure",
-  "letter": "C",
-  "term": "Capital Structure",
-  "def": "The mix of debt and equity a firm uses to fund itself.",
-  "chapter": 16
- },
- {
-  "id": "carrying-cost",
-  "letter": "C",
-  "term": "Carrying Cost",
-  "def": "The yearly cost of holding stock: storage, insurance, interest and spoilage.",
-  "chapter": 9
- },
- {
-  "id": "carve-out",
-  "letter": "C",
-  "term": "Carve-Out",
-  "def": "A point where India chose a treatment different from the IFRS in its converged standards.",
-  "chapter": 3
- },
- {
-  "id": "cash-budget",
-  "letter": "C",
-  "term": "Cash Budget",
-  "def": "A forecast of cash receipts and payments to manage liquidity.",
-  "chapter": 12
- },
- {
-  "id": "cash-equivalents",
-  "letter": "C",
-  "term": "Cash Equivalents",
-  "def": "Short-term, highly liquid investments that convert readily into known amounts of cash with little risk.",
-  "chapter": 6
- },
- {
-  "id": "cash-flow-statement",
-  "letter": "C",
-  "term": "Cash Flow Statement",
-  "def": "A statement of cash and cash equivalents received and paid, classified into operating, investing and financing.",
-  "chapter": 6
- },
- {
-  "id": "cash-ratio",
-  "letter": "C",
-  "term": "Cash Ratio",
-  "def": "Cash and cash equivalents divided by current liabilities; the strictest liquidity test.",
-  "chapter": 4
- },
- {
-  "id": "commercial-paper",
-  "letter": "C",
-  "term": "Commercial Paper",
-  "def": "A short-term unsecured promissory note issued by large firms.",
-  "chapter": 14
- },
- {
-  "id": "common-size-statement",
-  "letter": "C",
-  "term": "Common-Size Statement",
-  "def": "A statement with each item shown as a percentage of sales or total assets, to spot changes.",
-  "chapter": 4
- },
- {
-  "id": "composite-ratio",
-  "letter": "C",
-  "term": "Composite Ratio",
-  "def": "A ratio with one figure from the statement of profit and loss and the other from the balance sheet, such as debtors turnover.",
-  "chapter": 4
- },
- {
-  "id": "conservatism-prudence",
-  "letter": "C",
-  "term": "Conservatism (Prudence)",
-  "def": "Provide for expected losses at once, but recognise profits only when realised.",
-  "chapter": 1
- },
- {
-  "id": "consistency-convention",
-  "letter": "C",
-  "term": "Consistency Convention",
-  "def": "The same accounting methods are used from year to year so results can be compared.",
-  "chapter": 1
- },
- {
-  "id": "contract-costing",
-  "letter": "C",
-  "term": "Contract Costing",
-  "def": "A costing method for large, long projects such as construction.",
-  "chapter": 7
- },
- {
-  "id": "contribution",
-  "letter": "C",
-  "term": "Contribution",
-  "def": "Sales less variable cost; what each sale adds towards fixed costs and profit.",
-  "chapter": 10
- },
- {
-  "id": "convergence",
-  "letter": "C",
-  "term": "Convergence",
-  "def": "Bringing national standards into harmony with IFRS, with changes where local conditions need them, short of full adoption.",
-  "chapter": 3
- },
- {
-  "id": "cost-accounting",
-  "letter": "C",
-  "term": "Cost Accounting",
-  "def": "Recording, classifying, analysing and controlling costs to find unit cost and support decisions.",
-  "chapter": 7
- },
- {
-  "id": "cost-concept",
-  "letter": "C",
-  "term": "Cost Concept",
-  "def": "Assets are recorded at what was paid for them, whatever they later become worth.",
-  "chapter": 1
- },
- {
-  "id": "cost-driver",
-  "letter": "C",
-  "term": "Cost Driver",
-  "def": "The factor that causes the cost of an activity, such as the number of set-ups.",
-  "chapter": 8
- },
- {
-  "id": "cost-driver-rate",
-  "letter": "C",
-  "term": "Cost Driver Rate",
-  "def": "The cost of an activity pool divided by the number of driver units.",
-  "chapter": 8
- },
- {
-  "id": "cost-object",
-  "letter": "C",
-  "term": "Cost Object",
-  "def": "Anything for which a separate measure of cost is wanted, such as a product, service, project or customer.",
-  "chapter": 8
- },
- {
-  "id": "cost-of-capital",
-  "letter": "C",
-  "term": "Cost of Capital",
-  "def": "The minimum return a firm must earn to satisfy those who supply its funds.",
-  "chapter": 15
- },
- {
-  "id": "cost-of-debt-kd",
-  "letter": "C",
-  "term": "Cost of Debt (Kd)",
-  "def": "Interest after tax divided by net proceeds: I(1 − T) ÷ NP.",
-  "chapter": 15
- },
- {
-  "id": "cost-of-equity-ke",
-  "letter": "C",
-  "term": "Cost of Equity (Ke)",
-  "def": "The return equity holders expect, estimated by dividend growth, earnings yield or CAPM.",
-  "chapter": 15
- },
- {
-  "id": "cost-of-preference-capital-kp",
-  "letter": "C",
-  "term": "Cost of Preference Capital (Kp)",
-  "def": "Preference dividend divided by net proceeds.",
-  "chapter": 15
- },
- {
-  "id": "cost-of-retained-earnings-kr",
-  "letter": "C",
-  "term": "Cost of Retained Earnings (Kr)",
-  "def": "The opportunity cost of keeping profits, taken as about equal to the cost of equity.",
-  "chapter": 15
- },
- {
-  "id": "cost-pool",
-  "letter": "C",
-  "term": "Cost Pool",
-  "def": "A group of indirect costs with similar behaviour, one for each activity.",
-  "chapter": 8
- },
- {
-  "id": "cost-sheet",
-  "letter": "C",
-  "term": "Cost Sheet",
-  "def": "A statement that builds up cost stage by stage from prime cost to selling price.",
-  "chapter": 7
- },
- {
-  "id": "cost-unit",
-  "letter": "C",
-  "term": "Cost Unit",
-  "def": "A unit of product, service or time for which cost is stated, such as a kilowatt-hour.",
-  "chapter": 8
- },
- {
-  "id": "cost-volume-profit-cvp-analysis",
-  "letter": "C",
-  "term": "Cost-Volume-Profit (CVP) Analysis",
-  "def": "Studies how cost, volume and profit move together.",
-  "chapter": 10
- },
- {
-  "id": "creditors-turnover-ratio",
-  "letter": "C",
-  "term": "Creditors Turnover Ratio",
-  "def": "Net credit purchases divided by average payables; how quickly suppliers are paid.",
-  "chapter": 4
- },
- {
-  "id": "current-account",
-  "letter": "C",
-  "term": "Current Account",
-  "def": "A current asset or liability, such as stock, debtors, cash or creditors.",
-  "chapter": 5
- },
- {
-  "id": "current-ratio",
-  "letter": "C",
-  "term": "Current Ratio",
-  "def": "Current assets divided by current liabilities; a liquidity test with a conventional benchmark of about 2:1.",
-  "chapter": 4
- },
- {
-  "id": "current-standard",
-  "letter": "C",
-  "term": "Current Standard",
-  "def": "A standard for present conditions, set for a short period and widely used for control.",
-  "chapter": 11
- },
- {
-  "id": "debentures",
-  "letter": "D",
-  "term": "Debentures",
-  "def": "Long-term borrowing at a fixed rate of interest; holders are creditors, not owners.",
-  "chapter": 14
- },
- {
-  "id": "debt-ratio",
-  "letter": "D",
-  "term": "Debt Ratio",
-  "def": "Total debt divided by total assets; the share of assets financed by debt.",
-  "chapter": 4
- },
- {
-  "id": "debt-to-equity-ratio",
-  "letter": "D",
-  "term": "Debt-to-Equity Ratio",
-  "def": "Total debt divided by shareholders’ equity; a measure of financial leverage.",
-  "chapter": 4
- },
- {
-  "id": "debtors-turnover-ratio",
-  "letter": "D",
-  "term": "Debtors Turnover Ratio",
-  "def": "Net credit sales divided by average receivables; how quickly customers pay.",
-  "chapter": 4
- },
- {
-  "id": "depreciation",
-  "letter": "D",
-  "term": "Depreciation",
-  "def": "The spreading of an asset’s cost over its useful life; it uses no cash and sets none aside.",
-  "chapter": 2
- },
- {
-  "id": "direct-cost",
-  "letter": "D",
-  "term": "Direct Cost",
-  "def": "A cost that can be traced to a specific product or job.",
-  "chapter": 7
- },
- {
-  "id": "direct-method",
-  "letter": "D",
-  "term": "Direct Method",
-  "def": "Shows cash received from customers and cash paid out, to arrive at cash from operations.",
-  "chapter": 6
- },
- {
-  "id": "disclosure-convention",
-  "letter": "D",
-  "term": "Disclosure Convention",
-  "def": "All material information, including contingent liabilities, must be disclosed fully.",
-  "chapter": 1
- },
- {
-  "id": "dividend-policy",
-  "letter": "D",
-  "term": "Dividend Policy",
-  "def": "The decision on how much profit to pay out and how much to retain.",
-  "chapter": 13
- },
- {
-  "id": "dual-aspect-concept",
-  "letter": "D",
-  "term": "Dual Aspect Concept",
-  "def": "Every transaction has two effects, a debit and an equal credit, so Assets = Liabilities + Equity always holds.",
-  "chapter": 1
- },
- {
-  "id": "duration-driver",
-  "letter": "D",
-  "term": "Duration Driver",
-  "def": "A cost driver based on the time an activity takes, such as set-up hours.",
-  "chapter": 8
- },
- {
-  "id": "earnings-per-share-eps",
-  "letter": "E",
-  "term": "Earnings per Share (EPS)",
-  "def": "Net profit divided by the number of shares.",
-  "chapter": 4
- },
- {
-  "id": "equity-shares",
-  "letter": "E",
-  "term": "Equity Shares",
-  "def": "Ownership shares with voting rights and a dividend that varies with profit.",
-  "chapter": 14
- },
- {
-  "id": "estimated-cost",
-  "letter": "E",
-  "term": "Estimated Cost",
-  "def": "A forecast of what a cost will be, usually from past data; unlike a standard, it is not a yardstick of efficiency.",
-  "chapter": 11
- },
- {
-  "id": "expected-standard",
-  "letter": "E",
-  "term": "Expected Standard",
-  "def": "A standard that reflects what is expected to be reached in the period ahead.",
-  "chapter": 11
- },
- {
-  "id": "explicit-cost",
-  "letter": "E",
-  "term": "Explicit Cost",
-  "def": "The out-of-pocket cost of raising funds, such as interest or dividends.",
-  "chapter": 15
- },
- {
-  "id": "factoring",
-  "letter": "F",
-  "term": "Factoring",
-  "def": "Selling receivables to a financial institution for immediate cash.",
-  "chapter": 14
- },
- {
-  "id": "financial-distress",
-  "letter": "F",
-  "term": "Financial Distress",
-  "def": "The trouble a firm faces when it cannot meet its debts, with costs such as lost customers and forced sales.",
-  "chapter": 16
- },
- {
-  "id": "financial-leverage",
-  "letter": "F",
-  "term": "Financial Leverage",
-  "def": "Using borrowed money to magnify returns to owners, and the risk with them.",
-  "chapter": 16
- },
- {
-  "id": "financial-management",
-  "letter": "F",
-  "term": "Financial Management",
-  "def": "Planning, raising, using and controlling a firm’s funds.",
-  "chapter": 13
- },
- {
-  "id": "financing-activities",
-  "letter": "F",
-  "term": "Financing Activities",
-  "def": "Activities that change the size and make-up of owners’ capital and borrowings.",
-  "chapter": 6
- },
- {
-  "id": "fixed-assets-turnover-ratio",
-  "letter": "F",
-  "term": "Fixed Assets Turnover Ratio",
-  "def": "Net sales divided by net fixed assets; sales produced by each rupee of fixed assets.",
-  "chapter": 4
- },
- {
-  "id": "fixed-budget",
-  "letter": "F",
-  "term": "Fixed Budget",
-  "def": "A budget that does not change whatever the level of activity.",
-  "chapter": 12
- },
- {
-  "id": "fixed-cost",
-  "letter": "F",
-  "term": "Fixed Cost",
-  "def": "A cost that stays the same whatever the output, such as rent.",
-  "chapter": 7
- },
- {
-  "id": "fixed-overhead-variance",
-  "letter": "F",
-  "term": "Fixed Overhead Variance",
-  "def": "The difference between standard and actual fixed overhead, split into expenditure and volume.",
-  "chapter": 11
- },
- {
-  "id": "flexible-budget",
-  "letter": "F",
-  "term": "Flexible Budget",
-  "def": "A budget recalculated for the actual level of activity.",
-  "chapter": 12
- },
- {
-  "id": "flow-of-funds",
-  "letter": "F",
-  "term": "Flow of Funds",
-  "def": "A change in working capital, arising only when a current and a non-current account are both affected.",
-  "chapter": 5
- },
- {
-  "id": "fund-flow-statement",
-  "letter": "F",
-  "term": "Fund Flow Statement",
-  "def": "A statement of the sources and applications of funds, where funds means working capital.",
-  "chapter": 5
- },
- {
-  "id": "funds-from-operations",
-  "letter": "F",
-  "term": "Funds from Operations",
-  "def": "Profit adjusted for non-fund items such as depreciation; the main internal source of funds.",
-  "chapter": 5
- },
- {
-  "id": "gaap",
-  "letter": "G",
-  "term": "GAAP",
-  "def": "Generally accepted accounting principles: the rules and conventions a set of accounts is expected to follow.",
-  "chapter": 3
- },
- {
-  "id": "going-concern-concept",
-  "letter": "G",
-  "term": "Going Concern Concept",
-  "def": "The business is assumed to continue, which is why assets are depreciated rather than valued for sale.",
-  "chapter": 1
- },
- {
-  "id": "gross-profit-ratio",
-  "letter": "G",
-  "term": "Gross Profit Ratio",
-  "def": "Gross profit as a percentage of net sales.",
-  "chapter": 4
- },
- {
-  "id": "hire-purchase",
-  "letter": "H",
-  "term": "Hire Purchase",
-  "def": "Buying an asset by instalments, with ownership passing after the last one.",
-  "chapter": 14
- },
- {
-  "id": "homemade-leverage",
-  "letter": "H",
-  "term": "Homemade Leverage",
-  "def": "Investors borrowing for themselves to copy the effect of a firm’s debt.",
-  "chapter": 16
- },
- {
-  "id": "iasb",
-  "letter": "I",
-  "term": "IASB",
-  "def": "The International Accounting Standards Board, which issues IFRS.",
-  "chapter": 3
- },
- {
-  "id": "ideal-standard",
-  "letter": "I",
-  "term": "Ideal Standard",
-  "def": "A standard set for the best possible conditions, with no waste or idle time.",
-  "chapter": 11
- },
- {
-  "id": "ifrs-international-financial-reporting-standards",
-  "letter": "I",
-  "term": "IFRS (International Financial Reporting Standards)",
-  "def": "Global accounting standards issued by the IASB to make financial statements comparable across countries.",
-  "chapter": 3
- },
- {
-  "id": "impairment-of-assets",
-  "letter": "I",
-  "term": "Impairment of Assets",
-  "def": "Writing an asset down when it is carried at more than it can recover; covered by Ind AS 36 and AS 28.",
-  "chapter": 3
- },
- {
-  "id": "implicit-cost",
-  "letter": "I",
-  "term": "Implicit Cost",
-  "def": "The opportunity cost of using funds, such as earnings kept back.",
-  "chapter": 15
- },
- {
-  "id": "ind-as-indian-accounting-standards",
-  "letter": "I",
-  "term": "Ind AS (Indian Accounting Standards)",
-  "def": "India’s accounting standards, converged with IFRS; they apply to companies in notified classes.",
-  "chapter": 3
- },
- {
-  "id": "indirect-cost",
-  "letter": "I",
-  "term": "Indirect Cost",
-  "def": "A cost that cannot be traced to one product and is shared among products.",
-  "chapter": 7
- },
- {
-  "id": "indirect-method",
-  "letter": "I",
-  "term": "Indirect Method",
-  "def": "Starts with profit and adjusts for non-cash items and changes in working capital.",
-  "chapter": 6
- },
- {
-  "id": "intensity-driver",
-  "letter": "I",
-  "term": "Intensity Driver",
-  "def": "A cost driver that charges directly for the resources used each time an activity is done.",
-  "chapter": 8
- },
- {
-  "id": "interest-coverage-ratio",
-  "letter": "I",
-  "term": "Interest Coverage Ratio",
-  "def": "Earnings before interest and tax divided by interest; how many times interest is covered.",
-  "chapter": 4
- },
- {
-  "id": "interest-tax-shield",
-  "letter": "I",
-  "term": "Interest Tax Shield",
-  "def": "The tax saved because interest is deductible.",
-  "chapter": 15
- },
- {
-  "id": "internal-rate-of-return-irr",
-  "letter": "I",
-  "term": "Internal Rate of Return (IRR)",
-  "def": "The discount rate at which a project’s NPV is zero.",
-  "chapter": 13
- },
- {
-  "id": "inventory-turnover-ratio",
-  "letter": "I",
-  "term": "Inventory Turnover Ratio",
-  "def": "Cost of goods sold divided by average inventory; how many times stock is sold and replaced.",
-  "chapter": 4
- },
- {
-  "id": "investing-activities",
-  "letter": "I",
-  "term": "Investing Activities",
-  "def": "Buying and selling long-term assets and investments that are not cash equivalents.",
-  "chapter": 6
- },
- {
-  "id": "job-costing",
-  "letter": "J",
-  "term": "Job Costing",
-  "def": "A costing method for customised, one-off orders.",
-  "chapter": 7
- },
- {
-  "id": "journal-entry",
-  "letter": "J",
-  "term": "Journal Entry",
-  "def": "The first record of a transaction, written in date order with its debit and credit.",
-  "chapter": 2
- },
- {
-  "id": "just-in-time-jit",
-  "letter": "J",
-  "term": "Just-in-Time (JIT)",
-  "def": "Bringing materials and making goods exactly when needed, on the view that inventory is waste.",
-  "chapter": 9
- },
- {
-  "id": "kaizen",
-  "letter": "K",
-  "term": "Kaizen",
-  "def": "The Japanese word for continuous improvement, in small steps by everyone.",
-  "chapter": 9
- },
- {
-  "id": "kaizen-costing",
-  "letter": "K",
-  "term": "Kaizen Costing",
-  "def": "Setting regular cost-reduction targets for existing products and reviewing the variances each period.",
-  "chapter": 9
- },
- {
-  "id": "key-budget-factor",
-  "letter": "K",
-  "term": "Key Budget Factor",
-  "def": "The limiting factor, often sales, that decides which budget is prepared first.",
-  "chapter": 12
- },
- {
-  "id": "labour-cost-variance-lcv",
-  "letter": "L",
-  "term": "Labour Cost Variance (LCV)",
-  "def": "Standard labour cost for the actual output less the actual cost; rate, efficiency and idle-time parts.",
-  "chapter": 11
- },
- {
-  "id": "labour-efficiency-variance-lev",
-  "letter": "L",
-  "term": "Labour Efficiency Variance (LEV)",
-  "def": "Standard rate times the difference between standard hours and hours actually worked.",
-  "chapter": 11
- },
- {
-  "id": "labour-idle-time-variance-litv",
-  "letter": "L",
-  "term": "Labour Idle Time Variance (LITV)",
-  "def": "Idle hours times the standard rate; always adverse.",
-  "chapter": 11
- },
- {
-  "id": "labour-rate-variance-lrv",
-  "letter": "L",
-  "term": "Labour Rate Variance (LRV)",
-  "def": "Hours paid times the difference between standard and actual wage rate.",
-  "chapter": 11
- },
- {
-  "id": "lease-financing",
-  "letter": "L",
-  "term": "Lease Financing",
-  "def": "Using an asset for rent without owning it.",
-  "chapter": 14
- },
- {
-  "id": "ledger-account",
-  "letter": "L",
-  "term": "Ledger Account",
-  "def": "A running account to which journal entries are posted, grouped by head such as cash or sales.",
-  "chapter": 2
- },
- {
-  "id": "leverage-irrelevance-theory",
-  "letter": "L",
-  "term": "Leverage Irrelevance Theory",
-  "def": "Financing mix does not affect value in a perfect market, because investors can lever or unlever themselves.",
-  "chapter": 16
- },
- {
-  "id": "life-cycle-costing",
-  "letter": "L",
-  "term": "Life-Cycle Costing",
-  "def": "Adding all the costs of a product or asset from its first idea to its disposal, usually discounted.",
-  "chapter": 8
- },
- {
-  "id": "margin-of-safety",
-  "letter": "M",
-  "term": "Margin of Safety",
-  "def": "Actual sales less break-even sales; how far sales can fall before a loss.",
-  "chapter": 10
- },
- {
-  "id": "marginal-cost",
-  "letter": "M",
-  "term": "Marginal Cost",
-  "def": "The extra cost of one more unit of output, which is its variable cost.",
-  "chapter": 10
- },
- {
-  "id": "marginal-cost-equation",
-  "letter": "M",
-  "term": "Marginal Cost Equation",
-  "def": "Sales − Variable cost = Fixed cost + Profit.",
-  "chapter": 10
- },
- {
-  "id": "marginal-cost-of-capital-mcc",
-  "letter": "M",
-  "term": "Marginal Cost of Capital (MCC)",
-  "def": "The cost of raising the next increment of capital.",
-  "chapter": 15
- },
- {
-  "id": "marginal-costing",
-  "letter": "M",
-  "term": "Marginal Costing",
-  "def": "Treats only variable costs as product costs; fixed costs are charged to the period.",
-  "chapter": 10
- },
- {
-  "id": "market-timing-theory",
-  "letter": "M",
-  "term": "Market Timing Theory",
-  "def": "Firms issue equity when they think it is overvalued and avoid it when undervalued.",
-  "chapter": 16
- },
- {
-  "id": "master-budget",
-  "letter": "M",
-  "term": "Master Budget",
-  "def": "A consolidation of all functional budgets, with a projected profit and loss account and balance sheet.",
-  "chapter": 12
- },
- {
-  "id": "matching-concept",
-  "letter": "M",
-  "term": "Matching Concept",
-  "def": "Expenses are set against the revenue they helped earn in the same period.",
-  "chapter": 1
- },
- {
-  "id": "material-cost-variance-mcv",
-  "letter": "M",
-  "term": "Material Cost Variance (MCV)",
-  "def": "Standard cost of material for the actual output less the actual cost; the sum of price and usage variances.",
-  "chapter": 11
- },
- {
-  "id": "material-mix-variance-mmv",
-  "letter": "M",
-  "term": "Material Mix Variance (MMV)",
-  "def": "The part of usage variance due to using materials in a different proportion from the standard.",
-  "chapter": 11
- },
- {
-  "id": "material-price-variance-mpv",
-  "letter": "M",
-  "term": "Material Price Variance (MPV)",
-  "def": "Actual quantity times the difference between standard and actual price.",
-  "chapter": 11
- },
- {
-  "id": "material-usage-variance-muv",
-  "letter": "M",
-  "term": "Material Usage Variance (MUV)",
-  "def": "Standard price times the difference between standard and actual quantity.",
-  "chapter": 11
- },
- {
-  "id": "material-yield-variance-myv",
-  "letter": "M",
-  "term": "Material Yield Variance (MYV)",
-  "def": "The part of usage variance due to actual output differing from the output the input should give.",
-  "chapter": 11
- },
- {
-  "id": "materiality-convention",
-  "letter": "M",
-  "term": "Materiality Convention",
-  "def": "Only items large enough to affect users’ decisions need detailed treatment.",
-  "chapter": 1
- },
- {
-  "id": "modiglianimiller-proposition-i",
-  "letter": "M",
-  "term": "Modigliani–Miller Proposition I",
-  "def": "In a perfect market with no taxes, a firm’s value does not depend on its capital structure.",
-  "chapter": 16
- },
- {
-  "id": "modiglianimiller-proposition-ii",
-  "letter": "M",
-  "term": "Modigliani–Miller Proposition II",
-  "def": "The cost of equity rises with leverage: Ke = Ko + (Ko − Kd) × D/E.",
-  "chapter": 16
- },
- {
-  "id": "money-measurement-concept",
-  "letter": "M",
-  "term": "Money Measurement Concept",
-  "def": "Only events that can be expressed in money are recorded in the books.",
-  "chapter": 1
- },
- {
-  "id": "net-income-ni-theory",
-  "letter": "N",
-  "term": "Net Income (NI) Theory",
-  "def": "Holds that more debt lowers the overall cost of capital and raises value.",
-  "chapter": 16
- },
- {
-  "id": "net-operating-income-noi-theory",
-  "letter": "N",
-  "term": "Net Operating Income (NOI) Theory",
-  "def": "Holds that the overall cost of capital and value do not change with the debt-equity mix.",
-  "chapter": 16
- },
- {
-  "id": "net-present-value-npv",
-  "letter": "N",
-  "term": "Net Present Value (NPV)",
-  "def": "Discounted future cash inflows less the initial outlay; accept a project if positive.",
-  "chapter": 13
- },
- {
-  "id": "net-profit-ratio",
-  "letter": "N",
-  "term": "Net Profit Ratio",
-  "def": "Net profit as a percentage of net sales.",
-  "chapter": 4
- },
- {
-  "id": "nfra",
-  "letter": "N",
-  "term": "NFRA",
-  "def": "The National Financial Reporting Authority, which advises the Government on accounting and auditing standards under the Companies Act, 2013.",
-  "chapter": 3
- },
- {
-  "id": "non-cash-transaction",
-  "letter": "N",
-  "term": "Non-Cash Transaction",
-  "def": "A transaction that uses no cash, such as buying a machine by issuing shares; left out of the statement.",
-  "chapter": 6
- },
- {
-  "id": "non-current-account",
-  "letter": "N",
-  "term": "Non-Current Account",
-  "def": "A long-term account, such as share capital, reserves, long-term loans or fixed assets.",
-  "chapter": 5
- },
- {
-  "id": "normal-standard",
-  "letter": "N",
-  "term": "Normal Standard",
-  "def": "A standard based on the average of past results.",
-  "chapter": 11
- },
- {
-  "id": "notes-to-accounts",
-  "letter": "N",
-  "term": "Notes to Accounts",
-  "def": "Explanatory disclosures with the statements, covering accounting policies, contingent liabilities and the detail behind figures.",
-  "chapter": 2
- },
- {
-  "id": "operating-activities",
-  "letter": "O",
-  "term": "Operating Activities",
-  "def": "The firm’s principal revenue-producing activities and other activities that are not investing or financing.",
-  "chapter": 6
- },
- {
-  "id": "operating-profit-ratio",
-  "letter": "O",
-  "term": "Operating Profit Ratio",
-  "def": "Operating profit as a percentage of sales; the operating ratio’s complement.",
-  "chapter": 4
- },
- {
-  "id": "operating-ratio",
-  "letter": "O",
-  "term": "Operating Ratio",
-  "def": "Cost of goods sold plus operating expenses, as a percentage of sales.",
-  "chapter": 4
- },
- {
-  "id": "outstanding-expense",
-  "letter": "O",
-  "term": "Outstanding Expense",
-  "def": "A cost already incurred but not yet paid, added to the year’s expenses and shown as a liability.",
-  "chapter": 2
- },
- {
-  "id": "overhead-cost-variance",
-  "letter": "O",
-  "term": "Overhead Cost Variance",
-  "def": "Recovered overhead less actual overhead; the sum of the variable and fixed overhead variances.",
-  "chapter": 11
- },
- {
-  "id": "overheads",
-  "letter": "O",
-  "term": "Overheads",
-  "def": "Indirect costs of production, administration and selling that cannot be traced to a unit.",
-  "chapter": 7
- },
- {
-  "id": "owned-capital",
-  "letter": "O",
-  "term": "Owned Capital",
-  "def": "Funds provided by the owners; permanent, with no obligation to repay.",
-  "chapter": 14
- },
- {
-  "id": "p-v-ratio",
-  "letter": "P",
-  "term": "P/V Ratio",
-  "def": "Contribution as a percentage of sales; also called the profit-volume ratio.",
-  "chapter": 10
- },
- {
-  "id": "payback-period",
-  "letter": "P",
-  "term": "Payback Period",
-  "def": "The time taken for a project’s cash inflows to recover its initial outlay.",
-  "chapter": 13
- },
- {
-  "id": "pecking-order-theory",
-  "letter": "P",
-  "term": "Pecking Order Theory",
-  "def": "Firms prefer internal funds, then debt, and new equity last.",
-  "chapter": 16
- },
- {
-  "id": "periodicity-concept",
-  "letter": "P",
-  "term": "Periodicity Concept",
-  "def": "The business’s continuing life is divided into periods, usually a year, for reporting.",
-  "chapter": 1
- },
- {
-  "id": "preference-shares",
-  "letter": "P",
-  "term": "Preference Shares",
-  "def": "Shares with a fixed dividend and priority over equity, usually without voting rights.",
-  "chapter": 14
- },
- {
-  "id": "prepaid-expense",
-  "letter": "P",
-  "term": "Prepaid Expense",
-  "def": "A cost paid in advance for a later period, taken out of this year’s expenses and shown as an asset.",
-  "chapter": 2
- },
- {
-  "id": "price-earnings-p-e-ratio",
-  "letter": "P",
-  "term": "Price-Earnings (P/E) Ratio",
-  "def": "Share price divided by earnings per share; the rupees investors pay for each rupee of earnings.",
-  "chapter": 4
- },
- {
-  "id": "prime-cost",
-  "letter": "P",
-  "term": "Prime Cost",
-  "def": "Direct material plus direct labour plus direct expenses.",
-  "chapter": 7
- },
- {
-  "id": "process-costing",
-  "letter": "P",
-  "term": "Process Costing",
-  "def": "A costing method for continuous, uniform production such as cement.",
-  "chapter": 7
- },
- {
-  "id": "product-life-cycle-costing",
-  "letter": "P",
-  "term": "Product Life-Cycle Costing",
-  "def": "Tracing the costs and revenues of a product from research and design to withdrawal from the market.",
-  "chapter": 8
- },
- {
-  "id": "production-budget",
-  "letter": "P",
-  "term": "Production Budget",
-  "def": "Units to be made: sales plus closing stock less opening stock.",
-  "chapter": 12
- },
- {
-  "id": "profit-maximisation",
-  "letter": "P",
-  "term": "Profit Maximisation",
-  "def": "The aim of increasing profit, usually over a short period.",
-  "chapter": 13
- },
- {
-  "id": "project-life-cycle-costing",
-  "letter": "P",
-  "term": "Project Life-Cycle Costing",
-  "def": "Estimating the cost of owning a physical asset from purchase to disposal; also called whole-life costing.",
-  "chapter": 8
- },
- {
-  "id": "proprietary-ratio",
-  "letter": "P",
-  "term": "Proprietary Ratio",
-  "def": "Shareholders’ funds divided by total assets; the share of assets paid for by owners.",
-  "chapter": 4
- },
- {
-  "id": "provision",
-  "letter": "P",
-  "term": "Provision",
-  "def": "An amount charged against profit for a known or likely loss or liability whose size is uncertain.",
-  "chapter": 2
- },
- {
-  "id": "public-deposits",
-  "letter": "P",
-  "term": "Public Deposits",
-  "def": "Money accepted from the public for a fixed term at interest, often unsecured.",
-  "chapter": 14
- },
- {
-  "id": "purchase-budget",
-  "letter": "P",
-  "term": "Purchase Budget",
-  "def": "The materials to be bought: material needed plus closing stock less opening stock.",
-  "chapter": 12
- },
- {
-  "id": "quick-ratio-acid-test-ratio",
-  "letter": "Q",
-  "term": "Quick Ratio (Acid-Test Ratio)",
-  "def": "Current assets less inventory, divided by current liabilities; benchmark about 1:1.",
-  "chapter": 4
- },
- {
-  "id": "ratio-analysis",
-  "letter": "R",
-  "term": "Ratio Analysis",
-  "def": "Studying relationships between items in the financial statements to judge performance and position.",
-  "chapter": 4
- },
- {
-  "id": "realisation-concept",
-  "letter": "R",
-  "term": "Realisation Concept",
-  "def": "Revenue is recognised when it is earned, usually on sale, not necessarily when cash arrives.",
-  "chapter": 1
- },
- {
-  "id": "reserve",
-  "letter": "R",
-  "term": "Reserve",
-  "def": "Profit kept back in the business; unlike a provision, it is not a charge against profit.",
-  "chapter": 2
- },
- {
-  "id": "residual-theory-of-dividends",
-  "letter": "R",
-  "term": "Residual Theory of Dividends",
-  "def": "Dividends are paid only from profit left after all acceptable projects are funded.",
-  "chapter": 13
- },
- {
-  "id": "retained-earnings",
-  "letter": "R",
-  "term": "Retained Earnings",
-  "def": "Profits kept in the business instead of being paid out as dividends.",
-  "chapter": 14
- },
- {
-  "id": "return-on-assets-roa",
-  "letter": "R",
-  "term": "Return on Assets (ROA)",
-  "def": "Net profit as a percentage of total assets.",
-  "chapter": 4
- },
- {
-  "id": "return-on-capital-employed-roce",
-  "letter": "R",
-  "term": "Return on Capital Employed (ROCE)",
-  "def": "Profit before interest and tax as a percentage of capital employed; also called return on investment.",
-  "chapter": 4
- },
- {
-  "id": "return-on-equity-roe",
-  "letter": "R",
-  "term": "Return on Equity (ROE)",
-  "def": "Net profit as a percentage of shareholders’ equity.",
-  "chapter": 4
- },
- {
-  "id": "risk-management",
-  "letter": "R",
-  "term": "Risk Management",
-  "def": "Identifying financial risks and reducing them through hedging, insurance and diversification.",
-  "chapter": 13
- },
- {
-  "id": "sales-budget",
-  "letter": "S",
-  "term": "Sales Budget",
-  "def": "An estimate of sales in quantity and value; usually the first budget drawn up.",
-  "chapter": 12
- },
- {
-  "id": "sales-price-variance",
-  "letter": "S",
-  "term": "Sales Price Variance",
-  "def": "Actual quantity sold times the difference between actual and standard selling price.",
-  "chapter": 11
- },
- {
-  "id": "sales-value-variance",
-  "letter": "S",
-  "term": "Sales Value Variance",
-  "def": "Actual sales less budgeted sales; the sum of the price and volume variances.",
-  "chapter": 11
- },
- {
-  "id": "sales-volume-variance",
-  "letter": "S",
-  "term": "Sales Volume Variance",
-  "def": "Standard price times the difference between actual and budgeted quantity sold.",
-  "chapter": 11
- },
- {
-  "id": "schedule-iii",
-  "letter": "S",
-  "term": "Schedule III",
-  "def": "The layout the Companies Act prescribes for a company’s balance sheet and statement of profit and loss.",
-  "chapter": 2
- },
- {
-  "id": "schedule-of-changes-in-working-capital",
-  "letter": "S",
-  "term": "Schedule of Changes in Working Capital",
-  "def": "A table of each current item over two years showing how working capital rose or fell.",
-  "chapter": 5
- },
- {
-  "id": "semi-variable-cost",
-  "letter": "S",
-  "term": "Semi-Variable Cost",
-  "def": "A cost with both a fixed and a variable part, such as an electricity bill.",
-  "chapter": 7
- },
- {
-  "id": "seven-wastes",
-  "letter": "S",
-  "term": "Seven Wastes",
-  "def": "Over-production, inventory, waiting, defects, motion, transportation and over-processing.",
-  "chapter": 9
- },
- {
-  "id": "source-of-funds",
-  "letter": "S",
-  "term": "Source of Funds",
-  "def": "A long-term inflow that raises working capital, such as new shares, loans, asset sales or operating profit.",
-  "chapter": 5
- },
- {
-  "id": "special-order",
-  "letter": "S",
-  "term": "Special Order",
-  "def": "A one-off order priced below the usual price; accepted if it adds contribution and does not harm regular sales.",
-  "chapter": 10
- },
- {
-  "id": "standard-cost",
-  "letter": "S",
-  "term": "Standard Cost",
-  "def": "The predetermined cost of a unit under efficient working conditions.",
-  "chapter": 11
- },
- {
-  "id": "standard-costing",
-  "letter": "S",
-  "term": "Standard Costing",
-  "def": "Compares predetermined costs with actual costs to find variances and act on their causes.",
-  "chapter": 11
- },
- {
-  "id": "statement-of-changes-in-equity",
-  "letter": "S",
-  "term": "Statement of Changes in Equity",
-  "def": "A statement showing how owners’ funds moved over the period: profit, share issues, dividends and reserves.",
-  "chapter": 2
- },
- {
-  "id": "statement-of-profit-and-loss",
-  "letter": "S",
-  "term": "Statement of Profit and Loss",
-  "def": "A statement of income, expenses and the resulting profit or loss for a period.",
-  "chapter": 2
- },
- {
-  "id": "stock-working-capital-ratio",
-  "letter": "S",
-  "term": "Stock-Working Capital Ratio",
-  "def": "Closing stock divided by working capital.",
-  "chapter": 4
- },
- {
-  "id": "straight-line-method",
-  "letter": "S",
-  "term": "Straight-Line Method",
-  "def": "Depreciation of the same amount every year: depreciable amount divided by useful life.",
-  "chapter": 2
- },
- {
-  "id": "target-cost",
-  "letter": "T",
-  "term": "Target Cost",
-  "def": "Selling price minus desired profit; the most a product may cost.",
-  "chapter": 9
- },
- {
-  "id": "target-costing",
-  "letter": "T",
-  "term": "Target Costing",
-  "def": "Setting the price from the market, taking away the desired profit, and designing the product to the cost that is left.",
-  "chapter": 9
- },
- {
-  "id": "total-assets-to-debt-ratio",
-  "letter": "T",
-  "term": "Total Assets to Debt Ratio",
-  "def": "Total assets divided by long-term debt; how many times assets cover the debt.",
-  "chapter": 4
- },
- {
-  "id": "trade-credit",
-  "letter": "T",
-  "term": "Trade Credit",
-  "def": "Buying from suppliers now and paying later.",
-  "chapter": 14
- },
- {
-  "id": "trade-off-theory",
-  "letter": "T",
-  "term": "Trade-Off Theory",
-  "def": "Firms balance the tax benefit of debt against the costs of financial distress.",
-  "chapter": 16
- },
- {
-  "id": "transaction-driver",
-  "letter": "T",
-  "term": "Transaction Driver",
-  "def": "A cost driver that counts how many times an activity is done, such as orders or inspections.",
-  "chapter": 8
- },
- {
-  "id": "trial-balance",
-  "letter": "T",
-  "term": "Trial Balance",
-  "def": "A list of ledger balances that checks total debits equal total credits before statements are drawn.",
-  "chapter": 2
- },
- {
-  "id": "uniform-costing",
-  "letter": "U",
-  "term": "Uniform Costing",
-  "def": "Using the same cost methods across several firms or units so costs can be compared.",
-  "chapter": 7
- },
- {
-  "id": "value-engineering",
-  "letter": "V",
-  "term": "Value Engineering",
-  "def": "Studying each part of a product for what it does for the customer and what it costs, to take out cost without losing value.",
-  "chapter": 9
- },
- {
-  "id": "variable-cost",
-  "letter": "V",
-  "term": "Variable Cost",
-  "def": "A cost that changes in proportion to output, such as raw materials.",
-  "chapter": 7
- },
- {
-  "id": "variable-costing",
-  "letter": "V",
-  "term": "Variable Costing",
-  "def": "Another name for marginal costing; only variable costs are charged to products.",
-  "chapter": 10
- },
- {
-  "id": "variable-overhead-variance",
-  "letter": "V",
-  "term": "Variable Overhead Variance",
-  "def": "The difference between standard and actual variable overhead, split into expenditure and efficiency.",
-  "chapter": 11
- },
- {
-  "id": "variance",
-  "letter": "V",
-  "term": "Variance",
-  "def": "The difference between standard and actual cost, favourable if actual is lower and adverse if higher.",
-  "chapter": 11
- },
- {
-  "id": "wealth-maximisation",
-  "letter": "W",
-  "term": "Wealth Maximisation",
-  "def": "The aim of increasing the value of the firm over time, allowing for the timing and risk of cash flows.",
-  "chapter": 13
- },
- {
-  "id": "weighted-average-cost-of-capital-wacc",
-  "letter": "W",
-  "term": "Weighted Average Cost of Capital (WACC)",
-  "def": "The average cost of all sources of finance, weighted by their share of total capital.",
-  "chapter": 15
- },
- {
-  "id": "window-dressing",
-  "letter": "W",
-  "term": "Window Dressing",
-  "def": "Arranging year-end figures, such as paying creditors early, to make ratios look better.",
-  "chapter": 4
- },
- {
-  "id": "working-capital",
-  "letter": "W",
-  "term": "Working Capital",
-  "def": "Current assets less current liabilities; the money tied up in day-to-day running.",
-  "chapter": 5
- },
- {
-  "id": "written-down-value-method",
-  "letter": "W",
-  "term": "Written-Down Value Method",
-  "def": "Depreciation at a fixed percentage of the asset’s reducing book value each year.",
-  "chapter": 2
- },
- {
-  "id": "zero-based-budgeting-zbb",
-  "letter": "Z",
-  "term": "Zero-Based Budgeting (ZBB)",
-  "def": "Every item of spending must be justified afresh, with no assumption that last year’s costs continue.",
-  "chapter": 12
- }
+  {
+    "id": "absorption-costing",
+    "letter": "A",
+    "term": "Absorption Costing",
+    "def": "A costing method that charges all manufacturing costs, fixed as well as variable, to products, so that fixed production overhead is included in unit cost and carried in stock values.",
+    "chapter": 10
+  },
+  {
+    "id": "accounting-equation",
+    "letter": "A",
+    "term": "Accounting Equation",
+    "def": "The identity Assets = Liabilities + Capital (Equity), which holds after every transaction because each transaction is recorded with equal debit and credit effects.",
+    "chapter": 1
+  },
+  {
+    "id": "accounting-standards-as",
+    "letter": "A",
+    "term": "Accounting Standards (AS)",
+    "def": "The older set of Indian accounting standards, formulated by ICAI and notified by the Central Government, which apply to companies and other entities not required to follow Ind AS.",
+    "chapter": 3
+  },
+  {
+    "id": "accrual-concept",
+    "letter": "A",
+    "term": "Accrual Concept",
+    "def": "The principle that revenues and expenses are recorded in the period in which they are earned or incurred, irrespective of when cash is received or paid.",
+    "chapter": 1
+  },
+  {
+    "id": "accrued-income",
+    "letter": "A",
+    "term": "Accrued Income",
+    "def": "Income earned during an accounting period but not yet received at its end, recorded as income of that period and shown as a current asset.",
+    "chapter": 2
+  },
+  {
+    "id": "activity",
+    "letter": "A",
+    "term": "Activity",
+    "def": "A distinct task or group of related tasks performed in an organisation that consumes resources and causes cost, such as purchasing, machine set-ups, scheduling or inspection.",
+    "chapter": 8
+  },
+  {
+    "id": "activity-based-costing-abc",
+    "letter": "A",
+    "term": "Activity-Based Costing (ABC)",
+    "def": "A costing system that traces overhead costs first to the activities that cause them and then to products according to each product’s consumption of those activities, measured by cost drivers.",
+    "chapter": 8
+  },
+  {
+    "id": "actual-cost",
+    "letter": "A",
+    "term": "Actual Cost",
+    "def": "The cost actually incurred for a product, job or period, ascertained after the event, as distinct from the predetermined standard cost with which it is compared.",
+    "chapter": 11
+  },
+  {
+    "id": "agency-cost-theory",
+    "letter": "A",
+    "term": "Agency Cost Theory",
+    "def": "A theory of capital structure holding that debt’s fixed obligations discipline managers and reduce wasteful spending, but give rise to monitoring costs and conflicts between shareholders and lenders.",
+    "chapter": 16
+  },
+  {
+    "id": "angle-of-incidence",
+    "letter": "A",
+    "term": "Angle of Incidence",
+    "def": "The angle at which the sales line cuts the total cost line on a break-even chart; a wider angle indicates a higher rate of profit once break-even point is passed.",
+    "chapter": 10
+  },
+  {
+    "id": "application-of-funds",
+    "letter": "A",
+    "term": "Application of Funds",
+    "def": "A transaction in a fund flow statement that reduces working capital through a non-current account, such as purchase of fixed assets, repayment of long-term loans or payment of dividends.",
+    "chapter": 5
+  },
+  {
+    "id": "asset-turnover-ratio",
+    "letter": "A",
+    "term": "Asset Turnover Ratio",
+    "def": "An activity ratio equal to net sales divided by total assets, showing the sales generated by each rupee invested in the firm’s assets.",
+    "chapter": 4
+  },
+  {
+    "id": "balance-sheet",
+    "letter": "B",
+    "term": "Balance Sheet",
+    "def": "A financial statement showing an enterprise’s assets, liabilities and owners’ equity at a single date, so that total assets equal total liabilities plus equity.",
+    "chapter": 2
+  },
+  {
+    "id": "basic-standard",
+    "letter": "B",
+    "term": "Basic Standard",
+    "def": "A standard cost fixed for an indefinite period and left unaltered, used mainly to show trends over time rather than for current cost control.",
+    "chapter": 11
+  },
+  {
+    "id": "batch-costing",
+    "letter": "B",
+    "term": "Batch Costing",
+    "def": "A method of costing in which a batch of identical units produced together is treated as the cost unit, and the batch cost is divided by the number of units.",
+    "chapter": 7
+  },
+  {
+    "id": "batch-level-activity",
+    "letter": "B",
+    "term": "Batch-Level Activity",
+    "def": "An activity performed once for each batch of products, whatever the number of units in the batch, such as ordering materials, machine set-ups or inspecting a lot.",
+    "chapter": 8
+  },
+  {
+    "id": "behavioural-finance",
+    "letter": "B",
+    "term": "Behavioural Finance",
+    "def": "A field of finance that studies how psychological biases and emotions cause investors and managers to depart from purely rational financial decisions, and how this affects markets.",
+    "chapter": 13
+  },
+  {
+    "id": "beta",
+    "letter": "B",
+    "term": "Beta",
+    "def": "A measure of systematic risk showing how sensitive a security’s returns are to movements in the returns of the market as a whole; the market itself has a beta of 1.",
+    "chapter": 15
+  },
+  {
+    "id": "bills-discounting",
+    "letter": "B",
+    "term": "Bills Discounting",
+    "def": "A form of short-term finance in which the holder of a bill of exchange sells it to a bank before maturity, receiving its value less a discount.",
+    "chapter": 14
+  },
+  {
+    "id": "borrowed-capital",
+    "letter": "B",
+    "term": "Borrowed Capital",
+    "def": "Funds raised from creditors, such as debentures, loans and deposits, which must be repaid, usually with interest, and which carry no ownership rights.",
+    "chapter": 14
+  },
+  {
+    "id": "break-even-chart",
+    "letter": "B",
+    "term": "Break-Even Chart",
+    "def": "A graph plotting sales revenue and total cost against the level of activity, whose point of intersection shows the break-even point and whose gap on either side shows profit or loss.",
+    "chapter": 10
+  },
+  {
+    "id": "break-even-point",
+    "letter": "B",
+    "term": "Break-Even Point",
+    "def": "The level of sales or output at which total revenue equals total cost, so that contribution exactly covers fixed costs and there is neither profit nor loss.",
+    "chapter": 10
+  },
+  {
+    "id": "budgetary-control",
+    "letter": "B",
+    "term": "Budgetary Control",
+    "def": "A system of management control that sets budgets for each area of responsibility and continuously compares actual results with them, so that variances are identified and corrected.",
+    "chapter": 12
+  },
+  {
+    "id": "budgeting",
+    "letter": "B",
+    "term": "Budgeting",
+    "def": "The process of preparing budgets, that is, plans expressed in quantitative and usually monetary terms for the income, expenditure and resources of an enterprise over a defined future period.",
+    "chapter": 12
+  },
+  {
+    "id": "business-entity-concept",
+    "letter": "B",
+    "term": "Business Entity Concept",
+    "def": "The accounting assumption that a business is a unit separate from its owner, so that its books record only its own transactions and treat the owner’s capital as a liability.",
+    "chapter": 1
+  },
+  {
+    "id": "business-process-re-engineering",
+    "letter": "B",
+    "term": "Business Process Re-engineering",
+    "def": "A management approach involving a fundamental, radical redesign of business processes to achieve large gains in cost, quality or speed, in contrast to the small steps of continuous improvement.",
+    "chapter": 9
+  },
+  {
+    "id": "capital-asset-pricing-model-capm",
+    "letter": "C",
+    "term": "Capital Asset Pricing Model (CAPM)",
+    "def": "A model that estimates the required return on equity as the risk-free rate plus beta multiplied by the market risk premium: Ke = Rf + β(Rm − Rf).",
+    "chapter": 15
+  },
+  {
+    "id": "capital-budgeting",
+    "letter": "C",
+    "term": "Capital Budgeting",
+    "def": "The process of evaluating and selecting long-term investment projects, whose benefits extend over several years, using techniques such as net present value, internal rate of return and payback.",
+    "chapter": 13
+  },
+  {
+    "id": "capital-employed",
+    "letter": "C",
+    "term": "Capital Employed",
+    "def": "The long-term funds used in a business, measured either as equity plus long-term debt or as fixed assets plus working capital; the base for return on capital employed.",
+    "chapter": 4
+  },
+  {
+    "id": "capital-gearing-ratio",
+    "letter": "C",
+    "term": "Capital Gearing Ratio",
+    "def": "A solvency ratio comparing funds that carry a fixed interest or dividend, such as debentures, long-term loans and preference capital, with equity shareholders’ funds.",
+    "chapter": 4
+  },
+  {
+    "id": "capital-structure",
+    "letter": "C",
+    "term": "Capital Structure",
+    "def": "The proportion of long-term debt, preference capital and equity, including retained earnings, that a firm uses to finance its assets.",
+    "chapter": 16
+  },
+  {
+    "id": "carrying-cost",
+    "letter": "C",
+    "term": "Carrying Cost",
+    "def": "The cost of holding inventory over a period, including storage, insurance, interest on the funds tied up, obsolescence and spoilage, usually expressed as a percentage of stock value.",
+    "chapter": 9
+  },
+  {
+    "id": "carve-out",
+    "letter": "C",
+    "term": "Carve-Out",
+    "def": "A departure from IFRS made deliberately in an Indian Accounting Standard, where India prescribes a treatment different from that required by the corresponding international standard.",
+    "chapter": 3
+  },
+  {
+    "id": "cash-budget",
+    "letter": "C",
+    "term": "Cash Budget",
+    "def": "A functional budget that forecasts cash receipts and payments over a future period, showing expected surpluses or shortages so that liquidity can be planned.",
+    "chapter": 12
+  },
+  {
+    "id": "cash-equivalents",
+    "letter": "C",
+    "term": "Cash Equivalents",
+    "def": "Short-term, highly liquid investments that are readily convertible into known amounts of cash and are subject to an insignificant risk of changes in value.",
+    "chapter": 6
+  },
+  {
+    "id": "cash-flow-statement",
+    "letter": "C",
+    "term": "Cash Flow Statement",
+    "def": "A financial statement reporting the inflows and outflows of cash and cash equivalents during a period, classified into operating, investing and financing activities.",
+    "chapter": 6
+  },
+  {
+    "id": "cash-ratio",
+    "letter": "C",
+    "term": "Cash Ratio",
+    "def": "A liquidity ratio equal to cash and cash equivalents divided by current liabilities; the strictest test of a firm’s ability to pay its short-term debts.",
+    "chapter": 4
+  },
+  {
+    "id": "commercial-paper",
+    "letter": "C",
+    "term": "Commercial Paper",
+    "def": "An unsecured, short-term money market instrument issued as a promissory note at a discount by creditworthy companies to raise funds for working capital.",
+    "chapter": 14
+  },
+  {
+    "id": "common-size-statement",
+    "letter": "C",
+    "term": "Common-Size Statement",
+    "def": "A financial statement in which each item is expressed as a percentage of a common base, such as net sales or total assets, to aid comparison across firms and years.",
+    "chapter": 4
+  },
+  {
+    "id": "composite-ratio",
+    "letter": "C",
+    "term": "Composite Ratio",
+    "def": "A ratio that takes one figure from the statement of profit and loss and the other from the balance sheet, such as debtors turnover or return on capital employed.",
+    "chapter": 4
+  },
+  {
+    "id": "conservatism-prudence",
+    "letter": "C",
+    "term": "Conservatism (Prudence)",
+    "def": "The accounting convention of anticipating no profit until it is realised but providing for all foreseeable losses, so that assets and profits are not overstated.",
+    "chapter": 1
+  },
+  {
+    "id": "consistency-convention",
+    "letter": "C",
+    "term": "Consistency Convention",
+    "def": "The accounting convention that the same methods and policies are applied from one period to the next, any change being justified and its effect disclosed, so that results remain comparable.",
+    "chapter": 1
+  },
+  {
+    "id": "contract-costing",
+    "letter": "C",
+    "term": "Contract Costing",
+    "def": "A method of costing used for large, long-duration jobs such as construction, in which each contract is treated as a separate cost unit and costs are collected contract by contract.",
+    "chapter": 7
+  },
+  {
+    "id": "contribution",
+    "letter": "C",
+    "term": "Contribution",
+    "def": "The excess of sales revenue over variable cost, which first covers fixed costs and then provides profit; per unit, it equals selling price less variable cost per unit.",
+    "chapter": 10
+  },
+  {
+    "id": "convergence",
+    "letter": "C",
+    "term": "Convergence",
+    "def": "The process of bringing national accounting standards into harmony with IFRS, adapting them where local conditions require, as an alternative to adopting IFRS word for word.",
+    "chapter": 3
+  },
+  {
+    "id": "cost-accounting",
+    "letter": "C",
+    "term": "Cost Accounting",
+    "def": "The process of recording, classifying, analysing and controlling costs to ascertain the cost of products, services or activities and to support management’s pricing, control and decisions.",
+    "chapter": 7
+  },
+  {
+    "id": "cost-concept",
+    "letter": "C",
+    "term": "Cost Concept",
+    "def": "The accounting principle that assets are recorded at their acquisition cost, the price actually paid, and not at their current market or realisable value.",
+    "chapter": 1
+  },
+  {
+    "id": "cost-driver",
+    "letter": "C",
+    "term": "Cost Driver",
+    "def": "A factor whose change causes a change in the total cost of an activity, such as the number of set-ups, purchase orders or inspections, used in ABC to assign costs.",
+    "chapter": 8
+  },
+  {
+    "id": "cost-driver-rate",
+    "letter": "C",
+    "term": "Cost Driver Rate",
+    "def": "The rate at which an activity’s cost is charged to products, found by dividing the total cost in an activity cost pool by the total number of cost driver units.",
+    "chapter": 8
+  },
+  {
+    "id": "cost-object",
+    "letter": "C",
+    "term": "Cost Object",
+    "def": "Any item for which a separate measurement of cost is required, such as a product, service, job, project, customer or department.",
+    "chapter": 8
+  },
+  {
+    "id": "cost-of-capital",
+    "letter": "C",
+    "term": "Cost of Capital",
+    "def": "The minimum rate of return that a firm must earn on its investments to satisfy its providers of finance and maintain the market value of its shares.",
+    "chapter": 15
+  },
+  {
+    "id": "cost-of-debt-kd",
+    "letter": "C",
+    "term": "Cost of Debt (Kd)",
+    "def": "The effective rate a firm pays on borrowed funds, measured after tax because interest is deductible; for irredeemable debt, Kd = I(1 − T) ÷ NP.",
+    "chapter": 15
+  },
+  {
+    "id": "cost-of-equity-ke",
+    "letter": "C",
+    "term": "Cost of Equity (Ke)",
+    "def": "The rate of return that equity shareholders require on their investment, estimated by the dividend growth model, the earnings yield method or the capital asset pricing model.",
+    "chapter": 15
+  },
+  {
+    "id": "cost-of-preference-capital-kp",
+    "letter": "C",
+    "term": "Cost of Preference Capital (Kp)",
+    "def": "The rate of return a firm must pay to preference shareholders, measured for irredeemable shares as the preference dividend divided by the net proceeds of the issue: Kp = Dp ÷ NP.",
+    "chapter": 15
+  },
+  {
+    "id": "cost-of-retained-earnings-kr",
+    "letter": "C",
+    "term": "Cost of Retained Earnings (Kr)",
+    "def": "The opportunity cost of profits kept in the business instead of being paid out, usually taken as approximately equal to the cost of equity.",
+    "chapter": 15
+  },
+  {
+    "id": "cost-pool",
+    "letter": "C",
+    "term": "Cost Pool",
+    "def": "A grouping of individual overhead costs that are caused by the same activity and assigned to products by a single cost driver.",
+    "chapter": 8
+  },
+  {
+    "id": "cost-sheet",
+    "letter": "C",
+    "term": "Cost Sheet",
+    "def": "A periodical statement that sets out the elements of cost in a classified and cumulative form, building up from prime cost to cost of sales and selling price.",
+    "chapter": 7
+  },
+  {
+    "id": "cost-unit",
+    "letter": "C",
+    "term": "Cost Unit",
+    "def": "A unit of product, service or time in which costs are measured and expressed, such as a tonne, a job or a kilowatt-hour.",
+    "chapter": 8
+  },
+  {
+    "id": "cost-volume-profit-cvp-analysis",
+    "letter": "C",
+    "term": "Cost-Volume-Profit (CVP) Analysis",
+    "def": "The study of how changes in costs, selling prices and volume of activity affect profit, using the division of costs into fixed and variable elements.",
+    "chapter": 10
+  },
+  {
+    "id": "creditors-turnover-ratio",
+    "letter": "C",
+    "term": "Creditors Turnover Ratio",
+    "def": "An activity ratio equal to net credit purchases divided by average trade payables, showing how many times a year, and so how quickly, suppliers are paid.",
+    "chapter": 4
+  },
+  {
+    "id": "current-account",
+    "letter": "C",
+    "term": "Current Account",
+    "def": "In a fund flow statement, an account for a current asset or current liability, such as stock, debtors, cash or creditors, whose balances make up working capital.",
+    "chapter": 5
+  },
+  {
+    "id": "current-ratio",
+    "letter": "C",
+    "term": "Current Ratio",
+    "def": "A liquidity ratio equal to current assets divided by current liabilities, conventionally expected to be about 2 : 1.",
+    "chapter": 4
+  },
+  {
+    "id": "current-standard",
+    "letter": "C",
+    "term": "Current Standard",
+    "def": "A standard cost set for use over a short period and related to current conditions of efficiency and prices, widely used for cost control.",
+    "chapter": 11
+  },
+  {
+    "id": "debentures",
+    "letter": "D",
+    "term": "Debentures",
+    "def": "Debt instruments issued by a company acknowledging a loan, usually carrying a fixed rate of interest and repayable on a stated date; their holders are creditors, not owners.",
+    "chapter": 14
+  },
+  {
+    "id": "debt-ratio",
+    "letter": "D",
+    "term": "Debt Ratio",
+    "def": "A solvency ratio equal to total debt divided by total assets, showing the proportion of the firm’s assets financed by borrowing.",
+    "chapter": 4
+  },
+  {
+    "id": "debt-to-equity-ratio",
+    "letter": "D",
+    "term": "Debt-to-Equity Ratio",
+    "def": "A solvency ratio equal to total debt divided by shareholders’ equity, measuring financial leverage and the relative claims of lenders and owners.",
+    "chapter": 4
+  },
+  {
+    "id": "debtors-turnover-ratio",
+    "letter": "D",
+    "term": "Debtors Turnover Ratio",
+    "def": "An activity ratio equal to net credit sales divided by average trade receivables, showing how many times a year, and so how quickly, customers’ dues are collected.",
+    "chapter": 4
+  },
+  {
+    "id": "depreciation",
+    "letter": "D",
+    "term": "Depreciation",
+    "def": "The systematic allocation of the depreciable amount of a tangible asset over its useful life; a non-cash charge against profit that does not by itself set funds aside.",
+    "chapter": 2
+  },
+  {
+    "id": "direct-cost",
+    "letter": "D",
+    "term": "Direct Cost",
+    "def": "A cost that can be identified with and traced economically to a specific product, job or cost unit, such as direct materials or direct labour.",
+    "chapter": 7
+  },
+  {
+    "id": "direct-method",
+    "letter": "D",
+    "term": "Direct Method",
+    "def": "A method of preparing the cash flow statement in which operating cash flow is shown through major classes of gross cash receipts, such as from customers, and gross cash payments.",
+    "chapter": 6
+  },
+  {
+    "id": "disclosure-convention",
+    "letter": "D",
+    "term": "Disclosure Convention",
+    "def": "The accounting convention that financial statements must disclose fully and fairly all information material to users, including contingent liabilities and accounting policies.",
+    "chapter": 1
+  },
+  {
+    "id": "dividend-policy",
+    "letter": "D",
+    "term": "Dividend Policy",
+    "def": "A firm’s policy on the proportion of its earnings to be distributed to shareholders as dividends and the proportion to be retained for reinvestment.",
+    "chapter": 13
+  },
+  {
+    "id": "dual-aspect-concept",
+    "letter": "D",
+    "term": "Dual Aspect Concept",
+    "def": "The accounting principle that every transaction has two equal and opposite effects, recorded as a debit and an equal credit, so that the accounting equation always balances.",
+    "chapter": 1
+  },
+  {
+    "id": "duration-driver",
+    "letter": "D",
+    "term": "Duration Driver",
+    "def": "A cost driver that measures the time taken to perform an activity, such as set-up hours, used when the time an activity takes varies between products.",
+    "chapter": 8
+  },
+  {
+    "id": "earnings-per-share-eps",
+    "letter": "E",
+    "term": "Earnings per Share (EPS)",
+    "def": "A ratio equal to net profit after tax less preference dividend, divided by the number of equity shares, showing the profit attributable to each equity share.",
+    "chapter": 4
+  },
+  {
+    "id": "equity-shares",
+    "letter": "E",
+    "term": "Equity Shares",
+    "def": "Shares that represent ownership of a company, carrying voting rights and a residual claim on profits and assets, with dividends that vary with profit.",
+    "chapter": 14
+  },
+  {
+    "id": "estimated-cost",
+    "letter": "E",
+    "term": "Estimated Cost",
+    "def": "A forecast of what a cost will be, based mainly on past data adjusted for expected changes; unlike a standard cost, it is not a yardstick of efficiency.",
+    "chapter": 11
+  },
+  {
+    "id": "expected-standard",
+    "letter": "E",
+    "term": "Expected Standard",
+    "def": "A standard cost set at the level of performance that is expected to be achieved in the coming period, allowing for normal losses and inefficiencies.",
+    "chapter": 11
+  },
+  {
+    "id": "explicit-cost",
+    "letter": "E",
+    "term": "Explicit Cost",
+    "def": "The cost of capital that involves an actual outflow of cash, such as interest on debt or dividends on shares, measured as the discount rate equating receipts and payments.",
+    "chapter": 15
+  },
+  {
+    "id": "factoring",
+    "letter": "F",
+    "term": "Factoring",
+    "def": "A financial service in which a business sells its trade receivables to a factor at a discount for immediate cash, the factor usually taking over collection.",
+    "chapter": 14
+  },
+  {
+    "id": "financial-distress",
+    "letter": "F",
+    "term": "Financial Distress",
+    "def": "A condition in which a firm has difficulty meeting its obligations to creditors, imposing costs such as lost sales, higher borrowing costs, forced asset sales and possible bankruptcy.",
+    "chapter": 16
+  },
+  {
+    "id": "financial-leverage",
+    "letter": "F",
+    "term": "Financial Leverage",
+    "def": "The use of fixed-charge funds such as debt in the capital structure, which magnifies the effect of changes in operating profit on the returns and risk of equity shareholders.",
+    "chapter": 16
+  },
+  {
+    "id": "financial-management",
+    "letter": "F",
+    "term": "Financial Management",
+    "def": "The managerial activity concerned with planning, procuring, investing and controlling an enterprise’s funds, in pursuit of its financial objectives, chiefly the maximisation of shareholders’ wealth.",
+    "chapter": 13
+  },
+  {
+    "id": "financing-activities",
+    "letter": "F",
+    "term": "Financing Activities",
+    "def": "Cash flow activities that change the size and composition of an enterprise’s owners’ capital and borrowings, such as issuing shares, raising or repaying loans and paying dividends.",
+    "chapter": 6
+  },
+  {
+    "id": "fixed-assets-turnover-ratio",
+    "letter": "F",
+    "term": "Fixed Assets Turnover Ratio",
+    "def": "An activity ratio equal to net sales divided by net fixed assets, showing the sales generated by each rupee invested in fixed assets.",
+    "chapter": 4
+  },
+  {
+    "id": "fixed-budget",
+    "letter": "F",
+    "term": "Fixed Budget",
+    "def": "A budget designed to remain unchanged whatever level of activity is actually attained, and therefore suited to conditions where output is stable.",
+    "chapter": 12
+  },
+  {
+    "id": "fixed-cost",
+    "letter": "F",
+    "term": "Fixed Cost",
+    "def": "A cost whose total remains constant over a period, within a relevant range of output, irrespective of the level of activity, such as rent or salaries.",
+    "chapter": 7
+  },
+  {
+    "id": "fixed-overhead-variance",
+    "letter": "F",
+    "term": "Fixed Overhead Variance",
+    "def": "The difference between fixed overhead absorbed at the standard rate for actual output and actual fixed overhead, analysed into expenditure and volume variances.",
+    "chapter": 11
+  },
+  {
+    "id": "flexible-budget",
+    "letter": "F",
+    "term": "Flexible Budget",
+    "def": "A budget that, by distinguishing fixed, semi-variable and variable costs, is designed to change with the level of activity actually attained.",
+    "chapter": 12
+  },
+  {
+    "id": "flow-of-funds",
+    "letter": "F",
+    "term": "Flow of Funds",
+    "def": "A change in working capital caused by a transaction that affects one current account and one non-current account together.",
+    "chapter": 5
+  },
+  {
+    "id": "fund-flow-statement",
+    "letter": "F",
+    "term": "Fund Flow Statement",
+    "def": "A statement showing the sources and applications of funds between two balance sheet dates, where funds means net working capital.",
+    "chapter": 5
+  },
+  {
+    "id": "funds-from-operations",
+    "letter": "F",
+    "term": "Funds from Operations",
+    "def": "The working capital generated by normal business operations, found by adjusting profit for non-fund items such as depreciation and gains or losses on sale of fixed assets.",
+    "chapter": 5
+  },
+  {
+    "id": "gaap",
+    "letter": "G",
+    "term": "GAAP",
+    "def": "The body of generally accepted accounting principles, comprising standards, concepts and conventions, that governs how financial statements are prepared in a given jurisdiction.",
+    "chapter": 3
+  },
+  {
+    "id": "going-concern-concept",
+    "letter": "G",
+    "term": "Going Concern Concept",
+    "def": "The assumption that an enterprise will continue in operation for the foreseeable future, without intention or need to liquidate, so assets are valued for use and not for sale.",
+    "chapter": 1
+  },
+  {
+    "id": "gross-profit-ratio",
+    "letter": "G",
+    "term": "Gross Profit Ratio",
+    "def": "A profitability ratio expressing gross profit as a percentage of net sales, showing the margin left after the cost of goods sold.",
+    "chapter": 4
+  },
+  {
+    "id": "hire-purchase",
+    "letter": "H",
+    "term": "Hire Purchase",
+    "def": "A system of acquiring an asset by instalments, in which the hirer has possession and use at once but ownership passes only on payment of the final instalment.",
+    "chapter": 14
+  },
+  {
+    "id": "homemade-leverage",
+    "letter": "H",
+    "term": "Homemade Leverage",
+    "def": "The borrowing by individual investors on their own account to reproduce the effect of corporate debt, the mechanism behind the Modigliani–Miller argument that leverage does not affect value.",
+    "chapter": 16
+  },
+  {
+    "id": "iasb",
+    "letter": "I",
+    "term": "IASB",
+    "def": "The International Accounting Standards Board, the independent body under the IFRS Foundation that develops and issues International Financial Reporting Standards (IFRS).",
+    "chapter": 3
+  },
+  {
+    "id": "ideal-standard",
+    "letter": "I",
+    "term": "Ideal Standard",
+    "def": "A standard cost attainable only under the most favourable conditions, with no allowance for waste, idle time, breakdowns or other inefficiencies.",
+    "chapter": 11
+  },
+  {
+    "id": "ifrs-international-financial-reporting-standards",
+    "letter": "I",
+    "term": "IFRS (International Financial Reporting Standards)",
+    "def": "The set of accounting standards issued by the International Accounting Standards Board to make financial statements consistent and comparable across countries.",
+    "chapter": 3
+  },
+  {
+    "id": "impairment-of-assets",
+    "letter": "I",
+    "term": "Impairment of Assets",
+    "def": "The reduction of an asset’s carrying amount to its recoverable amount when the carrying amount exceeds it, the loss being charged to profit; governed by Ind AS 36 and AS 28.",
+    "chapter": 3
+  },
+  {
+    "id": "implicit-cost",
+    "letter": "I",
+    "term": "Implicit Cost",
+    "def": "The opportunity cost of funds that involves no cash outflow, such as the return shareholders forgo when profits are retained instead of distributed.",
+    "chapter": 15
+  },
+  {
+    "id": "ind-as-indian-accounting-standards",
+    "letter": "I",
+    "term": "Ind AS (Indian Accounting Standards)",
+    "def": "India’s accounting standards converged with IFRS, notified by the Ministry of Corporate Affairs and applicable to listed companies and other notified classes of companies.",
+    "chapter": 3
+  },
+  {
+    "id": "indirect-cost",
+    "letter": "I",
+    "term": "Indirect Cost",
+    "def": "A cost that cannot be traced economically to a specific product or cost unit and is therefore shared among products by allocation or apportionment.",
+    "chapter": 7
+  },
+  {
+    "id": "indirect-method",
+    "letter": "I",
+    "term": "Indirect Method",
+    "def": "A method of preparing the cash flow statement in which operating cash flow is found by adjusting profit for non-cash items, non-operating items and changes in working capital.",
+    "chapter": 6
+  },
+  {
+    "id": "intensity-driver",
+    "letter": "I",
+    "term": "Intensity Driver",
+    "def": "A cost driver that charges directly for the actual resources used each time an activity is performed, used when activities differ greatly in the resources they consume.",
+    "chapter": 8
+  },
+  {
+    "id": "interest-coverage-ratio",
+    "letter": "I",
+    "term": "Interest Coverage Ratio",
+    "def": "A solvency ratio equal to earnings before interest and tax divided by interest expense, showing how many times interest charges are covered by operating profit.",
+    "chapter": 4
+  },
+  {
+    "id": "interest-tax-shield",
+    "letter": "I",
+    "term": "Interest Tax Shield",
+    "def": "The reduction in tax payable because interest on debt is a deductible expense, equal to the interest charge multiplied by the tax rate.",
+    "chapter": 15
+  },
+  {
+    "id": "internal-rate-of-return-irr",
+    "letter": "I",
+    "term": "Internal Rate of Return (IRR)",
+    "def": "The discount rate at which the present value of a project’s cash inflows equals its initial outlay, so that net present value is zero.",
+    "chapter": 13
+  },
+  {
+    "id": "inventory-turnover-ratio",
+    "letter": "I",
+    "term": "Inventory Turnover Ratio",
+    "def": "An activity ratio equal to cost of goods sold divided by average inventory, showing how many times stock is sold and replaced during a period.",
+    "chapter": 4
+  },
+  {
+    "id": "investing-activities",
+    "letter": "I",
+    "term": "Investing Activities",
+    "def": "Cash flow activities involving the acquisition and disposal of long-term assets and of other investments not included in cash equivalents.",
+    "chapter": 6
+  },
+  {
+    "id": "job-costing",
+    "letter": "J",
+    "term": "Job Costing",
+    "def": "A method of costing in which costs are collected separately for each job or order carried out to a customer’s specific requirements.",
+    "chapter": 7
+  },
+  {
+    "id": "journal-entry",
+    "letter": "J",
+    "term": "Journal Entry",
+    "def": "The first record of a transaction in the books of original entry, made in date order and showing the accounts debited and credited, the amounts and a brief narration.",
+    "chapter": 2
+  },
+  {
+    "id": "just-in-time-jit",
+    "letter": "J",
+    "term": "Just-in-Time (JIT)",
+    "def": "A production and inventory system in which materials are obtained and goods produced only when needed, in the quantities needed, on the view that inventory is waste.",
+    "chapter": 9
+  },
+  {
+    "id": "kaizen",
+    "letter": "K",
+    "term": "Kaizen",
+    "def": "A Japanese term for continuous improvement through small, incremental changes made by all employees, in contrast to large one-off changes.",
+    "chapter": 9
+  },
+  {
+    "id": "kaizen-costing",
+    "letter": "K",
+    "term": "Kaizen Costing",
+    "def": "A system of continuous cost reduction for existing products, in which cost-reduction targets are set for each period and actual reductions are compared with them.",
+    "chapter": 9
+  },
+  {
+    "id": "key-budget-factor",
+    "letter": "K",
+    "term": "Key Budget Factor",
+    "def": "The factor that limits an enterprise’s activity in a budget period, often sales demand, and therefore determines which budget must be prepared first.",
+    "chapter": 12
+  },
+  {
+    "id": "labour-cost-variance-lcv",
+    "letter": "L",
+    "term": "Labour Cost Variance (LCV)",
+    "def": "The difference between the standard labour cost for actual output and the actual labour cost, analysed into rate, efficiency and idle-time variances.",
+    "chapter": 11
+  },
+  {
+    "id": "labour-efficiency-variance-lev",
+    "letter": "L",
+    "term": "Labour Efficiency Variance (LEV)",
+    "def": "The part of the labour cost variance caused by working more or fewer hours than standard, equal to standard rate × (standard hours − actual hours worked).",
+    "chapter": 11
+  },
+  {
+    "id": "labour-idle-time-variance-litv",
+    "letter": "L",
+    "term": "Labour Idle Time Variance (LITV)",
+    "def": "The part of the labour cost variance caused by hours paid for but not worked, equal to idle hours multiplied by the standard rate; it is always adverse.",
+    "chapter": 11
+  },
+  {
+    "id": "labour-rate-variance-lrv",
+    "letter": "L",
+    "term": "Labour Rate Variance (LRV)",
+    "def": "The part of the labour cost variance caused by paying a wage rate different from standard, equal to actual hours paid × (standard rate − actual rate).",
+    "chapter": 11
+  },
+  {
+    "id": "lease-financing",
+    "letter": "L",
+    "term": "Lease Financing",
+    "def": "A source of finance in which the owner of an asset (the lessor) grants another party (the lessee) the right to use it for an agreed period in return for periodic rentals.",
+    "chapter": 14
+  },
+  {
+    "id": "ledger-account",
+    "letter": "L",
+    "term": "Ledger Account",
+    "def": "An account in the ledger to which journal entries are posted, collecting all transactions relating to one head, such as cash, sales or a customer, and showing its balance.",
+    "chapter": 2
+  },
+  {
+    "id": "leverage-irrelevance-theory",
+    "letter": "L",
+    "term": "Leverage Irrelevance Theory",
+    "def": "A theory holding that, in a perfect capital market without taxes, a firm’s value is independent of its capital structure, because investors can create or undo leverage themselves.",
+    "chapter": 16
+  },
+  {
+    "id": "life-cycle-costing",
+    "letter": "L",
+    "term": "Life-Cycle Costing",
+    "def": "A costing approach that accumulates all costs, and where relevant revenues, of a product or asset over its whole life, from conception to disposal, usually discounted to a common basis.",
+    "chapter": 8
+  },
+  {
+    "id": "margin-of-safety",
+    "letter": "M",
+    "term": "Margin of Safety",
+    "def": "The excess of actual or budgeted sales over break-even sales, showing how far sales can fall before a loss arises; equal to profit divided by the P/V ratio.",
+    "chapter": 10
+  },
+  {
+    "id": "marginal-cost",
+    "letter": "M",
+    "term": "Marginal Cost",
+    "def": "The amount by which total cost changes when output is increased or decreased by one unit, which within existing capacity equals the variable cost of that unit.",
+    "chapter": 10
+  },
+  {
+    "id": "marginal-cost-equation",
+    "letter": "M",
+    "term": "Marginal Cost Equation",
+    "def": "The relationship Sales − Variable cost = Fixed cost + Profit, showing that contribution covers fixed cost and that any excess is profit.",
+    "chapter": 10
+  },
+  {
+    "id": "marginal-cost-of-capital-mcc",
+    "letter": "M",
+    "term": "Marginal Cost of Capital (MCC)",
+    "def": "The cost of raising an additional rupee of new capital, which may rise as the firm raises larger amounts and has to use more expensive sources.",
+    "chapter": 15
+  },
+  {
+    "id": "marginal-costing",
+    "letter": "M",
+    "term": "Marginal Costing",
+    "def": "A costing technique that charges only variable costs to products and treats fixed costs as period costs written off against the contribution of the period.",
+    "chapter": 10
+  },
+  {
+    "id": "market-timing-theory",
+    "letter": "M",
+    "term": "Market Timing Theory",
+    "def": "A theory of capital structure holding that firms issue equity when they believe their shares are overvalued and repurchase shares or use debt when they believe them undervalued.",
+    "chapter": 16
+  },
+  {
+    "id": "master-budget",
+    "letter": "M",
+    "term": "Master Budget",
+    "def": "The summary budget that consolidates all functional budgets of an enterprise, usually presented as a budgeted statement of profit and loss and a budgeted balance sheet.",
+    "chapter": 12
+  },
+  {
+    "id": "matching-concept",
+    "letter": "M",
+    "term": "Matching Concept",
+    "def": "The accounting principle that expenses of a period are set against the revenues of the same period which they helped to earn, so that profit is correctly measured.",
+    "chapter": 1
+  },
+  {
+    "id": "material-cost-variance-mcv",
+    "letter": "M",
+    "term": "Material Cost Variance (MCV)",
+    "def": "The difference between the standard cost of materials for actual output and the actual cost of materials used, equal to the sum of the price and usage variances.",
+    "chapter": 11
+  },
+  {
+    "id": "material-mix-variance-mmv",
+    "letter": "M",
+    "term": "Material Mix Variance (MMV)",
+    "def": "The part of the material usage variance caused by using materials in proportions different from the standard mix.",
+    "chapter": 11
+  },
+  {
+    "id": "material-price-variance-mpv",
+    "letter": "M",
+    "term": "Material Price Variance (MPV)",
+    "def": "The part of the material cost variance caused by paying a price different from standard, equal to actual quantity × (standard price − actual price).",
+    "chapter": 11
+  },
+  {
+    "id": "material-usage-variance-muv",
+    "letter": "M",
+    "term": "Material Usage Variance (MUV)",
+    "def": "The part of the material cost variance caused by using more or less material than standard, equal to standard price × (standard quantity for actual output − actual quantity).",
+    "chapter": 11
+  },
+  {
+    "id": "material-yield-variance-myv",
+    "letter": "M",
+    "term": "Material Yield Variance (MYV)",
+    "def": "The part of the material usage variance caused by actual output differing from the standard output expected from the actual quantity of materials used.",
+    "chapter": 11
+  },
+  {
+    "id": "materiality-convention",
+    "letter": "M",
+    "term": "Materiality Convention",
+    "def": "The accounting convention that items need separate or exact treatment only if their omission or misstatement could influence the decisions of users of the financial statements.",
+    "chapter": 1
+  },
+  {
+    "id": "modiglianimiller-proposition-i",
+    "letter": "M",
+    "term": "Modigliani–Miller Proposition I",
+    "def": "The proposition that, in a perfect capital market with no taxes, the value of a firm is independent of its capital structure, so that a levered and an unlevered firm have equal value.",
+    "chapter": 16
+  },
+  {
+    "id": "modiglianimiller-proposition-ii",
+    "letter": "M",
+    "term": "Modigliani–Miller Proposition II",
+    "def": "The proposition that the cost of equity rises linearly with the debt-equity ratio, Ke = Ko + (Ko − Kd) × D/E, so that the overall cost of capital stays constant.",
+    "chapter": 16
+  },
+  {
+    "id": "money-measurement-concept",
+    "letter": "M",
+    "term": "Money Measurement Concept",
+    "def": "The accounting principle that only transactions and events capable of being expressed in money are recorded in the books.",
+    "chapter": 1
+  },
+  {
+    "id": "net-income-ni-theory",
+    "letter": "N",
+    "term": "Net Income (NI) Theory",
+    "def": "A theory of capital structure holding that, with constant costs of debt and equity and debt cheaper than equity, more debt lowers the overall cost of capital and raises firm value.",
+    "chapter": 16
+  },
+  {
+    "id": "net-operating-income-noi-theory",
+    "letter": "N",
+    "term": "Net Operating Income (NOI) Theory",
+    "def": "A theory of capital structure holding that the overall cost of capital, and therefore the value of the firm, stays constant whatever the debt-equity mix, because the cost of equity rises to offset cheaper debt.",
+    "chapter": 16
+  },
+  {
+    "id": "net-present-value-npv",
+    "letter": "N",
+    "term": "Net Present Value (NPV)",
+    "def": "The present value of a project’s expected cash inflows, discounted at the required rate of return, less the initial outlay; a project is acceptable if it is positive.",
+    "chapter": 13
+  },
+  {
+    "id": "net-profit-ratio",
+    "letter": "N",
+    "term": "Net Profit Ratio",
+    "def": "A profitability ratio expressing net profit as a percentage of net sales, showing the share of each rupee of sales left as profit after all expenses.",
+    "chapter": 4
+  },
+  {
+    "id": "nfra",
+    "letter": "N",
+    "term": "NFRA",
+    "def": "The National Financial Reporting Authority, a statutory regulator under the Companies Act, 2013, that recommends accounting and auditing standards to the Government and oversees compliance and audit quality.",
+    "chapter": 3
+  },
+  {
+    "id": "non-cash-transaction",
+    "letter": "N",
+    "term": "Non-Cash Transaction",
+    "def": "An investing or financing transaction that involves no cash or cash equivalents, such as acquiring assets by issuing shares; it is excluded from the cash flow statement but disclosed elsewhere.",
+    "chapter": 6
+  },
+  {
+    "id": "non-current-account",
+    "letter": "N",
+    "term": "Non-Current Account",
+    "def": "In a fund flow statement, an account for a long-term item, such as share capital, reserves, long-term loans, fixed assets or investments, that lies outside working capital.",
+    "chapter": 5
+  },
+  {
+    "id": "normal-standard",
+    "letter": "N",
+    "term": "Normal Standard",
+    "def": "A standard cost representing the average level of performance expected to be attainable over a future period long enough to cover a full trade cycle.",
+    "chapter": 11
+  },
+  {
+    "id": "notes-to-accounts",
+    "letter": "N",
+    "term": "Notes to Accounts",
+    "def": "The explanatory disclosures forming part of the financial statements, covering accounting policies, contingent liabilities and the detailed analysis behind the figures shown.",
+    "chapter": 2
+  },
+  {
+    "id": "operating-activities",
+    "letter": "O",
+    "term": "Operating Activities",
+    "def": "Cash flow activities comprising an enterprise’s principal revenue-producing activities and other activities that are neither investing nor financing activities.",
+    "chapter": 6
+  },
+  {
+    "id": "operating-profit-ratio",
+    "letter": "O",
+    "term": "Operating Profit Ratio",
+    "def": "A profitability ratio expressing operating profit as a percentage of net sales; it is the complement of the operating ratio, the two adding to 100.",
+    "chapter": 4
+  },
+  {
+    "id": "operating-ratio",
+    "letter": "O",
+    "term": "Operating Ratio",
+    "def": "A ratio expressing cost of goods sold plus operating expenses as a percentage of net sales, showing the share of sales absorbed by the costs of running the business.",
+    "chapter": 4
+  },
+  {
+    "id": "outstanding-expense",
+    "letter": "O",
+    "term": "Outstanding Expense",
+    "def": "An expense incurred during an accounting period but not yet paid at its end, added to that period’s expenses and shown as a current liability.",
+    "chapter": 2
+  },
+  {
+    "id": "overhead-cost-variance",
+    "letter": "O",
+    "term": "Overhead Cost Variance",
+    "def": "The difference between overhead absorbed at standard rates for the actual output and the overhead actually incurred, equal to the sum of the variable and fixed overhead variances.",
+    "chapter": 11
+  },
+  {
+    "id": "overheads",
+    "letter": "O",
+    "term": "Overheads",
+    "def": "The total of indirect material, indirect labour and indirect expenses of production, administration, selling and distribution, which cannot be traced directly to cost units.",
+    "chapter": 7
+  },
+  {
+    "id": "owned-capital",
+    "letter": "O",
+    "term": "Owned Capital",
+    "def": "Funds provided by the owners of a business, through shares and retained profits, which carry no fixed obligation to repay and bear the business’s risks.",
+    "chapter": 14
+  },
+  {
+    "id": "p-v-ratio",
+    "letter": "P",
+    "term": "P/V Ratio",
+    "def": "The profit-volume ratio, which expresses contribution as a percentage of sales and also equals the change in profit as a percentage of the change in sales.",
+    "chapter": 10
+  },
+  {
+    "id": "payback-period",
+    "letter": "P",
+    "term": "Payback Period",
+    "def": "The length of time a project takes for its cumulative cash inflows to recover its initial outlay, used as a capital budgeting criterion.",
+    "chapter": 13
+  },
+  {
+    "id": "pecking-order-theory",
+    "letter": "P",
+    "term": "Pecking Order Theory",
+    "def": "A theory of capital structure holding that, because managers know more than outside investors, firms finance first from retained earnings, then from debt, and issue new equity last.",
+    "chapter": 16
+  },
+  {
+    "id": "periodicity-concept",
+    "letter": "P",
+    "term": "Periodicity Concept",
+    "def": "The accounting convention that the continuing life of a business is divided into equal periods, usually a year, at the end of which financial statements are prepared.",
+    "chapter": 1
+  },
+  {
+    "id": "preference-shares",
+    "letter": "P",
+    "term": "Preference Shares",
+    "def": "Shares carrying a fixed rate of dividend and a prior right over equity shares to dividends and to repayment of capital, usually without voting rights.",
+    "chapter": 14
+  },
+  {
+    "id": "prepaid-expense",
+    "letter": "P",
+    "term": "Prepaid Expense",
+    "def": "An expense paid during the current period for a benefit to be received in a later period, excluded from the current period’s expenses and shown as a current asset.",
+    "chapter": 2
+  },
+  {
+    "id": "price-earnings-p-e-ratio",
+    "letter": "P",
+    "term": "Price-Earnings (P/E) Ratio",
+    "def": "A market ratio equal to the market price per share divided by earnings per share, showing how many rupees investors pay for each rupee of earnings.",
+    "chapter": 4
+  },
+  {
+    "id": "prime-cost",
+    "letter": "P",
+    "term": "Prime Cost",
+    "def": "The total of direct costs of production, namely direct materials, direct labour and direct expenses; the first stage of a cost sheet.",
+    "chapter": 7
+  },
+  {
+    "id": "process-costing",
+    "letter": "P",
+    "term": "Process Costing",
+    "def": "A method of costing used where production is continuous and uniform, as in cement or chemicals, in which costs are collected for each process and averaged over its output.",
+    "chapter": 7
+  },
+  {
+    "id": "product-life-cycle-costing",
+    "letter": "P",
+    "term": "Product Life-Cycle Costing",
+    "def": "A costing approach that traces the costs and revenues of a product over its whole market life, from research and design through production and sale to withdrawal.",
+    "chapter": 8
+  },
+  {
+    "id": "production-budget",
+    "letter": "P",
+    "term": "Production Budget",
+    "def": "A functional budget showing the units to be produced in a period, equal to budgeted sales plus desired closing stock less opening stock of finished goods.",
+    "chapter": 12
+  },
+  {
+    "id": "profit-maximisation",
+    "letter": "P",
+    "term": "Profit Maximisation",
+    "def": "A financial objective of maximising a firm’s accounting profit, usually over the short term, which ignores the timing and risk of returns.",
+    "chapter": 13
+  },
+  {
+    "id": "project-life-cycle-costing",
+    "letter": "P",
+    "term": "Project Life-Cycle Costing",
+    "def": "A costing approach, also called whole-life costing, that estimates the total cost of owning a physical asset, from acquisition and installation through operation and maintenance to disposal.",
+    "chapter": 8
+  },
+  {
+    "id": "proprietary-ratio",
+    "letter": "P",
+    "term": "Proprietary Ratio",
+    "def": "A solvency ratio equal to shareholders’ funds divided by total assets, showing the proportion of the firm’s assets financed by its owners.",
+    "chapter": 4
+  },
+  {
+    "id": "provision",
+    "letter": "P",
+    "term": "Provision",
+    "def": "An amount charged against profit to cover a known liability or loss, such as doubtful debts, whose amount or timing cannot be determined with certainty.",
+    "chapter": 2
+  },
+  {
+    "id": "public-deposits",
+    "letter": "P",
+    "term": "Public Deposits",
+    "def": "A source of finance in which a company accepts deposits directly from the public for a fixed term at a stated rate of interest, usually without security.",
+    "chapter": 14
+  },
+  {
+    "id": "purchase-budget",
+    "letter": "P",
+    "term": "Purchase Budget",
+    "def": "A functional budget showing the quantity and cost of materials to be bought, equal to materials required for production plus desired closing stock less opening stock.",
+    "chapter": 12
+  },
+  {
+    "id": "quick-ratio-acid-test-ratio",
+    "letter": "Q",
+    "term": "Quick Ratio (Acid-Test Ratio)",
+    "def": "A liquidity ratio equal to current assets less inventory, divided by current liabilities, conventionally expected to be about 1 : 1.",
+    "chapter": 4
+  },
+  {
+    "id": "ratio-analysis",
+    "letter": "R",
+    "term": "Ratio Analysis",
+    "def": "A technique of analysing financial statements by computing and interpreting relationships between related items, to assess an enterprise’s liquidity, profitability, efficiency and solvency.",
+    "chapter": 4
+  },
+  {
+    "id": "realisation-concept",
+    "letter": "R",
+    "term": "Realisation Concept",
+    "def": "The accounting principle that revenue is recognised when it is earned, normally when goods are delivered or services rendered, and not necessarily when cash is received.",
+    "chapter": 1
+  },
+  {
+    "id": "reserve",
+    "letter": "R",
+    "term": "Reserve",
+    "def": "An appropriation of profit retained in the business to strengthen its finances; unlike a provision, it is not a charge against profit and is not made for a known liability.",
+    "chapter": 2
+  },
+  {
+    "id": "residual-theory-of-dividends",
+    "letter": "R",
+    "term": "Residual Theory of Dividends",
+    "def": "A theory of dividend policy holding that a firm should pay dividends only from earnings left over after financing all acceptable investment projects.",
+    "chapter": 13
+  },
+  {
+    "id": "retained-earnings",
+    "letter": "R",
+    "term": "Retained Earnings",
+    "def": "The portion of a firm’s profits kept in the business and reinvested instead of being distributed to shareholders as dividends; an internal source of owned finance.",
+    "chapter": 14
+  },
+  {
+    "id": "return-on-assets-roa",
+    "letter": "R",
+    "term": "Return on Assets (ROA)",
+    "def": "A profitability ratio expressing net profit as a percentage of total assets, showing how effectively the firm uses its assets to earn profit.",
+    "chapter": 4
+  },
+  {
+    "id": "return-on-capital-employed-roce",
+    "letter": "R",
+    "term": "Return on Capital Employed (ROCE)",
+    "def": "A profitability ratio expressing profit before interest and tax as a percentage of capital employed, showing the return earned on the firm’s long-term funds.",
+    "chapter": 4
+  },
+  {
+    "id": "return-on-equity-roe",
+    "letter": "R",
+    "term": "Return on Equity (ROE)",
+    "def": "A profitability ratio expressing net profit as a percentage of shareholders’ equity, showing the return earned on the owners’ investment.",
+    "chapter": 4
+  },
+  {
+    "id": "risk-management",
+    "letter": "R",
+    "term": "Risk Management",
+    "def": "The function of identifying, measuring and controlling the financial risks a firm faces, such as market and credit risk, through hedging, insurance and diversification.",
+    "chapter": 13
+  },
+  {
+    "id": "sales-budget",
+    "letter": "S",
+    "term": "Sales Budget",
+    "def": "A functional budget estimating sales for a period in quantity and value, by product and area, which is usually prepared first because sales is often the key budget factor.",
+    "chapter": 12
+  },
+  {
+    "id": "sales-price-variance",
+    "letter": "S",
+    "term": "Sales Price Variance",
+    "def": "The part of the sales value variance caused by selling at a price different from standard, equal to actual quantity × (actual price − standard price).",
+    "chapter": 11
+  },
+  {
+    "id": "sales-value-variance",
+    "letter": "S",
+    "term": "Sales Value Variance",
+    "def": "The difference between actual sales revenue and budgeted sales revenue, equal to the sum of the sales price variance and the sales volume variance.",
+    "chapter": 11
+  },
+  {
+    "id": "sales-volume-variance",
+    "letter": "S",
+    "term": "Sales Volume Variance",
+    "def": "The part of the sales value variance caused by selling a quantity different from budget, equal to standard price × (actual quantity − budgeted quantity).",
+    "chapter": 11
+  },
+  {
+    "id": "schedule-iii",
+    "letter": "S",
+    "term": "Schedule III",
+    "def": "The schedule to the Companies Act, 2013 that prescribes the form and content of a company’s balance sheet and statement of profit and loss, with notes.",
+    "chapter": 2
+  },
+  {
+    "id": "schedule-of-changes-in-working-capital",
+    "letter": "S",
+    "term": "Schedule of Changes in Working Capital",
+    "def": "A statement, prepared from current assets and current liabilities at two balance sheet dates, that shows the change in each item and the net change in working capital.",
+    "chapter": 5
+  },
+  {
+    "id": "semi-variable-cost",
+    "letter": "S",
+    "term": "Semi-Variable Cost",
+    "def": "A cost that contains both a fixed element and a variable element, so that its total changes with output but not in direct proportion, such as an electricity bill.",
+    "chapter": 7
+  },
+  {
+    "id": "seven-wastes",
+    "letter": "S",
+    "term": "Seven Wastes",
+    "def": "The seven categories of non-value-adding activity identified in the Toyota production system: over-production, inventory, waiting, defects, motion, transportation and over-processing.",
+    "chapter": 9
+  },
+  {
+    "id": "source-of-funds",
+    "letter": "S",
+    "term": "Source of Funds",
+    "def": "A transaction in a fund flow statement that increases working capital through a non-current account, such as issue of shares, long-term borrowing, sale of fixed assets or funds from operations.",
+    "chapter": 5
+  },
+  {
+    "id": "special-order",
+    "letter": "S",
+    "term": "Special Order",
+    "def": "A one-off order, often at a price below the normal selling price, which is worth accepting if it adds contribution from spare capacity without harming regular sales.",
+    "chapter": 10
+  },
+  {
+    "id": "standard-cost",
+    "letter": "S",
+    "term": "Standard Cost",
+    "def": "A predetermined cost of a unit of product or service, based on technical estimates of materials, labour and overheads under specified, efficient working conditions.",
+    "chapter": 11
+  },
+  {
+    "id": "standard-costing",
+    "letter": "S",
+    "term": "Standard Costing",
+    "def": "A cost control technique that compares predetermined standard costs with actual costs, analyses the variances by cause and responsibility, and prompts corrective action.",
+    "chapter": 11
+  },
+  {
+    "id": "statement-of-changes-in-equity",
+    "letter": "S",
+    "term": "Statement of Changes in Equity",
+    "def": "A financial statement showing the movement in each component of owners’ equity over a period, including profit, other comprehensive income, share issues, dividends and transfers to reserves.",
+    "chapter": 2
+  },
+  {
+    "id": "statement-of-profit-and-loss",
+    "letter": "S",
+    "term": "Statement of Profit and Loss",
+    "def": "A financial statement reporting an enterprise’s income and expenses for a period and the resulting profit or loss.",
+    "chapter": 2
+  },
+  {
+    "id": "stock-working-capital-ratio",
+    "letter": "S",
+    "term": "Stock-Working Capital Ratio",
+    "def": "A liquidity ratio equal to closing stock divided by working capital, showing how far working capital is tied up in inventory.",
+    "chapter": 4
+  },
+  {
+    "id": "straight-line-method",
+    "letter": "S",
+    "term": "Straight-Line Method",
+    "def": "A method of depreciation that charges an equal amount in each year of an asset’s useful life, equal to the depreciable amount divided by the useful life.",
+    "chapter": 2
+  },
+  {
+    "id": "target-cost",
+    "letter": "T",
+    "term": "Target Cost",
+    "def": "The maximum cost at which a product must be made to earn the desired profit, found by subtracting the desired profit margin from the competitive market price.",
+    "chapter": 9
+  },
+  {
+    "id": "target-costing",
+    "letter": "T",
+    "term": "Target Costing",
+    "def": "A cost management technique in which the selling price is set by the market, the desired profit is deducted, and the product is designed to be made at the resulting target cost.",
+    "chapter": 9
+  },
+  {
+    "id": "total-assets-to-debt-ratio",
+    "letter": "T",
+    "term": "Total Assets to Debt Ratio",
+    "def": "A solvency ratio equal to total assets divided by long-term debt, showing how many times the firm’s assets cover its long-term borrowings.",
+    "chapter": 4
+  },
+  {
+    "id": "trade-credit",
+    "letter": "T",
+    "term": "Trade Credit",
+    "def": "A short-term source of finance in which suppliers allow a business to buy goods or services now and pay for them at an agreed later date.",
+    "chapter": 14
+  },
+  {
+    "id": "trade-off-theory",
+    "letter": "T",
+    "term": "Trade-Off Theory",
+    "def": "A theory of capital structure holding that a firm chooses its debt level by balancing the tax benefit of debt against the costs of financial distress, giving an optimal debt ratio.",
+    "chapter": 16
+  },
+  {
+    "id": "transaction-driver",
+    "letter": "T",
+    "term": "Transaction Driver",
+    "def": "A cost driver that counts how often an activity is performed, such as the number of purchase orders, set-ups or inspections, assuming each occurrence uses similar resources.",
+    "chapter": 8
+  },
+  {
+    "id": "trial-balance",
+    "letter": "T",
+    "term": "Trial Balance",
+    "def": "A list of the debit and credit balances of all ledger accounts at a given date, prepared to check the arithmetical accuracy of the books before statements are drawn up.",
+    "chapter": 2
+  },
+  {
+    "id": "uniform-costing",
+    "letter": "U",
+    "term": "Uniform Costing",
+    "def": "The use of the same costing principles and methods by several firms or units in an industry, so that their costs can be compared on a common basis.",
+    "chapter": 7
+  },
+  {
+    "id": "value-engineering",
+    "letter": "V",
+    "term": "Value Engineering",
+    "def": "A systematic study of each component and function of a product to reduce its cost without reducing the value or performance it gives the customer.",
+    "chapter": 9
+  },
+  {
+    "id": "variable-cost",
+    "letter": "V",
+    "term": "Variable Cost",
+    "def": "A cost whose total varies in direct proportion to the level of output while its cost per unit stays constant, such as raw materials.",
+    "chapter": 7
+  },
+  {
+    "id": "variable-costing",
+    "letter": "V",
+    "term": "Variable Costing",
+    "def": "An alternative name for marginal costing, a technique in which only variable costs are charged to products and fixed costs are treated as period costs.",
+    "chapter": 10
+  },
+  {
+    "id": "variable-overhead-variance",
+    "letter": "V",
+    "term": "Variable Overhead Variance",
+    "def": "The difference between variable overhead absorbed at the standard rate for actual output and actual variable overhead, analysed into expenditure and efficiency variances.",
+    "chapter": 11
+  },
+  {
+    "id": "variance",
+    "letter": "V",
+    "term": "Variance",
+    "def": "The difference between a standard or budgeted figure and the actual figure, favourable when it raises profit (actual cost below standard) and adverse when it lowers profit.",
+    "chapter": 11
+  },
+  {
+    "id": "wealth-maximisation",
+    "letter": "W",
+    "term": "Wealth Maximisation",
+    "def": "A financial objective of maximising the market value of shareholders’ wealth, measured by the present value of expected cash flows, which allows for their timing and risk.",
+    "chapter": 13
+  },
+  {
+    "id": "weighted-average-cost-of-capital-wacc",
+    "letter": "W",
+    "term": "Weighted Average Cost of Capital (WACC)",
+    "def": "The average of the costs of a firm’s various sources of capital, each weighted by its proportion in the capital structure; the minimum overall return the firm must earn.",
+    "chapter": 15
+  },
+  {
+    "id": "window-dressing",
+    "letter": "W",
+    "term": "Window Dressing",
+    "def": "The practice of arranging transactions around the balance sheet date, such as paying creditors early, so that the financial statements and ratios appear better than they are.",
+    "chapter": 4
+  },
+  {
+    "id": "working-capital",
+    "letter": "W",
+    "term": "Working Capital",
+    "def": "The excess of current assets over current liabilities, representing the funds available for financing a firm’s day-to-day operations.",
+    "chapter": 5
+  },
+  {
+    "id": "written-down-value-method",
+    "letter": "W",
+    "term": "Written-Down Value Method",
+    "def": "A method of depreciation that charges a fixed percentage each year on the asset’s written-down (book) value, so that the annual charge declines over time.",
+    "chapter": 2
+  },
+  {
+    "id": "zero-based-budgeting-zbb",
+    "letter": "Z",
+    "term": "Zero-Based Budgeting (ZBB)",
+    "def": "A method of budgeting in which every activity and item of expenditure must be justified afresh from a zero base each period, with no assumption that past spending continues.",
+    "chapter": 12
+  }
 ]
