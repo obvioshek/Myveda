@@ -4,40 +4,11 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { SearchEntry, SearchKind } from "@/content/learn/search";
+import { prepare, rank, type Prepared } from "@/content/learn/search-rank";
 import { useLayer } from "@/components/landing/layer";
 
 const LABEL: Record<SearchKind, string> = { page: "Page", setting: "Setting", concept: "Concept", term: "Glossary", chapter: "Chapter", passage: "Ancient lens", text: "Classical text" };
-const RANK: Record<SearchKind, number> = { page: 9, setting: 9, chapter: 8, text: 7, concept: 6, term: 5, passage: 3 };
 const START = ["Fayol’s 14 principles", "Motivation", "Elasticity of Demand", "Leadership", "SWOT Analysis", "Product Life Cycle"];
-
-// Plain letters only, so "kautilya" finds Kauṭilya and "gita" finds Gītā.
-const fold = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-
-type Row = SearchEntry & { ft: string; fs: string; fx: string; fa: string };
-
-function rank(rows: Row[], query: string): Row[] {
-  const tokens = fold(query).split(/[^a-z0-9]+/).filter(Boolean);
-  if (!tokens.length) return [];
-  const scored: [Row, number][] = [];
-  for (const r of rows) {
-    let total = 0;
-    for (const tok of tokens) {
-      let m = 0;
-      if (r.ft === tok) m = 120;
-      else if (r.ft.startsWith(tok)) m = 100;
-      else if (r.fa.includes(` ${tok} `)) m = 95;
-      else if (r.ft.includes(` ${tok}`)) m = 80;
-      else if (r.ft.includes(tok)) m = 60;
-      else if (r.fa.includes(` ${tok}`)) m = 50;
-      else if (r.fs.includes(tok)) m = 25;
-      else if (r.fx.includes(tok)) m = 15;
-      if (!m) { total = 0; break; }
-      total += m;
-    }
-    if (total) scored.push([r, total + RANK[r.k]]);
-  }
-  return scored.sort((a, b) => b[1] - a[1]).slice(0, 8).map(x => x[0]);
-}
 
 // Search over every concept, glossary term, chapter and classical passage on the
 // site, and its pages and settings. It sits in the header on every page: the
@@ -48,7 +19,7 @@ export default function SiteSearch() {
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
-  const [rows, setRows] = useState<Row[] | null>(null);
+  const [rows, setRows] = useState<Prepared[] | null>(null);
   const [active, setActive] = useState(0);
   const input = useRef<HTMLInputElement>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -59,7 +30,7 @@ export default function SiteSearch() {
     if (rows) return;
     fetch("/search-index.json")
       .then(r => r.json())
-      .then((all: SearchEntry[]) => setRows(all.map(e => ({ ...e, ft: fold(e.t), fs: fold(e.s), fx: fold(e.x), fa: ` ${fold(e.a ?? "")} ` }))))
+      .then((all: SearchEntry[]) => setRows(prepare(all)))
       .catch(() => setRows([]));
   }, [rows]);
 
@@ -101,7 +72,7 @@ export default function SiteSearch() {
   const tryQ = (t: string) => { setQ(t); setActive(0); input.current?.focus(); };
 
   const results = useMemo(() => (rows ? rank(rows, q) : []), [rows, q]);
-  const starts = useMemo(() => (rows ? START.map(t => rows.find(r => r.t.toLowerCase() === t.toLowerCase())).filter((r): r is Row => !!r) : []), [rows]);
+  const starts = useMemo(() => (rows ? START.map(t => rows.find(r => r.t.toLowerCase() === t.toLowerCase())).filter((r): r is Prepared => !!r) : []), [rows]);
   const list = q.trim() ? results : starts;
 
   // A result replaces the search's history entry where it added one, so Back

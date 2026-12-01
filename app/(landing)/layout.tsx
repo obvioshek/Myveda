@@ -55,7 +55,11 @@ export default function LandingLayout({ children }: { children: React.ReactNode 
   // Every page sets its text in Archivo, so fetch it alongside the page.
   preload("/fonts/archivo-latin.woff2", { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
   return (
-    <html lang="en-IN" suppressHydrationWarning>
+    // data-scroll-behavior: the site scrolls smoothly within a page (landing.css),
+    // and this tells Next.js to switch that off while it moves to a new page.
+    // Without it, the jump to the top of the new page was animated from wherever
+    // the last page was left, so a page opened partway down and slid.
+    <html lang="en-IN" data-scroll-behavior="smooth" suppressHydrationWarning>
       <body>
         {/* The reader's text size and theme, applied before the page paints. Next.js puts
             this in <head> itself; a hand-written <head> script there made
