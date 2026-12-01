@@ -171,7 +171,7 @@ export default function LearnIndex() {
                       <h4 className="ci-t">{c.title}</h4>
                       <p className="ci-s">{c.scope}</p>
                       <span className="ci-f">
-                        <span>{c.blocks.length} concepts · {c.minutes} min</span>
+                        <span>Chapter {c.n} · {c.blocks.length} concepts · {c.minutes} min</span>
                         <Arrow />
                       </span>
                     </Link>
