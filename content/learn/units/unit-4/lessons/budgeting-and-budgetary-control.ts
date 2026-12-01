@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("The one limit that decides which budget is drawn up first is called…", "The key (or limiting) budget factor", ["The master budget", "The flexible budget", "The cash budget"], "For many firms it is sales; for others it is material or plant capacity."),
       ask("Which is not a function of a budget?", "Increasing the firm’s selling price automatically", ["Planning", "Coordination", "Control"], "A budget plans, coordinates, controls and helps evaluate performance. It does not change prices by itself."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Wealth is guarded when spending is kept within known means.", differs: "Valluvar counsels a person on giving. A budget is a quantitative plan for a period, with actual results compared against it, so the link is a reading." },
+    ],
     reflect: "Think of your own monthly spending. What is your key budget factor, and what do you do when actual spending drifts from plan?",
     summary: {
       points: [

@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("EPS ₹20, DPS ₹8. The retention ratio is…", "60%", ["40%", "8%", "250%"], "Payout = 8 ÷ 20 = 40%; retention = 1 − 0.40 = 60%."),
       ask("A dividend that returns part of the shareholders’ capital is a…", "Liquidating dividend", ["Special dividend", "Cash dividend from profits", "Bonus issue"], "It is paid out of capital, usually on winding up or a capital reduction."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Wealth kept wholly to oneself, when others have a share, is a fault.", differs: "The hymn praises generosity to the needy. A dividend decision weighs payout against earnings retained for growth, so the link is a reading." },
+    ],
     reflect: "If you held shares in a young, fast-growing company, would you want it to pay dividends? Why or why not?",
     summary: {
       points: [

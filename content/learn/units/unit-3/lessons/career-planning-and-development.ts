@@ -108,7 +108,9 @@ const lessons: Lesson[] = [
       ask("A skilled tool-room specialist is offered a managerial post but turns it down, saying she wants to keep getting better at her craft. Which of Schein's anchors does this suggest?", "Technical or functional competence", ["General managerial competence", "Security or stability", "Pure challenge"], "She will not give up mastery of her craft, which is the technical or functional anchor. A managerial anchor would make her accept the post."),
       ask("An employee has done the same repetitive work for eight years, and the post above hers has no vacancy. A manager proposes a lateral move into a different function with a wider role. Is this a sensible response?", "Yes: lateral moves and wider roles are ways to respond to a plateau", ["No: a plateau can only be solved by promotion", "No: lateral moves count as downward mobility", "Yes, but only if she is also demoted"], "Lateral moves, rotation and a bigger role restore growth when promotion is blocked. A lateral move changes function, not rank, so it is not downward mobility."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "A path that fits one's own nature is worth more than an impressive borrowed one.", differs: "Svadharma in the Gītā is the duty of one's station. Career anchors are self-perceived talents, motives and values that guide career choices, so the link is a reading." },
+    ],
     reflect: "What is your own career anchor? Which of the eight would you refuse to give up?",
     summary: {
       points: [

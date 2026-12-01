@@ -49,7 +49,9 @@ const lessons: Lesson[] = [
       ask("A Pune firm makes only brake pads and sells them to car makers, two-wheeler makers and repair garages. Which pattern is this?", "Product specialisation", ["Market specialisation", "Selective specialisation", "Single-segment concentration"], "One product sold to several segments is product specialisation. Market specialisation is the reverse: many products for one customer group."),
       ask("What is the main risk for a small firm that serves a single segment with a single product?", "If the segment shrinks or a strong rival enters, it has nothing to fall back on", ["It spreads its effort across too many offers to serve any of them well", "It cannot learn what its customers need", "It must always charge less than its larger rivals"], "Concentration puts everything on one segment. Spreading effort too thin is the risk of full market coverage, the opposite pattern."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "People differ in what they prefer, and the difference follows their nature.", differs: "The Gītā links preferences to the three guṇas and judges them. Targeting chooses segments by their size, growth and fit with the firm's strengths, so the link is a reading." },
+    ],
     reflect: "Think of a company you know well. Which of the five patterns of target market selection does it follow?",
     summary: {
       points: [

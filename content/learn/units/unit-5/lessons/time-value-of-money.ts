@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A firm worries that a customer may fail before paying next year. Which reason for time preference is this?", "Uncertainty of the future", ["Inflation", "Present consumption", "Investment opportunity"], "The risk that a promised payment never arrives is uncertainty, not a loss of buying power."),
       ask("Prices are rising 6% a year. ₹1,06,000 received in a year buys roughly what amount buys today?", "₹1,00,000", ["₹1,06,000", "₹94,000", "₹1,12,360"], "₹1,06,000 ÷ 1.06 = ₹1,00,000. Inflation cuts what future money can buy."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Everything that exists is subject to time, and so is the value of money.", differs: "The Gītā speaks of Time as the power that ends all things. Time preference for money rests on interest, risk and the chance to invest, so the link is a reading." },
+    ],
     reflect: "Which of the four reasons matters most to you personally when you choose between money now and later, and why?",
     summary: {
       points: [

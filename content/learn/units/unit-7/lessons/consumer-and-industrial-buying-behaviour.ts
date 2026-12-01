@@ -79,7 +79,9 @@ const lessons: Lesson[] = [
       ask("A shopper buys a different brand of biscuits each week, though she liked last week's. This is…", "Variety-seeking buying", ["Dissonance-reducing buying", "Complex buying", "Habitual buying"], "Low involvement with real brand differences, switching for a change, is variety-seeking. It is not a sign she was dissatisfied with last week's brand."),
       ask("You are the market leader in a variety-seeking category. What should you mainly do?", "Keep shelf space and remind buyers often", ["Offer deals and novelty to make buyers switch", "Give detailed technical information and trials", "Focus on after-sales reassurance"], "Leaders protect their place on the shelf and keep reminding. Deals and novelty are the challenger's tools for prompting a switch."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 3, adds: "Desire can carry a person past their own judgement.", differs: "The Gītā treats desire as an enemy to be overcome. Types of buying behaviour are classified by the buyer's involvement and the differences between brands, so the link is a reading." },
+    ],
     reflect: "Pick something you bought this month. Which of Assael's four types was it, and why?",
     summary: {
       points: [

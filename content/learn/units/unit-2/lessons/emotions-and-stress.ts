@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A cashier feels flat and low all week, though nothing in particular has happened. What is she experiencing?", "A mood", ["An emotion", "Emotional labour", "A display rule"], "Mild, lasting and without a clear cause marks a mood. It is tempting to call it an emotion, but an emotion is intense, short and aimed at someone or something."),
       ask("Which list contains only emotions widely treated as universal?", "Fear, surprise and disgust", ["Wonder, joy and sadness", "Love, anger and fear", "Desire, happiness and surprise"], "The six universal emotions are happiness, sadness, fear, anger, surprise and disgust. Wonder, love and desire come from Descartes's six passions, a common trap."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 7, adds: "Noticing how a feeling grows is the first step to managing it.", differs: "The Gītā warns of a moral downfall. Organisational behaviour distinguishes emotions, moods and affect and studies their effects on work, so the link is a reading." },
+    ],
     reflect: "What mood have you carried into work or class this week, and how did it colour your day?",
     summary: {
       points: [

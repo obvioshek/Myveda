@@ -49,7 +49,9 @@ const lessons: Lesson[] = [
       ask("Before adding a second shift, a Pune auto-parts plant asks whether interest rates will rise. Which side of the scope is this?", "Environmental: the external, macro side", ["Operational: the internal, micro side", "Neither: it is a question for accountants", "Operational, because it affects cost"], "Interest rates belong to the financial sector and the wider economy, so the question is environmental. The cost of the second shift itself would be an operational question."),
       ask("A firm takes any order that keeps total profit above a set minimum, to push its revenue as high as possible. Which model of objectives fits?", "Baumol's sales revenue maximisation", ["Marris's growth maximisation", "Simon's satisficing", "Traditional profit maximisation"], "Baumol's firm maximises sales revenue subject to a minimum profit. Marris is tempting, but his firm maximises its rate of growth, not its revenue."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 5, adds: "Sound use of resources is what makes other goals possible.", differs: "Kauṭilya ranks the aims of life for a ruler. Managerial economics applies economic theory to a firm's decisions, so the link is a reading." },
+    ],
     reflect: "Which business decision you have seen could have been made better with a demand forecast or a cost analysis?",
     summary: {
       points: [

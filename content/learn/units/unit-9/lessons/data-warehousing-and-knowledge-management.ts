@@ -74,7 +74,9 @@ const lessons: Lesson[] = [
       ask("Which comes first in the KM process?", "Discovering (identifying) knowledge", ["Sharing and applying", "Organising", "Capturing"], "Discover → capture → organise → share and apply."),
       ask("Converting tacit knowledge into a written guide is, in SECI terms,…", "Externalisation", ["Socialisation", "Combination", "Internalisation"], "Tacit to explicit is externalisation."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Stored learning serves a deeper understanding beyond itself.", differs: "The Upaniṣad ranks all learning below knowledge of the imperishable. Knowledge management captures, shares and applies what an organisation knows, so the link is a reading." },
+    ],
     reflect: "What tacit knowledge in your team would be lost if one person left tomorrow?",
     summary: {
       points: [
@@ -102,7 +104,9 @@ const lessons: Lesson[] = [
       ask("A basic version of a product released early to learn from users is an…", "MVP (minimum viable product)", ["ETL", "SDR", "EIS"], "It tests ideas cheaply before full investment."),
       ask("Which step should come before full roll-out of a new system?", "Pilot testing", ["Continuous improvement", "Abandoning training", "Removing user involvement"], "A pilot catches problems on a small scale."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Change is a journey from the unfamiliar towards what is better understood.", differs: "The prayer seeks spiritual liberation. Technological change alters products and processes and must be managed for its effects on work and people, so the link is a reading." },
+    ],
     reflect: "Recall a technology change you lived through at work or college. What made people adopt it, or resist it?",
     summary: {
       points: [

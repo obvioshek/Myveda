@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Profiting from a price difference for the same asset in two markets is…", "Arbitrage", ["Hedging", "Speculation", "Diversification"], "Arbitrage buys cheap in one market and sells dear in another at the same time."),
       ask("A trader buys 200 barrels of oil futures at $70; the price rises to $73. Her gain before costs is…", "$600", ["$300", "$14,600", "$3"], "$3 × 200 = $600."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "One controls one's own action, not the outcome the world returns.", differs: "The Gītā teaches detachment from results. A forward or futures contract fixes a price now for a trade later, so the link is only a thematic reading." },
+    ],
     reflect: "Who else in India faces a price risk that a forward or futures contract could reduce?",
     summary: {
       points: [

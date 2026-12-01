@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A higher tax rate makes the after-tax cost of debt…", "Lower", ["Higher", "Unchanged", "Equal to the cost of equity"], "Interest is tax-deductible, so a higher rate gives a bigger tax shield and a lower cost."),
       ask("Which statement matches the risk and return rule?", "Higher risk, higher required return, higher cost of capital", ["Higher risk, lower required return", "Risk and cost are unrelated", "Lower risk, higher cost"], "Investors need more compensation for taking more risk."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Money has a price, and the price rises with the risk of the venture.", differs: "Kauṭilya fixes interest on loans. The cost of capital is the return a firm must earn for all its providers of funds, lenders and shareholders alike." },
+    ],
     reflect: "Why might a firm’s overall WACC be the wrong discount rate for a project much riskier than its usual work?",
     summary: {
       points: [

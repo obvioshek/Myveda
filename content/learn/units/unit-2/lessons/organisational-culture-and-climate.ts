@@ -47,7 +47,9 @@ const lessons: Lesson[] = [
       ask("In a pharma firm, sales prizes speed while the lab prizes caution, yet both put patient safety first. What are the two styles?", "Subcultures within a dominant culture", ["Two weak cultures", "A strong culture and a weak culture", "Two competing dominant cultures"], "The shared value of patient safety is the dominant culture; the local styles are subcultures. They sit inside it, not against it."),
       ask("A company's culture is intensely held and widely shared, but its core value is never to bring bad news upward. How should it be judged?", "Strong but harmful", ["Weak, because it is harmful", "Strong, and therefore good", "Weak, because it hides things"], "Strength measures how widely and firmly values are held, not whether they are right. Calling it weak confuses strength with quality."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 2, adds: "Shared purpose lets many people act as one.", differs: "The hymn prays for concord in an assembly. A strong culture is built through shared values, symbols and practice, and it can also resist change, so the link is a reading." },
+    ],
     reflect: "Is the culture where you work or study strong or weak? Is it good? Are those the same answer?",
     summary: {
       points: [

@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Wealth maximisation differs from profit maximisation because it…", "Considers the timing, size and risk of future cash flows", ["Ignores profit altogether", "Looks only at this year", "Is only for listed firms"], "Profit maximisation looks at one year’s profit. Wealth maximisation looks at the value of the business, which depends on the cash flows over time and their risk."),
       ask("‘Maintaining enough cash for short-term liabilities’ is which objective?", "Liquidity management", ["Risk minimisation", "Wealth maximisation", "Profit maximisation"], "It concerns paying what is due in the near term. Risk minimisation is identifying and reducing threats."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "No plan, however good, can be carried out without sound finance.", differs: "Kauṭilya speaks of the king's treasury. Financial management decides how a firm raises, invests and distributes funds in pursuit of its objectives, so the link is a reading." },
+    ],
     reflect: "A founder could take a big dividend or reinvest in a new plant. Which objective is she serving in each case?",
     summary: {
       points: [

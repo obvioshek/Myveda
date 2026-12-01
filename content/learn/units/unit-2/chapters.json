@@ -1,5 +1,5 @@
 {
- "textsUsed": "Bhagavad Gītā; Tirukkuṟaḷ (couplet numbers); Kauṭilya's Arthaśāstra (Kangle numbering); Taittirīya, Kaṭha and Mahā Upaniṣads; Ṛgveda; Manusmṛti; Yoga Sūtras of Patañjali.",
+ "textsUsed": "Bhagavad Gītā; Tirukkuṟaḷ (couplet numbers); Kauṭilya's Arthaśāstra (Kangle numbering); Taittirīya, Kaṭha, Muṇḍaka and Mahā Upaniṣads; Ṛgveda; Manusmṛti; Yoga Sūtras of Patañjali.",
  "chapters": [
   {
    "n": 1,
@@ -100,6 +100,15 @@
       "The closing verse of the Ṛgveda's hymn of concord asks for a common purpose, common hearts and a common mind, so that all may be well together. The collegial model rests on partnership and teamwork, and expects self-discipline and shared results. The hymn is a prayer for harmony in a community, so the link to a management model is a reading."
      ],
      "quote": "“Common be your purpose, common your hearts, common your mind, so that you may be well together.” <span lang=\"sa\" class=\"og\">समानी व आकूतिः समाना हृदयानि वः । समानमस्तु वो मनो यथा वः सुसहासति ।</span> <i lang=\"sa-Latn\">samānī va ākūtiḥ samānā hṛdayāni vaḥ; samānam astu vo mano yathā vaḥ susahāsati.</i> <span class=\"ref\">Ṛgveda 10.191.4</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Understanding behaviour before changing it",
+     "classic": "acting by one's nature",
+     "text": [
+      "The Gītā observes that every being acts according to its own nature, and that even the wise act in keeping with theirs. Organisational behaviour begins from a similar point: rules alone do not explain conduct at work, so it studies the individuals, groups and structures behind it. The verse speaks of human nature in general, not of organisations, so the link is a reading."
+     ],
+     "quote": "“Every being acts according to its own nature; even the wise act in keeping with theirs.” <span class=\"ref\">Bhagavad Gītā 3.33</span>"
     }
    ]
   },
@@ -343,6 +352,15 @@
       "The Kuṟaḷ says that those who are firm in what they intend will gain what they intended. Bandura's self-efficacy is also about belief and persistence: people who believe they can do a task try harder and keep going. The couplet is about the strength of resolve in general, while self-efficacy is belief about one particular task, and it grows through success, example, encouragement and calm."
      ],
      "quote": "“If those who have resolved on a task are firm in their resolve, they will gain what they resolved.” <span lang=\"ta\" class=\"ta\">எண்ணிய எண்ணியாங்கு எய்துவர் எண்ணியார் திண்ணியர் ஆகப் பெறின்.</span> <span class=\"ref\">Tirukkuṟaḷ 666</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Differences in temperament",
+     "classic": "the three guṇas",
+     "text": [
+      "The Gītā describes three qualities, the guṇas: sattva, clarity; rajas, activity and desire; and tamas, inertia. Every person is bound by all three, in different proportions. The guṇas offer one way of describing differences in temperament, which the study of individual behaviour approaches through personality, perception and values. The Gītā's account is a spiritual teaching, not a personality model, so the link is a reading."
+     ],
+     "quote": "“Three qualities, clarity (sattva), activity and desire (rajas) and inertia (tamas), bind every person, in different proportions.” <span class=\"ref\">Bhagavad Gītā 14.5</span>"
     }
    ]
   },
@@ -551,6 +569,15 @@
       "The Dhammapada gives the thoughts of someone nursing a grievance: 'he abused me, he struck me, he defeated me, he robbed me'. It says that hatred does not cease in those who keep harbouring such thoughts. That is close to a Victim who goes over the wrong again and again, and to a game that repeats because nothing is let go. The next verse (Dhammapada 4) says that hatred ceases in those who do not harbour them. The chapter's way out is different, for the Adult state to notice the pattern, but it also ends in letting go."
      ],
      "quote": "““He abused me, he struck me, he defeated me, he robbed me”: in those who harbour such thoughts, hatred is not stilled.” <span lang=\"pi\" class=\"og\">अक्कोच्छि मं अवधि मं । अजिनि मं अहासि मे । ये च तं उपनय्हन्ति । वेरं तेसं न सम्मति ।</span> <i lang=\"pi-Latn\">akkocchi maṃ avadhi maṃ, ajini maṃ ahāsi me; ye ca taṃ upanayhanti, veraṃ tesaṃ na sammati.</i> <span class=\"ref\">Dhammapada 3 (Pali)</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Choosing a response to others",
+     "classic": "four attitudes",
+     "text": [
+      "The Yoga Sūtra recommends four attitudes for a calm mind: friendliness toward the happy, compassion toward those who suffer, gladness toward the virtuous and equanimity toward those who do wrong. It amounts to choosing one's response to each kind of person instead of reacting by habit, which the study of interpersonal behaviour also asks of people at work. The sūtra concerns the steadiness of one's own mind, not workplace relations, so the link is a reading."
+     ],
+     "quote": "“Cultivate friendliness toward the happy, compassion toward those who suffer, gladness toward the virtuous and equanimity toward those who do wrong.” <span class=\"ref\">Yoga Sūtra 1.33</span>"
     }
    ]
   },
@@ -607,6 +634,15 @@
       "Tagore's poem asks for a place where the mind is without fear, the head held high and knowledge free. A people-oriented or innovation-oriented climate rests on the same conditions: people speak up when they are not afraid, and ideas move when knowledge is shared. Tagore was praying for a country, so the comparison is a reading."
      ],
      "quote": "“Where the mind is without fear and the head is held high; where knowledge is free.” <span lang=\"bn\" class=\"og\">চিত্ত যেথা ভয়শূন্য, উচ্চ যেথা শির, জ্ঞান যেথা মুক্ত</span> <i lang=\"bn-Latn\">chitto jetha bhoyshunyo, uchcho jetha shir, gyan jetha mukto</i> <span class=\"ref\">Rabindranath Tagore, Naivedya 72 (Bengali, 1901); his English in Gitanjali 35</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "A culture shared by all",
+     "classic": "one mind, one purpose",
+     "text": [
+      "The closing hymn of the Ṛgveda asks people to move together, speak together and be of one mind, with a common purpose and a common resolve. A strong organisational culture achieves something similar: shared values and understanding let a group act as one. The hymn is a prayer for concord in an assembly, not a theory of organisations, so the link is a reading."
+     ],
+     "quote": "“Move together, speak together, let your minds be of one accord, with a common purpose and a common resolve.” <span class=\"ref\">Ṛgveda 10.191.2–4</span>"
     }
    ]
   },
@@ -815,6 +851,15 @@
       "Valluvar says that one who acts with knowledge of the right time and the right place can reach what seems out of reach. Time management asks for the same judgement about the moment, which task to take up now and which can wait. The couplet is about timing an undertaking, not about ranking daily tasks, so the link is a reading."
      ],
      "quote": "“If a person acts after knowing the right time and keeping the place in view, even what is hard to reach will come within reach.” <span lang=\"ta\" class=\"ta\">ஞாலம் கருதினுங் கைகூடுங் காலம் கருதி இடத்தாற் செயின்.</span> <span class=\"ref\">Tirukkuṟaḷ 484</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Emotion that clouds judgement",
+     "classic": "the chain from attachment to ruin",
+     "text": [
+      "The Gītā traces a chain: dwelling on objects breeds attachment, attachment breeds desire, thwarted desire turns to anger, anger clouds judgement, and the loss of judgement leads to ruin. The study of emotions at work also notes that strong feeling affects decisions, and that noticing it early is the start of self-regulation. The Gītā describes a path of inner downfall, not a model of emotions and moods, so the link is a reading."
+     ],
+     "quote": "“Dwelling on objects breeds attachment; attachment breeds desire; thwarted desire becomes anger; anger clouds judgement; and lost judgement leads to ruin.” <span class=\"ref\">Bhagavad Gītā 2.62–63</span>"
     }
    ]
   },
@@ -935,6 +980,15 @@
       "The Kuṟaḷ says that the world rests in the shade of the ruler who can bear even bitter criticism. A vigil mechanism is a way for a company to hear such criticism safely, from staff who fear the consequences of speaking. The couplet asks the listener to bear the words; the law asks the company to protect the speaker as well, and that protection is what the block describes."
      ],
      "quote": "“The world will rest in the shade of the ruler who can bear even bitter criticism.” <span lang=\"ta\" class=\"ta\">செவிகைப்பச் சொற்பொறுக்கும் பண்புடை வேந்தன் கவிகைக்கீழ்த் தங்கும் உலகு.</span> <span class=\"ref\">Tirukkuṟaḷ 389</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Speaking up for truth",
+     "classic": "truth alone triumphs",
+     "text": [
+      "The Muṇḍaka Upaniṣad declares that truth alone triumphs, not untruth; India adopted the phrase, satyam eva jayate, as its national motto. Whistleblowing law rests on a related conviction: an institution stays sound when people can bring the truth about wrongdoing to light without fear. The verse is about truth on the spiritual path, not about reporting misconduct, so the link is a reading."
+     ],
+     "quote": "“Truth alone triumphs, not untruth.” <span class=\"ref\">Muṇḍaka Upaniṣad 3.1.6</span>"
     }
    ]
   }

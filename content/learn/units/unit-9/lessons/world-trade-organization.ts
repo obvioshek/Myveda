@@ -47,7 +47,9 @@ const lessons: Lesson[] = [
       ask("The WTO’s supreme decision-making body is the…", "Ministerial Conference", ["General Council", "Dispute Settlement Body", "Trade Policy Review Body"], "It meets at least once every two years."),
       ask("Local-content requirements on foreign investors are restricted by…", "TRIMs", ["TRIPS", "GATS", "The Green Box"], "TRIMs disciplines investment measures that distort trade in goods."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Without rules, the strong devour the weak.", differs: "Kauṭilya justifies a ruler's power to punish. The WTO is an organisation of member states that negotiate trade rules and settle disputes, so the link is a reading." },
+    ],
     reflect: "Should countries be free to subsidise their farmers? Argue one side using the AoA boxes.",
     summary: {
       points: [

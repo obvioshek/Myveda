@@ -77,7 +77,9 @@ const lessons: Lesson[] = [
       ask("A firm has current assets of ₹6,00,000, of which ₹3,60,000 is stock, and current liabilities of ₹3,00,000. Its quick ratio is…", "0.8 : 1", ["2 : 1", "1.2 : 1", "0.5 : 1"], "(₹6,00,000 − ₹3,60,000) ÷ ₹3,00,000 = 0.8. The current ratio, 2 : 1, looks fine, and the quick ratio shows it leans on selling stock."),
       ask("Closing stock is ₹8,00,000 and working capital ₹10,00,000. The stock-working capital ratio is…", "0.8 (80%)", ["1.25", "0.2", "8"], "₹8,00,000 ÷ ₹10,00,000 = 0.8. Four-fifths of the working capital rests on stock."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "What matters is not the size of income but whether it covers what goes out.", differs: "The couplet compares flows of income and spending. Liquidity ratios compare current assets with current liabilities at one date, so the link is a reading." },
+    ],
     reflect: "If a supplier asked you to pay this week, what would you sell or collect first? That is the order in which assets count as liquid.",
     summary: {
       points: [

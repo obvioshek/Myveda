@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("The steady addition of new requirements during a project is called…", "Scope creep", ["Line balancing", "Go-live", "Data migration"], "It is a leading cause of ERP overruns."),
       ask("Moving legacy data into the new system is the step called…", "Data migration", ["User acceptance testing", "Mobilisation", "Post go-live support"], "Data is extracted, cleaned, transformed and loaded into ERP."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Parts that depend on one another are best managed as one whole.", differs: "Kauṭilya's constituents are elements of a state. ERP integrates a firm's functions, such as finance, production and sales, on one shared system, so the link is a reading." },
+    ],
     reflect: "Where in an organisation you know do two departments keep different versions of the same data? What does that cost?",
     summary: {
       points: [
@@ -47,7 +49,9 @@ const lessons: Lesson[] = [
       ask("Which approach tends to raise work-in-progress inventory?", "Forward scheduling", ["Backward scheduling", "Finite loading", "Just-in-time"], "Jobs start early and wait for later stages or for their due dates."),
       ask("Deciding which of several waiting jobs a machine processes first is…", "Sequencing", ["Loading", "Location", "Forecasting"], "Sequencing orders the queue at a work centre."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "A demanding load is managed by giving each period its assigned task.", differs: "Kauṭilya schedules the king's own day. Scheduling and loading assign jobs to work centres and set their timing within capacity, so the link is a reading." },
+    ],
     reflect: "In your own week, do you schedule forward or backward from deadlines? What does each cost you?",
     summary: {
       points: [

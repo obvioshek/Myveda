@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Which is NOT a component of an MIS?", "Competitors’ shareholders", ["Hardware", "People", "Procedures"], "An MIS is built from hardware, software, data, people and procedures."),
       ask("An MIS report that highlights only branches 20% below target applies…", "Management by exception", ["Line balancing", "Benchmarking", "Data warehousing"], "It draws attention to departures from plan."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Information is useful when it is gathered systematically, checked and sent to the decision-maker.", differs: "Kauṭilya's informants are spies. MIS and transaction processing systems record a firm's routine transactions and turn them into reports for managers, so the link is a reading." },
+    ],
     reflect: "Which report would make your own work easier if someone built it for you? What data would it need?",
     summary: {
       points: [
@@ -75,7 +77,9 @@ const lessons: Lesson[] = [
       ask("Which of these together define big data?", "Volume, variety, velocity and veracity", ["Volume, validity, velocity and vision", "Value, vendor, variety and volume", "Variety, validity, viability and vision"], "These four are the standard Vs."),
       ask("A model that flags unusual card transactions in real time is an example of…", "AI applied to fraud detection", ["Transaction processing only", "A packing list", "Line balancing"], "It learns normal patterns and flags exceptions."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Tools do not replace the understanding that directs them.", differs: "The Gītā distinguishes the self from the body. AI and big data analytics find patterns in large data sets, and people remain answerable for how they are used, so the link is a reading." },
+    ],
     reflect: "Where would you not want an AI system to make decisions without a human check?",
     summary: {
       points: [

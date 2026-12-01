@@ -138,7 +138,9 @@ const lessons: Lesson[] = [
       ask("A bank gives its largest depositors a dedicated relationship manager and moves small accounts to app-based service. This is…", "Profit tiers", ["Yield management", "Internal marketing", "Mystery shopping"], "Profit tiers vary the level of service by how valuable the customer is. Yield management is tempting, but it varies price by time and demand to fill capacity."),
       ask("A hotel has 150 guests a year with a bad stay, each worth ₹20,000 a year. If 40 per cent of them leave, how much yearly business is lost?", "₹12 lakh", ["₹30 lakh", "₹6 lakh", "₹18 lakh"], "150 × 0.4 = 60 guests, and 60 × ₹20,000 = ₹12 lakh. ₹30 lakh is tempting, but it is the business of all 150 guests, as if every one of them left."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 2, adds: "A guest is to be honoured, not merely served.", differs: "The Upaniṣad sets a householder's duty to a guest. Excellence in services is managed through standards, staff and measures of service quality, so the link is a reading." },
+    ],
     reflect: "Recall a service problem you complained about. Did the firm turn it into a reason to stay or a reason to leave?",
     summary: {
       points: [

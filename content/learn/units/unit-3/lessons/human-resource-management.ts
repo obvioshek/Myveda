@@ -137,7 +137,9 @@ const lessons: Lesson[] = [
       ask("A small software firm cannot match big rivals' benefits, so it offers faster responsibility and flexible hours instead. Which approach is it following?", "Contingency (best fit)", ["Best practices", "Traditional", "Human relations"], "Designing HR around its own situation is best fit. Copying the big firms' benefits would be the best-practices answer."),
       ask("A firm's HR department mainly runs payroll, keeps records and handles grievances. How is it best described?", "Personnel management, whatever its name", ["Strategic HRM", "A high-performance work system", "Evidence-based HRM"], "Payroll, records and grievance handling are the narrow, reactive scope of personnel management. Calling the department HR does not make it strategic."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 3, adds: "Each side prospers by sustaining the other.", differs: "The Gītā's cycle runs between gods and humans through sacrifice. HRM approaches are choices about how a firm treats and develops its workforce, so the link is a reading." },
+    ],
     reflect: "Which approach would you use if you set up an HR function from scratch, and why?",
     summary: {
       points: [

@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A hotel guest books online, checks in, orders room service and uses the gym. In CRM terms, each of these is a…", "Touch point", ["Segment of one", "Structural tie", "Churn event"], "A touch point is any occasion on which a customer meets the brand, and CRM records them all. A segment of one is the one-to-one idea of treating each customer separately, not a single contact."),
       ask("A family brings a store ₹3,600 of profit a year and will stay two more years. Discounting at 10% a year, what is its CLV, roughly?", "About ₹6,250", ["₹7,200", "About ₹5,950", "₹3,600"], "CLV = 3,600 ÷ 1.1 + 3,600 ÷ 1.21 = 3,273 + 2,975 ≈ ₹6,250. ₹7,200 adds the two years without discounting, but CLV is a present value: a rupee earned later is worth less today."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 2, adds: "How something is given matters as much as what is given.", differs: "The Upaniṣad teaches the manner of giving gifts. Relationship marketing and CRM use data and service to keep profitable customers over time, so the link is a reading." },
+    ],
     reflect: "List three touch points you had with one brand this week. Which of them made you feel like a client rather than a customer?",
     summary: {
       points: [

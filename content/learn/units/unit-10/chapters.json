@@ -1,5 +1,5 @@
 {
- "textsUsed": "None yet. No classical passage has been checked against this unit's concepts, so its lessons have none.",
+ "textsUsed": "Bhagavad Gītā; Tirukkuṟaḷ (couplet numbers); Kauṭilya's Arthaśāstra (Kangle numbering); Ṛgveda; Kaṭha, Chāndogya and Bṛhadāraṇyaka Upaniṣads; Hitopadeśa. Many lessons in this unit have no classical passage, and most of the links given are readings, not what the texts say about entrepreneurship.",
  "chapters": [
   {
    "n": 1,
@@ -26,7 +26,26 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Waking to opportunity",
+     "classic": "arise, awake",
+     "text": [
+      "The Kaṭha Upaniṣad calls out: arise, awake, seek out the wise and learn; the path is as sharp as a razor's edge, hard to cross. The entrepreneur's work begins in a similar way, with waking up to an opportunity, learning from those who know and accepting a difficult path. The call is to spiritual awakening, not to enterprise, so the link is a reading."
+     ],
+     "quote": "“Arise, awake, seek out the wise and learn; the path is as sharp as a razor's edge, hard to cross.” <span class=\"ref\">Kaṭha Upaniṣad 1.3.14</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Steadiness through setbacks",
+     "classic": "the ideal doer",
+     "text": [
+      "The Gītā describes the ideal doer as free from attachment and egotism, endowed with steadiness and enthusiasm, and unshaken by success or failure. Steadiness and enthusiasm, balanced by calm in the face of results, are traits that help a founder keep going through setbacks. The Gītā describes a spiritual ideal, not an entrepreneurial profile, so the link is a reading."
+     ],
+     "quote": "“The ideal doer is free from attachment and egotism, endowed with steadiness and enthusiasm, and unshaken by success or failure.” <span class=\"ref\">Bhagavad Gītā 18.26</span>"
+    }
+   ]
   },
   {
    "n": 2,
@@ -124,7 +143,26 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Women in public life",
+     "classic": "Śacī and Gārgī",
+     "text": [
+      "The Ṛgveda preserves a hymn in which Śacī declares herself the banner and the head, formidable and eloquent, and the Bṛhadāraṇyaka Upaniṣad shows Gārgī questioning the sage Yājñavalkya before an assembly of scholars. These texts show women as confident participants in public life. They say nothing about enterprise or business, so the link to women's entrepreneurship is a reading."
+     ],
+     "quote": "“I am the banner, I am the head, formidable and eloquent.” <span class=\"ref\">Ṛgveda 10.159.2; Bṛhadāraṇyaka Upaniṣad 3.6 and 3.8</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Farming at the centre of the economy",
+     "classic": "the world follows the plough",
+     "text": [
+      "The Tirukkuṟaḷ observes that however the world may wander, it must follow the plough, because agriculture sustains all other work. Rural entrepreneurship builds on that base, through farm-based industries, processing and services in villages. Valluvar praises farming itself, not enterprise in general, so the link is a reading."
+     ],
+     "quote": "“However the world may wander, it must follow the plough.” <span class=\"ref\">Tirukkuṟaḷ 1031</span>"
+    }
+   ]
   },
   {
    "n": 6,
@@ -151,7 +189,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Great things from small beginnings",
+     "classic": "the banyan seed",
+     "text": [
+      "In the Chāndogya Upaniṣad, Uddālaka asks his son to break open a tiny banyan seed. The son sees nothing inside, and the father explains that from that subtle essence the great tree grows. An invention can be like that seed: hard to see at first, it may grow into a large innovation once it is developed and taken to market. Uddālaka is teaching about the unseen essence of things, so the link is a reading."
+     ],
+     "quote": "“From this subtle essence, which you cannot see, the great banyan tree grows.” <span class=\"ref\">Chāndogya Upaniṣad 6.12.1–2</span>"
+    }
+   ]
   },
   {
    "n": 7,
@@ -173,7 +221,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "documented",
+     "modern": "The parts of a plan",
+     "classic": "the five parts of counsel",
+     "text": [
+      "The Arthaśāstra says that sound counsel has five parts: the means of starting an undertaking, the right people and materials, the proper division of place and time, remedies against failure, and the accomplishment of the work. It reads almost like the headings of a business plan: how to begin, with what resources, where and when, what to do if things go wrong, and what success looks like. Kauṭilya's counsel serves a ruler deciding on an undertaking of state."
+     ],
+     "quote": "“Counsel has five parts: the means of starting the undertaking, men and materials, the division of place and time, remedies against failure, and the accomplishment of the work.” <span class=\"ref\">Arthaśāstra 1.15.42</span>"
+    }
+   ]
   },
   {
    "n": 8,
@@ -195,7 +253,26 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Growth by the owner's own effort",
+     "classic": "effort, not wishes",
+     "text": [
+      "The Hitopadeśa says that tasks are accomplished by effort, not by wishes: deer do not walk into the mouth of a sleeping lion. Government schemes for small enterprises can open doors, but an enterprise grows only through its owner's own effort. The verse is general advice about effort and says nothing about enterprises of any size, so the link is a reading. Its number may differ by a verse in other editions."
+     ],
+     "quote": "“Tasks are accomplished by effort, not by wishes: deer do not walk into the mouth of a sleeping lion.” <span class=\"ref\">Hitopadeśa, Introduction, verse 36</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Turnaround from within",
+     "classic": "lift yourself by yourself",
+     "text": [
+      "The Gītā teaches that one must lift oneself up by oneself and not let oneself sink, for the self is its own friend and its own enemy. A sick industrial unit can be helped by banks and agencies, but recovery begins when its own management takes responsibility for the turnaround. The verse is about self-mastery on the spiritual path, so the link is a reading."
+     ],
+     "quote": "“Lift yourself by yourself, and do not let yourself sink; the self is its own friend and its own enemy.” <span class=\"ref\">Bhagavad Gītā 6.5</span>"
+    }
+   ]
   },
   {
    "n": 9,
@@ -217,7 +294,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Start-up capital on easy terms",
+     "classic": "help for settlers",
+     "text": [
+      "When the Arthaśāstra describes settling new land, it tells the ruler to help settlers with grain, cattle and money, to be repaid later on easy terms. Giving start-up capital to productive people so that they can establish themselves is also the idea behind institutional finance for small enterprises. Kauṭilya's help comes from the king to settlers on state land, so the link is a reading."
+     ],
+     "quote": "“Settlers are to be helped with grain, cattle and money, to be repaid later on easy terms.” <span class=\"ref\">Arthaśāstra 2.1.13</span>"
+    }
+   ]
   }
  ]
 }

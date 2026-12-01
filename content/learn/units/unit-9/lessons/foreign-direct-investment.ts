@@ -47,7 +47,9 @@ const lessons: Lesson[] = [
       ask("Which is a cost of FDI to the host country?", "Repatriation of profits", ["Technology transfer", "New jobs", "Capital inflow"], "Profits sent home are an outflow from the host."),
       ask("Moving assembly to lower-cost locations to gain scale is…", "Efficiency-seeking FDI", ["Market-seeking FDI", "Resource-seeking FDI", "Portfolio investment"], "It rationalises production across countries."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Concessions can draw people and enterprise to where they are needed.", differs: "Kauṭilya settles people on new land within the state. FDI is investment by a foreign firm that gives it lasting control of an enterprise, so the link is a reading." },
+    ],
     reflect: "Think of a foreign company in your region. Which motive brought it, and who has gained most?",
     summary: {
       points: [

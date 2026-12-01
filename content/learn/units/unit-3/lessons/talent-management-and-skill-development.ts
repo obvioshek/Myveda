@@ -108,7 +108,9 @@ const lessons: Lesson[] = [
       ask("A newly promoted supervisor is technically excellent but handles team conflict badly. Which development need is clearest?", "Soft skills, which overlap with Katz's human skill", ["Functional skills, since the gap is in technical knowledge", "Conceptual skill, since conflict is a problem of strategy", "None, since technical excellence is enough"], "Handling conflict is a behavioural, people skill. His technical skill is already strong, so more technical training would not touch the gap."),
       ask("A job needs technical 3, human 4 and conceptual 3. The person has 5, 2 and 2. Which gap comes first, and how big is it?", "Human skill, a gap of 2", ["Conceptual skill, a gap of 1", "Technical skill, a gap of 2", "Human skill, a gap of 4"], "Human: 4 − 2 = 2, the largest gap. Technical shows a surplus of 2, not a gap. The conceptual gap is only 1."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Skill passes most readily from those who know to those who ask with respect.", differs: "The Gītā speaks of a seeker and a teacher of spiritual knowledge. Skill development programmes train people at scale for jobs, with set standards and certification, so the link is a reading." },
+    ],
     reflect: "Rate yourself against your current role on soft, functional and management skills. Where is the biggest gap?",
     summary: {
       points: [

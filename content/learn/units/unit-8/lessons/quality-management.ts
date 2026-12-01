@@ -47,7 +47,9 @@ const lessons: Lesson[] = [
       ask("Comparing your hospital’s admission process with a five-star hotel’s check-in is…", "Functional (generic) benchmarking", ["Internal benchmarking", "Competitive benchmarking", "Reverse engineering"], "It compares a function with the best in another industry."),
       ask("In 5S, “Seiton” means…", "Set in order", ["Sort", "Shine", "Sustain"], "Seiri = sort, Seiton = set in order, Seiso = shine."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Lasting improvement comes from long, unbroken and careful practice.", differs: "The texts speak of spiritual practice. TQM and kaizen involve every employee in improving processes, measured against customers' needs and benchmarks, so the link is a reading." },
+    ],
     reflect: "Pick one small, recurring irritation at your workplace or college. What would a Kaizen team change this week?",
     summary: {
       points: [

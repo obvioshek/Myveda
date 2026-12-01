@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("After new software arrives, the counter staff quietly agree among themselves to work slowly. Which level of OB does this belong to?", "The group level", ["The individual level", "The organisation level", "The environment level"], "An agreement among the counter staff is a norm the group set, so it sits at the group level. No one person's personality explains it, and head office did not set it, so it is neither individual nor organisational."),
       ask("A manager reads that a bonus scheme raised sales in several North American firms. What is the sound OB response?", "Treat it as a tendency and test it in her own branches first", ["Apply it everywhere at once, since OB findings are laws", "Ignore it, since behaviour at work cannot be predicted", "Apply it only to senior staff, who behave more rationally"], "OB findings hold on average, and much of the research comes from North American and European firms, so they need testing locally. Treating them as laws overstates them; ignoring them throws away the evidence."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 6, adds: "Behaviour follows from nature, so it must be understood before it can be changed.", differs: "The Gītā speaks of each being's inborn nature. Organisational behaviour is a field of study that draws on psychology, sociology and anthropology, so the link is a reading." },
+    ],
     reflect: "Think of one thing at your workplace or college that would make more sense if you understood the behaviour behind it. What is it?",
     summary: {
       points: [

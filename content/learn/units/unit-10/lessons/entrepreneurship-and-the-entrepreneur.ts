@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Accepting financial and market uncertainty is the entrepreneur’s role as…", "Risk bearer", ["Organiser", "Advisor", "Implementer"], "Bearing uncertainty is central to the entrepreneur’s reward."),
       ask("Muhammad Yunus’s microfinance work is cited as the entrepreneur as…", "Problem solver for social needs", ["Pure risk bearer", "Imitator", "Drone"], "It addressed a social need through a new model."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Every venture begins with waking to an opportunity and accepting a hard path.", differs: "The Upaniṣad calls the seeker to self-knowledge. An entrepreneur spots an opportunity, bears risk and organises resources to create a business, so the link is a reading." },
+    ],
     reflect: "Which role (innovator, organiser, risk bearer, problem solver) do you think you would be strongest at?",
     summary: {
       points: [
@@ -47,7 +49,9 @@ const lessons: Lesson[] = [
       ask("Stress, burnout and emotional strain are which kind of entrepreneurial risk?", "Psychological risk", ["Financial risk", "Career risk", "Social image risk"], "They affect mental well-being."),
       ask("Which is one of the four essential success factors?", "Vision", ["Inherited wealth", "Avoiding all risk", "Working alone"], "Vision, innovation, calculated risk-taking and organisational skills."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Steadiness and enthusiasm carry a person through both success and failure.", differs: "The Gītā describes a spiritual ideal of the doer. Studies of entrepreneurs list traits such as the need for achievement, risk-taking and innovativeness, so the link is a reading." },
+    ],
     reflect: "Which entrepreneurial risk would weigh most on you, and how could you reduce it?",
     summary: {
       points: [

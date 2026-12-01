@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Who notifies Ind AS as rules?", "The Ministry of Corporate Affairs", ["The IASB", "A stock exchange", "The company’s auditor"], "ICAI drafts and NFRA advises, but the Ministry of Corporate Affairs notifies the standards."),
       ask("Which is a main purpose of accounting standards?", "Comparability of statements across firms and years", ["To raise firms’ profits", "To remove the need for audits", "To fix share prices"], "Standards do not change profit or replace audit. They make accounts comparable and reliable."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Recording every inflow and outflow under agreed heads is the starting point of trustworthy accounts.", differs: "Kauṭilya sets heads for a single state treasury. Accounting standards such as Ind AS and IFRS are common rules of recognition, measurement and disclosure for many firms, so the link is a reading." },
+    ],
     reflect: "If you were an investor comparing two firms that each followed a different set of rules, what would you need to check first?",
     summary: {
       points: [

@@ -47,7 +47,9 @@ const lessons: Lesson[] = [
       ask("An unlevered firm is worth ₹50,00,000. With tax at 25% and permanent debt of ₹20,00,000, the levered firm is worth…", "₹55,00,000", ["₹50,00,000", "₹70,00,000", "₹45,00,000"], "The tax shield is 25% × ₹20,00,000 = ₹5,00,000, so VL = ₹50,00,000 + ₹5,00,000."),
       ask("Without taxes, the M–M theory says that the WACC…", "Stays constant at any debt-equity ratio", ["Falls steadily as debt rises", "Rises steadily as debt rises", "Is zero"], "Cheaper debt is offset exactly by the dearer equity, so the overall cost is unchanged."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Gains hoped for do not justify putting the capital itself at risk.", differs: "The couplet warns against risking capital in general. Modigliani and Miller show when the mix of debt and equity does and does not affect a firm's value, so the link is a reading." },
+    ],
     reflect: "A firm’s owners say, ‘debt is 10% and equity 15%, so more debt must cut our cost.’ What does Proposition II say is missing?",
     summary: {
       points: [

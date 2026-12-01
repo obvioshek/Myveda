@@ -1,5 +1,5 @@
 {
- "textsUsed": "Bhagavad Gītā; Tirukkuṟaḷ (couplet numbers); Kauṭilya's Arthaśāstra (Kangle numbering); Kaṭha Upaniṣad; Manusmṛti.",
+ "textsUsed": "Bhagavad Gītā; Tirukkuṟaḷ (couplet numbers); Kauṭilya's Arthaśāstra (Kangle numbering); Kaṭha and Mahā Upaniṣads; Atharvaveda; Hitopadeśa; Manusmṛti.",
  "chapters": [
   {
    "n": 1,
@@ -72,6 +72,15 @@
       "The Udānavarga says that all conditioned things are impermanent, subject to arising and passing away. HR practice is conditioned in the same way: it changes as strategy, markets, technology and law change, so that what suits one decade, such as large staffs and fixed roles, gives way to downsizing, re-engineering and continuous improvement in another. The verse is a Buddhist teaching on the nature of all things, so the link to HR practice is a reading."
      ],
      "quote": "“Impermanent indeed are all conditioned things; their nature is to arise and to pass away.” <span lang=\"sa\" class=\"og\">अनित्या बत संस्कारा उत्पादव्ययधर्मिणः ।</span> <i lang=\"sa-Latn\">anityā bata saṃskārā utpāda-vyaya-dharmiṇaḥ.</i> <span class=\"ref\">Udānavarga 1.3</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Employer and employee sustaining each other",
+     "classic": "nourish one another",
+     "text": [
+      "The Gītā describes a cycle of mutual support: by nourishing one another, both sides prosper. Approaches to HRM that treat people as a resource to develop, rather than a cost to cut, rest on a similar idea: a firm that develops its people and people who give their best are bound in one cycle. In the Gītā the exchange is between gods and humans through sacrifice, so the link is a reading."
+     ],
+     "quote": "“Nourish one another, and both will prosper.” <span class=\"ref\">Bhagavad Gītā 3.11</span>"
     }
    ]
   },
@@ -384,6 +393,24 @@
       "Manu names five grounds of honour (wealth, kin, age, deeds and learning) and says that each later one outweighs the one before. That is a weighted list of factors, which is what the point and factor methods in this block produce for a job: the factors are named first and then weighted. The verse is about the respect due to a person and not the worth of a job, so the link is a reading."
      ],
      "quote": "“Wealth, kin, age, deeds and, fifth, learning: these are grounds of honour, and each later one is weightier than the one before.” <span lang=\"sa\" class=\"og\">वित्तं बन्धुर्वयः कर्म विद्या भवति पञ्चमी । एतानि मान्यस्थानानि गरीयो यद्यदुत्तरम् ।</span> <i lang=\"sa-Latn\">vittaṃ bandhur vayaḥ karma vidyā bhavati pañcamī; etāni mānyasthānāni garīyo yad yad uttaram.</i> <span class=\"ref\">Manusmṛti 2.136</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Knowing the work before assigning it",
+     "classic": "entrusting the task",
+     "text": [
+      "The Kuṟaḷ advises assigning a task only after judging that this person can accomplish this work by these means. That judgement needs knowledge of the work and of the means it requires, which is what job analysis sets out to supply before people are hired, trained or paid. Valluvar speaks of a ruler entrusting work, not of a formal study of jobs, so the link is a reading."
+     ],
+     "quote": "“Assign a task only after judging that this person can accomplish this work by these means.” <span class=\"ref\">Tirukkuṟaḷ 517</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Stating what a role requires",
+     "classic": "qualities of a minister",
+     "text": [
+      "The Arthaśāstra lists the qualities a minister should have, among them competence, integrity, good conduct and loyalty. A job specification does the same for a modern role: it states the skills, knowledge and personal qualities the holder needs. Kauṭilya describes one high office of state, not a general method of writing role documents, so the link is a reading."
+     ],
+     "quote": "<span class=\"ref\">Arthaśāstra 1.9</span>"
     }
    ]
   },
@@ -508,6 +535,15 @@
       "The Kuṟaḷ tells the ruler to look every day into the conduct of those who do his work: if they do not swerve, the world will not swerve. SHRM's last step, evaluating and iterating, is the same discipline of regular review."
      ],
      "quote": "“Let the ruler look daily into the conduct of those who work for him; if they do not swerve, the world will not swerve.” <span lang=\"ta\" class=\"ta\">நாடோறும் நாடுக மன்னன் வினைசெய்வான் கோடாமை கோடா துலகு.</span> <span class=\"ref\">Tirukkuṟaḷ 520</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Strategy that serves its people",
+     "classic": "the king's good in the people's good",
+     "text": [
+      "Kauṭilya places the ruler's good in the good of the people: in their happiness lies his happiness, and in their welfare his welfare. Strategic HRM makes a related claim for organisations: the firm's strategy succeeds only when the people who carry it out are developed and well served. Kauṭilya is describing the duty of a king to his subjects, not the management of employees, so the link is a reading."
+     ],
+     "quote": "“In the happiness of the subjects lies the happiness of the king, and in their welfare his welfare.” <span class=\"ref\">Arthaśāstra 1.19.34</span>"
     }
    ]
   },
@@ -550,6 +586,15 @@
       "Valluvar lists four qualities to look for in a person before giving him work: affection, knowledge, a clear mind and freedom from greed. Competency mapping asks the same kind of question for every role: which knowledge, skills, attitudes and traits does it need? The couplet puts character beside knowledge, as the chapter does when it says a competency is more than technical skill. It is a reading, since the couplet is about whom to trust and not about a competency model."
      ],
      "quote": "“Trust the person in whom these four are found: affection, knowledge, a clear mind and freedom from greed.” <span lang=\"ta\" class=\"ta\">அன்பறிவு தேற்றம் அவாவின்மை இந்நான்கும் நன்குடையான் கட்டே தெளிவு.</span> <span class=\"ref\">Tirukkuṟaḷ 513</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Balancing several goals",
+     "classic": "the three aims in balance",
+     "text": [
+      "The Arthaśāstra advises pursuing the three aims of life, dharma, artha and kāma, in balance, because each depends on the others and excess in one harms itself and the other two. The balanced scorecard applies a similar balance to an organisation, weighing financial, customer, internal-process and learning measures so that no one goal is pursued at the cost of the rest. Kauṭilya is advising a ruler on the aims of life, so the link is a reading."
+     ],
+     "quote": "“Pursue right conduct, wealth and enjoyment in balance, for excess in one harms itself and the other two.” <span class=\"ref\">Arthaśāstra 1.7.3–5</span>"
     }
    ]
   },
@@ -601,6 +646,15 @@
       "The Kuṟaḷ says that each person's own deeds are the touchstone of both greatness and smallness. Rating people by what they have done, and not by liking or reputation, is the remedy the chapter gives for the halo and horn effects and for similarity bias. The chapter adds that the deeds must be noted as they happen, because memory favours recent events."
      ],
      "quote": "“Each person's own deeds are the touchstone of greatness and of smallness alike.” <span lang=\"ta\" class=\"ta\">பெருமைக்கும் ஏனைச் சிறுமைக்கும் தத்தம் கருமமே கட்டளைக் கல்.</span> <span class=\"ref\">Tirukkuṟaḷ 505</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Regular review of performance",
+     "classic": "checking officials' conduct",
+     "text": [
+      "The Arthaśāstra devotes a chapter to checking the conduct of officials: their work is to be checked regularly, misuse of funds watched for, and good service rewarded. Performance appraisal also rests on systematic review rather than occasional notice. Kauṭilya's chapter is mainly about guarding the revenue against dishonest officials, and he does not describe rating methods, so the link is a reading."
+     ],
+     "quote": "<span class=\"ref\">Arthaśāstra 2.9</span>"
     }
    ]
   },
@@ -643,6 +697,15 @@
       "In Gītā 2.13 Kṛṣṇa points to the body's passage through childhood, youth and old age as an ordinary change that a steady person meets without being bewildered. The five career stages, from exploration to decline, are a working-life version of the same sequence, and the chapter's advice to plan for each stage echoes the steady person who is not surprised by it. The verse is about the self and rebirth, so the link to careers is a reading."
      ],
      "quote": "“As the embodied self passes in this body through childhood, youth and old age, so it passes to another body; the steady person is not bewildered by it.” <span lang=\"sa\" class=\"og\">देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा । तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ।</span> <i lang=\"sa-Latn\">dehino 'smin yathā dehe kaumāraṃ yauvanaṃ jarā; tathā dehāntaraprāptir dhīras tatra na muhyati.</i> <span class=\"ref\">Bhagavad Gītā 2.13</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "A career that fits one's nature",
+     "classic": "one's own duty",
+     "text": [
+      "The Gītā teaches that it is better to follow one's own duty, svadharma, even imperfectly, than to do another's duty well. Career anchors make a related point: people do best on a path that fits their own abilities, motives and values, rather than one borrowed because it looks impressive. In the Gītā svadharma is the duty that belongs to one's station in life, not a career choice, so the link is a reading."
+     ],
+     "quote": "“Better one's own duty, even imperfectly done, than another's duty done well.” <span class=\"ref\">Bhagavad Gītā 3.35</span>"
     }
    ]
   },
@@ -685,6 +748,15 @@
       "Valluvar advises a person to understand the worth of wise elders who know what is right, and then to choose and keep their friendship. Talent management relies on mentoring in the same way: experienced people pass judgement and know-how to those who are newer. The couplet speaks to the learner choosing a mentor, while the chapter adds the organisation's own part, which is to arrange mentoring and keep knowledge when people leave."
      ],
      "quote": "“Understand the worth of wise elders who know what is right, then choose and keep their friendship.” <span lang=\"ta\" class=\"ta\">அறனறிந்து மூத்த அறிவுடையார் கேண்மை திறனறிந்து தேர்ந்து கொளல்.</span> <span class=\"ref\">Tirukkuṟaḷ 441</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Learning from those who know",
+     "classic": "humility, inquiry and service",
+     "text": [
+      "The Gītā advises learning from those who know: approach them with humility, ask sincere questions and offer service, and they will teach. Skill development often relies on the same relationship, in mentoring, apprenticeship and coaching on the job. The verse concerns learning spiritual knowledge from a teacher, so the link is a reading."
+     ],
+     "quote": "“Learn from those who know: approach them with humility, ask sincere questions and offer service, and they will teach you.” <span class=\"ref\">Bhagavad Gītā 4.34</span>"
     }
    ]
   },
@@ -727,6 +799,15 @@
       "Gītā 3.9 says that work becomes a bond unless it is done for a purpose beyond oneself, and tells Arjuna to act for that purpose without clinging. Kahn's first psychological condition for engagement, in the chapter, is meaningfulness: people give more of themselves when the work matters to them. The verse is spiritual and not psychological, so the link is a reading of a purpose beyond oneself as meaningful work."
      ],
      "quote": "“Except for work done as sacrifice, this world is bound by its work; so do your work for that purpose, free from attachment, son of Kuntī.” <span lang=\"sa\" class=\"og\">यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः । तदर्थं कर्म कौन्तेय मुक्तसङ्गः समाचर ।</span> <i lang=\"sa-Latn\">yajñārthāt karmaṇo 'nyatra loko 'yaṃ karmabandhanaḥ; tadarthaṃ karma kaunteya muktasaṅgaḥ samācara.</i> <span class=\"ref\">Bhagavad Gītā 3.9</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Moderation sustains performance",
+     "classic": "measured in all things",
+     "text": [
+      "The Gītā says that yoga is for one who is moderate in eating and recreation, measured in effort at work, and balanced in sleep and waking. Work-life balance rests on a similar observation: performance lasts when effort is measured, not pushed to extremes. The verse describes the discipline of a person practising meditation, not conditions of employment, so the link is a reading."
+     ],
+     "quote": "“Yoga is for one who is moderate in eating and recreation, measured in effort at work, and balanced in sleep and waking.” <span class=\"ref\">Bhagavad Gītā 6.17</span>"
     }
    ]
   },
@@ -769,6 +850,15 @@
       "The Kuṟaḷ says that the world's nature is that someone who was here yesterday is gone today. Lewin's model starts from a similar fact: the old way will not last, so people must be prepared to let it go (unfreeze) before a new way can be adopted and then held. The couplet is about impermanence and not about managing it, and the model adds the steps for managing it."
      ],
      "quote": "“The world has this nature: the one who was here yesterday is gone today.” <span lang=\"ta\" class=\"ta\">நெருநல் உளனொருவன் இன்றில்லை என்னும் பெருமை உடைத்துஇவ் வுலகு.</span> <span class=\"ref\">Tirukkuṟaḷ 336</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Renewal that keeps the core",
+     "classic": "worn-out clothes",
+     "text": [
+      "The Gītā uses the image of a person who casts off worn-out clothes and puts on new ones: what is essential continues while the outer form is replaced. Planned change in an organisation can be seen the same way, keeping the core while renewing structures and practices that no longer serve, which may also ease resistance. The verse is about the self, which continues while the body changes, so the link is a reading."
+     ],
+     "quote": "“One casts off worn-out clothes and puts on new ones.” <span class=\"ref\">Bhagavad Gītā 2.22</span>"
     }
    ]
   },
@@ -811,6 +901,15 @@
       "The Dhammapada says that enmity is never ended by enmity, only by its absence. The ladder in this chapter, which is to prevent, then conciliate, then adjudicate or arbitrate, rests on a similar belief: a dispute ends best when someone brings the parties to talk and not to escalate. The verse concerns the mind's enmity and says nothing about wages or the law, so the link is a reading."
      ],
      "quote": "“Hatred is never ended by hatred in this world; by non-hatred it is ended. This is an ancient law.” <span lang=\"pi\" class=\"og\">न हि वेरेन वेरानि सम्मन्तीध कुदाचनं । अवेरेन च सम्मन्ति । एस धम्मो सनन्तनो ।</span> <i lang=\"pi-Latn\">na hi verena verāni sammantīdha kudācanaṃ; averena ca sammanti, esa dhammo sanantano.</i> <span class=\"ref\">Dhammapada 5 (Pali)</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Fair terms between worker and employer",
+     "classic": "rules for labourers and hirers",
+     "text": [
+      "The Arthaśāstra sets out rules for labourers and those who hire them: wages agreed in advance, what follows when work is not performed, and penalties for employers who withhold pay. It treats fairness in the labour bargain as something the state should secure, which is also a starting point of industrial relations. Kauṭilya regulates individual contracts of hire and says nothing of trade unions or collective bargaining, so the link is a reading."
+     ],
+     "quote": "<span class=\"ref\">Arthaśāstra 3.13–14</span>"
     }
    ]
   },
@@ -853,6 +952,15 @@
       "A closing chant of the Kaṭha Upaniṣad, said by teacher and student together, asks for shared protection, shared nourishment, shared effort and freedom from quarrel. Collective bargaining aims at something similar between two sides with different interests: an agreement, a period of working together, and fewer disputes. The chant is a prayer in a teaching setting and not a bargaining text, so the link is a reading."
      ],
      "quote": "“May we be protected together; may we be nourished together; may we work together with vigour; may what we have studied be bright; may we never quarrel.” <span lang=\"sa\" class=\"og\">सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै । तेजस्विनावधीतमस्तु मा विद्विषावहै ।</span> <i lang=\"sa-Latn\">saha nāvavatu; saha nau bhunaktu; saha vīryaṃ karavāvahai; tejasvināvadhītam astu mā vidviṣāvahai.</i> <span class=\"ref\">Kaṭha Upaniṣad, closing peace chant (śānti-pāṭha)</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Tactics at the bargaining table",
+     "classic": "the four means",
+     "text": [
+      "The Arthaśāstra names four means of dealing with others: conciliation (sāma), gifts or concessions (dāna), creating division (bheda) and force (daṇḍa). In bargaining, the first two resemble persuasion and trade-offs, while the last two resemble hardball tactics that damage trust between the parties. Kauṭilya lists these as means of statecraft, not of labour negotiation, so the link is a reading."
+     ],
+     "quote": "“The means of dealing with others are conciliation, gifts, creating division and force.” <span class=\"ref\">Arthaśāstra 2.10.47</span>"
     }
    ]
   },
@@ -993,6 +1101,15 @@
       "The Kuṟaḷ says that to the learned every land is their own land and every town their own town, so why should anyone stop learning before death? Expatriates enter new places and have to learn the host culture, and the chapter's advice on cross-cultural training rests on the same belief that adapting is something learnt. The couplet praises how far learning travels and says nothing about the hard parts of an assignment, such as family adjustment and the return home."
      ],
      "quote": "“Every land is his own land and every town his own town: why then does a person not keep learning until he dies?” <span lang=\"ta\" class=\"ta\">யாதானும் நாடாமால் ஊராமால் என்னொருவன் சாந்துணையுங் கல்லாத வாறு.</span> <span class=\"ref\">Tirukkuṟaḷ 397</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "A workforce without 'ours' and 'theirs'",
+     "classic": "the world as one family",
+     "text": [
+      "A well-known verse holds that only the narrow-minded divide people into 'mine' and 'another's'; for the large-hearted, the whole world is one family (vasudhaiva kuṭumbakam). The same verse also appears in the Hitopadeśa. Staffing in international HRM faces this question in practice: whether key posts go to people from the home country, the host country or elsewhere. The verse is a moral teaching about breadth of outlook, not a staffing policy, so the link is a reading."
+     ],
+     "quote": "“Only the narrow-minded divide people into 'mine' and 'another's'; for the large-hearted, the whole world is one family.” <span class=\"ref\">Mahā Upaniṣad 6.71–72; cf. Hitopadeśa 1.71</span>"
     }
    ]
   },
@@ -1040,6 +1157,15 @@
       "The Kuṟaḷ says that if no drop falls from the sky, not even green grass will be seen. Green HRM begins from a similar fact: an organisation's work depends on natural resources it does not make, so people policies that save paper, energy and water protect the base of the business. The couplet is about rain and dependence, and green HRM is a management practice, so the link is a reading."
      ],
      "quote": "“If no drop falls from the sky, not even green grass will be seen here.” <span lang=\"ta\" class=\"ta\">விசும்பின் துளிவீழின் அல்லால்மற் றாங்கே பசும்புல் தலைகாண்பு அரிது.</span> <span class=\"ref\">Tirukkuṟaḷ 16</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Care for the environment as a duty",
+     "classic": "Earth as mother",
+     "text": [
+      "The Atharvaveda's hymn to the Earth says: the Earth is my mother, and I am her child. Seen this way, care for the environment is a duty of kinship, and green HR practices make that duty part of daily work, through recruitment, training, appraisal and rewards. The hymn is a prayer to the Earth, not a management practice, so the link is a reading."
+     ],
+     "quote": "“The Earth is my mother, and I am her child.” <span class=\"ref\">Atharvaveda 12.1.12</span>"
     }
    ]
   }

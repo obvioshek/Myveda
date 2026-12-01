@@ -76,7 +76,9 @@ const lessons: Lesson[] = [
       ask("Evidence of shipment that also serves as a document of title is the…", "Bill of lading", ["Shipping bill", "Pro forma invoice", "Inspection certificate"], "Issued by the carrier, it lets the holder claim the goods."),
       ask("A preliminary invoice sent before shipment as a quotation is the…", "Pro forma invoice", ["Commercial invoice", "Consular invoice", "Bill of entry"], "It states price and terms before the order is final."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Goods crossing a boundary have long been declared, assessed and permitted.", differs: "Kauṭilya taxes goods at a city gate. Export-import documents follow international practice and serve banks, insurers and customs, so the link is a reading." },
+    ],
     reflect: "Which document error would you most fear as an exporter, and how would you prevent it?",
     summary: {
       points: [

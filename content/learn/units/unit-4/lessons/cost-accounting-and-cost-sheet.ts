@@ -76,7 +76,9 @@ const lessons: Lesson[] = [
       ask("Cost of production is ₹8,40,000 and selling overheads ₹40,000. A profit of 20% on cost gives a selling price of…", "₹10,56,000", ["₹10,08,000", "₹10,20,000", "₹11,00,000"], "Total cost is ₹8,80,000. Profit is ₹1,76,000 and the price is ₹10,56,000. The ₹10,08,000 figure leaves out the selling overheads."),
       ask("A price gives a profit of ₹1,76,000 on a selling price of ₹10,56,000. As a percentage of the selling price, the profit is…", "About 16.7%", ["20%", "10%", "17.6%"], "₹1,76,000 ÷ ₹10,56,000 = 16.7%. It is 20% only of the cost of ₹8,80,000."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "A fair price starts from a clear knowledge of cost, with a known margin added.", differs: "Kauṭilya caps a trader's margin to protect buyers. A cost sheet adds prime cost, overheads and profit in stages for a firm's own product, so the link is a reading." },
+    ],
     reflect: "Why are finished goods in stock valued at the cost of production rather than at total cost?",
     summary: {
       points: [

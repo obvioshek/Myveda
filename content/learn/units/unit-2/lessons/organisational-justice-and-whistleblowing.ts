@@ -175,7 +175,9 @@ const lessons: Lesson[] = [
       ask("A clerk reports that a government officer is misusing his power. Which framework is written for such disclosures?", "Whistle Blowers Protection Act, 2014", ["Companies Act, 2013", "SEBI framework for listed entities", "Serious Fraud Investigation Office"], "The 2014 Act covers disclosures about corruption or misuse of power by public servants. Note that it has been enacted but not yet brought into force."),
       ask("A supplier double-bills ₹2 lakh a month. How much does a report in the first month save, compared with finding it after a year?", "₹22 lakh", ["₹24 lakh", "₹2 lakh", "₹20 lakh"], "A year of double-billing costs 12 × ₹2 lakh = ₹24 lakh; stopping it after one month limits the loss to ₹2 lakh, saving ₹22 lakh. ₹24 lakh is the full year's loss, not the saving."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 8, adds: "Truth is worth defending, because institutions depend on it.", differs: "The Upaniṣad speaks of truth as the way to the highest goal. Whistleblowing law protects people who report wrongdoing and sets out how they may do so, so the link is a reading." },
+    ],
     reflect: "Does your organisation have a vigil mechanism? Would people know how to use it?",
     summary: {
       points: [

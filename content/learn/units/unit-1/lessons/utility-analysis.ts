@@ -49,7 +49,9 @@ const lessons: Lesson[] = [
       ask("A player's total utility from glasses of water is 20 after one, 32 after two and 36 after three. What is the MU of the third glass?", "4 utils", ["36 utils", "12 utils", "16 utils"], "MU of the third = 36 − 32 = 4. 36 is the total after three glasses, and 12 is the MU of the second glass."),
       ask("Water is vital yet cheap; diamonds are inessential yet dear. Which explanation fits utility analysis?", "Price follows marginal utility, which is low for plentiful water", ["Price follows total utility, which is higher for diamonds", "Water's utility is zero because most people have plenty", "Diamonds give more total utility than water does"], "Water's total utility is enormous, but the last litre adds little because water is plentiful. Price follows that marginal utility, not total utility."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 4, adds: "Satisfaction is judged over the whole course of consumption, not by the first moment.", differs: "The Gītā sorts happiness by its moral quality. Marginal utility measures the satisfaction that each extra unit adds, so the link is a reading." },
+    ],
     reflect: "Think of a food you love. After how many helpings does the next one add very little?",
     summary: {
       points: [

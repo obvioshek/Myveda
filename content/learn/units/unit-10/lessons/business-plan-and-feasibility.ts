@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Forecasts of revenue, profit and loss and cash flow appear under…", "Financial projections", ["Sales strategy", "Competitive analysis", "Management and organisation"], "They show the expected financial results."),
       ask("Which is NOT a main purpose of a business plan?", "Guaranteeing that the venture will succeed", ["Attracting investors", "Estimating capital requirements", "Clarifying the business idea"], "A plan reduces uncertainty; it cannot remove it."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "A plan states how to begin, with what resources, where and when, and what to do if things go wrong.", differs: "Kauṭilya's counsel guides a ruler's undertakings. A business plan also sets out the market, finances and organisation of a venture for lenders and investors." },
+    ],
     reflect: "Write a one-paragraph executive summary for an idea you have had. What did writing it reveal?",
     summary: {
       points: [

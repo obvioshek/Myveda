@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A dealer starts delivering refrigerators to villages that had no showroom nearby. Which utility does the dealer add?", "Place utility", ["Time utility", "Form utility", "Possession utility"], "Place utility makes the product available where buyers want it. Time utility is about when; possession utility comes from transferring ownership, helped by credit such as an EMI plan."),
       ask("Peter Drucker said the aim of marketing is to…", "Know the customer so well that the product sells itself", ["Make selling more persuasive and aggressive", "Produce goods as cheaply as possible", "Create needs that buyers did not have"], "Drucker argued that marketing makes selling superfluous. Aggressive selling is the selling concept, the opposite of his point; and marketers shape wants, but needs come first."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "An exchange lasts when both sides gain from it.", differs: "The Gītā's cycle runs between gods and humans. Marketing creates and delivers value to customers at a profit, so the link is a reading." },
+    ],
     reflect: "Think of something you bought recently. What was the need behind it, what was the want, and which kinds of utility did the seller add?",
     summary: {
       points: [

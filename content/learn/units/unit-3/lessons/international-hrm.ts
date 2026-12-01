@@ -78,7 +78,9 @@ const lessons: Lesson[] = [
       ask("A carmaker's Pune plant is run by Indian managers who know local suppliers and labour law, while PCNs hold the key posts at head office. Which approach is this?", "Polycentric", ["Ethnocentric", "Geocentric", "Regiocentric"], "Local nationals run the subsidiary and PCNs hold head-office posts: that is polycentric. Ethnocentric would put PCNs in the key Pune posts."),
       ask("A new IT office in Europe needs a head within weeks and has no local managers ready. Which approach suits at first, and what may it cost later?", "Ethnocentric, at the cost of local morale if no local person can rise", ["Polycentric, at the cost of tight head-office control", "Geocentric, at the cost of a narrow regional outlook", "Regiocentric, at the cost of costly expatriate packages"], "Ethnocentric works when no local managers are ready, but local staff may see no route to the top. The other options pair an approach with a cost that belongs to a different approach."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "A global firm works as one when it does not divide its people into ours and theirs.", differs: "The verse teaches a broad outlook. Staffing approaches are choices about which nationals fill which posts, so the link is a reading." },
+    ],
     reflect: "For a firm you know, which approach fits its first year in a new country, and which fits its tenth?",
     summary: {
       points: [

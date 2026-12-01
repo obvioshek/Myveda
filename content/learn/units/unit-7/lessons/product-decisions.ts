@@ -76,7 +76,9 @@ const lessons: Lesson[] = [
       ask("A dairy shows 200 households a description and a picture of a spiced buttermilk that it has not yet made. Which step is this?", "Concept development and testing", ["Test marketing", "Product development", "Idea screening"], "Customers react to a description before the product exists, so it is a concept test. Test marketing sells the real product in a few places."),
       ask("A product will eventually have 1,000 buyers. By Rogers's shares, how many are innovators and early adopters together?", "160", ["135", "500", "25"], "Innovators 2.5% (25) plus early adopters 13.5% (135) make 16%, or 160. 135 counts early adopters alone."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Everything that begins will end, so renewal has to be planned.", differs: "The Gītā speaks of the death of all who are born. New product development is a staged process of screening ideas and testing them before launch, so the link is a reading." },
+    ],
     reflect: "Think of a new product you took up. Were you an innovator, early adopter, early majority, late majority or laggard?",
     summary: {
       points: [

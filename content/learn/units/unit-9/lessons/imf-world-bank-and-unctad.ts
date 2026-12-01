@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Which currency is NOT in the SDR basket?", "Swiss franc", ["Chinese renminbi", "Japanese yen", "British pound"], "The five are the dollar, euro, renminbi, yen and pound."),
       ask("Medium-term IMF support for persistent BoP problems, tied to structural reform, is the…", "Extended Fund Facility", ["Stand-By Arrangement", "IDA credit", "Generalised System of Preferences"], "The SBA is short-term; the EFF is longer, with deeper reforms."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Support given in time of need builds lasting friendship.", differs: "The hymn praises an individual's generosity. The IMF lends to member countries from pooled resources, under conditions, to correct balance-of-payments problems, so the link is a reading." },
+    ],
     reflect: "Were the IMF’s conditions in 1991 good for India in the long run? What is the case on each side?",
     summary: {
       points: [
