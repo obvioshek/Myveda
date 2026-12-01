@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Two new officers with the same training work in the same branch under the same manager. One sees the quarter-end target as a challenge, the other as a threat. What best explains the difference?", "Psychological factors, such as optimism", ["Environmental factors, such as the branch", "Biological factors, such as heredity", "Economic factors, such as pay"], "They share the same branch and manager, so the environment explains little of the difference. How each one sees the target is a matter of personality and perception, which are psychological."),
       ask("What does Lewin's formula B = f(P, E) imply for a manager?", "The same person may behave differently if the situation changes", ["Behaviour is fixed by personality alone", "Behaviour is fixed by the environment alone", "Only biological factors shape behaviour"], "Behaviour depends on the person and the environment together. \"Fixed by personality alone\" ignores the E in the formula, and the environment is the part a manager can change."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 8, adds: "People differ in temperament because the same qualities are mixed in them in different measure.", differs: "The guṇas belong to a spiritual teaching about what binds the self. Modern personality models are built and tested from data, so the link is a reading." },
+    ],
     reflect: "Which of the three factors has shaped your own behaviour at work or study the most?",
     summary: {
       points: [

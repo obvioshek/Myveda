@@ -1,5 +1,5 @@
 {
- "textsUsed": "Tirukkuṟaḷ (couplet numbers); Kauṭilya's Arthaśāstra (Kangle numbering).",
+ "textsUsed": "Bhagavad Gītā; Tirukkuṟaḷ (couplet numbers); Kauṭilya's Arthaśāstra (Kangle numbering).",
  "chapters": [
   {
    "n": 1,
@@ -132,6 +132,15 @@
       "In deep water the crocodile overcomes all others; out of the water, others overcome it. A focus strategy rests on the same insight: choose the segment where your strengths decide the contest. The couplet is about choosing a battleground, not a market."
      ],
      "quote": "“In deep water the crocodile prevails; out of the water, others prevail over it.” <span lang=\"ta\" class=\"ta\">நெடும்புனலுள் வெல்லும் முதலை அடும்புனலின் நீங்கின் அதனைப் பிற.</span> <span class=\"ref\">Tirukkuṟaḷ 495</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Focus in strategy",
+     "classic": "the single-pointed intellect",
+     "text": [
+      "The Gītā observes that the resolute intellect is single-pointed, while the intellect of the irresolute is many-branched and endless. A strategic decision commits the organisation to one direction, and a strategy that tries to do everything is hardly a strategy. The verse describes the steadiness of a person's mind on the spiritual path, so the link is a reading."
+     ],
+     "quote": "“The resolute intellect is single-pointed; the intellect of the irresolute is many-branched and endless.” <span class=\"ref\">Bhagavad Gītā 2.41</span>"
     }
    ]
   },
@@ -266,6 +275,15 @@
       "Book 9 of the Arthaśāstra opens with knowing the relative strength and weakness of oneself and the enemy in power, place and time before setting out on a campaign. SWOT sets the same comparison, of one's own strengths and weaknesses against the conditions outside, before choosing a course."
      ],
      "quote": "<span class=\"ref\">Arthaśāstra 9.1</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Parts that must fit together",
+     "classic": "the seven constituents",
+     "text": [
+      "The Arthaśāstra lists seven constituents (prakṛti) of the state: the ruler, the ministers, the territory and people, the fort, the treasury, the army and the ally. Later scholars call this the seven-limbed (saptāṅga) theory, a label the text itself does not use. Each constituent depends on the others, and weakness in one weakens the whole, which is also the point of the McKinsey 7-S framework. The two lists differ, and the match in number is a coincidence, so the link is a thematic reading only."
+     ],
+     "quote": "“The ruler, the ministers, the territory and people, the fort, the treasury, the army and the ally are the constituents of the state.” <span class=\"ref\">Arthaśāstra 6.1.1</span>"
     }
    ]
   },

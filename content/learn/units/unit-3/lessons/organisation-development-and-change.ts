@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A bank trains its clerks in emotional intelligence and conflict handling for dealing with angry customers. Which type of change is this?", "People-oriented", ["Structural", "Technological", "Strategic"], "The training targets attitudes and behaviour, which is people-oriented change. It is not structural, since no roles or reporting lines change."),
       ask("Clerks resist new software because they fear making errors before they have learned it. Which approach to resistance fits best?", "Facilitation and support, such as training and a help desk", ["Coercion, since the deadline is fixed", "Manipulation, by hiding the risks", "Negotiation, by paying clerks for accepting it"], "The problem is difficulty in adjusting, which facilitation and support address. Coercion would leave resentment, and nobody here has power to bargain with."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Change can renew the outer form while keeping what is essential.", differs: "The Gītā speaks of the self that continues as bodies change. Organisational change has to manage people's resistance through communication, participation and support, so the link is a reading." },
+    ],
     reflect: "Think of a change at work or college that met resistance. Was the cause fear, habit, lost status or a real flaw?",
     summary: {
       points: [

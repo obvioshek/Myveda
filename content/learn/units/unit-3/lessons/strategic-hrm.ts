@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A Pune auto-parts firm wins an export order that demands almost zero defects. Which HR change shows strategic HRM at work?", "Appraising operators on defects prevented, not only on parts made", ["Hiring the cheapest operators to protect the margin", "Keeping the old training, since it worked before", "Leaving HR to process the new joiners' paperwork"], "Aligning appraisal with the quality strategy is SHRM. Hiring the cheapest operators serves an old cost goal, not the new quality strategy."),
       ask("A firm aligns every HR practice tightly with a low-cost strategy. What risk does the chapter point to?", "If the strategy changes, the workforce may be hard to redirect", ["Alignment guarantees better results, so there is no risk", "HR will slide back into pure administration", "The firm will no longer need any HR planning"], "Tight fit to today's strategy can become rigidity tomorrow, so firms also need flexibility. Alignment does not guarantee results; the link between HR and performance is hard to prove."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "The organisation's success is bound up with the welfare of its people.", differs: "Kauṭilya sets out a ruler's duty to his subjects. Strategic HRM aligns people practices with business strategy, so the link is a reading." },
+    ],
     reflect: "Name one HR activity in an organisation you know that is clearly linked to its strategy, and one that is not.",
     summary: {
       points: [

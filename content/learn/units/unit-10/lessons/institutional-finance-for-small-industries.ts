@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("NABARD and EXIM Bank were both established in…", "1982", ["1975", "1990", "1964"], "Both began in 1982."),
       ask("Regional Rural Banks were established in…", "1975", ["1955", "1982", "1994"], "RRBs were set up to serve rural areas."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Productive people can establish themselves when given capital on easy terms.", differs: "Kauṭilya's help is the king's to settlers on new land. Institutional finance for small industries comes from banks and specialised development institutions, so the link is a reading." },
+    ],
     reflect: "Why do you think specialised development institutions were needed alongside commercial banks?",
     summary: {
       points: [

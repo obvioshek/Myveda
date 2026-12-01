@@ -47,7 +47,9 @@ const lessons: Lesson[] = [
       ask("PV of inflows ₹2,40,000; investment ₹2,00,000. The NPV is…", "₹40,000", ["₹4,40,000", "1.2", "−₹40,000"], "NPV = 2,40,000 − 2,00,000 = ₹40,000. 1.2 is the profitability index."),
       ask("Compared with simple payback, discounted payback for the same project is…", "Longer", ["Shorter", "The same", "Always zero"], "Discounting shrinks each inflow, so it takes longer to recover the cost."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "An undertaking is judged by what remains after its losses are set against its gains.", differs: "Valluvar weighs gain and loss in general. NPV discounts each future cash flow before comparing it with the outlay, so the link is a reading." },
+    ],
     reflect: "Why might two analysts get different NPVs for the same project, and which input would you check first?",
     summary: {
       points: [

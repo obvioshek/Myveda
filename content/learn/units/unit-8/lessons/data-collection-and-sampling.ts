@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Workers improve output simply because they know they are being observed. This is the…", "Hawthorne effect", ["Halo effect", "Placebo effect", "Pygmalion effect"], "It is named after the Western Electric studies at the Hawthorne Works."),
       ask("Which is a secondary data source for an Indian company?", "RBI’s published statistics", ["A survey of its own customers", "Interviews with its dealers", "Observation in its stores"], "RBI data were collected by someone else for another purpose."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Good answers come from preparation and from clear questions asked one at a time.", differs: "The Upaniṣad records seekers putting questions to a teacher. Primary data is collected first-hand for a purpose, and secondary data is taken from existing sources, so the link is a reading." },
+    ],
     reflect: "Recall a survey you were asked to fill in. Was any question leading or asking two things at once?",
     summary: {
       points: [
@@ -47,7 +49,9 @@ const lessons: Lesson[] = [
       ask("A sample of 100 is to be drawn systematically from 2,000 units. The interval is…", "20", ["100", "200", "2,100"], "k = 2,000 ÷ 100 = 20."),
       ask("A measure calculated from the whole population is a…", "Parameter", ["Statistic", "Sample", "Sampling frame"], "Parameters describe populations; statistics describe samples."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Where units share one nature, a small part can reveal the whole.", differs: "Uddālaka makes a philosophical point about the essence of things. Sampling methods choose units at random or by design so that a sample represents a varied population, so the link is a reading." },
+    ],
     reflect: "For a study you might do, what would be your sampling frame, and who would it miss?",
     summary: {
       points: [

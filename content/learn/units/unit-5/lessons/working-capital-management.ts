@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Financing permanent needs with long-term funds and temporary needs with short-term funds is the…", "Hedging (matching) approach", ["Aggressive approach", "Conservative approach", "Speculative approach"], "It matches the maturity of finance to the life of the need."),
       ask("Stock is held 50 days, buyers pay in 40, suppliers are paid in 25. The cash cycle is…", "65 days", ["115 days", "90 days", "15 days"], "50 + 40 − 25 = 65 days."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Wealth does not stay still; it keeps moving from hand to hand.", differs: "The hymn urges giving because fortune changes hands. Working capital management keeps the operating cycle funded and moving, so the link is a reading." },
+    ],
     reflect: "Think of a small shop you know. Where is its working capital tied up, and what could shorten its cash cycle?",
     summary: {
       points: [

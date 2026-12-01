@@ -46,7 +46,9 @@ const lessons: Lesson[] = [
       ask("Spot ₹80/$, six-month forward ₹82/$. The annualised forward premium on the dollar is…", "5%", ["2.5%", "2%", "10%"], "(82 − 80) ÷ 80 × 12 ÷ 6 = 5%."),
       ask("A bank that has bought more dollars than it has sold is…", "Long in dollars", ["Short in dollars", "Square", "Hedged"], "Overbought is a long position; oversold is a short position."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Trade rests on confidence in the money that carries it.", differs: "Kauṭilya guards the genuineness of coins. The foreign exchange market sets the price of one currency in another, so the link is a reading." },
+    ],
     reflect: "India runs a managed float. What are the costs and benefits of the RBI stepping in to smooth the rupee?",
     summary: {
       points: [

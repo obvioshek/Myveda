@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Which entry mode gives the most control and needs the most investment?", "Greenfield investment", ["Licensing", "Exporting through agents", "Contract production"], "Building one’s own facility abroad gives full control at the highest cost."),
       ask("A firm has a local manufacturer abroad make goods for it, without investing equity. This is…", "Contract production", ["Joint venture", "Greenfield investment", "Acquisition"], "The firm buys production capacity under contract."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Good ideas can come from any direction, so it pays to stay open to them.", differs: "The verse is a prayer for auspicious thoughts. International business covers trade, investment and operations across borders, so the link is a reading." },
+    ],
     reflect: "Pick an Indian firm that operates abroad. Which entry mode did it use first, and which later?",
     summary: {
       points: [

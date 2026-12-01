@@ -49,7 +49,9 @@ const lessons: Lesson[] = [
       ask("A bank's ad shows a pensioner checking her pension in three taps on the app. Which kind of appeal is it?", "Informational: a demonstration", ["Transformational: an image appeal", "Social channel", "Reminder advertising"], "A demonstration elaborates on what the product does, so it is informational. Transformational appeals work through image, such as who uses the brand."),
       ask("For the pensioner app, which message source is most likely to be trusted?", "A branch manager customers already know", ["The bank's advertising agency", "A source chosen because the firm admires it", "Whoever is cheapest to film"], "Choose the source the audience trusts. A source the firm admires may mean little to pensioners."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 2, adds: "Many voices carry more weight when they share one purpose.", differs: "The hymn prays for concord in an assembly. Effective communication is planned step by step, from target audience and objectives to message, channels and budget, so the link is a reading." },
+    ],
     reflect: "Recall an advertisement that persuaded you. Was its appeal informational or transformational, and who was the source?",
     summary: {
       points: [

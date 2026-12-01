@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Returns of 20% and 0% are equally likely. The expected return is…", "10%", ["20%", "0%", "5%"], "0.5 × 20 + 0.5 × 0 = 10%."),
       ask("Diversification reduces risk most when the assets’ returns are…", "Negatively correlated", ["Perfectly positively correlated", "Identical", "All in one industry"], "When one falls as the other rises, losses offset gains. Perfectly correlated assets give no benefit."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Action taken without weighing possible loss and one's own capacity is reckless.", differs: "The Gītā judges the quality of an action. The risk-return trade-off measures risk, often by standard deviation, and expects a higher return only for bearing more of it, so the link is a reading." },
+    ],
     reflect: "Look at your own savings or a family’s. How diversified are they, and what single event could hurt all of them at once?",
     summary: {
       points: [

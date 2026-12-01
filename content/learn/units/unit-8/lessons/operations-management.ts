@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A unit makes 2,000 units with 500 labour hours. Labour productivity is…", "4 units an hour", ["0.25 units an hour", "2,500 units", "1,500 units"], "2,000 ÷ 500 = 4 units an hour."),
       ask("Building a single custom bridge is an example of…", "Job (project) production", ["Mass production", "Batch production", "Continuous production"], "It is a one-off, customised output."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Every action draws on a place, a doer, tools and effort, and on factors beyond control.", differs: "The Gītā analyses action in general. The transformation process converts inputs into goods and services and adds value at each stage, so the link is a reading." },
+    ],
     reflect: "Describe the transformation process in an organisation you know: what goes in, what happens, what comes out?",
     summary: {
       points: [

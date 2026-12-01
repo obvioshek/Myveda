@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Which is the correct order of steps in standard costing?", "Set the standard, measure actual, compare, find the causes, act", ["Measure actual, set the standard, act, compare", "Compare, set the standard, measure actual, act", "Act, find the causes, compare, set the standard"], "A standard must exist before actual cost can be compared with it, and action follows analysis."),
       ask("Standard cost is the yardstick for…", "The output actually made", ["The output budgeted", "Last year’s output", "The sales target"], "Comparing with a budget for a different output mixes a volume effect into every variance."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Comparing what happened with what was expected, and probing the gap, is an old discipline.", differs: "Kauṭilya checks officials' accounts for fraud. Standard costing sets costs in advance for each unit of output and analyses the variances, so the link is a reading." },
+    ],
     reflect: "Think of a household budget for groceries. Which gap would be a price variance and which a usage variance?",
     summary: {
       points: [

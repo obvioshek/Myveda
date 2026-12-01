@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Which method uses penalties to make its allocations?", "Vogel’s Approximation Method", ["North-West Corner", "Least Cost Method", "Hungarian method"], "VAM’s penalty is the difference between the two lowest costs in a row or column."),
       ask("Total supply is 500 and total demand 450. To balance the problem you…", "Add a dummy destination needing 50", ["Add a dummy source of 50", "Cut each supply by 10%", "Ignore the extra"], "A dummy destination with zero cost absorbs the extra supply."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Right choice depends on clearly knowing what should and should not be done.", differs: "The Gītā describes moral discernment. The transportation problem is a linear programming method for the least-cost shipping plan, so the link is a reading." },
+    ],
     reflect: "Where else, outside freight, could you use the transportation model?",
     summary: {
       points: [

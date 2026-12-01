@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A Pune auto-parts maker has decided to make parts for electric vehicles. It now sets up a new division and moves engineers and budget into it. That second step is…", "An administrative decision", ["A strategic decision", "An operational decision", "An emergent strategy"], "Organising resources and people to carry out a strategy is administrative. The strategic choice was to enter electric-vehicle parts; scheduling shifts would be operational."),
       ask("A factory replaces a worn-out machine with the same model for ₹40 lakh. Is this a strategic decision?", "No: it changes neither direction nor scope", ["Yes: it costs a lot of money", "Yes: it is made by senior managers", "No: only boards make strategic decisions"], "Cost alone does not make a decision strategic. What matters is whether it changes what the organisation does, for whom, and how hard it is to reverse."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Focus on one direction is what makes the other choices possible.", differs: "The Gītā speaks of a steady mind. Strategic decisions are large, long-term commitments of resources that are hard to reverse, so the link is a reading." },
+    ],
     reflect: "Think of a big decision a company you know made recently. Which characteristics of a strategic decision does it show?",
     summary: {
       points: [

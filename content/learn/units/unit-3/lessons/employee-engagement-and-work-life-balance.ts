@@ -78,7 +78,9 @@ const lessons: Lesson[] = [
       ask("An engineer takes client calls at 10 pm and checks mail over dinner. Which strategy deals most directly with this?", "Agree when she is reachable and mute work notifications outside those hours", ["Take on extra tasks so deadlines are met sooner", "Compress the week into longer days without changing the calls", "Skip leisure until the backlog is cleared"], "Setting a boundary on when she is reachable targets the cause. Compressing the week changes the shape of the hours but leaves the late calls in place."),
       ask("A team moves from five 8-hour days to four 10-hour days. What changes?", "The weekly hours stay at 40, and one full day is freed, but the days are longer and more tiring", ["The weekly hours fall to 32", "The weekly hours rise to 50", "Nothing changes, since the total is the same"], "4 × 10 = 5 × 8 = 40 hours, so total hours are unchanged. The gain is a free day and the cost is tiring days, so the option is not \"nothing changes\"."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Lasting effort comes from moderation, not from extremes.", differs: "The Gītā sets a personal discipline for meditation. Work-life balance also depends on the employer's policies, such as flexible hours and leave, so the link is a reading." },
+    ],
     reflect: "Which of the five strategies would give you the most back this month: a plan, dropping time-wasters, delegating, rest or better priorities?",
     summary: {
       points: [

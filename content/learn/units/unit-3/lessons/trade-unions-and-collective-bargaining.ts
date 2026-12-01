@@ -80,7 +80,9 @@ const lessons: Lesson[] = [
       ask("A plant and its union agree that a bonus is paid whenever output rises above an agreed level. Which type is this?", "Productivity bargaining", ["Distributive bargaining", "Composite bargaining", "Concessionary bargaining"], "Pay is tied to gains in output, which defines productivity bargaining. Composite means many issues in one bargain, which is not what the deal is about."),
       ask("Three unions in one factory each claim to speak for the workers, and the employer does not know whom to deal with. Which challenge is this?", "Multiplicity of unions", ["Employer resistance", "Globalisation", "Lack of legal limits"], "Several unions claiming to represent the same workers is multiplicity of unions. Employer resistance would mean the employer avoids talks, which is not the situation described."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Persuasion and fair trade-offs are the oldest means of reaching agreement.", differs: "Kauṭilya's four means serve a ruler dealing with rivals. Collective bargaining is a negotiation between employers and unions, where division and force undermine the relationship, so the link is a reading." },
+    ],
     reflect: "Think of a negotiation you took part in. Was it a fixed sum to share, or could both sides gain?",
     summary: {
       points: [

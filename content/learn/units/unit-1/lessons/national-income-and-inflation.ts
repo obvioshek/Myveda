@@ -79,7 +79,9 @@ const lessons: Lesson[] = [
       ask("A poor monsoon raises food prices, and output falls while prices rise. Which kind of inflation is this most like?", "Cost-push, which can lead to stagflation", ["Demand-pull, from heavy spending", "Disinflation, as the rate slows", "Built-in, from wage expectations"], "A supply shock shifts supply left: prices rise while output falls. Demand-pull would raise prices and output together."),
       ask("Prices rise 25%. By how much does the purchasing power of ₹100 fall?", "By 20%: it now buys what ₹80 did", ["By 25%: it now buys what ₹75 did", "By 125%: it buys nothing", "Not at all, since ₹100 is still ₹100"], "₹100 ÷ 1.25 = ₹80, so purchasing power falls by a fifth. Taking 25% off ₹100 is the common slip: a 25% rise in prices cuts what money buys by 1 − 1 ÷ 1.25, which is 20%."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 3, adds: "A reserve held back in good times can steady supply when scarcity comes.", differs: "Kauṭilya guards against shortage in the ruler's stores. Inflation is a sustained rise in the general price level, with many causes and remedies, so the link is a reading." },
+    ],
     reflect: "What has risen in price most over the last few years in your own life?",
     summary: {
       points: [

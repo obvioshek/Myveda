@@ -47,7 +47,9 @@ const lessons: Lesson[] = [
       ask("A large consumer-goods maker sets display and stocking terms for thousands of kirana stores it does not own. This is…", "An administered VMS", ["A corporate VMS", "A contractual VMS", "A horizontal marketing system"], "The maker coordinates the stores through its size and power, not ownership or contract. A corporate VMS would need it to own the stores."),
       ask("A new snack brand is chosen at the counter by shoppers with little brand loyalty. Which strategy fits best?", "Push, with trade margins and display money for retailers", ["Pull, with heavy advertising to consumers", "Exclusive distribution through one dealer", "A horizontal alliance with a rival snack maker"], "Low loyalty and in-store choice suit push: the retailer's shelf decides the sale. Pull suits brands chosen before the store visit, such as phones."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 3, adds: "Each link in a chain sustains the next, and the whole fails if one stops.", differs: "The Gītā describes an order of nature and sacrifice. Channel systems coordinate independent firms through ownership, contract or the power of one member, so the link is a reading." },
+    ],
     reflect: "Think of a product you buy. Does its maker mainly push it through shops or pull you towards it? What tells you?",
     summary: {
       points: [

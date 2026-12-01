@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("The stage where ideas are piloted with prototypes or small tests is…", "Testing and discovery", ["Idea generation", "Delivery and integration", "Development"], "Ideas are validated before full-scale investment."),
       ask("Which is a limitation of innovation?", "Large investment without guaranteed returns", ["New revenue streams", "Larger market share", "Brand leadership"], "The others are advantages."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "What is hardly visible at first may grow into something vast.", differs: "Uddālaka teaches about the unseen essence of things. Innovation turns an invention or idea into a product, process or business that people adopt, so the link is a reading." },
+    ],
     reflect: "Name an Indian innovation that applied an old invention in a new way.",
     summary: {
       points: [

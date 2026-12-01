@@ -1,5 +1,5 @@
 {
- "textsUsed": "None yet. No classical passage has been checked against this unit's concepts, so its lessons have none.",
+ "textsUsed": "Ṛgveda; Bhagavad Gītā; Kauṭilya's Arthaśāstra (Kangle numbering); Muṇḍaka and Bṛhadāraṇyaka Upaniṣads. Many lessons in this unit have no classical passage, and the links given are readings, not what the texts say about international business or information systems.",
  "chapters": [
   {
    "n": 1,
@@ -26,7 +26,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Openness to ideas from everywhere",
+     "classic": "noble thoughts from every side",
+     "text": [
+      "A Ṛgvedic prayer asks that auspicious and noble thoughts come to us from every side. Openness to good ideas from everywhere is an attitude that international business rewards: firms learn from every market in which they operate instead of looking only inward. The verse is a prayer for blessings, not a view of trade, so the link is a reading."
+     ],
+     "quote": "“Let noble thoughts come to us from every side.” <span class=\"ref\">Ṛgveda 1.89.1</span>"
+    }
+   ]
   },
   {
    "n": 2,
@@ -53,7 +63,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Trade as a source of prosperity",
+     "classic": "the superintendent of trade",
+     "text": [
+      "The Arthaśāstra's superintendent of trade studies the demand, prices and profits of goods produced at home and abroad, arranges their sale, and is told to encourage the import of foreign goods by granting concessions to those who bring them. Trade between lands is treated as a source of prosperity to be managed with knowledge. Classical trade theories explain why trade benefits both countries, an argument Kauṭilya does not make, so the link is a reading."
+     ],
+     "quote": "“The superintendent of trade should encourage the import of foreign goods by granting concessions to those who bring them.” <span class=\"ref\">Arthaśāstra 2.16; imports at 2.16.11</span>"
+    }
+   ]
   },
   {
    "n": 3,
@@ -107,7 +127,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Incentives to attract investors",
+     "classic": "tax remission for settlers",
+     "text": [
+      "When the Arthaśāstra describes settling new territory, it tells the ruler to grant settlers remission of taxes, either from the start of settlement or as they arrive, so that people and enterprise are drawn to new lands. Incentives to attract productive newcomers resemble the tax concessions that states now offer to foreign investors. Kauṭilya's settlers are people moving into the king's own territory, not foreign firms investing capital, so the link is a reading."
+     ],
+     "quote": "“Settlers of new territory are to be granted remission of taxes, from the start or as they arrive.” <span class=\"ref\">Arthaśāstra 2.1.15 and 2.1.17–18</span>"
+    }
+   ]
   },
   {
    "n": 5,
@@ -134,7 +164,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Declaration and permits",
+     "classic": "the toll-house and passes",
+     "text": [
+      "The Arthaśāstra places a toll-house at the city gate, where traders must declare the quantity and price of their goods before they are assessed and allowed in. A separate superintendent issues sealed passes, without which no one may enter or leave the country. Declaration, assessment and permits were the documentation of their time. Kauṭilya describes one kingdom's gate and frontier, so the link is a reading."
+     ],
+     "quote": "“At the toll-house by the city gate, traders must declare the quantity and price of their goods.” <span class=\"ref\">Arthaśāstra 2.21.7; passes at 2.34</span>"
+    }
+   ]
   },
   {
    "n": 6,
@@ -161,7 +201,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Rules that protect the weak",
+     "classic": "the law of the fishes",
+     "text": [
+      "The Arthaśāstra warns that without the rule of law, the law of the fishes (mātsyanyāya) prevails: the strong devour the weak. Only an ordered system protects the weaker party. The WTO's agreements and its procedure for settling disputes aim to keep world trade under rules rather than power. Kauṭilya speaks of punishment within one kingdom, not of agreements among states, so the link is a reading."
+     ],
+     "quote": "“Without the rule of law, the law of the fishes prevails: the strong devour the weak.” <span class=\"ref\">Arthaśāstra 1.4.13–14</span>"
+    }
+   ]
   },
   {
    "n": 7,
@@ -188,7 +238,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Pooled support for members in need",
+     "classic": "the giver's wealth does not waste",
+     "text": [
+      "A Ṛgvedic hymn praises generous giving, observing that the wealth of one who gives does not waste away, while one who refuses help finds no friend. The IMF pools the resources of many nations so that help is available to a member in difficulty, which is a principle of shared support. The hymn speaks of personal generosity and does not discuss international lending, so the link is a thematic reading only."
+     ],
+     "quote": "“The wealth of one who gives does not waste away, while one who refuses help finds no friend.” <span class=\"ref\">Ṛgveda 10.117.1</span>"
+    }
+   ]
   },
   {
    "n": 8,
@@ -215,7 +275,26 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Information gathered and checked",
+     "classic": "informants and envoys",
+     "text": [
+      "The Arthaśāstra sets up a network of informants, some fixed in place and some roving, whose reports are checked against one another before the ruler acts on them; it also describes envoys who gather and carry information between states. Information was gathered systematically, verified and directed to the decision-maker, which is the purpose of a management information system. Kauṭilya's network is one of espionage, so the link is a reading."
+     ],
+     "quote": "<span class=\"ref\">Arthaśāstra 1.11–12; envoys at 1.16</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Tools and the judgement behind them",
+     "classic": "the field and its knower",
+     "text": [
+      "In the Gītā, Kṛṣṇa distinguishes the field (kṣetra), the body and everything that can be known and acted upon, from the knower of the field (kṣetrajña), the awareness that understands it. Data and algorithms belong to the field; judgement about their meaning and right use belongs to the knower. The Gītā is describing the self and the body, not artificial intelligence, so the link is a thematic reading only."
+     ],
+     "quote": "“The body and all that can be known is the field; the one who knows it is the knower of the field.” <span class=\"ref\">Bhagavad Gītā 13.1–2 (13.2–3 in editions that count Arjuna's question)</span>"
+    }
+   ]
   },
   {
    "n": 9,
@@ -247,7 +326,26 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Levels of knowledge",
+     "classic": "lower and higher knowledge",
+     "text": [
+      "The Muṇḍaka Upaniṣad distinguishes two kinds of knowledge: the lower, which includes the Vedas and the sciences of phonetics, ritual, grammar, etymology, metre and astronomy, and the higher, by which the imperishable is known. Organisations face a similar ladder: stored facts and techniques are valuable, but their purpose is understanding that guides action. The Upaniṣad's higher knowledge is spiritual, not organisational, so the link is a reading."
+     ],
+     "quote": "“Two kinds of knowledge are to be known: the lower, which includes the Vedas and the sciences, and the higher, by which the imperishable is known.” <span class=\"ref\">Muṇḍaka Upaniṣad 1.1.4–5</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Change as a guided journey",
+     "classic": "from darkness to light",
+     "text": [
+      "The Bṛhadāraṇyaka Upaniṣad contains the well-known prayer: lead me from the unreal to the real, from darkness to light, from death to immortality. Technological change can be seen as a journey of a similar shape, from the unfamiliar towards something better understood. The prayer asks for spiritual liberation, not for new technology, so the link is a reading."
+     ],
+     "quote": "“Lead me from the unreal to the real, from darkness to light, from death to immortality.” <span class=\"ref\">Bṛhadāraṇyaka Upaniṣad 1.3.28</span>"
+    }
+   ]
   }
  ]
 }

@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A hospital wants to analyse its doctors' jobs, which involve a lot of diagnosis and judgement. Which method is weakest on its own here?", "Direct observation", ["Interview method", "Critical incident technique", "Work diaries kept by the doctors"], "Observation suits routine or physical work and misses thinking work, such as diagnosis. Interviews can be inflated, but they can still capture the reasoning behind the job."),
       ask("An analyst finds that an operator's costliest mistakes happen at shift change. Which use of job analysis does this most directly support?", "Setting performance standards and training for the handover", ["Choosing the company logo", "Fixing the interest rate on loans", "Writing the annual report"], "Job analysis supports performance standards, training and selection. The other options have nothing to do with what the job involves."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 4, adds: "Work can be entrusted well only when what it needs is known.", differs: "The couplet judges a person against a task. Job analysis is a systematic study of the job itself, by observation, interviews and records, so the link is a reading." },
+    ],
     reflect: "If someone analysed your current role, what would surprise them?",
     summary: {
       points: [
@@ -78,7 +80,9 @@ const lessons: Lesson[] = [
       ask("A bank writes \"stays calm under pressure from a long queue\" for a counter supervisor. Where does this line belong?", "The job specification", ["The job description", "The performance appraisal", "The job evaluation"], "It describes a quality the person needs, so it is part of the specification. The rush of a long queue is a working condition, but calmness is a trait of the person."),
       ask("A data-entry job's specification asks for a postgraduate degree, though no duty needs one. What is the main problem?", "It shrinks the pool and shuts out people who could do the job", ["It makes the job description too short", "It breaks the rule that descriptions come first", "It turns the specification into a job evaluation"], "An inflated specification screens out capable people and narrows the pool. Each line of the specification should be traced to a duty in the description."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 5, adds: "Stating the qualities a role needs before filling it is an old practice.", differs: "Kauṭilya lists virtues for a minister of state. A job description and specification are documents drawn from job analysis for any post, so the link is a reading." },
+    ],
     reflect: "Write one line of a job description and one of a job specification for a role you know.",
     summary: {
       points: [

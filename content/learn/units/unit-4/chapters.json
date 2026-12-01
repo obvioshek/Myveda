@@ -1,5 +1,5 @@
 {
- "textsUsed": "Kauṭilya’s Arthaśāstra (Kangle numbering); Tirukkuṟaḷ (couplet numbers); Īśa Upaniṣad. Only passages already checked elsewhere on this site are used in this unit, so most lessons have no classical passage.",
+ "textsUsed": "Kauṭilya’s Arthaśāstra (Kangle numbering); Tirukkuṟaḷ (couplet numbers); Īśa Upaniṣad. Many lessons in this unit have no classical passage, and most of the links given are readings, not what the texts say about accounting or finance.",
  "chapters": [
   {
    "n": 1,
@@ -115,7 +115,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Recording under agreed heads",
+     "classic": "heads of income and expenditure",
+     "text": [
+      "The Arthaśāstra organises state finance under fixed heads of income (āya) and of expenditure (vyaya), and has the collector-general prepare the accounts under them. Accounting standards rest on a similar idea: when every firm records the same item in the same agreed way, accounts can be compared and trusted. Kauṭilya prescribes heads for one state's accounts, not common rules for many reporting entities, so the link is a reading."
+     ],
+     "quote": "“The collector-general prepares the accounts under the heads of income and of expenditure.” <span class=\"ref\">Arthaśāstra 2.6.1–11</span>"
+    }
+   ]
   },
   {
    "n": 4,
@@ -162,7 +172,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Inflow covering outflow",
+     "classic": "income and outflow",
+     "text": [
+      "The Tirukkuṟaḷ observes that even a small income does no harm if the outflow does not exceed the inflow. Liquidity ratios ask a narrower form of the same question: do the assets that will soon turn into cash cover the obligations that will soon fall due? Valluvar speaks of income and spending in general, not of current assets and liabilities at a date, so the link is a reading."
+     ],
+     "quote": "“Even a small income does no harm, if the outflow does not exceed the inflow.” <span class=\"ref\">Tirukkuṟaḷ 478</span>"
+    }
+   ]
   },
   {
    "n": 5,
@@ -253,7 +273,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Price as cost plus a known margin",
+     "classic": "the trader's margin",
+     "text": [
+      "The Arthaśāstra fixes the trader's margin over cost at about five per cent on local goods and ten per cent on foreign goods, and treats anything above as unfair gain. A cost sheet works in the same order: it builds up the total cost and then adds a margin to reach the selling price. Kauṭilya's rule protects buyers from overcharging and does not set out how cost is built up stage by stage, so the link is a reading."
+     ],
+     "quote": "“The trader's margin over cost is about five per cent on local goods and ten per cent on foreign goods; anything above is unfair gain.” <span class=\"ref\">Arthaśāstra 4.2.28–29</span>"
+    }
+   ]
   },
   {
    "n": 8,
@@ -381,7 +411,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Comparing actuals with standards",
+     "classic": "the accounts office",
+     "text": [
+      "The Arthaśāstra describes an accounts office that checks reported receipts and expenditure against what was expected, and lists some forty ways in which officials may embezzle revenue. Standard costing follows a similar discipline: actual costs are compared with standards, and the gaps, or variances, are probed for their causes. Kauṭilya's aim is to detect dishonesty in the revenue, not to set cost standards for production, so the link is a reading."
+     ],
+     "quote": "“The accounts office checks reported receipts and expenditure against what was expected.” <span class=\"ref\">Arthaśāstra 2.7; the forty ways of embezzlement at 2.8.20</span>"
+    }
+   ]
   },
   {
    "n": 12,
@@ -408,7 +448,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Spending planned against means",
+     "classic": "giving within one's measure",
+     "text": [
+      "The Tirukkuṟaḷ advises giving within the measure of one's means, and calls this the way to guard wealth. A budget gives that measure a practical form: spending is planned against what can be afforded, and budgetary control checks results against the plan. The couplet speaks of a person's giving, not of an organisation's plans in figures, so the link is a reading."
+     ],
+     "quote": "“Give within the measure of your means; that is the way to guard wealth.” <span class=\"ref\">Tirukkuṟaḷ 477</span>"
+    }
+   ]
   },
   {
    "n": 13,
@@ -444,6 +494,15 @@
       "The Īśa Upaniṣad opens by saying that all of this is pervaded by the divine, and advises enjoying through renunciation, without coveting anyone’s wealth. A financial manager handles money that belongs to others. The text speaks of wealth in general and not of a firm’s funds, so the link to stewardship of other people’s money is a reading."
      ],
      "quote": "<span lang=\"sa\" class=\"og\">ईशावास्यमिदं सर्वम् … मा गृधः कस्य स्विद्धनम् ।</span> <i lang=\"sa-Latn\">īśāvāsyam idaṃ sarvam… mā gṛdhaḥ kasya svid dhanam.</i> <span class=\"ref\">Īśa Upaniṣad 1</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Finance first",
+     "classic": "all undertakings depend on the treasury",
+     "text": [
+      "The Arthaśāstra opens its treatment of revenue with a plain principle: all undertakings depend on the treasury, so the treasury must be attended to first. Financial management starts from the same recognition, that no plan can be carried out without funds raised and used well. Kauṭilya speaks of a state's treasury and does not discuss objectives such as profit or wealth maximisation, so the link is a reading."
+     ],
+     "quote": "“All undertakings depend on the treasury; therefore attention should first be given to the treasury.” <span class=\"ref\">Arthaśāstra 2.8.1–2</span>"
     }
    ]
   },
@@ -499,7 +558,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "documented",
+     "modern": "The price of money rises with risk",
+     "classic": "the just rate of interest",
+     "text": [
+      "The Arthaśāstra names a just rate of interest, one and a quarter per cent per month on a hundred, and allows higher rates for riskier ventures, such as trade through forests or by sea. It thus treats money as having a price that rises with risk, which is the idea behind the cost of capital and the risk premium within it. The verse sets lending rates in a market for loans; it does not combine the costs of debt and equity as a firm's cost of capital does."
+     ],
+     "quote": "“One and a quarter per cent per month on a hundred is a just rate of interest; riskier ventures, such as trade through forests or by sea, carry higher rates.” <span class=\"ref\">Arthaśāstra 3.11.1</span>"
+    }
+   ]
   },
   {
    "n": 16,
@@ -535,6 +604,15 @@
       "Kauṭilya assumes that officials who handle funds will find it hard not to take some, and prescribes audits, rotation of posts and an accounts office. Agency cost theory makes the same assumption about managers, and holds that fixed debt payments discipline them. The text is about the king’s officials, not company managers, so the link to capital structure is a reading."
      ],
      "quote": "<span class=\"ref\">Arthaśāstra 2.9 (conduct and embezzlement by officials)</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Risk to the capital base",
+     "classic": "capital put at risk",
+     "text": [
+      "There is no close classical parallel to leverage itself. As a broad thematic link only, the Tirukkuṟaḷ cautions that the wise do not undertake work that puts their capital at risk for the sake of hoped-for gain. Leverage calls for the same caution, since debt magnifies both gains and the risk to the owners' base. The couplet does not discuss borrowing or the mix of debt and equity, so the link is a reading."
+     ],
+     "quote": "“The wise do not undertake work that puts their capital at risk for the sake of hoped-for gain.” <span class=\"ref\">Tirukkuṟaḷ 463</span>"
     }
    ]
   }

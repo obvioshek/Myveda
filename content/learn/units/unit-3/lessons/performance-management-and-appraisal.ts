@@ -49,7 +49,9 @@ const lessons: Lesson[] = [
       ask("A department files a private yearly report on each officer, and the officer sees it only if an adverse entry is made. Which method is this?", "Confidential report", ["Ranking", "Forced choice", "Field review"], "Secret reports with feedback only for adverse entries are the classic confidential report. A field review is done by an outsider, but it is not secret in this way."),
       ask("A manager compares each of 6 clerks with every other clerk, one pair at a time. How many comparisons must she make?", "15", ["30", "12", "36"], "N × (N − 1) ÷ 2 = 6 × 5 ÷ 2 = 15. The figure 30 is 6 × 5 without halving, which counts each pair twice."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 2, adds: "Oversight works when it is regular and systematic, not occasional.", differs: "Kauṭilya's main concern is officials who misuse the king's revenue. Appraisal methods such as ranking, rating scales and checklists judge each employee's work against standards, so the link is a reading." },
+    ],
     reflect: "Which weakness of the graphic rating scale have you seen in a rating you received or gave?",
     summary: {
       points: [

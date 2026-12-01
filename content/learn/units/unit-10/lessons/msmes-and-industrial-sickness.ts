@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Small units that supply parts to larger industries are…", "Ancillary industries", ["Service industries", "Cottage industries only", "Drone units"], "They traditionally sell most of their output to parent units."),
       ask("The current MSME registration that replaced Udyog Aadhaar is…", "Udyam Registration", ["IEC", "GSTIN only", "ZED"], "Udyam Registration began in 2020."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Opportunities do not come to those who only wait for them.", differs: "The verse is general advice on effort. MSMEs are defined by limits on investment and turnover and supported through specific schemes, so the link is a reading." },
+    ],
     reflect: "Why might a growing small firm hesitate to cross into the next size category?",
     summary: {
       points: [
@@ -47,7 +49,9 @@ const lessons: Lesson[] = [
       ask("Diversion of funds and disputes between partners are which cause of sickness?", "Management", ["External", "Market", "Technological"], "They arise inside the firm’s management."),
       ask("The body that handled sick-industry revival until it was abolished in 2016 was…", "BIFR", ["SIDBI", "NABARD", "KVIC"], "The Board for Industrial and Financial Reconstruction."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Recovery begins with taking responsibility oneself.", differs: "The Gītā speaks of a person mastering the self. Industrial sickness is diagnosed from financial warning signs and treated through rehabilitation, so the link is a reading." },
+    ],
     reflect: "Which cause of sickness is most within a small owner’s control, and what early warning would you watch?",
     summary: {
       points: [

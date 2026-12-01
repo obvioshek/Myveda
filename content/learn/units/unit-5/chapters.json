@@ -1,5 +1,5 @@
 {
- "textsUsed": "None yet. No classical passage has been checked against this unit's concepts, so its lessons have none.",
+ "textsUsed": "Bhagavad Gītā; Tirukkuṟaḷ (couplet numbers); Kauṭilya's Arthaśāstra (Kangle numbering); Ṛgveda. Many lessons in this unit have no classical passage, and the links given are readings, not what the texts say about finance.",
  "chapters": [
   {
    "n": 1,
@@ -26,7 +26,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Time wears value away",
+     "classic": "'I am Time'",
+     "text": [
+      "In the Gītā's vision of the cosmic form, Kṛṣṇa declares, 'I am Time', the mighty force that wears all things away. Finance gives one narrow part of that idea a number: money received later is worth less today, because of waiting, uncertainty and lost opportunity. The verse speaks of Time as the power that brings all things to an end, not of interest or discounting, so the link is a reading."
+     ],
+     "quote": "“I am Time, the mighty force that wears all things away.” <span class=\"ref\">Bhagavad Gītā 11.32</span>"
+    }
+   ]
   },
   {
    "n": 2,
@@ -80,7 +90,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Asking what could go wrong",
+     "classic": "action without regard to consequence",
+     "text": [
+      "The Gītā calls tāmasic the action begun out of delusion, without regard to consequences, loss, harm to others or one's own capacity. Risk analysis is the opposite habit: before investing, it asks what could go wrong and whether the investor can bear it, and it weighs the expected return against that risk. The verse classifies actions by their moral quality and does not measure risk, so the link is a reading."
+     ],
+     "quote": "“Action begun out of delusion, without regard to consequences, loss, harm to others or one's own capacity, is called tāmasic.” <span class=\"ref\">Bhagavad Gītā 18.25</span>"
+    }
+   ]
   },
   {
    "n": 4,
@@ -107,7 +127,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Weighing outflows against inflows",
+     "classic": "loss, gain and what remains",
+     "text": [
+      "The Tirukkuṟaḷ advises weighing what will be lost, what will be gained and what will finally remain before undertaking a task. Net present value applies that weighing to an investment: it sets the present value of the inflows against the outlay and accepts the project only when something remains. Valluvar does not discount future sums for time, which is what separates NPV from a simple tally, so the link is a reading."
+     ],
+     "quote": "“Weigh what will be lost, what will be gained and what will finally remain, and then act.” <span class=\"ref\">Tirukkuṟaḷ 461</span>"
+    }
+   ]
   },
   {
    "n": 5,
@@ -134,7 +164,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Sharing the surplus",
+     "classic": "one who eats alone",
+     "text": [
+      "The Ṛgveda's hymn on generosity says that one who eats alone is alone in guilt: wealth kept wholly to oneself, when others have a rightful share, is a fault. A dividend is the way a company shares its surplus with those who provided its capital. The hymn praises giving to those in need, while shareholders receive dividends as owners, so the link is a reading."
+     ],
+     "quote": "“One who eats alone is alone in guilt.” <span class=\"ref\">Ṛgveda 10.117.6</span>"
+    }
+   ]
   },
   {
    "n": 6,
@@ -161,7 +201,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Wealth that keeps circulating",
+     "classic": "riches turn like wheels",
+     "text": [
+      "The Ṛgveda's hymn on generosity says that riches turn like the wheels of a chariot, coming now to one and now to another. Working capital is a kind of circulation within a business: cash becomes stock, stock becomes debtors and debtors become cash again, and the cycle must keep turning. The hymn uses the image to urge generosity, so the link is a reading."
+     ],
+     "quote": "“Riches turn like the wheels of a chariot, coming now to one and now to another.” <span class=\"ref\">Ṛgveda 10.117.5</span>"
+    }
+   ]
   },
   {
    "n": 7,
@@ -188,7 +238,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Controlling what one can",
+     "classic": "the right to action, not its fruits",
+     "text": [
+      "No classical text describes derivatives, and this pairing is a broad thematic reflection only. The Gītā teaches that one's right is to the action, never to its fruits. A hedger acts on a similar insight: one controls one's own position, not the market price, so a forward or futures contract fixes what can be fixed and accepts the rest. The Gītā is teaching action without attachment to results, not risk management, so the link is a reading."
+     ],
+     "quote": "“Your right is to the action alone, never to its fruits.” <span class=\"ref\">Bhagavad Gītā 2.47</span>"
+    }
+   ]
   },
   {
    "n": 8,
@@ -215,7 +275,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Terms of combination",
+     "classic": "treaties between states",
+     "text": [
+      "The seventh book of the Arthaśāstra analyses how states combine through treaties (sandhi) of different kinds and on different terms. It weighs what each side gains and gives up, and when an alliance helps or harms the weaker partner. The same questions, about terms, gains and relative strength, bear on whether a merger creates value. Kauṭilya is writing about alliances between states, not the combination of firms, so the link is a reading."
+     ],
+     "quote": "<span class=\"ref\">Arthaśāstra 7.3, 7.6 and 7.9–12</span>"
+    }
+   ]
   },
   {
    "n": 9,
@@ -242,7 +312,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Trust in the medium of exchange",
+     "classic": "the testing of coins",
+     "text": [
+      "The Arthaśāstra assigns officials to manage the minting of coins and to test coins for genuineness, so that trade rests on trusted money. Every foreign exchange transaction also depends on confidence in the currencies being exchanged. Kauṭilya is concerned with the soundness of one state's coinage, not with rates between currencies, so the link is a reading."
+     ],
+     "quote": "“Officials are to manage the minting of coins and test them for genuineness.” <span class=\"ref\">Arthaśāstra 2.12.24–25</span>"
+    }
+   ]
   }
  ]
 }

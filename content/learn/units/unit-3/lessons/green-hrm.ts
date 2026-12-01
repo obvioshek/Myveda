@@ -110,7 +110,9 @@ const lessons: Lesson[] = [
       ask("A call centre moves its staff to work from home two days a week but keeps every office floor lit and cooled. What can be said of its green effect?", "Travel falls, but the net effect is unclear, since energy use may only move to homes", ["It surely lowers emissions, because staff travel less", "It has no environmental effect, because the work is unchanged", "It counts as a result KPI, because trips are fewer"], "Flexible work cuts commuting, but the office still uses power and homes use more, so the net effect must be measured. 'Surely lowers' is the tempting claim; energy use can shift rather than fall."),
       ask("A campus used 4,000,000 kWh with 2,000 employees in year 1, and 4,500,000 kWh with 2,500 employees in year 2. What do the figures show?", "Use per employee fell from 2,000 to 1,800 kWh, but the total rose", ["Use per employee rose, because the total rose", "Use per employee stayed at 2,000 kWh", "Both the total and the use per employee fell"], "4,500,000 ÷ 2,500 = 1,800 kWh, down from 4,000,000 ÷ 2,000 = 2,000. The total still rose by 12.5%. Dividing year 2's total by year 1's headcount gives 2,250, the mistake behind the first option."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Care for the environment becomes a duty when the Earth is seen as kin.", differs: "The hymn expresses reverence for the Earth. Green HRM builds environmental aims into HR practices and measures them, so the link is a reading." },
+    ],
     reflect: "Pick one green practice at your workplace. Which activity, behaviour and result measure would you use for it?",
     summary: {
       points: [

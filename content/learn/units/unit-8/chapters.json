@@ -1,5 +1,5 @@
 {
- "textsUsed": "None yet. No classical passage has been checked against this unit's concepts, so its lessons have none.",
+ "textsUsed": "Bhagavad Gītā; Yoga Sūtras of Patañjali; Kauṭilya's Arthaśāstra (Kangle numbering); Praśna and Chāndogya Upaniṣads. Many lessons in this unit have no classical passage, and the links given are readings, not what the texts say about statistics or operations.",
  "chapters": [
   {
    "n": 1,
@@ -107,7 +107,26 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Preparing before asking",
+     "classic": "six seekers, six questions",
+     "text": [
+      "The Praśna Upaniṣad is built around questions. Six seekers come to the sage Pippalāda, who first asks them to stay with him for a year in discipline; then each asks one clear, focused question, and the teaching unfolds question by question. Collecting primary data calls for similar habits: preparation first, then questions framed one at a time. The text is about spiritual inquiry, not about gathering data, so the link is a thematic reading only."
+     ],
+     "quote": "“Stay with me for a year in discipline, and then put your questions.” <span class=\"ref\">Praśna Upaniṣad 1.1–2</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "A part that reveals the whole",
+     "classic": "one lump of clay",
+     "text": [
+      "In the Chāndogya Upaniṣad, the teacher Uddālaka tells his son that by knowing a single lump of clay, all things made of clay are known, since they differ only in name and form. The point is philosophical, but it captures why a sample can work: when units share the same nature, a small part can show the character of the whole. The passage says nothing about randomness or sample size, on which sampling depends, so the link is a reading."
+     ],
+     "quote": "“By knowing a single lump of clay, all things made of clay are known; they differ only in name and form.” <span class=\"ref\">Chāndogya Upaniṣad 6.1.4</span>"
+    }
+   ]
   },
   {
    "n": 5,
@@ -178,7 +197,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "The inputs to any action",
+     "classic": "the five factors",
+     "text": [
+      "The Gītā names five factors in the accomplishment of any action: the seat of action, the doer, the various instruments, the many kinds of effort, and a fifth, unseen factor beyond human control. An operations system brings together similar inputs, facilities, people, equipment and processes, and still faces uncertainty that no plan removes. The Gītā lists them in a teaching about action and the self, not about production, so the link is a reading."
+     ],
+     "quote": "“The seat of action, the doer, the various instruments, the many kinds of effort and, fifth, the unseen factor.” <span class=\"ref\">Bhagavad Gītā 18.14; the five factors are introduced at 18.13</span>"
+    }
+   ]
   },
   {
    "n": 8,
@@ -200,7 +229,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Planning where everything goes",
+     "classic": "laying out the city",
+     "text": [
+      "The Arthaśāstra gives detailed rules for building a fortified city: choosing the site, then setting the royal roads, gates, palace, residential quarters, workshops, shops, storehouse, treasury and accounts office in planned positions. Location and layout were treated as deliberate decisions that shaped how the whole city worked, as facility layout does for a plant. Kauṭilya plans a city for defence and government, not a flow of production, so the link is a reading."
+     ],
+     "quote": "<span class=\"ref\">Arthaśāstra 2.3; layout of the city at 2.4</span>"
+    }
+   ]
   },
   {
    "n": 9,
@@ -227,7 +266,26 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Parts managed as one whole",
+     "classic": "the seven constituents",
+     "text": [
+      "The Arthaśāstra describes the state as made up of seven constituents (prakṛti): the ruler, the ministers, the territory and people, the fort, the treasury, the army and the ally. Later scholars call this the seven-limbed (saptāṅga) theory, a label the text itself does not use. Each constituent depends on the others, and weakness in one affects the whole, much as each module of an ERP system draws on and feeds the others. Kauṭilya describes a state, not an information system, so the link is a thematic reading only."
+     ],
+     "quote": "“The ruler, the ministers, the territory and people, the fort, the treasury, the army and the ally are the constituents of the state.” <span class=\"ref\">Arthaśāstra 6.1.1</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "A timetable for a heavy load",
+     "classic": "the king's sixteen periods",
+     "text": [
+      "The Arthaśāstra divides the king's day and night into eight parts each, sixteen periods in all, and assigns duties to each: hearing reports on income and expenditure, meeting citizens, consulting ministers, inspecting the army, rest and reflection. It is a detailed timetable for the most demanding role in the state. Scheduling and loading do something similar for a plant, but Kauṭilya schedules one person's time, not many jobs on shared machines, so the link is a reading."
+     ],
+     "quote": "“The king's day and night are each divided into eight parts, and each part has its own duties.” <span class=\"ref\">Arthaśāstra 1.19.6 onwards</span>"
+    }
+   ]
   },
   {
    "n": 10,
@@ -254,7 +312,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Continuous improvement",
+     "classic": "long, unbroken practice",
+     "text": [
+      "The Yoga Sūtra teaches that practice becomes firmly established only when it is pursued for a long time, without interruption, and with care. The Gītā adds that on this path no effort is lost. Kaizen builds quality in a similar way, through sustained, small and continuous improvements in which every step counts. Both texts speak of spiritual discipline, not of production quality, so the link is a reading."
+     ],
+     "quote": "“Practice becomes firmly established when it is pursued for a long time, without interruption, and with care.” <span class=\"ref\">Yoga Sūtra 1.14; Bhagavad Gītā 2.40</span>"
+    }
+   ]
   },
   {
    "n": 11,
@@ -276,7 +344,17 @@
     }
    ],
    "lensNote": null,
-   "pairings": []
+   "pairings": [
+    {
+     "kind": "view",
+     "modern": "Choosing the right action within limits",
+     "classic": "clear understanding",
+     "text": [
+      "The Gītā describes clear (sāttvic) understanding as the faculty that knows what should be done and what should not, what is to be feared and what is not, and what binds and what frees. Operations research pursues a narrow kind of that clarity: the transportation problem finds the allocation of supplies to destinations that meets every limit at the least cost. The verse concerns moral and spiritual discernment, not optimisation, so the link is a reading."
+     ],
+     "quote": "“Clear understanding knows what should be done and what should not, what is to be feared and what is not, and what binds and what frees.” <span class=\"ref\">Bhagavad Gītā 18.30</span>"
+    }
+   ]
   },
   {
    "n": 12,

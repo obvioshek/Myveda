@@ -78,7 +78,9 @@ const lessons: Lesson[] = [
       ask("A firm launches a new gadget that few rivals can copy soon, and some buyers will pay a lot to own it first. Which launch strategy fits?", "Market skimming", ["Market penetration", "Everyday low pricing", "Customary pricing"], "Skimming suits innovative products, buyers willing to pay, and few competitors able to enter quickly. Penetration suits price-sensitive markets where costs fall with volume."),
       ask("A brand prices permanently above its nearest rivals to signal quality. Is that skimming?", "No; it is premium pricing, because the price is not meant to come down", ["Yes; any high price is skimming", "No; it is penetration pricing", "Yes; because it targets early adopters"], "A skimming price starts high and is lowered over time. A premium price stays above rivals for good."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Price as cost plus a known margin is an old rule.", differs: "Kauṭilya's margin is fixed by the state to protect buyers. A firm chooses its own pricing strategy, from cost, value or competition, and may change it over time." },
+    ],
     reflect: "Find an odd price like ₹99 or a bundle offer you have seen. Which strategy is it, and did it work on you?",
     summary: {
       points: [

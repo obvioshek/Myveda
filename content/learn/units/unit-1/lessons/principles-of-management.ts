@@ -18,7 +18,9 @@ const principles: Lesson[] = [
       ask("A fest committee sells all 2,000 tickets it planned, but spends ₹6 lakh against a budget of ₹4 lakh. It was…", "Effective but not efficient", ["Efficient but not effective", "Both effective and efficient", "Neither effective nor efficient"], "It reached its goal, so it was effective. It overspent by 50%, so it was not efficient. \"Efficient but not effective\" describes the opposite case: money saved, goal missed."),
       ask("A method works well in a Pune auto-parts plant. What does management's universality say about copying it to a hospital?", "The principles apply widely, but the method must be adapted", ["The method will work unchanged, since management is universal", "Management principles do not apply to hospitals", "Only the hospital's top managers can use it"], "Universal means the principles apply to every kind of organisation, not that a method can be copied unchanged. Management is an inexact science: its principles are guides that depend on people and circumstances."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 8, adds: "Energy reaches a goal only when something directs and holds it.", differs: "The Upaniṣad speaks of the self and its senses. Management is a social process of getting work done through others, so the link is a reading." },
+    ],
     reflect: "Think of a group you belong to. Is it more effective or more efficient, and what would improve the weaker one?",
     summary: {
       points: [

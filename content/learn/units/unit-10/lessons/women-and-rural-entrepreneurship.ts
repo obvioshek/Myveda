@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Gender stereotypes and restricted mobility are…", "Social barriers", ["Financial barriers", "Business constraints", "Legal requirements only"], "They come from social attitudes."),
       ask("Falguni Nayar founded…", "Nykaa", ["Biocon", "VLCC", "LimeRoad"], "Biocon was founded by Kiran Mazumdar-Shaw; VLCC by Vandana Luthra."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Women speaking with confidence in public life are part of the oldest record.", differs: "The texts concern a queen's claim and a scholar's debate. Women's entrepreneurship concerns women who start and run enterprises, and the barriers and support they meet, so the link is a reading." },
+    ],
     reflect: "Which barrier for women entrepreneurs do you think is hardest to remove, and why?",
     summary: {
       points: [
@@ -75,7 +77,9 @@ const lessons: Lesson[] = [
       ask("A scheme for cluster-based regeneration of traditional industries like khadi and coir is…", "SFURTI", ["ASPIRE", "CGTMSE", "MUDRA"], "Scheme of Fund for Regeneration of Traditional Industries."),
       ask("Which option relates most directly to training for a developmental strategy of rural entrepreneurship?", "Skill enhancement", ["Construction of modern infrastructure", "Credit assistance", "Integrating government efforts"], "Training builds skills; the others are separate supports."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Agriculture sustains all other work.", differs: "Valluvar praises the farmer's work. Rural entrepreneurship starts enterprises in villages, often beyond farming, in crafts, processing and services, so the link is a reading." },
+    ],
     reflect: "What rural enterprise could work in a village you know, and what would stop it?",
     summary: {
       points: [

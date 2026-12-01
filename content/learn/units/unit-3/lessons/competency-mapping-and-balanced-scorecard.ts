@@ -109,7 +109,9 @@ const lessons: Lesson[] = [
       ask("A firm measures how many customers return within a month. Under which perspective does this measure belong?", "Customer", ["Learning and growth", "Internal business process", "Financial"], "Customer retention and repeat custom belong to the Customer perspective. Learning and growth covers employee skills, training and culture."),
       ask("A manager says the scorecard is an HR tool with a fifth perspective called Human Resource. How should you judge this?", "Wrong: it is a general framework with four perspectives, and people measures sit under them", ["Right: HR is a fifth perspective, added to the original four", "Right: it was designed to evaluate HR departments only", "Wrong: it has no people measures at all"], "The scorecard serves the whole organisation and has exactly four perspectives. The HR-specific adaptation is the separate HR scorecard (Becker, Huselid and Ulrich)."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Goals that depend on each other should be pursued together, not one at a time.", differs: "Kauṭilya balances the aims of a person's life. The balanced scorecard is a performance-measurement system with four perspectives, so the link is a reading." },
+    ],
     reflect: "Choose one people measure for each of the four perspectives in an organisation you know. Which is easiest to measure, and which matters most?",
     summary: {
       points: [

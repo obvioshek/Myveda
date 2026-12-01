@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A plant head has to announce a new safety rule that applies to the whole shift. Which pattern suits it, and what does it need?", "One-to-many, with clarity and confidence", ["One-to-one, with trust and privacy", "Many-to-one, with active listening", "Many-to-many, with open discussion"], "A rule for everyone is best given one-to-many, so all hear the same words. One-to-one suits coaching or criticism, not a shared announcement."),
       ask("A bank clerk is curt with customers after being snapped at by the manager. The customers grow sharper, and so does the clerk. What is the quickest way for the clerk to break the loop?", "Change their own response first", ["Wait for the customers to calm down", "Complain about the manager to customers", "Switch to a many-to-many pattern"], "Reciprocal influence means each side shapes the other, and your own response is the half you control. Waiting for the other side to soften first is what keeps the loop going."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 5, adds: "A response to another person can be chosen rather than left to habit.", differs: "Patañjali aims at a calm mind. The study of interpersonal behaviour looks at how people relate and communicate at work, so the link is a reading." },
+    ],
     reflect: "Think of a recent exchange that went badly. What did you do that shaped the other person's next move?",
     summary: {
       points: [

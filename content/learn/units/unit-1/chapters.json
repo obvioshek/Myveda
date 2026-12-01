@@ -113,6 +113,15 @@
       "Fayol's equity asks for fair treatment of all. The Gītā describes the wise as seeing a learned person, a cow, an elephant and an outcast with the same regard, and as even-minded toward friend and foe."
      ],
      "quote": "<span lang=\"sa\" class=\"og\">समदर्शिनः ।</span> <i lang=\"sa-Latn\">sama-darśinaḥ.</i> “Those who see with equal regard.” <span class=\"ref\">Bhagavad Gītā 5.18; 6.9</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Directing resources to a goal",
+     "classic": "the chariot and its driver",
+     "text": [
+      "The Kaṭha Upaniṣad compares the self to a rider in a chariot: the body is the chariot, the intellect the driver, the mind the reins and the senses the horses. Strong horses go nowhere useful unless the driver holds the reins. Management gives the same kind of direction to people and resources, through planning, control and coordination. The passage is about governing the self, so the link is a reading."
+     ],
+     "quote": "“The body is the chariot, the intellect the driver, the mind the reins and the senses the horses.” <span class=\"ref\">Kaṭha Upaniṣad 1.3.3–4</span>"
     }
    ]
   },
@@ -711,6 +720,15 @@
       "The Arthaśāstra's Superintendent of Commerce fixes prices and permits a stated profit margin over cost, with a different margin for imported goods. Kauṭilya treats price as something a market officer sets and watches, which is a practical analogue to price determination."
      ],
      "quote": "<span class=\"ref\">Arthaśāstra 2.16; margins at 4.2</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Economics as the base of decisions",
+     "classic": "artha as the chief aim",
+     "text": [
+      "Kauṭilya holds that artha, material wellbeing, is the chief of the three aims of life, because dharma and kāma both depend on it. Managerial economics takes a similarly practical view: decisions about scarce resources come first, because other goals cannot be met without them. Kauṭilya is ranking the aims of a ruler's life, not describing economic analysis for firms, so the link is a reading."
+     ],
+     "quote": "“Material wellbeing is the chief aim, for right conduct and pleasure both depend on it.” <span class=\"ref\">Arthaśāstra 1.7.6–7</span>"
     }
    ]
   },
@@ -839,6 +857,15 @@
       "Consumer surplus measures the value received above the price paid. The Yoga Sūtras name contentment (<i>santoṣa</i>) as a source of the highest happiness, and the Īśa Upaniṣad advises enjoying what one has without coveting another's wealth. Both locate satisfaction in what is received, not in the price."
      ],
      "quote": "<span lang=\"sa\" class=\"og\">सन्तोषादनुत्तमः सुखलाभः ।</span> <i lang=\"sa-Latn\">santoṣād anuttamaḥ sukhalābhaḥ.</i> <span class=\"ref\">Yoga Sūtra 2.42; Īśa Upaniṣad 1</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Satisfaction that changes over time",
+     "classic": "nectar first, poison at the end",
+     "text": [
+      "The Gītā contrasts happiness that begins like poison and ends like nectar with happiness that begins like nectar and ends like poison. Utility analysis also notices that satisfaction changes as consumption goes on: each extra unit adds less, and past a point total utility can fall. The Gītā is classifying kinds of happiness by their moral quality, not measuring utility, so the link is a reading."
+     ],
+     "quote": "“There is happiness that is like poison at first and nectar in the end, and happiness that is like nectar at first and poison in the end.” <span class=\"ref\">Bhagavad Gītā 18.37–38</span>"
     }
    ]
   },
@@ -1046,6 +1073,15 @@
       "Where price ceilings, rationing and stock management appear in modern inflation policy, the Arthaśāstra describes the superintendent of commerce fixing prices and prescribes relief measures in calamity. It also provides for official regulation of the mint. The state is expected to act on prices directly when markets fail."
      ],
      "quote": "<span class=\"ref\">Arthaśāstra 2.16; 4.2; 4.3; the mint at 2.12</span>"
+    },
+    {
+     "kind": "view",
+     "modern": "Buffer stocks against rising prices",
+     "classic": "the reserve in the storehouse",
+     "text": [
+      "The Arthaśāstra's superintendent of the storehouse keeps part of the stores in reserve for times of scarcity instead of releasing everything at once. Governments still hold buffer stocks of grain and release them when supply falls short, to steady prices. Kauṭilya's concern is to secure supply in a bad season; he does not discuss inflation as a general rise in prices, so the link is a reading."
+     ],
+     "quote": "“Part of the stores is to be kept in reserve for times of scarcity, rather than released all at once.” <span class=\"ref\">Arthaśāstra 2.15.22</span>"
     }
    ]
   },

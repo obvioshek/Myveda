@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("A plant starts a monthly joint committee of managers and workers' representatives to share production targets. Which IR objective does this serve most directly?", "Industrial democracy: giving workers a voice in decisions", ["Limited government intervention", "Better welfare facilities", "Lower wage costs"], "A joint forum that shares targets gives workers a say, which is industrial democracy. It may also reduce outside intervention, but its direct purpose is voice, not self-regulation."),
       ask("A manager says, \"HR and IR are the same, so one policy on hiring will do for both.\" What is the best reply?", "HRM deals with each employee; IR deals with the collective side, including unions and the state", ["IR deals with individuals and HRM with unions", "IR covers only the factory floor, and HRM covers offices", "They differ only in name, but IR is older"], "HRM looks at individual employees: hiring, training, appraisal, pay. IR looks at groups, unions, employers and the government. The reverse statement is the tempting error."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 1, adds: "Fair terms between those who work and those who hire are a matter for the state to secure.", differs: "Kauṭilya regulates individual hiring contracts. Industrial relations also covers trade unions, collective bargaining and the settlement of disputes, so the link is a reading." },
+    ],
     reflect: "Which of the five objectives would your workplace find hardest to meet, and why?",
     summary: {
       points: [

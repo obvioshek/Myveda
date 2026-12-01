@@ -18,7 +18,9 @@ const lessons: Lesson[] = [
       ask("Which doctrine viewed trade as a zero-sum game aimed at accumulating gold?", "Mercantilism", ["Comparative advantage", "New trade theory", "Product life cycle theory"], "Mercantilists thought one nation’s gain was another’s loss."),
       ask("Country A needs 2 hours for rice and 4 for cloth; B needs 3 and 9. A should specialise in…", "Cloth", ["Rice", "Both", "Neither"], "Cloth costs A 2 units of rice but B 3; A’s comparative advantage is in cloth, though it is better at both."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Trade with other lands was treated as a source of prosperity, to be managed with knowledge.", differs: "Kauṭilya manages trade for one state's gain. Classical theories explain the gains from trade for both partners through absolute and comparative advantage, so the link is a reading." },
+    ],
     reflect: "Does India’s trade pattern follow comparative advantage? Pick one export to argue it.",
     summary: {
       points: [

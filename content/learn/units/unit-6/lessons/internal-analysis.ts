@@ -109,7 +109,9 @@ const lessons: Lesson[] = [
       ask("A bank's new strategy is to lend to small businesses, but staff targets still count only deposits. Which S is out of line?", "Systems", ["Shared values", "Structure", "Style"], "Targets and incentives are procedures of daily work, which is systems. Shared values are beliefs, not targets."),
       ask("A firm reorganises into divisions but changes nothing else. What does the 7-S model predict?", "Friction, since the other six elements no longer fit", ["Smooth change, since structure is a hard element", "No effect, since structure is outside the model", "Better results, since the soft elements adjust by themselves"], "The elements are interdependent, so a change in one needs changes in the others. Hard elements are easier to change, but changing one alone still causes misalignment."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 3, adds: "The parts of an organisation depend on one another, and weakness in one weakens the whole.", differs: "Kauṭilya's constituents are elements of a state. The 7-S framework names strategy, structure, systems, shared values, style, staff and skills, so the link is a reading." },
+    ],
     reflect: "Think of a team or club you belong to. Which of the seven S's is out of line with the others?",
     summary: {
       points: [

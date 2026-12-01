@@ -46,7 +46,9 @@ const lessons: Lesson[] = [
       ask("A hospital grouping X-ray, laboratory and surgery in separate departments uses a…", "Process (functional) layout", ["Product layout", "Fixed-position layout", "Line layout"], "Similar functions are grouped together."),
       ask("Distributing tasks evenly across assembly stations to remove bottlenecks is…", "Line balancing", ["Benchmarking", "Sequencing", "Load-distance analysis"], "It makes station times as equal as possible."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "Where each function is placed shapes how the whole works.", differs: "Kauṭilya lays out a city for defence and administration. Facility layout arranges machines and departments to smooth the flow of work, so the link is a reading." },
+    ],
     reflect: "Sketch the layout of a canteen or shop you know. Which type is it, and where are its bottlenecks?",
     summary: {
       points: [

@@ -49,7 +49,9 @@ const lessons: Lesson[] = [
       ask("A hair-oil brand is known in every household, but young buyers find it old-fashioned and no different from others. On the BAV power grid, this is the pattern of a…", "Declining brand", ["New brand", "Leadership brand", "Brand with high strength"], "High knowledge with low relevance and differentiation marks a declining brand. A new brand shows the reverse: more differentiation and energy than knowledge."),
       ask("A shopper keeps a biscuit brand on her short-list because it performs acceptably, but sees no edge over rivals. On the BrandZ pyramid, which level should the marketer move her to next?", "Advantage", ["Bonding", "Relevance", "Presence"], "She is at performance, so the next level up is advantage. Bonding is the top, but a buyer reaches it only after seeing an advantage."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 4, adds: "A good name, once lost, is long remembered.", differs: "The Gītā speaks to a warrior's honour. Brand equity models measure the value that customers' awareness of and associations with a brand add to it, so the link is a reading." },
+    ],
     reflect: "Choose a brand you are loyal to. Which level of the BrandZ pyramid are you at, and what moved you there?",
     summary: {
       points: [

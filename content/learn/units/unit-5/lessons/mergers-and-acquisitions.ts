@@ -46,7 +46,9 @@ const lessons: Lesson[] = [
       ask("A worth ₹300 crore, B worth ₹100 crore, combined ₹450 crore; A pays ₹130 crore for B. A’s gain is…", "₹20 crore", ["₹50 crore", "₹30 crore", "₹150 crore"], "Synergy ₹50 crore − premium ₹30 crore = ₹20 crore."),
       ask("A detailed check of the target’s finances, legal obligations and risks is…", "Due diligence", ["Integration", "Valuation", "Negotiation"], "Due diligence uncovers hidden debts, pending cases and other risks before signing."),
     ],
-    lens: [],
+    lens: [
+      { pairing: 0, adds: "A combination is judged by what each side gains and gives up, and by their relative strength.", differs: "Kauṭilya weighs alliances between kingdoms. A merger is justified mainly by synergy, a combined value greater than the sum of the parts, so the link is a reading." },
+    ],
     reflect: "Why do you think post-merger integration, not the deal itself, is where most value is won or lost?",
     summary: {
       points: [
