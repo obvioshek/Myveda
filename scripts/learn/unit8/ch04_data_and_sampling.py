@@ -13,8 +13,8 @@ CHAPTER = chapter(
         concept(
             "primary-and-secondary-data", "Primary and secondary data, and how to collect them",
             why("A dairy wants to know why sales of its flavoured milk fell in Pune. Government census figures tell it who lives there, but not why they stopped buying. For that it must ask or watch customers itself."),
-            defn("Primary data are collected first-hand for the study at hand; secondary data were collected by someone else for another purpose.",
-                 "Primary data are original data gathered by the investigator through surveys, interviews, observation or experiments. Secondary data are already available from published or unpublished sources such as government reports, company records and databases."),
+            defn("Primary data are data collected first-hand by the investigator for the study in hand; secondary data are data already collected by someone else for another purpose.",
+                 "Primary data are original data collected by or for the investigator for the specific purpose of the current enquiry, through methods such as surveys, interviews, observation and experiments. Secondary data are data previously collected by another person or agency for a different purpose and obtained from published or unpublished sources such as government reports, company records and databases."),
             table("Primary against secondary data", ["", "Primary", "Secondary"], [
                 ["Source", "Collected by the researcher", "Collected earlier by others"],
                 ["Fit to purpose", "Exact", "May not match the need"],
@@ -55,8 +55,8 @@ CHAPTER = chapter(
         concept(
             "sampling-methods", "Population, sample and sampling methods",
             why("A bank wants to know how satisfied its 50 lakh customers are. Asking all of them would take months and crores. Asking 2,000, chosen well, can give an answer almost as good."),
-            defn("A population is the whole group of interest; a sample is the part studied to learn about it.",
-                 "A parameter is a measure of the population (μ, σ); a statistic is the same measure calculated from a sample (x̄, s). In probability (random) sampling every unit has a known, non-zero chance of selection; in non-probability sampling selection depends on the researcher’s judgement or convenience."),
+            defn("A population is the whole group about which information is sought; a sample is the part of it actually studied in order to draw conclusions about the whole.",
+                 "A population (universe) is the complete set of units about which information is sought, and a sample is a subset of it selected for study; a parameter is a measure describing the population (μ, σ), whereas a statistic is the corresponding measure computed from a sample (x̄, s). In probability (random) sampling every unit has a known, non-zero chance of selection (simple random, systematic, stratified, cluster and multi-stage sampling), whereas in non-probability sampling selection rests on the investigator’s judgement or convenience."),
             table("Sampling methods", ["Method", "How", "Example"], [
                 ["Simple random", "Every unit has an equal chance (lottery, random numbers)", "Draw 200 account numbers at random"],
                 ["Systematic", f"Every k-th unit after a random start; k = N ÷ n", f"From 1,000 customers, take every {interval}th for a sample of 50"],
@@ -101,8 +101,8 @@ CHAPTER = chapter(
         concept(
             "sampling-and-non-sampling-errors", "Sampling and non-sampling errors",
             why("Two survey teams, sampling the same town at random, get average household incomes of ₹28,400 and ₹29,100. Neither did anything wrong. A third team got ₹35,000 because it surveyed only on weekday afternoons, when poorer households were out at work."),
-            defn("Sampling error comes from studying only part of the population; non-sampling error comes from mistakes in how data are collected or handled.",
-                 "Sampling error is the difference between a sample statistic and the population parameter arising from chance in selection. It falls as sample size rises and is zero in a complete census. Non-sampling errors (coverage, non-response, measurement, interviewer and processing errors) can occur in samples and censuses alike."),
+            defn("Sampling error is the error that arises because only part of the population is studied; non-sampling error is error that arises from mistakes in collecting, recording or processing the data.",
+                 "Sampling error is the difference between a sample statistic and the corresponding population parameter that arises from chance in the selection of units; it is measured by the standard error, falls as sample size increases and is absent in a complete enumeration (census). Non-sampling errors are errors arising from other causes, such as coverage (frame), non-response, measurement, interviewer and processing errors, and can occur in sample surveys and censuses alike."),
             eq("Standard error of the mean SEM = σ ÷ √n"),
             b("Worked example.", f"Incomes have σ = ₹15,000 and a sample of 225 is drawn. SEM = 15,000 ÷ √225 = ₹1,000. About 95% of sample means will fall within ±₹2,000 (≈ 2 SEM) of the true mean. Multiplying n by 4 would halve the SEM."),
             table("The two kinds of error", ["", "Sampling error", "Non-sampling error"], [

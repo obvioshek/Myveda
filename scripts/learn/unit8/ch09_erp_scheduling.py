@@ -65,8 +65,8 @@ CHAPTER = chapter(
         concept(
             "enterprise-resource-planning", "Enterprise resource planning (ERP)",
             why("In a mid-sized manufacturer, sales promises a delivery date from one spreadsheet, the store checks stock in another, and accounts raises the invoice from a third. Each has a different figure, and the customer gets a late order and a wrong bill."),
-            defn("ERP is a single software system, on one shared database, that links a firm’s finance, purchasing, production, sales and HR.",
-                 "Enterprise resource planning integrates the core business processes of an organisation in one system with a common database, so every department works from the same real-time data. It is modular: firms implement the modules they need, such as finance, supply chain, manufacturing, sales and CRM, and human capital."),
+            defn("Enterprise resource planning (ERP) is a single software system, built on one shared database, that links a firm’s finance, purchasing, production, sales and human resources.",
+                 "Enterprise resource planning (ERP) is an integrated, modular information system that supports an organisation’s core business processes through a single common database, so that all departments work from the same real-time data. Organisations implement the modules they need, such as finance and accounting, supply chain and procurement, manufacturing, sales and CRM, and human capital management."),
             table("Common ERP modules", ["Module", "What it covers"], [
                 ["Finance and accounting", "Ledgers, payables, receivables, reporting"],
                 ["Supply chain and procurement", "Purchasing, inventory, warehousing"],
@@ -108,8 +108,8 @@ CHAPTER = chapter(
         concept(
             "scheduling-and-loading", "Scheduling and loading",
             why("A print shop has ten orders due this week and three presses. Some orders are urgent, some long, some need a particular press. Deciding which job runs when, on which press, is scheduling."),
-            defn("Scheduling sets when each job starts and finishes; loading assigns jobs to machines or work centres.",
-                 "Scheduling is the timetabling of jobs, people and equipment to meet due dates while using capacity well. Forward scheduling starts each job as early as possible; backward scheduling works back from the due date. Infinite loading assigns work without regard to capacity; finite loading respects each work centre’s capacity."),
+            defn("Scheduling fixes when each job will start and finish; loading decides which machine or work centre each job is assigned to.",
+                 "Scheduling is the short-term timetabling of jobs, people and equipment so that due dates are met and capacity is used efficiently; forward scheduling starts each job as early as possible, while backward scheduling works back from the due date. Loading is the assignment of jobs to work centres: infinite loading assigns work without regard to capacity, while finite loading assigns work only up to each work centre’s capacity."),
             table("Scheduling approaches", ["Approach", "How", "Strength", "Weakness"], [
                 ["Forward scheduling", "Start at the earliest possible time", "Shows the earliest finish", "Builds up stock and work-in-progress"],
                 ["Backward scheduling", "Plan back from the due date", "Less inventory, suits JIT", "No slack if anything slips"],
@@ -150,8 +150,8 @@ CHAPTER = chapter(
         concept(
             "sequencing-rules", "Priority rules and Johnson’s rule",
             why("Five print jobs wait for one press. Running them in arrival order is fair, but is it best? A different order could cut average waiting or late jobs. And with two machines in a row, there is a neat rule for the best order."),
-            defn("Priority rules decide which waiting job goes next; Johnson’s rule finds the order that finishes all jobs soonest on two machines in sequence.",
-                 "Common rules: FCFS (first come, first served), SPT (shortest processing time), EDD (earliest due date), LPT (longest processing time), least slack time (due date − time now − remaining processing time) and critical ratio CR = time remaining to due date ÷ processing time remaining. Johnson’s rule (1954) minimises total completion time (makespan) for n jobs on two machines."),
+            defn("Priority rules decide which waiting job is processed next; Johnson’s rule finds the order of jobs that completes all of them in the least total time when each job passes through the same two machines in the same order.",
+                 "Priority (sequencing) rules are decision rules that fix the order in which waiting jobs are processed at a work centre: FCFS (first come, first served), SPT (shortest processing time), EDD (earliest due date), LPT (longest processing time), least slack time (slack = due date − current time − remaining processing time) and critical ratio (CR = time remaining to due date ÷ processing time remaining, lowest first). Johnson’s rule (1954) gives the sequence that minimises the makespan, the total elapsed time to complete all jobs, when n jobs pass through two machines in the same order."),
             table("Five jobs on one press", ["Job", "Processing time (days)", "Due in (days)"], [[j, str(p_), str(d)] for j, p_, d in J]),
             table("How the rules compare", ["Rule", "Order", "Average completion time", "Average lateness"], [
                 ["FCFS", "A B C D E", f"{fcfs[0]} days", f"{fcfs[1]} days"],

@@ -15,8 +15,8 @@ CHAPTER = chapter(
         concept(
             "testing-a-hypothesis", "The logic of a hypothesis test",
             why("A biscuit maker claims its packets weigh 500 g on average. An inspector weighs 36 packets and finds an average of 496 g. Is the maker cheating, or is 4 g just the luck of the sample?"),
-            defn("A hypothesis test asks whether a sample result is too far from a claim to be put down to chance.",
-                 "The null hypothesis H₀ states no difference or no effect (μ = 500 g); the alternative H₁ states the opposite. The level of significance α is the probability of rejecting a true H₀ (usually 5% or 1%). H₀ is rejected if the test statistic falls in the critical region, or if the p-value is below α."),
+            defn("A hypothesis test is a procedure for deciding whether a sample result differs from a stated claim by more than chance alone can reasonably explain.",
+                 "A test of hypothesis is a statistical procedure for deciding, on the basis of sample evidence, whether to reject a null hypothesis H₀ (a statement of no difference or no effect, such as μ = 500 g) in favour of an alternative hypothesis H₁. The level of significance α is the probability of rejecting H₀ when it is true (usually 5% or 1%), and H₀ is rejected when the test statistic falls in the critical region or, equivalently, when the p-value is below α."),
             ol([
                 "State H₀ and H₁.",
                 "Choose α, say 5%.",
@@ -59,8 +59,8 @@ CHAPTER = chapter(
         concept(
             "parametric-tests", "Parametric tests: Z, t, F and ANOVA",
             why("A retailer wants to compare the average bill in two stores, then in five stores, and check whether one store’s sales vary more than another’s. Each question has its own test."),
-            defn("Parametric tests assume the data come from a known distribution, usually normal, and test claims about parameters such as means and variances.",
-                 "Z-test: compares means when n is large (n ≥ 30) or σ is known. t-test (Student, W. S. Gosset): for small samples (n &lt; 30) with σ unknown. F-test: compares two variances (F = larger variance ÷ smaller). ANOVA (R. A. Fisher): compares three or more means using F = variance between groups ÷ variance within groups."),
+            defn("Parametric tests are tests about population parameters, such as means and variances, that assume the data come from a population of known form, usually normal.",
+                 "Parametric tests are significance tests of population parameters that assume a specified population distribution, usually normal, and data measured on an interval or ratio scale. The Z-test compares means when σ is known or the sample is large (n ≥ 30); the t-test (Student, W. S. Gosset) compares means when σ is unknown, chiefly in small samples (n &lt; 30); the F-test compares two variances (F = larger variance ÷ smaller variance); and analysis of variance, ANOVA (R. A. Fisher), compares three or more means using F = variance between groups ÷ variance within groups."),
             table("Choosing a parametric test", ["Question", "Test"], [
                 ["One mean, large sample or σ known", "Z-test"],
                 ["One mean, small sample, σ unknown", "One-sample t-test"],
@@ -101,8 +101,8 @@ CHAPTER = chapter(
         concept(
             "non-parametric-tests", "Non-parametric tests and chi-square",
             why("Customers rank four flavours of ice cream from favourite to least liked. The data are ranks, not measurements, and are far from normal. A t-test would be wrong; a different family of tests is needed."),
-            defn("Non-parametric tests make few assumptions about the shape of the population and work with ranks, signs or counts.",
-                 "Non-parametric (distribution-free) tests are used for ordinal or nominal data, skewed distributions or small samples. The chi-square test χ² = Σ(O − E)² ÷ E compares observed and expected frequencies, for goodness of fit or independence of attributes."),
+            defn("Non-parametric tests are tests that make few or no assumptions about the shape of the population and work with ranks, signs or counts instead of the measured values themselves.",
+                 "Non-parametric (distribution-free) tests are significance tests that do not assume a particular form of population distribution and are used for nominal or ordinal data, markedly skewed distributions or small samples. The chi-square test, χ² = Σ(O − E)² ÷ E, compares observed (O) with expected (E) frequencies to test goodness of fit or the independence of attributes."),
             table("Parametric tests and their non-parametric alternatives", ["Parametric", "Non-parametric alternative", "Situation"], [
                 ["Independent t-test", "Mann–Whitney U test", "Two unrelated groups"],
                 ["Paired t-test", "Wilcoxon signed-rank test", "Two related samples"],

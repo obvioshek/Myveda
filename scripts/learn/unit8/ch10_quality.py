@@ -29,8 +29,8 @@ CHAPTER = chapter(
         concept(
             "statistical-process-control", "Quality control and statistical process control",
             why("A bottling plant used to inspect every crate at the end of the line and throw out bad ones. By then the waste was already made. It wanted to catch the problem while the machine was drifting, not after."),
-            defn("Statistical process control uses samples and charts to see when a process has gone out of its normal range, so it can be fixed before defects pile up.",
-                 "Quality control (QC) checks products against standards; quality assurance (QA) designs processes to prevent defects. Statistical process control (SPC), developed by Walter Shewhart, plots sample statistics on control charts with a centre line (CL) and upper and lower control limits (UCL, LCL), usually at ±3σ."),
+            defn("Statistical process control is the use of samples and control charts to detect when a process has moved outside its normal range of variation, so that it can be corrected before many defects are made.",
+                 "Quality control (QC) is the checking of output against set standards to detect defects, whereas quality assurance (QA) is the planned design of processes to prevent defects. Statistical process control (SPC), developed by Walter Shewhart, is the use of statistical methods to monitor a process by plotting sample statistics on control charts with a centre line (CL) and upper and lower control limits (UCL, LCL), usually at ±3σ, so that variation from assignable causes can be distinguished from chance variation."),
             table("The evolution of quality management", ["Stage", "Focus"], [
                 ["Inspection", "Find and remove defects after production"],
                 ["Quality control", "Check samples against standards"],
@@ -77,8 +77,8 @@ CHAPTER = chapter(
         concept(
             "tqm-kaizen-and-benchmarking", "TQM, Kaizen, 5S and benchmarking",
             why("Two banks have the same software and the same rules. In one, staff fix small irritations every week and copy good ideas from rivals; in the other, quality is the inspection department’s job. Five years later, customers notice the difference."),
-            defn("TQM makes quality everyone’s job, all the time; Kaizen is its habit of small, continuous improvements.",
-                 "Total quality management is an organisation-wide approach to long-term success through customer satisfaction, with all employees taking part in improving processes, products and culture (promoted by W. Edwards Deming, Joseph Juran and others). Kaizen (Japanese: “change for the better”) is continuous, incremental improvement by teams. Benchmarking compares one’s processes with the best to adopt better practices."),
+            defn("Total quality management is an approach in which every member of an organisation shares responsibility for quality at all times; Kaizen is its practice of making small improvements continuously.",
+                 "Total quality management (TQM) is an organisation-wide management approach to long-term success through customer satisfaction, in which all employees take part in continuously improving processes, products, services and culture (promoted by W. Edwards Deming, Joseph Juran and others). Kaizen (Japanese: “change for the better”) is continuous, incremental improvement carried out by teams; 5S is a five-step method of workplace organisation (sort, set in order, shine, standardise, sustain); and benchmarking is the systematic comparison of an organisation’s processes and performance with those of recognised leaders in order to adopt better practices."),
             flow(["Plan", "Do", "Study|(Check)", "Act"], "Deming’s PDSA cycle: plan, do, study, act", "Deming’s PDSA (or PDCA) cycle: plan a change, try it, study the result, act on what was learned, and repeat."),
             table("The 5S workplace system", ["Japanese", "English", "Meaning"], [
                 ["Seiri", "Sort", "Remove what is not needed"],
@@ -119,8 +119,8 @@ CHAPTER = chapter(
         concept(
             "six-sigma-and-quality-standards", "Six Sigma, ISO and Indian quality marks",
             why("A credit-card firm makes 10 lakh transactions a day. Even 99% accuracy means 10,000 errors daily. It needs a standard that aims for near-perfect processes, and customers want a mark they can trust."),
-            defn("Six Sigma is a data-driven method that aims for no more than 3.4 defects per million opportunities; ISO standards and Indian marks certify that systems or products meet set requirements.",
-                 "Six Sigma (developed at Motorola in the 1980s) reduces variation so the nearest specification limit is six standard deviations from the mean, allowing for a 1.5σ drift: 3.4 defects per million opportunities (DPMO). It improves existing processes with DMAIC (define, measure, analyse, improve, control) and designs new ones with DMADV (define, measure, analyse, design, verify)."),
+            defn("Six Sigma is a data-driven method of reducing process variation so that there are no more than 3.4 defects per million opportunities; ISO standards and Indian quality marks certify that systems or products meet set requirements.",
+                 "Six Sigma, developed at Motorola in the 1980s, is a data-driven quality methodology that reduces process variation until the nearest specification limit lies six standard deviations from the process mean, which, allowing for a long-term drift of 1.5σ, corresponds to 3.4 defects per million opportunities (DPMO). Existing processes are improved through DMAIC (define, measure, analyse, improve, control) and new processes are designed through DMADV (define, measure, analyse, design, verify)."),
             b("DPMO.", f"15 defects are found in 500 forms, each with 6 places an error could occur. DPMO = 15 ÷ (500 × 6) × 10,00,000 = <b>{dpmo:,.0f}</b>, far from 3.4."),
             table("Quality standards and marks in India", ["Mark or standard", "For"], [
                 ["ISO 9001", "Quality management systems (international)"],
