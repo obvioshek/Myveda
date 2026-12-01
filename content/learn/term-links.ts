@@ -10,7 +10,8 @@
 //   ignored: "Bureaucracy (Weber)" matches "bureaucracy".
 // - A phrase may end in s or es, and a hyphen matches a space.
 // - A term of one ordinary word ("Attitude") links only inside its own chapter,
-//   so common words aren't linked everywhere.
+//   so common words aren't linked everywhere. So does a term whose bracket names
+//   a sense ("Fixed Rate (Exchange Rate)"), so other senses aren't linked to it.
 // - Nothing inside a link, a heading or a figure is touched, and a term isn't
 //   linked in the block it is named in.
 
@@ -44,15 +45,20 @@ function matchers(terms: Term[]): Matcher[] {
     const m = t.term.match(/^(.*?)\s*\(([^)]*)\)\s*(.*)$/);
     let phrase = t.term;
     let abbr: string | null = null;
+    // A closing bracket that names a sense ("Fixed Rate (Exchange Rate)",
+    // "Opportunity Cost (in trade theory)") means the phrase has other senses
+    // elsewhere, so the term links only inside its own chapter.
+    let sense = false;
     if (m) {
       const [, before, inside, after] = m;
       if (isAbbr(before) && !after && inside.includes(" ")) { abbr = before; phrase = inside; }
       else {
         phrase = `${before} ${after}`.trim();
         if (!after && isAbbr(inside) && abbrOf(inside, before)) abbr = inside;
+        else if (!after && !inside.includes(".")) sense = true;
       }
     }
-    const single = !/[\s-]/.test(phrase.trim());
+    const single = sense || !/[\s-]/.test(phrase.trim());
     const probe = phrase.trim().split(/[\s-]+/).sort((a, b) => b.length - a.length)[0].replace(/&/g, "").toLowerCase();
     if (phrase.length >= 3) out.push({ id: t.id, re: new RegExp(phrasePattern(phrase), "gi"), len: phrase.length, own: single, key: phrase.toLowerCase(), probe, exact: false });
     if (abbr) out.push({ id: t.id, re: new RegExp(abbrPattern(abbr), "g"), len: abbr.length, own: false, key: abbr.toLowerCase(), probe: abbr, exact: true });
