@@ -81,7 +81,7 @@ export default function LearnIndex() {
 
       <section className="wrap ci-hero" aria-labelledby="learn-h">
         <span className="eyebrow"><i className="sq" aria-hidden="true" />All chapters</span>
-        <h1 id="learn-h"><span>{CHAPTERS.length} chapters.</span><span className="red">Every concept, then its ancient lens.</span></h1>
+        <h1 id="learn-h"><span>{CHAPTERS.length} chapters.</span><span className="red">Every concept, with an ancient lens where one fits.</span></h1>
         <p className="lede">Chapters in plain words, with the terms, formulas and examples a course expects. Where a classical text met the same problem, its passage sits beside the concept, with its reference.</p>
         <nav className="ci-jump" aria-label="Units">
           {UNITS.map(u => <a key={u.id} href={`#${u.id}`}><b>Unit {u.n}</b>{u.short}</a>)}

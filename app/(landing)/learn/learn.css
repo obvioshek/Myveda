@@ -381,6 +381,7 @@ h4 { margin: 0; }
 
 .ls-lens-in { display: flex; flex-direction: column; gap: 20px; }
 .ls-lens .lp-list { border-top: 0; }
+.ls-lens-none { margin: 0; color: var(--body); font-size: var(--fs-body-sm); line-height: 24px; }
 .ls-lens .lp:first-child .lp-main { padding-top: 0; }
 .ls-lens .lp:first-child .lp-q { margin-top: 0; }
 .lp-cmp { grid-column: 1 / -1; margin-bottom: 22px; }
