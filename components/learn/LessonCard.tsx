@@ -201,12 +201,12 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
               </div>
             </div>
 
-            {lens && (
-              <div className="part-row">
-                <Part>Ancient lens</Part>
-                <div className="ls-lens">{lens}</div>
-              </div>
-            )}
+            <div className="part-row">
+              <Part>Ancient lens</Part>
+              {lens
+                ? <div className="ls-lens">{lens}</div>
+                : <p className="ls-lens-none">No classical passage is paired with this concept yet. A passage is added only where a text truly meets the idea, with its source cited.</p>}
+            </div>
 
             <div className="part-row">
               <Part>Reflect &amp; discuss</Part>

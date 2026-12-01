@@ -51,7 +51,7 @@ const lessons: Lesson[] = [
       ask("A trainer says, \"Sixty per cent of your personality is inherited and forty per cent learned.\" What is the best response?", "Heredity and environment work together, so such exact shares cannot be given for one person", ["Correct, because heredity always outweighs learning", "Correct, because culture and family make up the rest", "Wrong, because personality is entirely learned"], "Heredity sets a range and experience fills it in; the two cannot be separated for any one person. Saying it is entirely learned ignores heredity just as much."),
     ],
     lens: [
-      { pairing: 6, adds: "Surroundings and company help form character.", differs: "The couplet names only the company. The block lists heredity, environment and situation, and notes that they interact." },
+      { pairing: 6, adds: "Surroundings and company help form character.", differs: "The couplet names only the company. The concept lists heredity, environment and situation, and notes that they interact." },
     ],
     reflect: "Which of the five determinants shaped you most, and which would you like to change in your workplace?",
     summary: {

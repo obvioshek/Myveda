@@ -43,7 +43,7 @@ const cut = (s: string, n: number) => (s.length <= n ? s : `${s.slice(0, n - 1).
 // that teaches a term even when the term is far down its page.
 // The lead-ins every concept shares ("Where it breaks", "In practice") and
 // sums of money are left out: they would match every page alike.
-const LEAD_INS = /^(where it breaks|for exams|a decision|in practice|links|an? (worked )?example|worked example|example|an illustration|why it matters|the example worked out|the project used throughout|back to the|where the idea came from|working it out|don.t confuse|total$)/i;
+const LEAD_INS = /^(where it breaks|key points|more key points|a decision|in practice|links|an? (worked )?example|worked example|example|an illustration|why it matters|the example worked out|the project used throughout|back to the|where the idea came from|working it out|don.t confuse|total$)/i;
 const boldTerms = (html: string) => {
   const seen = new Set<string>();
   for (const m of html.matchAll(/<b>(.*?)<\/b>/g)) {
@@ -52,6 +52,11 @@ const boldTerms = (html: string) => {
   }
   return [...seen].join(" · ");
 };
+
+// The references a lens passage cites (<span class="ref">Bhagavad Gītā 2.47</span>),
+// matched as strongly as a concept's key terms.
+const refs = (quote: string | null | undefined) =>
+  quote ? [...quote.matchAll(/<span class="ref">(.*?)<\/span>/g)].map(m => plain(m[1])).join(" · ") : "";
 
 export function buildSearchIndex(): SearchEntry[] {
   const out: SearchEntry[] = [];
@@ -80,7 +85,10 @@ export function buildSearchIndex(): SearchEntry[] {
         t: p.classic ? `${p.modern} ↔ ${p.classic}` : p.modern,
         s: `Ancient lens · ${where(c)}`,
         h: lesson ? `${path}#${lesson.blockId}` : `${path}#lens`,
-        x: cut(plain([...p.text, p.quote ?? ""].join(" ")), 240),
+        // The quote and its reference go first, so a search for a verse
+        // ("gita 2.47") finds every passage that cites it, however long the text.
+        x: cut(plain([p.quote ?? "", ...p.text].join(" ")), 400),
+        w: refs(p.quote),
       });
     });
   }

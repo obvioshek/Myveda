@@ -109,7 +109,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Under Merrick's multiple piece rate, what does a worker at 90 per cent of standard output get?", "110% of the basic piece rate", ["The basic piece rate", "120% of the basic piece rate", "A guaranteed time wage and nothing more"], "Merrick pays the basic rate below 83%, 110% from 83% to 100%, and 120% above 100%. 120% applies only above the standard."),
       ask("The standard time is 8 hours (480 B's). A worker takes 6 hours at ₹20 an hour. What are the Bedaux earnings?", "₹150", ["₹160", "₹140", "₹190"], "The time wage is 6 × 20 = ₹120, the time saved is 2 hours worth ₹40, and 75% of ₹40 is ₹30, giving ₹150. ₹160 is the standard time paid at the rate, and ₹190 adds the bonus to that."),
-      ask("In the block's example, the standard is 40 pieces, with ₹50 a piece at or above it and ₹40 below it under Taylor's plan. How much more does a worker earn by making 40 pieces instead of 39?", "₹440", ["₹50", "₹40", "₹400"], "40 × 50 = ₹2,000 against 39 × 40 = ₹1,560, a gap of ₹440, since all 40 pieces get the higher rate. ₹400 is the gap against a straight rate of ₹40, not against 39 pieces."),
+      ask("In the concept's example, the standard is 40 pieces, with ₹50 a piece at or above it and ₹40 below it under Taylor's plan. How much more does a worker earn by making 40 pieces instead of 39?", "₹440", ["₹50", "₹40", "₹400"], "40 × 50 = ₹2,000 against 39 × 40 = ₹1,560, a gap of ₹440, since all 40 pieces get the higher rate. ₹400 is the gap against a straight rate of ₹40, not against 39 pieces."),
     ],
     lens: [],
     reflect: "Where would you place the cut-off in a piece-rate plan for your own team's work, and why there?",

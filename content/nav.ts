@@ -35,7 +35,7 @@ export const SITE_MAP: NavGroup[] = [
     id: "practise",
     label: "Practise",
     links: [
-      { href: "/learn/practice", label: "Practice and review", about: "Mixed questions, mock tests, term cards, and spaced review of what you miss", also: "practice practise questions mcq test mock exam flashcards cards review spaced repetition" },
+      { href: "/learn/practice", label: "Practice and review", about: "Mixed questions, timed tests, term cards, and spaced review of what you miss", also: "practice practise questions mcq test timed test mock flashcards cards review spaced repetition" },
       { href: "/learn/revision", label: "Revision sheets", about: "Each chapter on a page: the key points and one line to remember", also: "revision revise notes summary summaries cheat sheet print" },
       { href: "/learn/formulas", label: "Formula sheet", about: "Every formula the chapters use, with worked examples", also: "formula formulas equations ratios calculations worked examples numericals" },
       { href: "/learn/check", label: "Level check", about: "A 10-minute check: what to skim and what to read first in each unit", also: "where should i start placement test level diagnostic where to begin check" },
@@ -48,7 +48,7 @@ export const SITE_MAP: NavGroup[] = [
     label: "Keep track",
     links: [
       { href: "/learn/progress", label: "Your progress", about: "What you have done, what is due for review, and your weak spots", also: "progress dashboard stats score done completed weak" },
-      { href: "/learn/plan", label: "Study plan", about: "A week-by-week plan to your exam date, for your calendar", also: "plan planner schedule timetable calendar exam date deadline" },
+      { href: "/learn/plan", label: "Study plan", about: "A week-by-week plan to your target date, for your calendar", also: "plan planner schedule timetable calendar exam date deadline" },
       { href: "/learn/map", label: "Map of the chapters", about: "Which chapters build on which", also: "map connections graph related links prerequisites" },
       { href: "/learn/transfer", label: "Backup and transfer", about: "Move your progress to another phone or computer, or keep a copy", also: "move to another device transfer move device sync backup export import phone laptop" },
       { href: "/#community", label: "Community", about: "Ask and answer, saying what each answer rests on", also: "community forum discuss discussion ask questions members" },

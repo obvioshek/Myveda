@@ -52,7 +52,7 @@ const lessons: Lesson[] = [
       ask("A manager says reserving some public-sector posts for disadvantaged groups is just equal opportunity. What is the best judgement?", "It is affirmative action: a positive step to correct past disadvantage", ["It is equal opportunity, because both treat everyone identically", "It is equal opportunity, because it prefers disadvantaged groups", "It is unlawful, because Article 16 forbids all preference"], "Equal opportunity means no one is barred by group; affirmative action takes positive steps. Article 16 guarantees equal opportunity and also allows reservation, so calling it unlawful is wrong."),
     ],
     lens: [
-      { pairing: 4, adds: "Birth does not decide a person's worth at work.", differs: "The couplet is a moral principle. The block compares three approaches and warns that a fairness-only approach may stop at hiring and neglect how people are treated afterwards." },
+      { pairing: 4, adds: "Birth does not decide a person's worth at work.", differs: "The couplet is a moral principle. The concept compares three approaches and warns that a fairness-only approach may stop at hiring and neglect how people are treated afterwards." },
     ],
     reflect: "Which of the three approaches does your organisation, or your college, follow in practice?",
     summary: {

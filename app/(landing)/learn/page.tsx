@@ -81,7 +81,7 @@ export default function LearnIndex() {
 
       <section className="wrap ci-hero" aria-labelledby="learn-h">
         <span className="eyebrow"><i className="sq" aria-hidden="true" />All chapters</span>
-        <h1 id="learn-h"><span>{CHAPTERS.length} chapters.</span><span className="red">Every concept, then its ancient lens.</span></h1>
+        <h1 id="learn-h"><span>{CHAPTERS.length} chapters.</span><span className="red">Every concept, with an ancient lens where one fits.</span></h1>
         <p className="lede">Chapters in plain words, with the terms, formulas and examples a course expects. Where a classical text met the same problem, its passage sits beside the concept, with its reference.</p>
         <nav className="ci-jump" aria-label="Units">
           {UNITS.map(u => <a key={u.id} href={`#${u.id}`}><b>Unit {u.n}</b>{u.short}</a>)}
@@ -171,7 +171,7 @@ export default function LearnIndex() {
                       <h4 className="ci-t">{c.title}</h4>
                       <p className="ci-s">{c.scope}</p>
                       <span className="ci-f">
-                        <span>{c.blocks.length} concepts · {c.minutes} min</span>
+                        <span>Chapter {c.n} · {c.blocks.length} concepts · {c.minutes} min</span>
                         <Arrow />
                       </span>
                     </Link>
@@ -191,9 +191,9 @@ export default function LearnIndex() {
         <h2 id="ci-more-h" className="h-xs">More ways to study</h2>
         <div className="ci-more-groups">
           <div className="ci-more-g">
-            <span className="label red">For an exam</span>
+            <span className="label red">To a date</span>
             <div className="ci-more-grid">
-              <Link href={PLAN_PATH} prefetch={false}><b>Study plan<Arrow /></b><span>Week by week to your exam date</span></Link>
+              <Link href={PLAN_PATH} prefetch={false}><b>Study plan<Arrow /></b><span>Week by week to your target date</span></Link>
               <Link href={`${REVISION_PATH}/pack`} prefetch={false}><b>Revision pack<Arrow /></b><span>Your units, your weak spots, printed</span></Link>
               <Link href={PROGRESS_PATH} prefetch={false}><b>Your progress<Arrow /></b><span>What is done, what is due</span></Link>
             </div>

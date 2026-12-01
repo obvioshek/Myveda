@@ -142,7 +142,7 @@ const lessons: Lesson[] = [
       ask("A firm hires 5 people from 250 applicants. What is its selection ratio?", "0.02", ["0.2", "50", "0.002"], "Selection ratio = hired ÷ applicants = 5 ÷ 250 = 0.02, or 1 in 50. The figure 50 is the inverse, applicants per hire, not the ratio."),
     ],
     lens: [
-      { pairing: 5, adds: "Why interviewers lean on a first impression, and why it feels reliable.", differs: "The block names the first impression as an error and asks for planned questions and written scoring, which is a corrective to the couplet." },
+      { pairing: 5, adds: "Why interviewers lean on a first impression, and why it feels reliable.", differs: "The concept names the first impression as an error and asks for planned questions and written scoring, which is a corrective to the couplet." },
     ],
     reflect: "Recall an interview you sat. Was it structured? Which of the errors might it have shown?",
     summary: {

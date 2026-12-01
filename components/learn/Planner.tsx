@@ -112,7 +112,7 @@ export default function Planner({ units }: { units: PlanUnit[] }) {
       uid: `vv-plan-${s.exam}-rev@myvedaverse.in`, date: plan.revisionFrom, title: "Veda Verse: revision starts",
       details: `Revision sheets: ${origin}/learn/revision\nFormula sheet: ${origin}/learn/formulas\nMixed practice: ${origin}/learn/practice`, url: `${origin}/learn/revision`,
     });
-    events.push({ uid: `vv-plan-${s.exam}-exam@myvedaverse.in`, date: fromIso(s.exam), title: "Exam day", details: `Good luck. Your plan: ${origin}/learn/plan` });
+    events.push({ uid: `vv-plan-${s.exam}-exam@myvedaverse.in`, date: fromIso(s.exam), title: "Veda Verse: target date", details: `All the best. Your plan: ${origin}/learn/plan` });
     download(`veda-verse-plan-${s.exam}.ics`, buildIcs(events, new Date()), "text/calendar;charset=utf-8");
   };
 
@@ -120,7 +120,7 @@ export default function Planner({ units }: { units: PlanUnit[] }) {
     <div className="wrap pl">
       <div className="pl-form">
         <div className="tl-f">
-          <label htmlFor={ids.exam}>Exam date</label>
+          <label htmlFor={ids.exam}>Target date</label>
           <div className="tl-in"><input id={ids.exam} type="date" min={minDate} value={s.exam} onChange={e => save({ exam: e.target.value })} /></div>
         </div>
         <div className="tl-f">
@@ -143,9 +143,9 @@ export default function Planner({ units }: { units: PlanUnit[] }) {
         </fieldset>
       </div>
 
-      {!plan && <p className="pr-text pl-empty">Choose your exam date and a plan appears here, week by week. It is kept on this device, and it changes as you finish chapters.</p>}
+      {!plan && <p className="pr-text pl-empty">Choose your target date and a plan appears here, week by week. It is kept on this device, and it changes as you finish chapters.</p>}
 
-      {plan && plan.daysLeft < 1 && <p className="tl-warn">That date has passed. Choose the date of your next exam.</p>}
+      {plan && plan.daysLeft < 1 && <p className="tl-warn">That date has passed. Choose a new target date.</p>}
 
       {plan && plan.daysLeft >= 1 && (
         <div className="pl-plan" aria-live="polite">
@@ -193,7 +193,7 @@ export default function Planner({ units }: { units: PlanUnit[] }) {
           </section>
           <div className="btn-row pl-cal">
             <button type="button" className="btn btn-secondary" onClick={saveCalendar}>Add the plan to your calendar</button>
-            <span className="ci-fine">A file for Google, Apple or Outlook Calendar: each week’s chapters, the start of revision and the exam day. If the plan changes, add the new file; most calendar apps update the same events rather than adding new ones.</span>
+            <span className="ci-fine">A file for Google, Apple or Outlook Calendar: each week’s chapters, the start of revision and your target date. If the plan changes, add the new file; most calendar apps update the same events rather than adding new ones.</span>
           </div>
           <p className="ci-fine">Reading times are estimates at about 200 words a minute. Chapters you have done leave the plan, and what’s left is shared out again. The plan is kept on this device; <Link className="link" href="/learn/transfer" prefetch={false}>move it to another</Link>.</p>
         </div>

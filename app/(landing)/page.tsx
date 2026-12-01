@@ -15,7 +15,7 @@ import Theme from "@/components/learn/Theme";
 import { siteUrl } from "@/lib/site";
 import ThreadPreview from "@/components/landing/ThreadPreview";
 import { COMMUNITY_HREF, COMMUNITY_NOTES, CONTACT_EMAIL, SITE_ABOUT } from "@/content/landing";
-import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, START_WALK_PATH, UNITS, chapterPath, conceptIds, deva, passageHref, pendingUnits } from "@/content/learn";
+import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, START_WALK_PATH, UNITS, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
 import { TEXTS, TEXTS_PATH } from "@/content/learn/texts";
 import { THEMES, pairView } from "@/content/learn/readings";
 import { ABOUT_LINKS, SITE_MAP } from "@/content/nav";
@@ -91,7 +91,7 @@ export default function LandingPage() {
               </ul>
             </div>
           </div>
-          <HeroTry href={passageHref("principles-of-management", 5)} />
+          <HeroTry href={`${chapterPath("values-learning-and-motivation")}#motivation`} chapter="Values, Learning and Motivation" />
         </section>
 
         <section className="wrap sec ruled" id="chapters" aria-labelledby="chapters-h">
