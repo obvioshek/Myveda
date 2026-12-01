@@ -15,6 +15,7 @@ import GlossaryTips, { type TipTerm } from "@/components/learn/GlossaryTips";
 import { TOOLS } from "@/components/learn/tools";
 import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, PRACTICE_PATH, HOW, LEARN_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterDescription, chapterPath, chapterTitle, deva, evidence, lessonsFor, neighbours, termsForChapter, unitById } from "@/content/learn";
 import { linkTerms } from "@/content/learn/term-links";
+import { stackTables } from "@/content/learn/stack-tables";
 import { mixupHints } from "@/content/learn/mixups";
 import { ideasUsedIn, usesIdeasFrom, type Link as ChapterLink } from "@/content/learn/connections";
 import { TEXTS_PATH, textPath, textsInChapter } from "@/content/learn/texts";
@@ -77,7 +78,10 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
 
   // Each concept's text with its glossary terms linked, and what the cards
   // need to know about each term linked on this page.
-  const linked = new Map(c.blocks.map(b => [b.id, linkTerms(b.html, GLOSSARY, c.slug, b.title, id => `${GLOSSARY_PATH}#${id}`)]));
+  const linked = new Map(c.blocks.map(b => {
+    const l = linkTerms(b.html, GLOSSARY, c.slug, b.title, id => `${GLOSSARY_PATH}#${id}`);
+    return [b.id, { ...l, html: stackTables(l.html) }] as const;
+  }));
   const tips: Record<string, TipTerm> = {};
   for (const id of new Set([...linked.values()].flatMap(l => l.ids))) {
     const t = GLOSSARY.find(x => x.id === id)!;
