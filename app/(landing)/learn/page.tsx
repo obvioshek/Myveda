@@ -5,6 +5,7 @@ import Arrow from "@/components/landing/Arrow";
 import ContinueBand from "@/components/landing/ContinueBand";
 import Progress from "@/components/learn/Progress";
 import ReviewBand from "@/components/learn/ReviewBand";
+import OpenOnHash from "@/components/learn/OpenOnHash";
 import { SaveOffline } from "@/components/learn/Offline";
 import { TEXTS, TEXTS_PATH, textPath } from "@/content/learn/texts";
 import { READING_GUIDE_PATH } from "@/content/learn/reading-guide";
@@ -161,6 +162,8 @@ export default function LearnIndex() {
               </div>
             </div>
 
+            <details className="ci-unit-list">
+              <summary><span className="ci-unit-open">Show the {u.chapters.length} chapters</span><span className="ci-unit-close">Hide the chapters</span></summary>
             {u.groups.map(g => (
               <div key={g.key} className="ci-group">
                 <div className="ci-group-h"><h3>{g.label}</h3><p>{g.blurb}</p></div>
@@ -179,16 +182,18 @@ export default function LearnIndex() {
                 </div>
               </div>
             ))}
+            </details>
 
           </section>
         );
       })}
+      <OpenOnHash />
 
       {/* The tools beyond the chapters, in two groups by what the reader is
           after, most asked-for first. They wait here rather than at the top,
           so the page opens on one decision: where to start. */}
       <nav className="wrap ci-more" aria-labelledby="ci-more-h">
-        <h2 id="ci-more-h" className="h-xs">More ways to study</h2>
+        <h2 id="ci-more-h" className="h-xs">More ways to study <Link className="link" href="/learn/study" prefetch={false}>See all study tools</Link></h2>
         <div className="ci-more-groups">
           <div className="ci-more-g">
             <span className="label red">To a date</span>

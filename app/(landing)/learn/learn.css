@@ -72,6 +72,15 @@ h4 { margin: 0; }
 .ci-unit-t h2 { margin: 0; }
 .ci-unit-side { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .ci-stats { color: var(--soft); font-size: var(--fs-ui); font-weight: 600; }
+/* Each unit's chapters fold away, so the page opens short (OpenOnHash unfolds a linked unit). */
+.ci-unit-list { display: flex; flex-direction: column; gap: 28px; }
+.ci-unit-list > summary { align-self: flex-start; padding: 10px 16px; border: 2px solid var(--color-text); color: var(--color-text); font-size: var(--fs-ui); font-weight: 800; cursor: pointer; list-style: none; }
+.ci-unit-list > summary::-webkit-details-marker { display: none; }
+.ci-unit-list > summary::after { content: " +"; }
+.ci-unit-list[open] > summary::after { content: " −"; }
+.ci-unit-list > summary:hover { background: var(--color-surface); }
+.ci-unit-list .ci-unit-close, .ci-unit-list[open] .ci-unit-open { display: none; }
+.ci-unit-list[open] .ci-unit-close { display: inline; }
 .ci-group { display: flex; flex-direction: column; gap: 14px; }
 .ci-group-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
 .ci-group-h h3 { font-size: var(--fs-h5); letter-spacing: -.01em; }
@@ -223,6 +232,19 @@ h4 { margin: 0; }
 .prose td:first-child { color: var(--color-text); font-weight: 800; }
 .prose thead td { border-bottom: 2px solid var(--color-text); background: var(--color-surface); }
 .prose tbody tr:last-child > * { border-bottom: 0; }
+/* On a phone, a table of three or more columns becomes one card per row,
+   each value under its column's name (content/learn/stack-tables.ts). */
+@media (max-width: 600px) {
+  .prose .tb:has(table.stack) { overflow: visible; background: none; }
+  .prose .tb table.stack { min-width: 0; }
+  .prose .tb table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .prose .tb table.stack, .prose .tb table.stack tbody, .prose .tb table.stack tr, .prose .tb table.stack td { display: block; }
+  .prose .tb table.stack tr { padding: 8px 0; border-bottom: 2px solid var(--color-text); }
+  .prose .tb table.stack tbody tr:last-child { border-bottom: 0; }
+  .prose .tb table.stack td { padding: 4px 14px; border: 0; }
+  .prose .tb table.stack td + td { border-left: 0; }
+  .prose .tb table.stack td:not(:first-child)[data-label]::before { content: attr(data-label); display: block; color: var(--color-accent-700); font-size: var(--fs-xs); font-weight: 800; letter-spacing: .08em; line-height: 16px; text-transform: uppercase; }
+}
 /* The parts of a concept (see the style guide in content/learn/lesson-kit.ts). */
 .prose .why { max-width: 60ch; color: var(--color-text); font-size: var(--fs-lead); font-weight: 600; line-height: 29px; }
 .prose .def { display: grid; grid-template-columns: minmax(0, 1fr); max-width: 80ch; border: 2px solid var(--color-text); }
