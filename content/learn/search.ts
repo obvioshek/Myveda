@@ -53,6 +53,11 @@ const boldTerms = (html: string) => {
   return [...seen].join(" · ");
 };
 
+// The references a lens passage cites (<span class="ref">Bhagavad Gītā 2.47</span>),
+// matched as strongly as a concept's key terms.
+const refs = (quote: string | null | undefined) =>
+  quote ? [...quote.matchAll(/<span class="ref">(.*?)<\/span>/g)].map(m => plain(m[1])).join(" · ") : "";
+
 export function buildSearchIndex(): SearchEntry[] {
   const out: SearchEntry[] = [];
 
@@ -80,7 +85,10 @@ export function buildSearchIndex(): SearchEntry[] {
         t: p.classic ? `${p.modern} ↔ ${p.classic}` : p.modern,
         s: `Ancient lens · ${where(c)}`,
         h: lesson ? `${path}#${lesson.blockId}` : `${path}#lens`,
-        x: cut(plain([...p.text, p.quote ?? ""].join(" ")), 240),
+        // The quote and its reference go first, so a search for a verse
+        // ("gita 2.47") finds every passage that cites it, however long the text.
+        x: cut(plain([p.quote ?? "", ...p.text].join(" ")), 400),
+        w: refs(p.quote),
       });
     });
   }
