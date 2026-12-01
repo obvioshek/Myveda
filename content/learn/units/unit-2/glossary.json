@@ -1,408 +1,408 @@
 [
- {
-  "id": "achievement-need",
-  "letter": "A",
-  "term": "Achievement Need",
-  "def": "McClelland's need for accomplishing challenging goals and excelling at tasks.",
-  "chapter": 3
- },
- {
-  "id": "affiliation-need",
-  "letter": "A",
-  "term": "Affiliation Need",
-  "def": "McClelland's need for warm, friendly interpersonal relationships and a sense of belonging.",
-  "chapter": 3
- },
- {
-  "id": "attitude",
-  "letter": "A",
-  "term": "Attitude",
-  "def": "A learned tendency to respond consistently, favourably or unfavourably, toward a person, object or situation.",
-  "chapter": 2
- },
- {
-  "id": "autocratic-leadership",
-  "letter": "A",
-  "term": "Autocratic Leadership",
-  "def": "A leadership style involving total leader control with minimal team input, best suited to emergencies.",
-  "chapter": 4
- },
- {
-  "id": "behaviourist-theory-personality",
-  "letter": "B",
-  "term": "Behaviourist Theory (Personality)",
-  "def": "A theory holding that personality is shaped by learning, conditioning and environment rather than internal drives.",
-  "chapter": 2
- },
- {
-  "id": "big-five-model-ocean",
-  "letter": "B",
-  "term": "Big Five Model (OCEAN)",
-  "def": "A trait-based personality framework comprising Openness, Conscientiousness, Extraversion, Agreeableness and Neuroticism.",
-  "chapter": 2
- },
- {
-  "id": "bureaucratic-management",
-  "letter": "B",
-  "term": "Bureaucratic Management",
-  "def": "Max Weber's approach emphasising clear hierarchy, detailed rules and impersonality to achieve efficiency and eliminate favouritism.",
-  "chapter": 1
- },
- {
-  "id": "classical-conditioning",
-  "letter": "C",
-  "term": "Classical Conditioning",
-  "def": "Pavlov's learning theory linking a neutral stimulus with a natural response through repeated association.",
-  "chapter": 3
- },
- {
-  "id": "cognitive-learning",
-  "letter": "C",
-  "term": "Cognitive Learning",
-  "def": "A learning theory (Tolman, Piaget) emphasising reasoning, thinking and problem-solving over conditioning.",
-  "chapter": 3
- },
- {
-  "id": "contingency-theory-unit-2",
-  "letter": "C",
-  "term": "Contingency Theory",
-  "def": "A management theory holding that there is no single best way to organise; the right approach depends on the specific situation.",
-  "chapter": 1
- },
- {
-  "id": "contrast-effect",
-  "letter": "C",
-  "term": "Contrast Effect",
-  "def": "A perceptual error where a person is evaluated by comparison with others rather than against objective standards.",
-  "chapter": 2
- },
- {
-  "id": "democratic-leadership",
-  "letter": "D",
-  "term": "Democratic Leadership",
-  "def": "A leadership style that actively involves the team in decision-making.",
-  "chapter": 4
- },
- {
-  "id": "distributive-justice",
-  "letter": "D",
-  "term": "Distributive Justice",
-  "def": "The fairness of outcomes in the allocation of rewards and resources, based on equity, equality or need.",
-  "chapter": 9
- },
- {
-  "id": "external-whistleblowing",
-  "letter": "E",
-  "term": "External Whistleblowing",
-  "def": "Reporting organisational wrongdoing outside the company, such as to media or regulators, typically when internal channels fail.",
-  "chapter": 9
- },
- {
-  "id": "formal-groups",
-  "letter": "F",
-  "term": "Formal Groups",
-  "def": "Groups structured by the organisation with assigned tasks and specific objectives.",
-  "chapter": 4
- },
- {
-  "id": "forming",
-  "letter": "F",
-  "term": "Forming",
-  "def": "Tuckman's first stage of team development, marked by cautious, polite behaviour and unclear roles.",
-  "chapter": 4
- },
- {
-  "id": "group-cohesiveness",
-  "letter": "G",
-  "term": "Group Cohesiveness",
-  "def": "The psychological bond between group members; high cohesion generally improves performance but can suppress dissent if excessive.",
-  "chapter": 4
- },
- {
-  "id": "groupthink",
-  "letter": "G",
-  "term": "Groupthink",
-  "def": "A phenomenon where the desire for group harmony overrides critical thinking, leading to poor high-stakes decisions.",
-  "chapter": 4
- },
- {
-  "id": "halo-horn-effect",
-  "letter": "H",
-  "term": "Halo/Horn Effect",
-  "def": "A perceptual error of evaluating a person entirely based on one positive (halo) or negative (horn) trait.",
-  "chapter": 2
- },
- {
-  "id": "hawthorne-effect",
-  "letter": "H",
-  "term": "Hawthorne Effect",
-  "def": "The tendency for productivity to rise when workers feel observed and valued, discovered in Elton Mayo's studies.",
-  "chapter": 1
- },
- {
-  "id": "herzbergs-two-factor-theory",
-  "letter": "H",
-  "term": "Herzberg's Two-Factor Theory",
-  "def": "A motivation theory distinguishing Motivators, which cause satisfaction, from Hygiene Factors, which prevent dissatisfaction.",
-  "chapter": 3
- },
- {
-  "id": "hierarchy-of-needs",
-  "letter": "H",
-  "term": "Hierarchy of Needs",
-  "def": "Maslow's model of five sequential need levels — Physiological, Safety, Social, Esteem and Self-Actualisation.",
-  "chapter": 3
- },
- {
-  "id": "humanistic-theory-personality",
-  "letter": "H",
-  "term": "Humanistic Theory (Personality)",
-  "def": "A theory (Rogers, Maslow) focused on inherent goodness, self-growth and self-actualisation.",
-  "chapter": 2
- },
- {
-  "id": "hygiene-factors",
-  "letter": "H",
-  "term": "Hygiene Factors",
-  "def": "Herzberg's category of factors, such as base pay, that prevent job dissatisfaction but do not motivate.",
-  "chapter": 3
- },
- {
-  "id": "informal-groups",
-  "letter": "I",
-  "term": "Informal Groups",
-  "def": "Naturally formed groups based on shared interests and social connections rather than organisational structure.",
-  "chapter": 4
- },
- {
-  "id": "interactional-justice",
-  "letter": "I",
-  "term": "Interactional Justice",
-  "def": "The fairness of interpersonal treatment and communication during decision-making, covering both dignity and honest explanation.",
-  "chapter": 9
- },
- {
-  "id": "internal-whistleblowing",
-  "letter": "I",
-  "term": "Internal Whistleblowing",
-  "def": "Reporting wrongdoing within the company, such as to HR or an ethics committee.",
-  "chapter": 9
- },
- {
-  "id": "interpretation",
-  "letter": "I",
-  "term": "Interpretation",
-  "def": "The perceptual stage of assigning meaning to organised sensory data based on prior experience and beliefs.",
-  "chapter": 2
- },
- {
-  "id": "job-involvement",
-  "letter": "J",
-  "term": "Job Involvement",
-  "def": "The degree of psychological identification an employee has with their job as part of their self-worth.",
-  "chapter": 2
- },
- {
-  "id": "job-satisfaction",
-  "letter": "J",
-  "term": "Job Satisfaction",
-  "def": "Positive or negative feelings toward one's job roles that influence performance.",
-  "chapter": 2
- },
- {
-  "id": "laissez-faire-leadership",
-  "letter": "L",
-  "term": "Laissez-Faire Leadership",
-  "def": "A leadership style granting high team autonomy with minimal guidance, effective for highly skilled, self-motivated professionals.",
-  "chapter": 4
- },
- {
-  "id": "leadership",
-  "letter": "L",
-  "term": "Leadership",
-  "def": "The art of motivating and guiding a group toward a shared vision by setting direction and managing conflict.",
-  "chapter": 4
- },
- {
-  "id": "learning",
-  "letter": "L",
-  "term": "Learning",
-  "def": "A relatively permanent change in behaviour or knowledge acquired through experience, observation or practice.",
-  "chapter": 3
- },
- {
-  "id": "mbti-myers-briggs-type-indicator",
-  "letter": "M",
-  "term": "MBTI (Myers-Briggs Type Indicator)",
-  "def": "A personality framework based on four dichotomies: Extraversion/Introversion, Sensing/Intuition, Thinking/Feeling, and Judging/Perceiving.",
-  "chapter": 2
- },
- {
-  "id": "mcclellands-needs-theory",
-  "letter": "M",
-  "term": "McClelland's Needs Theory",
-  "def": "A motivation theory proposing that behaviour is driven by three needs — Achievement, Affiliation and Power.",
-  "chapter": 3
- },
- {
-  "id": "motivation",
-  "letter": "M",
-  "term": "Motivation",
-  "def": "The internal or external push that energises, sustains and directs behaviour toward goals.",
-  "chapter": 3
- },
- {
-  "id": "motivators",
-  "letter": "M",
-  "term": "Motivators",
-  "def": "Herzberg's category of factors, such as recognition, that actively cause job satisfaction.",
-  "chapter": 3
- },
- {
-  "id": "norming",
-  "letter": "N",
-  "term": "Norming",
-  "def": "Tuckman's third stage of team development, where trust increases and roles are accepted.",
-  "chapter": 4
- },
- {
-  "id": "operant-conditioning",
-  "letter": "O",
-  "term": "Operant Conditioning",
-  "def": "Skinner's learning theory in which behaviour is shaped through rewards and punishments.",
-  "chapter": 3
- },
- {
-  "id": "organisational-commitment",
-  "letter": "O",
-  "term": "Organisational Commitment",
-  "def": "An employee's emotional loyalty to the organisation, which reduces turnover.",
-  "chapter": 2
- },
- {
-  "id": "organisational-justice",
-  "letter": "O",
-  "term": "Organisational Justice",
-  "def": "Employees' perceptions of fairness in the workplace, covering outcomes, the processes used to reach them, and how people are treated.",
-  "chapter": 9
- },
- {
-  "id": "perception",
-  "letter": "P",
-  "term": "Perception",
-  "def": "The subjective process of selecting, organising and interpreting sensory information to give it meaning.",
-  "chapter": 2
- },
- {
-  "id": "personality",
-  "letter": "P",
-  "term": "Personality",
-  "def": "A unique, consistent pattern of thoughts, emotions and behaviours shaped by genetics, environment and experience.",
-  "chapter": 2
- },
- {
-  "id": "procedural-justice",
-  "letter": "P",
-  "term": "Procedural Justice",
-  "def": "The fairness of the methods and processes used to reach a decision, regardless of outcome.",
-  "chapter": 9
- },
- {
-  "id": "projection",
-  "letter": "P",
-  "term": "Projection",
-  "def": "A perceptual error of attributing one's own motives or feelings to other people.",
-  "chapter": 2
- },
- {
-  "id": "psychoanalytic-theory",
-  "letter": "P",
-  "term": "Psychoanalytic Theory",
-  "def": "Freud's theory that personality is driven by unconscious forces — id, ego, superego — and early childhood experiences.",
-  "chapter": 2
- },
- {
-  "id": "scientific-management-unit-2",
-  "letter": "S",
-  "term": "Scientific Management",
-  "def": "Taylor's approach of scientifically studying and standardising work to determine the most efficient method.",
-  "chapter": 1
- },
- {
-  "id": "selective-perception",
-  "letter": "S",
-  "term": "Selective Perception",
-  "def": "A perceptual error of focusing only on information that confirms existing opinions.",
-  "chapter": 2
- },
- {
-  "id": "social-learning-theory",
-  "letter": "S",
-  "term": "Social Learning Theory",
-  "def": "Bandura's theory that people learn through observing and imitating others.",
-  "chapter": 3
- },
- {
-  "id": "stereotyping",
-  "letter": "S",
-  "term": "Stereotyping",
-  "def": "A perceptual error of judging an individual based on the group they belong to.",
-  "chapter": 2
- },
- {
-  "id": "storming",
-  "letter": "S",
-  "term": "Storming",
-  "def": "Tuckman's second stage of team development, where conflicts emerge and boundaries are tested.",
-  "chapter": 4
- },
- {
-  "id": "systems-theory",
-  "letter": "S",
-  "term": "Systems Theory",
-  "def": "A management view of organisations as open systems of interrelated parts striving toward a common goal.",
-  "chapter": 1
- },
- {
-  "id": "theory-x",
-  "letter": "T",
-  "term": "Theory X",
-  "def": "McGregor's assumption that employees are inherently lazy, avoid work and require coercion and control.",
-  "chapter": 1
- },
- {
-  "id": "theory-y",
-  "letter": "T",
-  "term": "Theory Y",
-  "def": "McGregor's assumption that employees are naturally motivated, creative and seek responsibility.",
-  "chapter": 1
- },
- {
-  "id": "trait-theory",
-  "letter": "T",
-  "term": "Trait Theory",
-  "def": "A personality theory (Allport, Big Five) defining personality through stable, measurable characteristics.",
-  "chapter": 2
- },
- {
-  "id": "vrooms-expectancy-theory",
-  "letter": "V",
-  "term": "Vroom's Expectancy Theory",
-  "def": "A motivation theory proposing Motivation = Expectancy × Instrumentality × Valence, linking effort to performance and reward.",
-  "chapter": 3
- },
- {
-  "id": "whistle-blowers-protection-act-2014",
-  "letter": "W",
-  "term": "Whistle Blowers Protection Act, 2014",
-  "def": "An Indian law setting up a mechanism to receive public-interest disclosures of corruption, wilful misuse of power or criminal offences by public servants, and to protect those who make them against victimisation. Enacted, but not yet brought into force.",
-  "chapter": 9
- },
- {
-  "id": "whistleblowing",
-  "letter": "W",
-  "term": "Whistleblowing",
-  "def": "The act of exposing organisational wrongdoing to protect ethical standards, laws and public welfare.",
-  "chapter": 9
- }
+  {
+    "id": "achievement-need",
+    "letter": "A",
+    "term": "Achievement Need",
+    "def": "A motive, in McClelland's needs theory, to excel and to accomplish challenging but attainable goals against a standard of excellence, with a preference for personal responsibility and prompt feedback.",
+    "chapter": 3
+  },
+  {
+    "id": "affiliation-need",
+    "letter": "A",
+    "term": "Affiliation Need",
+    "def": "A motive, in McClelland's needs theory, to establish and maintain warm, friendly and close relationships with others and to be liked and accepted by them.",
+    "chapter": 3
+  },
+  {
+    "id": "attitude",
+    "letter": "A",
+    "term": "Attitude",
+    "def": "An evaluative predisposition, learned through experience, to respond consistently in a favourable or unfavourable way towards a person, object, event or idea, comprising cognitive, affective and behavioural components.",
+    "chapter": 2
+  },
+  {
+    "id": "autocratic-leadership",
+    "letter": "A",
+    "term": "Autocratic Leadership",
+    "def": "A leadership style in which the leader takes decisions alone and directs members closely, allowing them little or no participation; it suits emergencies but tends to lower morale and initiative.",
+    "chapter": 4
+  },
+  {
+    "id": "behaviourist-theory-personality",
+    "letter": "B",
+    "term": "Behaviourist Theory (Personality)",
+    "def": "A theory holding that personality is a set of learned behaviour patterns acquired through conditioning and reinforcement from the environment, rather than the product of internal drives or traits.",
+    "chapter": 2
+  },
+  {
+    "id": "big-five-model-ocean",
+    "letter": "B",
+    "term": "Big Five Model (OCEAN)",
+    "def": "A trait model of personality that describes individual differences along five broad dimensions: openness to experience, conscientiousness, extraversion, agreeableness and neuroticism (low emotional stability).",
+    "chapter": 2
+  },
+  {
+    "id": "bureaucratic-management",
+    "letter": "B",
+    "term": "Bureaucratic Management",
+    "def": "An approach to organisation, developed by Max Weber, based on a clear hierarchy of authority, written rules, division of labour, impersonality and appointment by competence, to achieve efficiency and remove favouritism.",
+    "chapter": 1
+  },
+  {
+    "id": "classical-conditioning",
+    "letter": "C",
+    "term": "Classical Conditioning",
+    "def": "A form of learning, first demonstrated by Pavlov, in which a neutral stimulus, through repeated pairing with a stimulus that naturally produces a response, comes to produce a similar response on its own.",
+    "chapter": 3
+  },
+  {
+    "id": "cognitive-learning",
+    "letter": "C",
+    "term": "Cognitive Learning",
+    "def": "A theory of learning, associated with Tolman and Piaget, that explains learning as the result of mental processes such as perception, reasoning, insight and problem-solving rather than of conditioning alone.",
+    "chapter": 3
+  },
+  {
+    "id": "contingency-theory-unit-2",
+    "letter": "C",
+    "term": "Contingency Theory",
+    "def": "A management theory holding that there is no single best way to organise or manage, because the appropriate structure and style depend on situational factors such as environment, technology, size and task.",
+    "chapter": 1
+  },
+  {
+    "id": "contrast-effect",
+    "letter": "C",
+    "term": "Contrast Effect",
+    "def": "A perceptual error in which a person's characteristics are judged by comparison with other people recently encountered who rank higher or lower on the same characteristics, rather than against an absolute standard.",
+    "chapter": 2
+  },
+  {
+    "id": "democratic-leadership",
+    "letter": "D",
+    "term": "Democratic Leadership",
+    "def": "A leadership style in which the leader involves members in discussion and decision-making, delegates authority and encourages participation, while keeping responsibility for the final decision.",
+    "chapter": 4
+  },
+  {
+    "id": "distributive-justice",
+    "letter": "D",
+    "term": "Distributive Justice",
+    "def": "The perceived fairness of the outcomes people receive, such as pay, rewards and resources, and of how they are allocated, judged by principles such as equity, equality or need.",
+    "chapter": 9
+  },
+  {
+    "id": "external-whistleblowing",
+    "letter": "E",
+    "term": "External Whistleblowing",
+    "def": "The disclosure of organisational wrongdoing to parties outside the organisation, such as regulators, law enforcement agencies or the media, usually after internal channels have failed or are distrusted.",
+    "chapter": 9
+  },
+  {
+    "id": "formal-groups",
+    "letter": "F",
+    "term": "Formal Groups",
+    "def": "Work groups deliberately created by the organisation, with designated roles, assigned tasks and specific organisational objectives, such as departments, committees and task forces.",
+    "chapter": 4
+  },
+  {
+    "id": "forming",
+    "letter": "F",
+    "term": "Forming",
+    "def": "The first stage in Tuckman's model of group development, in which members get to know one another and the task, behaviour is cautious and polite, and goals, roles and leadership remain unclear.",
+    "chapter": 4
+  },
+  {
+    "id": "group-cohesiveness",
+    "letter": "G",
+    "term": "Group Cohesiveness",
+    "def": "The degree to which members are attracted to one another and motivated to stay in the group; it raises performance when group norms support organisational goals, but excessive cohesion can suppress dissent.",
+    "chapter": 4
+  },
+  {
+    "id": "groupthink",
+    "letter": "G",
+    "term": "Groupthink",
+    "def": "A mode of group decision-making in which the desire for consensus and harmony overrides realistic appraisal of alternatives, suppressing dissent and leading to poor decisions.",
+    "chapter": 4
+  },
+  {
+    "id": "halo-horn-effect",
+    "letter": "H",
+    "term": "Halo/Horn Effect",
+    "def": "A perceptual error in which a general impression formed from one positive characteristic (halo) or one negative characteristic (horn) colours the evaluation of all of a person's other characteristics.",
+    "chapter": 2
+  },
+  {
+    "id": "hawthorne-effect",
+    "letter": "H",
+    "term": "Hawthorne Effect",
+    "def": "The tendency of people to change, usually improve, their behaviour or output when they know they are being observed or given special attention, named after the Hawthorne studies at Western Electric.",
+    "chapter": 1
+  },
+  {
+    "id": "herzbergs-two-factor-theory",
+    "letter": "H",
+    "term": "Herzberg's Two-Factor Theory",
+    "def": "A motivation theory holding that satisfaction and dissatisfaction at work arise from separate sets of factors: motivators intrinsic to the work produce satisfaction, while hygiene factors in the job context only prevent dissatisfaction.",
+    "chapter": 3
+  },
+  {
+    "id": "hierarchy-of-needs",
+    "letter": "H",
+    "term": "Hierarchy of Needs",
+    "def": "A motivation theory, proposed by Maslow, that arranges human needs in five levels (physiological, safety, social, esteem and self-actualisation) and holds that a higher need motivates only once lower needs are substantially satisfied.",
+    "chapter": 3
+  },
+  {
+    "id": "humanistic-theory-personality",
+    "letter": "H",
+    "term": "Humanistic Theory (Personality)",
+    "def": "A theory of personality, associated with Rogers and Maslow, that emphasises free will, the person's inherent capacity for growth and the drive towards self-actualisation, rather than unconscious forces or conditioning.",
+    "chapter": 2
+  },
+  {
+    "id": "hygiene-factors",
+    "letter": "H",
+    "term": "Hygiene Factors",
+    "def": "Features of the job context, such as base pay, company policy, supervision and working conditions, which in Herzberg's theory prevent dissatisfaction when adequate but do not by themselves motivate.",
+    "chapter": 3
+  },
+  {
+    "id": "informal-groups",
+    "letter": "I",
+    "term": "Informal Groups",
+    "def": "Groups that form naturally and spontaneously from members' shared interests and social relationships, outside the formal structure, to meet needs such as friendship and belonging.",
+    "chapter": 4
+  },
+  {
+    "id": "interactional-justice",
+    "letter": "I",
+    "term": "Interactional Justice",
+    "def": "The perceived fairness of the interpersonal treatment people receive during decision-making, comprising interpersonal justice (dignity and respect) and informational justice (honest and adequate explanations).",
+    "chapter": 9
+  },
+  {
+    "id": "internal-whistleblowing",
+    "letter": "I",
+    "term": "Internal Whistleblowing",
+    "def": "The disclosure of wrongdoing to people or bodies within the organisation who can act on it, such as a superior, the HR department, an ethics committee or the audit committee.",
+    "chapter": 9
+  },
+  {
+    "id": "interpretation",
+    "letter": "I",
+    "term": "Interpretation",
+    "def": "The third stage of perception, in which the perceiver assigns meaning to sensory information already selected and organised, drawing on past experience, expectations, beliefs and motives.",
+    "chapter": 2
+  },
+  {
+    "id": "job-involvement",
+    "letter": "J",
+    "term": "Job Involvement",
+    "def": "The degree to which a person identifies psychologically with the job and regards perceived performance in it as important to self-worth.",
+    "chapter": 2
+  },
+  {
+    "id": "job-satisfaction",
+    "letter": "J",
+    "term": "Job Satisfaction",
+    "def": "An attitude reflecting how positively or negatively a person feels about the job, resulting from an evaluation of its characteristics, such as pay, the work itself, supervision, colleagues and promotion prospects.",
+    "chapter": 2
+  },
+  {
+    "id": "laissez-faire-leadership",
+    "letter": "L",
+    "term": "Laissez-Faire Leadership",
+    "def": "A leadership style in which the leader gives minimal direction and leaves decisions largely to members; it can suit highly skilled, self-motivated professionals but often leads to drift elsewhere.",
+    "chapter": 4
+  },
+  {
+    "id": "leadership",
+    "letter": "L",
+    "term": "Leadership",
+    "def": "The ability to influence a group towards the achievement of a vision or set of goals, by setting direction, motivating people and managing conflict.",
+    "chapter": 4
+  },
+  {
+    "id": "learning",
+    "letter": "L",
+    "term": "Learning",
+    "def": "Any relatively permanent change in behaviour, or in knowledge that can guide behaviour, that occurs as a result of experience, observation or practice.",
+    "chapter": 3
+  },
+  {
+    "id": "mbti-myers-briggs-type-indicator",
+    "letter": "M",
+    "term": "MBTI (Myers-Briggs Type Indicator)",
+    "def": "A personality assessment instrument that classifies people into one of sixteen types on four dichotomies: Extraversion/Introversion, Sensing/Intuition, Thinking/Feeling and Judging/Perceiving.",
+    "chapter": 2
+  },
+  {
+    "id": "mcclellands-needs-theory",
+    "letter": "M",
+    "term": "McClelland's Needs Theory",
+    "def": "A motivation theory holding that three learned needs, for achievement, affiliation and power, vary in strength between individuals and shape their behaviour and the kind of work they prefer.",
+    "chapter": 3
+  },
+  {
+    "id": "motivation",
+    "letter": "M",
+    "term": "Motivation",
+    "def": "The set of internal and external forces that account for the intensity, direction and persistence of a person's effort towards attaining a goal.",
+    "chapter": 3
+  },
+  {
+    "id": "motivators",
+    "letter": "M",
+    "term": "Motivators",
+    "def": "Factors intrinsic to the work, such as achievement, recognition, responsibility, advancement and the work itself, which in Herzberg's theory produce job satisfaction and motivation when present.",
+    "chapter": 3
+  },
+  {
+    "id": "norming",
+    "letter": "N",
+    "term": "Norming",
+    "def": "The third stage in Tuckman's model of group development, in which conflict gives way to cohesion, members accept roles and shared norms, and trust and cooperation increase.",
+    "chapter": 4
+  },
+  {
+    "id": "operant-conditioning",
+    "letter": "O",
+    "term": "Operant Conditioning",
+    "def": "A form of learning, associated with Skinner, in which voluntary behaviour is strengthened or weakened by its consequences, that is, by the reinforcement or punishment that follows it.",
+    "chapter": 3
+  },
+  {
+    "id": "organisational-commitment",
+    "letter": "O",
+    "term": "Organisational Commitment",
+    "def": "An attitude reflecting the degree to which an employee identifies with an organisation and its goals and wishes to remain a member; higher commitment is associated with lower absenteeism and turnover.",
+    "chapter": 2
+  },
+  {
+    "id": "organisational-justice",
+    "letter": "O",
+    "term": "Organisational Justice",
+    "def": "The perceived fairness of the workplace as judged by employees, covering the outcomes they receive, the procedures used to reach them and the interpersonal treatment they experience.",
+    "chapter": 9
+  },
+  {
+    "id": "perception",
+    "letter": "P",
+    "term": "Perception",
+    "def": "The process by which individuals select, organise and interpret sensory impressions to give meaning to their environment; being subjective, it can differ between people facing the same situation.",
+    "chapter": 2
+  },
+  {
+    "id": "personality",
+    "letter": "P",
+    "term": "Personality",
+    "def": "The relatively stable and distinctive pattern of thoughts, feelings and behaviours that characterises how an individual reacts to and interacts with others, shaped by heredity, environment and situation.",
+    "chapter": 2
+  },
+  {
+    "id": "procedural-justice",
+    "letter": "P",
+    "term": "Procedural Justice",
+    "def": "The perceived fairness of the methods and processes used to reach a decision, such as consistency, accuracy, freedom from bias and a voice for those affected, judged separately from the outcome.",
+    "chapter": 9
+  },
+  {
+    "id": "projection",
+    "letter": "P",
+    "term": "Projection",
+    "def": "A perceptual error in which people attribute their own characteristics, motives or feelings to others.",
+    "chapter": 2
+  },
+  {
+    "id": "psychoanalytic-theory",
+    "letter": "P",
+    "term": "Psychoanalytic Theory",
+    "def": "A theory of personality, developed by Freud, holding that behaviour is driven largely by unconscious forces arising from the interaction of the id, ego and superego and shaped by early childhood experiences.",
+    "chapter": 2
+  },
+  {
+    "id": "scientific-management-unit-2",
+    "letter": "S",
+    "term": "Scientific Management",
+    "def": "An approach to management, developed by F. W. Taylor, that uses systematic observation and measurement of work to find and standardise the most efficient method of performing each task.",
+    "chapter": 1
+  },
+  {
+    "id": "selective-perception",
+    "letter": "S",
+    "term": "Selective Perception",
+    "def": "A perceptual error in which people notice and interpret only part of what they observe, selecting information that fits their own interests, background, experience and attitudes.",
+    "chapter": 2
+  },
+  {
+    "id": "social-learning-theory",
+    "letter": "S",
+    "term": "Social Learning Theory",
+    "def": "A theory of learning, developed by Bandura, holding that people learn by observing others' behaviour and its consequences, through the processes of attention, retention, reproduction and motivation.",
+    "chapter": 3
+  },
+  {
+    "id": "stereotyping",
+    "letter": "S",
+    "term": "Stereotyping",
+    "def": "A perceptual error of judging an individual on the basis of one's perception of the group to which that person belongs, rather than on the individual's own characteristics.",
+    "chapter": 2
+  },
+  {
+    "id": "storming",
+    "letter": "S",
+    "term": "Storming",
+    "def": "The second stage in Tuckman's model of group development, marked by conflict as members resist constraints, test boundaries and contest roles and leadership.",
+    "chapter": 4
+  },
+  {
+    "id": "systems-theory",
+    "letter": "S",
+    "term": "Systems Theory",
+    "def": "A management approach that views an organisation as an open system of interrelated and interdependent parts that converts inputs from its environment into outputs and adjusts through feedback towards common goals.",
+    "chapter": 1
+  },
+  {
+    "id": "theory-x",
+    "letter": "T",
+    "term": "Theory X",
+    "def": "A set of managerial assumptions, described by McGregor, that employees inherently dislike work, avoid responsibility and must be coerced, controlled and directed to achieve organisational goals.",
+    "chapter": 1
+  },
+  {
+    "id": "theory-y",
+    "letter": "T",
+    "term": "Theory Y",
+    "def": "A set of managerial assumptions, described by McGregor, that employees can find work natural, exercise self-direction and self-control, and seek responsibility and use creativity when committed to goals.",
+    "chapter": 1
+  },
+  {
+    "id": "trait-theory",
+    "letter": "T",
+    "term": "Trait Theory",
+    "def": "A theory of personality that describes individuals in terms of stable, measurable characteristics (traits) that are consistent across situations, as in Allport's work and the Big Five model.",
+    "chapter": 2
+  },
+  {
+    "id": "vrooms-expectancy-theory",
+    "letter": "V",
+    "term": "Vroom's Expectancy Theory",
+    "def": "A process theory of motivation holding that Motivation = Expectancy × Instrumentality × Valence, so that effort depends on beliefs linking effort to performance, performance to reward, and the value placed on that reward.",
+    "chapter": 3
+  },
+  {
+    "id": "whistle-blowers-protection-act-2014",
+    "letter": "W",
+    "term": "Whistle Blowers Protection Act, 2014",
+    "def": "An Indian law providing a mechanism to receive public-interest disclosures of corruption, wilful misuse of power or criminal offences by public servants and to protect disclosers from victimisation; enacted but not yet in force.",
+    "chapter": 9
+  },
+  {
+    "id": "whistleblowing",
+    "letter": "W",
+    "term": "Whistleblowing",
+    "def": "The disclosure by current or former members of an organisation of illegal, immoral or illegitimate practices under its control to persons or bodies able to act, so as to protect ethical, legal and public interests.",
+    "chapter": 9
+  }
 ]

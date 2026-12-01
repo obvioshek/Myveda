@@ -40,8 +40,8 @@ CHAPTER = chapter(
         concept(
             "risk-return-trade-off", "Risk, return and diversification",
             why("Two shares are both expected to return about 13%. One rarely moves; the other can rise 30% or fall 6% in a year. An investor needs a way to say which is riskier, and what to do about it."),
-            defn("Risk is the chance that the actual return differs from the expected one; standard deviation measures how widely returns spread.",
-                 "Expected return E(R) = Σ pᵢRᵢ. Total risk is measured by the standard deviation σ = √Σ pᵢ(Rᵢ − E(R))². The risk-return trade-off states that higher risk must be compensated by a higher expected return."),
+            defn("Risk is the chance that the actual return will differ from the expected return; standard deviation measures how widely returns spread, and diversification lowers risk by holding assets that do not move together.",
+                 "Risk is the variability of an investment’s actual return around its expected return, where expected return E(R) = Σ pᵢRᵢ and total risk is measured by the standard deviation σ = √[Σ pᵢ(Rᵢ − E(R))²]. The risk-return trade-off is the principle that investors will bear additional risk only in exchange for a higher expected return."),
             table("Returns of a share in three states", ["State", "Probability", "Return", "p × R"], [
                 [s, f"{pr:.2f}", pct(r, 0), pct(pr * r, 2)] for s, pr, r in states
             ] + [["<b>Expected</b>", "1.00", "", f"<b>{pct(er, 1)}</b>"]]),
@@ -77,8 +77,8 @@ CHAPTER = chapter(
         concept(
             "systematic-and-unsystematic-risk", "Systematic and unsystematic risk",
             why("An investor holds forty shares across industries. A strike at one factory barely dents the portfolio. But when the RBI raises interest rates sharply, almost every holding falls together. These are two different kinds of risk."),
-            defn("Systematic risk hits the whole market and cannot be diversified away; unsystematic risk belongs to one firm or industry and can be.",
-                 "Total risk = systematic (market, non-diversifiable) risk + unsystematic (specific, diversifiable) risk. Systematic risk arises from economy-wide factors; unsystematic risk from factors particular to a company or industry."),
+            defn("Systematic risk affects the whole market and cannot be removed by diversification; unsystematic risk belongs to one firm or industry and can be.",
+                 "Systematic (market, non-diversifiable) risk is the part of an asset’s total risk that arises from economy-wide factors affecting all securities and cannot be eliminated by diversification; unsystematic (specific, diversifiable) risk is the part that arises from factors particular to a company or industry and can be reduced or eliminated by diversification. Total risk = systematic risk + unsystematic risk."),
             table("Kinds of risk", ["Risk", "Type", "Meaning", "Example"], [
                 ["Market risk", "Systematic", "Prices of most assets move together", "A recession or a market crash"],
                 ["Interest-rate risk", "Systematic", "Rising rates lower bond and share prices", "RBI raises the repo rate"],
@@ -126,8 +126,8 @@ CHAPTER = chapter(
         concept(
             "beta-and-capm", "Beta and the CAPM",
             why("A share moves one and a half times as much as the Sensex. Treasury bills pay 7% and the market is expected to return 12%. The investor wants to know the return this share must offer to be worth holding."),
-            defn("Beta measures how strongly a share moves with the market; the CAPM turns beta into a required return.",
-                 "Beta (β) = Cov(Rᵢ, Rₘ) ÷ Var(Rₘ). The Capital Asset Pricing Model states E(Rᵢ) = R_f + βᵢ(Rₘ − R_f), where R_f is the risk-free rate and (Rₘ − R_f) the market risk premium."),
+            defn("Beta measures how strongly a share’s return moves with the market’s return; the CAPM uses beta to set the return investors require from that share.",
+                 "Beta (β) is a measure of a security’s systematic risk, equal to the covariance of its returns with market returns divided by the variance of market returns: βᵢ = Cov(Rᵢ, Rₘ) ÷ Var(Rₘ). The Capital Asset Pricing Model holds that, in equilibrium, a security’s expected return equals the risk-free rate plus its beta times the market risk premium: E(Rᵢ) = R_f + βᵢ[E(Rₘ) − R_f]."),
             table("Reading beta", ["Beta", "Meaning", "Example"], [
                 ["β = 1", "Moves with the market", "A broad index fund"],
                 ["β &gt; 1", "More volatile than the market", "β = 1.5: about 15% move when the market moves 10%"],

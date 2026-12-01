@@ -32,8 +32,8 @@ CHAPTER = chapter(
         concept(
             "forwards-and-futures", "Derivatives, forwards and futures",
             why("A wheat farmer in Punjab fears the price will fall before harvest. A flour mill fears it will rise. Both would sleep better if they could agree today on the price for wheat delivered in three months."),
-            defn("A derivative is a contract whose value depends on the price of something else, such as a share, a commodity, a currency or an interest rate.",
-                 "A forward contract is a customised, over-the-counter agreement to buy or sell an asset on a future date at a price fixed today. A futures contract is a standardised, exchange-traded forward, with margin and daily mark-to-market settlement through a clearing house."),
+            defn("A derivative is a contract whose value depends on the price of something else, such as a share, commodity, currency or interest rate; forwards and futures are agreements to buy or sell such an asset later at a price fixed now.",
+                 "A derivative is a financial contract whose value is derived from the value of an underlying asset, rate or index. A forward contract is a customised, over-the-counter agreement to buy or sell an asset on a specified future date at a price fixed today; a futures contract is a standardised, exchange-traded forward contract, backed by margin and settled daily by marking to market through a clearing house."),
             table("Uses of derivatives", ["Use", "What the user does", "Example"], [
                 ["Hedging", "Reduces exposure to price or rate changes", "The farmer locks in ₹25 a kg for wheat"],
                 ["Speculation", "Takes a position on an expected price move", "A trader buys crude futures expecting a rise"],
@@ -78,8 +78,8 @@ CHAPTER = chapter(
         concept(
             "options-and-payoffs", "Options and their payoffs",
             why("An investor thinks a share now at ₹100 could jump, but cannot afford a big loss if it falls. She wants the right to buy at ₹100 later without being forced to."),
-            defn("An option gives its buyer the right, but not the duty, to buy or sell an asset at a fixed price; the seller must honour it if asked.",
-                 "A call option gives the holder the right to buy, and a put option the right to sell, the underlying asset at the strike price (K) on or before expiry, in return for a premium. A European option can be exercised only at expiry; an American option at any time up to expiry."),
+            defn("An option is a contract that gives its buyer the right, but not the duty, to buy or sell an asset at a fixed price within a set time; the seller must honour it if the buyer chooses to use it.",
+                 "An option is a derivative contract that gives its holder the right, but not the obligation, to buy (a call) or sell (a put) an underlying asset at a specified strike price (K) on or before a specified expiry date, in return for a premium paid to the writer, who must perform if the option is exercised. A European option can be exercised only at expiry; an American option can be exercised at any time up to expiry."),
             table("Option terms", ["Term", "Meaning"], [
                 ["Strike price (K)", "Price agreed in the contract"],
                 ["Spot price (S)", "Current market price of the underlying"],
@@ -124,8 +124,8 @@ CHAPTER = chapter(
         concept(
             "swaps-and-option-pricing", "Swaps and the Black–Scholes model",
             why("A company has a loan at a floating rate and fears rates will rise. Another has a fixed-rate loan and expects rates to fall. Each could trade its interest payments with the other. And anyone trading options needs a fair price for them."),
-            defn("A swap is an agreement to exchange streams of payments; the Black–Scholes model estimates what an option should cost.",
-                 "An interest-rate swap exchanges fixed-rate payments for floating-rate payments on a notional principal; a currency swap exchanges principal and interest in one currency for those in another. The Black–Scholes model (1973) prices European options from the spot price (S₀), strike (K), risk-free rate (r), time to expiry (t) and volatility (σ)."),
+            defn("A swap is an agreement between two parties to exchange streams of payments over a period; the Black–Scholes model is a formula that estimates the fair price of an option.",
+                 "A swap is a derivative contract in which two parties exchange streams of cash flows over a period: an interest-rate swap exchanges fixed-rate for floating-rate payments on a notional principal that is not itself exchanged, and a currency swap exchanges principal and interest in one currency for those in another. The Black–Scholes model (1973) gives the theoretical price of a European option on a non-dividend-paying share from the spot price (S₀), strike price (K), risk-free rate (r), time to expiry (t) and volatility (σ), assuming constant volatility and interest rate, lognormally distributed prices and frictionless markets."),
             b("Swap example.", "Firm A pays a floating rate on ₹100 crore and swaps with a bank to pay a fixed 7.5% instead, receiving floating in return. Its floating receipts cancel its floating loan payments, so it now effectively pays a fixed rate. Only the net difference changes hands."),
             table("What drives an option’s price", ["Input", "Effect on a call’s value when it rises"], [
                 ["Spot price (S₀)", "Up"],

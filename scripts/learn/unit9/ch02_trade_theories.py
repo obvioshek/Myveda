@@ -21,8 +21,8 @@ CHAPTER = chapter(
         concept(
             "classical-trade-theories", "Mercantilism, absolute and comparative advantage",
             why("Portugal can make both wine and cloth with less labour than England. Should Portugal trade with England at all? David Ricardo’s surprising answer still shapes trade policy two centuries later."),
-            defn("Classical theories explain trade by differences in productivity: countries gain by specialising in what they do relatively best.",
-                 "Mercantilism (16th–18th centuries) held that wealth is gold and silver, so a nation should maximise exports and minimise imports. Adam Smith’s absolute advantage (1776): specialise in goods you produce with fewer resources. David Ricardo’s comparative advantage (1817): specialise in goods with the lowest opportunity cost, even without an absolute advantage."),
+            defn("Mercantilism treated trade as a means of piling up gold and silver through an export surplus, whereas the classical theories hold that countries gain by specialising in the goods they produce relatively most efficiently and trading for the rest.",
+                 "Mercantilism (16th to 18th centuries) is the doctrine that national wealth consists of gold and silver, so a nation should maximise exports and minimise imports to secure a trade surplus. In the classical theories, Adam Smith's absolute advantage (1776) holds that a country should specialise in goods it can produce with fewer resources than other countries, and David Ricardo's comparative advantage (1817) holds that both countries gain when each specialises in the good with the lower opportunity cost, even if one country has an absolute advantage in both goods."),
             table("Ricardo’s example: hours of labour for one unit", ["", "Wine", "Cloth", "Cost of wine in cloth"], [
                 ["Portugal", "80", "90", f"{oc_port_wine:.2f}"],
                 ["England", "120", "100", f"{oc_eng_wine:.2f}"],
@@ -61,8 +61,8 @@ CHAPTER = chapter(
         concept(
             "factor-endowment-and-product-life-cycle", "Factor endowments, Leontief and the product life cycle",
             why("India exports labour-intensive garments and imports capital-intensive aircraft. Bangladesh does the same. Germany does the opposite. Is it simply what each country has plenty of?"),
-            defn("These theories explain trade by what a country has in abundance, and by how a product’s production moves as it matures.",
-                 "Heckscher–Ohlin: countries export goods that use their abundant factors intensively and import goods that use scarce factors. The Leontief paradox (1953): the capital-rich US exported relatively labour-intensive goods. Vernon’s product life cycle theory (1966): production moves from the innovating country to lower-cost countries as a product matures and standardises. Linder’s country similarity theory (1961): countries with similar incomes trade similar manufactured goods."),
+            defn("These theories explain trade by the factors of production a country has in relative abundance, by the way a product's place of manufacture shifts as the product matures, and by similarities in demand between countries.",
+                 "The Heckscher–Ohlin theory holds that a country exports goods that use its relatively abundant factors of production intensively and imports goods that use its relatively scarce factors intensively; the Leontief paradox (1953) is the finding that the capital-abundant United States exported relatively labour-intensive goods, contrary to this prediction. Vernon's product life cycle theory (1966) holds that production moves from the innovating country to lower-cost countries as a product matures and becomes standardised, and Linder's country similarity theory (1961) holds that countries with similar per capita incomes trade similar manufactured goods with one another."),
             table("Four theories at a glance", ["Theory", "Explains trade by", "Example"], [
                 ["Heckscher–Ohlin", "Relative abundance of labour, capital or land", "Labour-rich India exports garments"],
                 ["Leontief paradox", "A test of H–O that failed for the US", "US exports were less capital-intensive than its imports"],
@@ -100,8 +100,8 @@ CHAPTER = chapter(
         concept(
             "modern-trade-theories", "New trade theory, Porter’s diamond and trade policy",
             why("Two aircraft makers, Boeing and Airbus, dominate the world. No country has a natural endowment for aircraft. Scale, early entry and government support explain more than factor abundance."),
-            defn("Modern theories explain trade by economies of scale, first-mover advantage, firm strategy and national conditions that foster competitive industries.",
-                 "New trade theory (Paul Krugman, 1980s): economies of scale and first-mover advantages let a few firms dominate world markets. Global strategic rivalry (Krugman and Lancaster): firms compete by building barriers such as R&amp;D, patents and scale. Porter’s diamond (1990): national competitiveness rests on factor conditions, demand conditions, related and supporting industries, and firm strategy, structure and rivalry, with government and chance as influences."),
+            defn("Modern trade theories explain trade by economies of scale and early entry, by the strategies of rival global firms, and by the home-country conditions that make some industries internationally competitive.",
+                 "New trade theory, associated with Paul Krugman, holds that where economies of scale are large relative to world demand, first-mover advantages allow a few firms, and the countries in which they are based, to dominate world production of a product; global strategic rivalry theory (Krugman and Lancaster) holds that firms compete globally by building entry barriers such as intellectual property, R&amp;D, economies of scale and the experience curve. Porter's diamond (1990) holds that a nation's competitive advantage in an industry rests on factor conditions, demand conditions, related and supporting industries, and firm strategy, structure and rivalry, with government and chance as external influences."),
             table("Porter’s diamond", ["Element", "Meaning", "Example"], [
                 ["Factor conditions", "Skilled labour, infrastructure, specialised inputs", "Bengaluru’s engineering talent"],
                 ["Demand conditions", "Sophisticated, demanding home buyers", "Japanese consumers and electronics"],

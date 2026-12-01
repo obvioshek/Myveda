@@ -43,8 +43,8 @@ CHAPTER = chapter(
         concept(
             "working-capital-and-its-financing", "Working capital, its kinds and how to finance it",
             why("A garment exporter has a full order book but cannot pay its workers this month. Its money is stuck in cloth, half-stitched shirts and invoices that buyers will pay in 60 days. Profit on paper does not pay wages."),
-            defn("Working capital is the money a business needs to run day to day: cash, stock and money owed to it, less what it owes in the short term.",
-                 "Gross working capital is total current assets. Net working capital = current assets − current liabilities. Working capital management is the management of current assets and current liabilities to keep enough liquidity while earning an adequate return."),
+            defn("Working capital is the money a business keeps in its day-to-day assets, such as cash, stock and amounts due from customers; net working capital is what remains after deducting its short-term debts.",
+                 "Gross working capital is a firm’s total investment in current assets; net working capital is the excess of current assets over current liabilities. Working capital management is the management of current assets, current liabilities and their financing so as to maintain adequate liquidity while earning a satisfactory return."),
             table("Kinds of working capital", ["Kind", "Meaning"], [
                 ["Gross", "All current assets: cash, receivables, inventory"],
                 ["Net", "Current assets − current liabilities"],
@@ -89,8 +89,8 @@ CHAPTER = chapter(
         concept(
             "cash-management", "Cash management and Baumol’s model",
             why("A company needs ₹25 lakh in cash over the year. Keeping it all in a current account earns nothing. Selling investments every few days to raise cash costs a fee each time. Somewhere between lies the cheapest amount to hold."),
-            defn("Cash management is planning the timing of cash in and out so the firm never runs short and never sits on idle cash.",
-                 "Baumol’s model (1952) treats cash like inventory. The optimal cash balance C* = √(2TF ÷ i), where T is total cash needed in the period, F the fixed cost of each conversion of securities into cash, and i the interest rate forgone on cash held."),
+            defn("Cash management is the planning of the timing and amount of cash coming in and going out, so that the firm never runs short and never holds more idle cash than it needs.",
+                 "Cash management is the planning and control of cash inflows, outflows and balances so that a firm meets its obligations while holding as little idle cash as possible. Baumol’s model (1952) treats cash as an inventory used at a steady, known rate and sets the optimal cash balance C* = √(2TF ÷ i), which minimises the sum of transaction and holding costs, where T is total cash required in the period, F the fixed cost of each conversion of securities into cash and i the interest rate forgone on cash held."),
             b("Ways to manage cash.", "Speed up collections (discounts for early payment, e-invoicing, UPI); slow down payments within agreed credit; reduce float with electronic transfers and lockbox systems; forecast cash with a cash budget; invest surplus in liquid, safe instruments; pool cash centrally."),
             eq("C* = √(2TF ÷ i)"),
             b("Worked example.", f"T = ₹25,00,000, F = ₹200, i = 10%. C* = √(2 × 25,00,000 × 200 ÷ 0.10) = {inr(cstar)}. The firm tops up {n_conv:.0f} times a year and holds {inr(cstar / 2)} on average."),
@@ -130,8 +130,8 @@ CHAPTER = chapter(
         concept(
             "inventory-management", "Inventory management: EOQ, reorder level and ABC",
             why("A pharmacy that orders too rarely ties up money in shelves of medicine and risks expiry. One that orders too often pays for many deliveries and still runs out when a supplier is late. Inventory control finds the middle path."),
-            defn("Inventory management keeps the right stock at the right time at the lowest total cost of ordering, holding and running short.",
-                 "The economic order quantity EOQ = √(2AO ÷ C), where A is annual demand, O the cost per order and C the carrying cost per unit per year. Reorder level = usage during lead time + safety stock."),
+            defn("Inventory management is keeping the right amount of stock at the right time at the lowest total cost of ordering, holding and running short.",
+                 "Inventory management is the planning and control of stock levels so as to minimise the combined cost of ordering, carrying and stock-outs. Its main tools are the economic order quantity, EOQ = √(2AO ÷ C), the order size that minimises total ordering and carrying cost under constant, known demand (A annual demand, O cost per order, C carrying cost per unit per year); the reorder level = usage during lead time + safety stock; and ABC analysis, which classifies items by annual consumption value so that control effort matches value."),
             eq("EOQ = √(2AO ÷ C)"),
             b("Worked example.", f"Annual demand 7,200 units; ordering cost ₹500; carrying cost ₹20 a unit a year. EOQ = √(2 × 7,200 × 500 ÷ 20) = <b>{eoq:.0f} units</b>, so the pharmacy orders {orders:.0f} times a year."),
             b("When to order.", f"Daily use is 7,200 ÷ 360 = {daily:.0f} units and delivery takes 10 days. With a safety stock of 100 units, the reorder level is 20 × 10 + 100 = <b>{rol:.0f} units</b>."),

@@ -8,8 +8,8 @@ CHAPTER = chapter(
         concept(
             "from-gatt-to-wto", "From GATT to the WTO",
             why("After the Second World War, countries wanted to avoid the tariff wars of the 1930s. A planned trade organisation failed, a stop-gap agreement lasted almost fifty years, and only in 1995 did a permanent body arrive."),
-            defn("The WTO is the permanent international body that sets and enforces rules for trade between its members.",
-                 "The General Agreement on Tariffs and Trade (GATT, 1947) was a provisional agreement among 23 original contracting parties, including India, covering trade in goods. The Uruguay Round (1986–94) ended in the Marrakesh Agreement (1994), which created the World Trade Organization on 1 January 1995, headquartered in Geneva."),
+            defn("The WTO is the permanent international organisation that sets and enforces rules for trade between its members; it replaced GATT, an earlier temporary agreement on trade in goods.",
+                 "The World Trade Organization is the permanent intergovernmental organisation, established on 1 January 1995 by the Marrakesh Agreement (1994) that concluded the Uruguay Round (1986–94) and headquartered in Geneva, which administers multilateral rules on trade in goods, services and trade-related intellectual property, provides a forum for negotiations and settles disputes among its members. It succeeded the General Agreement on Tariffs and Trade (GATT, 1947), a provisional agreement on trade in goods among 23 original contracting parties, including India."),
             table("Timeline", ["Year", "Event"], [
                 ["1947", "GATT signed by 23 countries, India among them"],
                 ["1948", "Havana Charter proposes an International Trade Organization; it fails when the US does not ratify"],
@@ -56,8 +56,8 @@ CHAPTER = chapter(
         concept(
             "wto-structure-and-agreements", "Structure and main agreements",
             why("India defends its food-subsidy programme at the WTO while also arguing for cheaper medicines. Both fights take place under specific agreements and through specific bodies."),
-            defn("The WTO works through a ladder of councils and committees, and its rules are set out in a set of agreements on goods, agriculture, services, intellectual property and investment.",
-                 "The Ministerial Conference, meeting at least every two years, is the top decision-making body. The General Council runs day-to-day business and also sits as the Dispute Settlement Body (DSB) and the Trade Policy Review Body (TPRB). Under it are councils for goods, services and TRIPS."),
+            defn("The WTO works through a ladder of councils and committees, and its rules are set out in agreements on goods, agriculture, services, intellectual property and investment measures.",
+                 "The WTO is organised hierarchically: the Ministerial Conference, meeting at least once every two years, is its highest decision-making body; the General Council conducts business between its sessions and also meets as the Dispute Settlement Body (DSB) and the Trade Policy Review Body (TPRB); and the Councils for Trade in Goods, Trade in Services and TRIPS work under the General Council. Its principal agreements are GATT 1994 (goods), the Agreement on Agriculture, GATS (services), TRIPS (intellectual property) and TRIMs (trade-related investment measures)."),
             table("Main agreements", ["Agreement", "Covers"], [
                 ["GATT 1994", "Trade in goods"],
                 ["GATS", "Trade in services"],
@@ -103,8 +103,8 @@ CHAPTER = chapter(
         concept(
             "dumping-and-anti-dumping", "Dumping and anti-dumping duty",
             why("Indian solar-panel makers complain that imported panels are being sold in India below the price charged in the exporting country. If true, the government can act, but only after following WTO rules."),
-            defn("Dumping is exporting a product at less than its normal value, usually the price charged at home; an anti-dumping duty offsets the gap.",
-                 "Under the WTO Anti-Dumping Agreement, a member may impose an anti-dumping duty when an investigation shows dumping, material injury to the domestic industry, and a causal link between them. In India investigations are run by the Directorate General of Trade Remedies (DGTR)."),
+            defn("Dumping is exporting a product at less than its normal value, usually the price charged in the exporter's home market; an anti-dumping duty is an extra import duty that offsets this difference.",
+                 "Dumping is the export of a product at a price below its normal value, ordinarily the comparable price of the like product in the ordinary course of trade in the exporting country's domestic market. Under the WTO Anti-Dumping Agreement, an importing member may impose an anti-dumping duty, not exceeding the dumping margin, only when an investigation establishes dumping, material injury (or threat of it) to the domestic industry, and a causal link between them; in India such investigations are conducted by the Directorate General of Trade Remedies (DGTR)."),
             table("Kinds of dumping", ["Kind", "Meaning"], [
                 ["Sporadic", "Occasional sale of surplus stock abroad at low prices"],
                 ["Predatory", "Selling below cost abroad to drive out rivals, then raising prices"],

@@ -25,8 +25,8 @@ CHAPTER = chapter(
         concept(
             "dividend-decision-and-types", "The dividend decision and kinds of dividend",
             why("A company earns ₹100 crore this year. Shareholders want cash, but the firm has new projects to fund. Every rupee paid out is a rupee not reinvested, and the board must choose the split."),
-            defn("The dividend decision is the choice of how much profit to pay shareholders and how much to keep for growth.",
-                 "The dividend decision determines the payout ratio (dividend ÷ earnings) and hence the retention ratio (1 − payout). It balances current income to shareholders against retained earnings for future investment."),
+            defn("The dividend decision is the choice of how much of a firm’s profit to pay out to shareholders and how much to keep for reinvestment in the business.",
+                 "The dividend decision is the financial decision on the proportion of a firm’s earnings to be distributed to shareholders (payout ratio = dividend per share ÷ earnings per share) and the proportion to be retained for reinvestment (retention ratio = 1 − payout ratio). Dividends may take the form of cash, stock (bonus shares), property, special, interim or liquidating dividends."),
             table("Kinds of dividend", ["Kind", "What it is"], [
                 ["Cash dividend", "Paid in cash from distributable profits"],
                 ["Stock dividend (bonus shares)", "Extra shares issued instead of cash; no money leaves the firm"],
@@ -66,8 +66,8 @@ CHAPTER = chapter(
         concept(
             "dividend-irrelevance", "Modigliani–Miller irrelevance theory",
             why("A shareholder holds a ₹100 share. The firm pays a ₹10 dividend and the share falls to ₹90. Is she any better off than if no dividend had been paid?"),
-            defn("In a perfect market, how a firm splits profit between dividends and retention does not change its value; only its investments do.",
-                 "Modigliani and Miller (1961) showed that, under perfect capital markets, no taxes, no transaction or flotation costs, a fixed investment policy and certainty, the value of the firm is determined by its earning power and investment policy, not by its dividend policy."),
+            defn("In a perfect market, the way a firm splits its profit between dividends and retention does not change its value; only its investment decisions do.",
+                 "Modigliani and Miller (1961) showed that, under perfect capital markets, rational investors, no taxes, no transaction or flotation costs, a fixed investment policy and certainty, the value of a firm is determined by its earning power and investment policy, not by its dividend policy."),
             b("The arbitrage argument.", "If the firm pays a dividend and still needs money for its fixed investments, it must issue new shares. The value given out as dividend is exactly offset by the dilution from the new shares, so old shareholders’ wealth is unchanged."),
             b("Homemade dividends.", "An investor who wants cash from a firm that pays none can sell a few shares. One who gets an unwanted dividend can buy more shares. With no costs or taxes, each can build the payout they like, so the firm’s choice does not matter."),
             table("Wealth with and without a dividend", ["", "No dividend", "₹10 dividend"], [
@@ -106,8 +106,8 @@ CHAPTER = chapter(
         concept(
             "dividend-relevance-theories", "Walter, Gordon and the bird in the hand",
             why("Two firms each earn ₹10 a share. One can reinvest at 15%; the other only at 8%. Shareholders could earn 10% elsewhere. Should both firms follow the same dividend policy?"),
-            defn("Relevance theories say dividend policy does change value, because it decides how much is reinvested and at what return, and because investors value certain cash more than uncertain gains.",
-                 "Walter’s model: P = [D + (r ÷ k)(E − D)] ÷ k, where r is the firm’s return on investment and k the cost of equity. Gordon’s model: P = E(1 − b) ÷ (k − br), where b is the retention ratio. The bird-in-the-hand argument (Gordon, Lintner) holds that risk-averse investors prefer current dividends to uncertain future capital gains."),
+            defn("Relevance theories hold that dividend policy does change a firm’s value, because it decides how much is reinvested and at what return, and because investors value certain cash more than uncertain future gains.",
+                 "Dividend relevance theories hold that dividend policy affects the value of a firm. Walter’s model, P = [D + (r ÷ k)(E − D)] ÷ k, and Gordon’s model, P = E(1 − b) ÷ (k − br), value a share from earnings per share E, dividend per share D, retention ratio b, the firm’s return on investment r and cost of equity k, so that retention raises value when r &gt; k and lowers it when r &lt; k; the bird-in-the-hand argument (Gordon, Lintner) adds that risk-averse investors value certain current dividends above uncertain future capital gains."),
             eq("Walter: P = [D + (r ÷ k)(E − D)] ÷ k"),
             p("<b>Walter at work.</b> E = ₹10, k = 10%."),
             table("Walter’s model: price at different payouts", ["Firm type", "r", "Pay all (D = ₹10)", "Pay ₹4", "Pay nothing"], [

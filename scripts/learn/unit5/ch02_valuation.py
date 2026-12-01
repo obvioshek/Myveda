@@ -32,8 +32,8 @@ CHAPTER = chapter(
         concept(
             "bond-valuation", "Bond valuation",
             why("A company bond pays 10% a year on ₹1,000, but new bonds of the same risk now pay 12%. Nobody will pay ₹1,000 for the old bond. The question is what price makes it a fair buy."),
-            defn("A bond is worth the present value of its interest payments and the face value it repays at the end, discounted at the return the market now demands.",
-                 "Bond value P = Σ C ÷ (1 + r)ᵗ + F ÷ (1 + r)ⁿ, where C is the coupon per period, F the face value, r the required yield per period and n the number of periods to maturity."),
+            defn("A bond is worth the present value of the interest payments it will make and the face value it repays at maturity, discounted at the return the market now requires.",
+                 "The value of a bond is the present value of its expected coupon payments and its redemption (face) value, discounted at the yield currently required by the market: P = Σ C ÷ (1 + r)ᵗ (t = 1 to n) + F ÷ (1 + r)ⁿ, where C is the coupon per period, F the face value, r the required yield per period and n the number of periods to maturity."),
             b("Worked example.", "A ₹1,000 bond pays a 10% coupon (₹100) each year for 3 years and then repays ₹1,000. The market now requires 12%."),
             table("Value of a 10% bond at a 12% yield", ["Year", "Cash flow", "Discount factor at 12%", "Present value"], [
                 ["1", "₹100", "1 ÷ 1.12", f"₹{pv_parts[0]:.2f}"],
@@ -77,8 +77,8 @@ CHAPTER = chapter(
         concept(
             "dividend-discount-models", "Dividend discount models",
             why("An investor is offered a share that paid ₹3.70 as dividend last year. Dividends are expected to grow 8% a year and she wants 12%. What is the most she should pay?"),
-            defn("A share is worth the present value of all the dividends it will pay in future.",
-                 "Under the dividend discount model, P₀ = Σ Dₜ ÷ (1 + k)ᵗ. If dividends grow at a constant rate g for ever, this becomes the Gordon growth model, P₀ = D₁ ÷ (k − g), valid only when k &gt; g."),
+            defn("The dividend discount model treats a share as worth the present value of all the dividends it is expected to pay in future.",
+                 "The dividend discount model values a share as the present value of all expected future dividends, discounted at the investor’s required rate of return k: P₀ = Σ Dₜ ÷ (1 + k)ᵗ. Where dividends are expected to grow at a constant rate g indefinitely, it reduces to the Gordon growth model, P₀ = D₁ ÷ (k − g), which holds only when k &gt; g."),
             eq("P₀ = D₁ ÷ (k − g), &nbsp; where D₁ = D₀ × (1 + g)"),
             b("Worked example.", f"D₀ = ₹3.70 and g = 8%, so D₁ = 3.70 × 1.08 = ₹{d1:.3f}. With k = 12%, P₀ = {d1:.3f} ÷ (0.12 − 0.08) = ₹{p0:.2f}, about ₹100."),
             b("Zero growth.", "If the dividend stays at ₹5 for ever and k = 10%, the share is a perpetuity worth 5 ÷ 0.10 = ₹50."),
@@ -112,8 +112,8 @@ CHAPTER = chapter(
         concept(
             "relative-and-asset-valuation", "Relative and asset-based valuation",
             why("A start-up pays no dividend and its cash flows are hard to forecast. A property company owns buildings worth far more than its profits suggest. Each needs a different way to put a value on it."),
-            defn("Relative valuation prices a firm by comparing it with similar firms; asset-based valuation adds up what it owns and subtracts what it owes.",
-                 "The P/E method sets value per share = EPS × an appropriate P/E multiple. Comparable company analysis applies multiples (P/E, EV/EBITDA) from similar listed firms. The net asset value method sets value = (total assets − total liabilities) ÷ number of shares."),
+            defn("Relative valuation prices a firm by comparing it with similar firms; asset-based valuation values it at what it owns less what it owes.",
+                 "Relative valuation estimates a firm’s value by applying the valuation multiples of comparable firms to its own financial measures, as in the P/E method (value per share = EPS × appropriate P/E ratio) and comparable company analysis (multiples such as P/E or EV/EBITDA of similar listed firms). Asset-based valuation values equity at total assets less total liabilities, so that under the net asset value method, value per share = (total assets − total liabilities) ÷ number of equity shares."),
             table("Three shortcuts to value", ["Method", "How it works", "Example", "Suits"], [
                 ["P/E method", "EPS × P/E ratio of similar firms", "EPS ₹20 × P/E 15 = ₹300 a share", "Profitable firms, growth stocks"],
                 ["Comparable company analysis", "Multiples of similar listed firms applied to this firm", "Peers trade at 10 × EBITDA", "M&amp;A pricing, IPOs"],

@@ -11,8 +11,8 @@ CHAPTER = chapter(
         concept(
             "fdi-and-fpi", "FDI, FPI and the kinds of FDI",
             why("A Japanese carmaker builds a plant in Gujarat. A US pension fund buys shares of an Indian bank. Both bring dollars into India, but only one brings managers, technology and a commitment for decades."),
-            defn("FDI is investment that gives a lasting interest and a say in managing a foreign business; FPI buys financial assets without control.",
-                 "Foreign direct investment is cross-border investment by which an investor gains a lasting interest and significant influence in an enterprise abroad. The OECD and IMF treat ownership of 10% or more of voting power as FDI. Foreign portfolio investment is investment in foreign shares, bonds and funds without management control."),
+            defn("FDI is investment abroad that gives the investor a lasting interest and a say in managing a foreign business; FPI is the purchase of foreign shares, bonds and similar assets without such control.",
+                 "Foreign direct investment is cross-border investment by which an investor resident in one economy acquires a lasting interest in, and a significant degree of influence over the management of, an enterprise resident in another economy; the OECD and IMF treat ownership of 10% or more of the voting power as evidence of such a relationship. Foreign portfolio investment is cross-border investment in equity and debt securities, such as shares, bonds and fund units, that confers no lasting interest or management control."),
             table("FDI against FPI", ["", "FDI", "FPI"], [
                 ["Control", "Active management influence", "None"],
                 ["Horizon", "Long-term", "Often short-term"],
@@ -59,8 +59,8 @@ CHAPTER = chapter(
         concept(
             "motives-and-impact-of-fdi", "Why firms invest abroad, and who gains",
             why("Some firms go abroad to sell, some to dig, some to cut costs and some to buy know-how. A country deciding whether to welcome them must also weigh what it gains and what it gives up."),
-            defn("Firms invest abroad to reach markets, secure resources, cut costs or acquire strategic assets; host and home countries each gain and lose something.",
-                 "John Dunning classified FDI motives as market-seeking, resource-seeking, efficiency-seeking and strategic-asset-seeking."),
+            defn("Firms invest abroad to reach markets, secure resources, cut costs or acquire strategic assets; both the host country and the home country gain some benefits and bear some costs from such investment.",
+                 "FDI motives are the strategic objectives for which a firm undertakes production abroad; John Dunning classified them as market-seeking (serving foreign markets), resource-seeking (securing natural resources or low-cost labour), efficiency-seeking (rationalising production across locations to gain economies of scale and scope) and strategic-asset-seeking (acquiring technology, brands or other capabilities)."),
             table("Four motives for FDI", ["Motive", "Aim", "Example"], [
                 ["Market-seeking", "Serve a large or growing market", "Consumer brands setting up in India"],
                 ["Resource-seeking", "Secure raw materials or cheap labour", "Mining investments in Africa"],
@@ -103,8 +103,8 @@ CHAPTER = chapter(
         concept(
             "theories-of-internationalisation", "Theories of internationalisation",
             why("Why would a firm build a factory abroad instead of exporting or licensing its technology? And why do most firms go first to nearby, familiar countries? Several theories answer different parts of this."),
-            defn("Internationalisation theories explain why firms produce abroad and how they expand step by step.",
-                 "Dunning’s eclectic (OLI) paradigm: FDI happens when a firm has Ownership advantages (technology, brands), a foreign country offers Location advantages (markets, costs), and it pays to Internalise (keep activities inside the firm) rather than license. Related views: market imperfection theory (Hymer), internalisation and transaction cost theory, the Uppsala model, and the network approach."),
+            defn("Internationalisation theories explain why firms choose to produce abroad rather than only export or license, and how they expand into foreign markets step by step.",
+                 "Dunning's eclectic (OLI) paradigm holds that a firm undertakes FDI when three conditions hold together: it possesses Ownership advantages over local rivals (such as technology or brands), a foreign country offers Location advantages (such as markets or lower costs), and the firm gains more by Internalising the use of these advantages within its own organisation than by licensing them to others. Related explanations are Hymer's market imperfection theory, internalisation and transaction cost theory, the Uppsala model of incremental expansion, and the network approach."),
             table("The OLI paradigm", ["Advantage", "Question", "Example"], [
                 ["Ownership (O)", "What does the firm have that local rivals lack?", "Technology, brand, management skill"],
                 ["Location (L)", "Why produce in this country?", "Large market, cheap inputs, incentives"],

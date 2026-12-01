@@ -1,1031 +1,1031 @@
 [
- {
-  "id": "administrative-principles-fayol",
-  "letter": "A",
-  "term": "Administrative Principles (Fayol)",
-  "def": "Henri Fayol's framework of general management principles such as division of work and the scalar chain, focused on top-down organisational efficiency.",
-  "chapter": 1
- },
- {
-  "id": "agency-theory",
-  "letter": "A",
-  "term": "Agency Theory",
-  "def": "A corporate governance theory explaining the conflict of interest between shareholders (principals) and managers (agents), resolved through audits and performance incentives.",
-  "chapter": 14
- },
- {
-  "id": "authority-responsibility",
-  "letter": "A",
-  "term": "Authority & Responsibility",
-  "def": "Fayol's principle that the power to give orders must be matched by an equal obligation to accept accountability for the outcomes.",
-  "chapter": 1
- },
- {
-  "id": "barriers-to-communication",
-  "letter": "B",
-  "term": "Barriers to Communication",
-  "def": "Physical, psychological, language, cultural, perceptual, organisational or attitudinal obstacles that distort or block the transfer of a message.",
-  "chapter": 4
- },
- {
-  "id": "budget-line",
-  "letter": "B",
-  "term": "Budget Line",
-  "def": "A graphical representation of all combinations of two goods a consumer can purchase given a fixed income and fixed prices.",
-  "chapter": 10
- },
- {
-  "id": "built-in-inflation",
-  "letter": "B",
-  "term": "Built-In Inflation",
-  "def": "Inflation driven by a wage-price spiral, where workers and firms adjust wages and prices based on expected future inflation.",
-  "chapter": 12
- },
- {
-  "id": "business-ethics",
-  "letter": "B",
-  "term": "Business Ethics",
-  "def": "The application of moral principles to corporate conduct, balancing the profit motive with social welfare and stakeholder interests.",
-  "chapter": 13
- },
- {
-  "id": "consumer-equilibrium",
-  "letter": "C",
-  "term": "Consumer Equilibrium",
-  "def": "The point at which a consumer maximises utility subject to the budget constraint, where the indifference curve is tangent to the budget line.",
-  "chapter": 10
- },
- {
-  "id": "contingency-theory",
-  "letter": "C",
-  "term": "Contingency Theory",
-  "def": "A management theory holding that there is no single best way to organise; effectiveness depends on matching structure to the situation (structure, environment, technology, people).",
-  "chapter": 3
- },
- {
-  "id": "corporate-governance",
-  "letter": "C",
-  "term": "Corporate Governance",
-  "def": "The system of rules, practices and processes by which a company is directed and controlled to balance stakeholder interests.",
-  "chapter": 14
- },
- {
-  "id": "cross-elasticity-of-demand-xed",
-  "letter": "C",
-  "term": "Cross Elasticity of Demand (XED)",
-  "def": "The responsiveness of demand for one good to a price change in a related good — positive for substitutes, negative for complements.",
-  "chapter": 8
- },
- {
-  "id": "csr-corporate-social-responsibility",
-  "letter": "C",
-  "term": "CSR (Corporate Social Responsibility)",
-  "def": "The integration of social, environmental and economic responsibility into business operations; mandatory in India above specified net worth, turnover or profit thresholds.",
-  "chapter": 13
- },
- {
-  "id": "decentralisation",
-  "letter": "D",
-  "term": "Decentralisation",
-  "def": "The system-wide distribution of decision-making power across multiple levels of an organisation — functional, geographic, product-based or market-based.",
-  "chapter": 6
- },
- {
-  "id": "delegation-of-authority",
-  "letter": "D",
-  "term": "Delegation of Authority",
-  "def": "The transfer of responsibility and decision-making power from a superior to a subordinate, while the superior retains ultimate accountability.",
-  "chapter": 6
- },
- {
-  "id": "demand-pull-inflation",
-  "letter": "D",
-  "term": "Demand-Pull Inflation",
-  "def": "Inflation caused when aggregate demand in an economy exceeds aggregate supply capability.",
-  "chapter": 12
- },
- {
-  "id": "deontological-ethics",
-  "letter": "D",
-  "term": "Deontological Ethics",
-  "def": "An ethical approach focused on adherence to moral duties and principles rather than outcomes.",
-  "chapter": 13
- },
- {
-  "id": "disinflation",
-  "letter": "D",
-  "term": "Disinflation",
-  "def": "A slowdown in the rate of inflation, where prices continue rising but at a reduced pace.",
-  "chapter": 12
- },
- {
-  "id": "elasticity-of-demand",
-  "letter": "E",
-  "term": "Elasticity of Demand",
-  "def": "A measure of how responsive quantity demanded is to changes in price, income, or the price of related goods.",
-  "chapter": 8
- },
- {
-  "id": "encoding",
-  "letter": "E",
-  "term": "Encoding",
-  "def": "The stage of the communication process where the sender transforms thoughts into transmittable symbols such as words, gestures or visuals.",
-  "chapter": 4
- },
- {
-  "id": "esprit-de-corps",
-  "letter": "E",
-  "term": "Esprit de Corps",
-  "def": "Fayol's principle of promoting team spirit and unity to strengthen organisational cohesion.",
-  "chapter": 1
- },
- {
-  "id": "ethical-dilemma",
-  "letter": "E",
-  "term": "Ethical Dilemma",
-  "def": "A situation requiring a choice between two or more conflicting moral values or obligations.",
-  "chapter": 13
- },
- {
-  "id": "fayols-14-principles",
-  "letter": "F",
-  "term": "Fayol's 14 Principles",
-  "def": "Henri Fayol's foundational set of administrative principles covering organisational structure, direction, and personnel management.",
-  "chapter": 1
- },
- {
-  "id": "fiscal-policy",
-  "letter": "F",
-  "term": "Fiscal Policy",
-  "def": "A government's use of taxation and public spending to influence economic conditions such as inflation.",
-  "chapter": 12
- },
- {
-  "id": "formal-communication",
-  "letter": "F",
-  "term": "Formal Communication",
-  "def": "Communication that follows official organisational channels and hierarchy, ensuring consistency and accountability.",
-  "chapter": 4
- },
- {
-  "id": "functional-foremanship",
-  "letter": "F",
-  "term": "Functional Foremanship",
-  "def": "Taylor's concept of supervision by multiple task-specialist foremen rather than a single generalist supervisor.",
-  "chapter": 1
- },
- {
-  "id": "gdp-deflator",
-  "letter": "G",
-  "term": "GDP Deflator",
-  "def": "A comprehensive measure of price change, calculated as the ratio of nominal GDP to real GDP, multiplied by 100.",
-  "chapter": 12
- },
- {
-  "id": "grapevine-communication",
-  "letter": "G",
-  "term": "Grapevine Communication",
-  "def": "An unofficial, informal communication network that spreads information — often rumour-based — rapidly through an organisation.",
-  "chapter": 4
- },
- {
-  "id": "gross-domestic-product-gdp",
-  "letter": "G",
-  "term": "Gross Domestic Product (GDP)",
-  "def": "The market value of all final goods and services produced within a country's borders, equal to Consumption + Investment + Government Expenditure + Net Exports.",
-  "chapter": 12
- },
- {
-  "id": "gross-national-product-gnp",
-  "letter": "G",
-  "term": "Gross National Product (GNP)",
-  "def": "Total income earned by a country's residents, both domestically and abroad, equal to GDP plus net factor income from abroad.",
-  "chapter": 12
- },
- {
-  "id": "hawthorne-studies",
-  "letter": "H",
-  "term": "Hawthorne Studies",
-  "def": "Elton Mayo's research proving that productivity is driven by social and psychological factors, not merely physical working conditions.",
-  "chapter": 3
- },
- {
-  "id": "holacracy",
-  "letter": "H",
-  "term": "Holacracy",
-  "def": "An informal organisational structure built on self-managed teams rather than traditional hierarchy.",
-  "chapter": 6
- },
- {
-  "id": "human-skills",
-  "letter": "H",
-  "term": "Human Skills",
-  "def": "Robert Katz's managerial skill category involving the ability to lead, motivate and resolve conflict among people.",
-  "chapter": 1
- },
- {
-  "id": "hyperinflation",
-  "letter": "H",
-  "term": "Hyperinflation",
-  "def": "An extreme, uncontrollable rise in prices exceeding 50% per month, typically leading to currency collapse.",
-  "chapter": 12
- },
- {
-  "id": "income-elasticity-of-demand-yed",
-  "letter": "I",
-  "term": "Income Elasticity of Demand (YED)",
-  "def": "The responsiveness of demand to a change in consumer income, distinguishing normal, inferior, necessity and luxury goods.",
-  "chapter": 8
- },
- {
-  "id": "indifference-curve",
-  "letter": "I",
-  "term": "Indifference Curve",
-  "def": "A graphical representation of all combinations of two goods that provide a consumer with the same level of satisfaction.",
-  "chapter": 10
- },
- {
-  "id": "inflation",
-  "letter": "I",
-  "term": "Inflation",
-  "def": "A persistent rise in the general price level of goods and services, resulting in a decline in purchasing power.",
-  "chapter": 12
- },
- {
-  "id": "informal-communication",
-  "letter": "I",
-  "term": "Informal Communication",
-  "def": "Unstructured, spontaneous communication such as the grapevine or face-to-face interaction that builds relationships and speeds up decisions.",
-  "chapter": 4
- },
- {
-  "id": "interpersonal-roles",
-  "letter": "I",
-  "term": "Interpersonal Roles",
-  "def": "Mintzberg's category of managerial roles — figurehead, leader, liaison — focused on relationships and status.",
-  "chapter": 1
- },
- {
-  "id": "kinked-demand-curve",
-  "letter": "K",
-  "term": "Kinked Demand Curve",
-  "def": "A model of oligopoly pricing where the demand curve has a kink at the prevailing price, reflecting rivals' asymmetric reactions to price changes.",
-  "chapter": 11
- },
- {
-  "id": "long-run-profitability",
-  "letter": "L",
-  "term": "Long-Run Profitability",
-  "def": "The sustainable profit level a firm can earn in a given market structure — normal profit under perfect/monopolistic competition, potentially supernormal under oligopoly/monopoly.",
-  "chapter": 11
- },
- {
-  "id": "matrix-structure",
-  "letter": "M",
-  "term": "Matrix Structure",
-  "def": "An organisational design with dual reporting lines, combining functional and project-based authority.",
-  "chapter": 6
- },
- {
-  "id": "monetary-policy",
-  "letter": "M",
-  "term": "Monetary Policy",
-  "def": "Central bank actions such as adjusting interest rates or reserve ratios to control money supply and inflation.",
-  "chapter": 12
- },
- {
-  "id": "monopolistic-competition",
-  "letter": "M",
-  "term": "Monopolistic Competition",
-  "def": "A market structure with many sellers offering differentiated products and relatively easy entry/exit.",
-  "chapter": 11
- },
- {
-  "id": "monopoly",
-  "letter": "M",
-  "term": "Monopoly",
-  "def": "A market structure with a single seller, a unique product, and blocked entry, giving full control over price.",
-  "chapter": 11
- },
- {
-  "id": "motion-study",
-  "letter": "M",
-  "term": "Motion Study",
-  "def": "Taylor's technique of analysing worker movements to eliminate wasteful actions and set efficiency standards.",
-  "chapter": 1
- },
- {
-  "id": "national-income",
-  "letter": "N",
-  "term": "National Income",
-  "def": "The total money value of all final goods and services produced by a country's normal residents over a year, including net factor income from abroad, measured at factor cost (NNP at factor cost).",
-  "chapter": 12
- },
- {
-  "id": "neoclassical-theory",
-  "letter": "N",
-  "term": "Neoclassical Theory",
-  "def": "A management theory (1920s-30s) emphasising human relations, motivation and teamwork over purely mechanical efficiency.",
-  "chapter": 3
- },
- {
-  "id": "noise-communication",
-  "letter": "N",
-  "term": "Noise (Communication)",
-  "def": "Any physical, psychological or semantic interference that disrupts the transmission or understanding of a message.",
-  "chapter": 4
- },
- {
-  "id": "normal-profit",
-  "letter": "N",
-  "term": "Normal Profit",
-  "def": "The minimum profit level required to keep a firm operating in an industry — the typical long-run outcome under perfect and monopolistic competition.",
-  "chapter": 11
- },
- {
-  "id": "oecd-principles",
-  "letter": "O",
-  "term": "OECD Principles",
-  "def": "International corporate governance guidelines covering shareholder rights, equitable treatment, transparency and stakeholder roles.",
-  "chapter": 14
- },
- {
-  "id": "oligopoly",
-  "letter": "O",
-  "term": "Oligopoly",
-  "def": "A market structure dominated by a few large sellers with interdependent pricing decisions.",
-  "chapter": 11
- },
- {
-  "id": "open-system",
-  "letter": "O",
-  "term": "Open System",
-  "def": "The Modern/Systems Approach view of an organisation as an interdependent set of subsystems interacting with its external environment.",
-  "chapter": 3
- },
- {
-  "id": "order-fayols-principle",
-  "letter": "O",
-  "term": "Order (Fayol's Principle)",
-  "def": "Fayol's principle that resources — materials and people — should be systematically arranged in their proper place.",
-  "chapter": 1
- },
- {
-  "id": "organisational-chart",
-  "letter": "O",
-  "term": "Organisational Chart",
-  "def": "A visual map showing an organisation's hierarchy, roles, and reporting relationships.",
-  "chapter": 6
- },
- {
-  "id": "per-capita-income-pci",
-  "letter": "P",
-  "term": "Per Capita Income (PCI)",
-  "def": "Average income per person in an economy, calculated as national income divided by total population, used as a standard-of-living indicator.",
-  "chapter": 12
- },
- {
-  "id": "perfect-competition",
-  "letter": "P",
-  "term": "Perfect Competition",
-  "def": "A market structure with an infinite number of sellers, homogeneous products and free entry/exit.",
-  "chapter": 11
- },
- {
-  "id": "personal-income-pi",
-  "letter": "P",
-  "term": "Personal Income (PI)",
-  "def": "Income actually received by individuals before direct taxes, including transfer payments but excluding retained corporate profits.",
-  "chapter": 12
- },
- {
-  "id": "piece-rate-system",
-  "letter": "D",
-  "term": "Differential Piece-Rate System",
-  "def": "Taylor's wage system paying a higher rate per piece to workers who meet the standard output and a lower rate to those who fall short, linking pay to output.",
-  "chapter": 1
- },
- {
-  "id": "price-discrimination",
-  "letter": "P",
-  "term": "Price Discrimination",
-  "def": "The practice of charging different prices to different consumers or markets for the same product, without a cost-based justification.",
-  "chapter": 11
- },
- {
-  "id": "price-elasticity-of-demand-ped",
-  "letter": "P",
-  "term": "Price Elasticity of Demand (PED)",
-  "def": "A measure of how responsive quantity demanded is to a change in a product's own price.",
-  "chapter": 8
- },
- {
-  "id": "reverse-dumping",
-  "letter": "R",
-  "term": "Reverse Dumping",
-  "def": "A form of international price discrimination where a firm sells a product at a higher price abroad than in its home market.",
-  "chapter": 11
- },
- {
-  "id": "robert-katzs-managerial-skills",
-  "letter": "R",
-  "term": "Robert Katz's Managerial Skills",
-  "def": "A framework identifying Technical, Human and Conceptual skills as the components of managerial competence.",
-  "chapter": 1
- },
- {
-  "id": "running-inflation",
-  "letter": "R",
-  "term": "Running Inflation",
-  "def": "A rapid rate of inflation, roughly 10-20%, signalling an overheating economy.",
-  "chapter": 12
- },
- {
-  "id": "scalar-chain",
-  "letter": "S",
-  "term": "Scalar Chain",
-  "def": "Fayol's principle establishing a clear, unbroken line of authority from top management down to the lowest levels.",
-  "chapter": 1
- },
- {
-  "id": "scientific-management",
-  "letter": "S",
-  "term": "Scientific Management",
-  "def": "F.W. Taylor's approach of applying scientific methods — time and motion study, standardisation — to maximise shop-floor efficiency.",
-  "chapter": 1
- },
- {
-  "id": "stagflation",
-  "letter": "S",
-  "term": "Stagflation",
-  "def": "An unusual economic condition combining high inflation with high unemployment and stagnant growth.",
-  "chapter": 12
- },
- {
-  "id": "stewardship-theory",
-  "letter": "S",
-  "term": "Stewardship Theory",
-  "def": "A corporate governance theory viewing managers as trustworthy stewards of the company rather than self-interested agents.",
-  "chapter": 14
- },
- {
-  "id": "systems-approach",
-  "letter": "S",
-  "term": "Systems Approach",
-  "def": "A management perspective viewing the organisation as an open system of interdependent subsystems interacting with the external environment.",
-  "chapter": 3
- },
- {
-  "id": "time-motion-study",
-  "letter": "T",
-  "term": "Time & Motion Study",
-  "def": "Taylor's technique of breaking tasks into steps, analysing movements and time, and setting output standards.",
-  "chapter": 1
- },
- {
-  "id": "total-quality-management-tqm",
-  "letter": "T",
-  "term": "Total Quality Management (TQM)",
-  "def": "A contemporary management approach prioritising continuous improvement and customer satisfaction.",
-  "chapter": 3
- },
- {
-  "id": "transitivity",
-  "letter": "T",
-  "term": "Transitivity",
-  "def": "A rational-consumer assumption stating that if a consumer prefers A to B and B to C, they must also prefer A to C.",
-  "chapter": 10
- },
- {
-  "id": "trust-vbo",
-  "letter": "T",
-  "term": "Trust (VBO)",
-  "def": "A core success factor of a Value-Based Organisation, built through consistent ethical conduct and shared values.",
-  "chapter": 14
- },
- {
-  "id": "unity-of-command",
-  "letter": "U",
-  "term": "Unity of Command",
-  "def": "Fayol's principle that each employee should receive orders from only one superior, to avoid confusion.",
-  "chapter": 1
- },
- {
-  "id": "unity-of-direction",
-  "letter": "U",
-  "term": "Unity of Direction",
-  "def": "Fayol's principle that one plan and one leader should guide all activities sharing the same objective.",
-  "chapter": 1
- },
- {
-  "id": "utilitarian-approach",
-  "letter": "U",
-  "term": "Utilitarian Approach",
-  "def": "An ethical decision-making approach favouring the action that provides the greatest good for the greatest number of people.",
-  "chapter": 13
- },
- {
-  "id": "value-added-method",
-  "letter": "V",
-  "term": "Value Added Method",
-  "def": "A method of measuring national income by summing the value created at every stage of production.",
-  "chapter": 12
- },
- {
-  "id": "value-based-organisation-vbo",
-  "letter": "V",
-  "term": "Value-Based Organisation (VBO)",
-  "def": "An organisation where ethical values shape culture, leadership and strategy, prioritising societal contribution alongside profit.",
-  "chapter": 14
- },
- {
-  "id": "virtue-ethics",
-  "letter": "V",
-  "term": "Virtue Ethics",
-  "def": "An ethical theory emphasising the moral character of the decision-maker — such as honesty and courage — rather than rules or outcomes.",
-  "chapter": 13
- },
- {
-  "id": "vision-statement",
-  "letter": "V",
-  "term": "Vision Statement",
-  "def": "The long-term aspirational direction guiding an organisation's future growth, forming the top tier of the VBO hierarchy.",
-  "chapter": 14
- },
- {
-  "id": "walking-inflation",
-  "letter": "W",
-  "term": "Walking Inflation",
-  "def": "A moderate rate of inflation, roughly 3-10%, that gradually erodes purchasing power over time.",
-  "chapter": 12
- },
- {
-  "id": "wholesale-price-index-wpi",
-  "letter": "W",
-  "term": "Wholesale Price Index (WPI)",
-  "def": "A measure of inflation based on bulk/producer prices, excluding services.",
-  "chapter": 12
- },
- {
-  "id": "management",
-  "letter": "M",
-  "term": "Management",
-  "def": "The process of getting things done through and with people, using an organisation's resources to reach its goals effectively and efficiently.",
-  "chapter": 1
- },
- {
-  "id": "effectiveness",
-  "letter": "E",
-  "term": "Effectiveness",
-  "def": "Doing the right things: the degree to which goals are actually reached.",
-  "chapter": 1
- },
- {
-  "id": "efficiency",
-  "letter": "E",
-  "term": "Efficiency",
-  "def": "Doing things right: reaching goals with the least waste of time, money and effort.",
-  "chapter": 1
- },
- {
-  "id": "levels-of-management",
-  "letter": "L",
-  "term": "Levels of Management",
-  "def": "Top management sets objectives and policy, middle management turns policy into plans and coordinates, and first-line management directs day-to-day work.",
-  "chapter": 1
- },
- {
-  "id": "gang-plank",
-  "letter": "G",
-  "term": "Gang Plank",
-  "def": "Fayol's exception to the scalar chain: two people at the same level may deal with each other directly, with their superiors' knowledge, when the chain is too slow.",
-  "chapter": 1
- },
- {
-  "id": "informational-roles",
-  "letter": "I",
-  "term": "Informational Roles",
-  "def": "Mintzberg's monitor, disseminator and spokesperson roles, in which a manager gathers and passes on information.",
-  "chapter": 1
- },
- {
-  "id": "decisional-roles",
-  "letter": "D",
-  "term": "Decisional Roles",
-  "def": "Mintzberg's entrepreneur, disturbance handler, resource allocator and negotiator roles, in which a manager makes choices.",
-  "chapter": 1
- },
- {
-  "id": "conceptual-skills",
-  "letter": "C",
-  "term": "Conceptual Skills",
-  "def": "In Katz's model, the ability to see the organisation as a whole and connect strategy to its parts; most important for top managers.",
-  "chapter": 1
- },
- {
-  "id": "technical-skills",
-  "letter": "T",
-  "term": "Technical Skills",
-  "def": "In Katz's model, knowledge of methods, tools and procedures for the work itself; most important for first-line managers.",
-  "chapter": 1
- },
- {
-  "id": "posdcorb",
-  "letter": "P",
-  "term": "POSDCORB",
-  "def": "Luther Gulick's 1937 list of executive functions: planning, organising, staffing, directing, co-ordinating, reporting and budgeting.",
-  "chapter": 2
- },
- {
-  "id": "planning",
-  "letter": "P",
-  "term": "Planning",
-  "def": "Deciding in advance what to do, how to do it, when to do it and who is to do it; the primary function of management.",
-  "chapter": 2
- },
- {
-  "id": "planning-premises",
-  "letter": "P",
-  "term": "Planning Premises",
-  "def": "The assumptions about the future, external and internal, on which a plan is built.",
-  "chapter": 2
- },
- {
-  "id": "contingency-plan",
-  "letter": "C",
-  "term": "Contingency Plan",
-  "def": "An alternative plan kept ready for use if conditions change or the main plan fails.",
-  "chapter": 2
- },
- {
-  "id": "organising",
-  "letter": "O",
-  "term": "Organising",
-  "def": "Identifying and grouping the work, assigning responsibility and authority, and setting reporting relationships so people can work together toward goals.",
-  "chapter": 2
- },
- {
-  "id": "departmentalisation",
-  "letter": "D",
-  "term": "Departmentalisation",
-  "def": "Grouping related activities into departments or units, for example by function, product or region.",
-  "chapter": 2
- },
- {
-  "id": "staffing",
-  "letter": "S",
-  "term": "Staffing",
-  "def": "Filling the positions in the organisation structure with the right people and keeping them filled, from manpower planning to career planning.",
-  "chapter": 2
- },
- {
-  "id": "orientation-induction",
-  "letter": "O",
-  "term": "Orientation (Induction)",
-  "def": "Introducing a newly placed employee to colleagues, rules, policies and facilities.",
-  "chapter": 2
- },
- {
-  "id": "directing",
-  "letter": "D",
-  "term": "Directing",
-  "def": "Guiding, motivating, supervising and communicating with people so they work toward the organisation's goals.",
-  "chapter": 2
- },
- {
-  "id": "transactional-leadership",
-  "letter": "T",
-  "term": "Transactional Leadership",
-  "def": "A style that relies on clear goals and on rewards and penalties for meeting them.",
-  "chapter": 2
- },
- {
-  "id": "transformational-leadership",
-  "letter": "T",
-  "term": "Transformational Leadership",
-  "def": "A style that inspires followers to change through a shared vision and the leader's own example.",
-  "chapter": 2
- },
- {
-  "id": "coordination",
-  "letter": "C",
-  "term": "Coordination",
-  "def": "The orderly arrangement of group effort to provide unity of action in the pursuit of a common purpose; often called the essence of management.",
-  "chapter": 2
- },
- {
-  "id": "controlling",
-  "letter": "C",
-  "term": "Controlling",
-  "def": "Setting standards, measuring performance, comparing it with the standards and correcting deviations.",
-  "chapter": 2
- },
- {
-  "id": "management-by-exception",
-  "letter": "M",
-  "term": "Management by Exception",
-  "def": "Attending only to significant deviations from the standard, leaving routine results to run.",
-  "chapter": 2
- },
- {
-  "id": "benchmarking",
-  "letter": "B",
-  "term": "Benchmarking",
-  "def": "Comparing an organisation's performance or practices with the best in its field.",
-  "chapter": 2
- },
- {
-  "id": "bureaucracy-weber",
-  "letter": "B",
-  "term": "Bureaucracy (Weber)",
-  "def": "Max Weber's model of organisation based on rational-legal authority: hierarchy, written rules, impersonality, merit, careers and records.",
-  "chapter": 3
- },
- {
-  "id": "theory-z",
-  "letter": "T",
-  "term": "Theory Z",
-  "def": "William Ouchi's 1981 model, drawn from Japanese management, of long-term employment, collective decision-making and concern for the whole employee.",
-  "chapter": 3
- },
- {
-  "id": "downward-communication",
-  "letter": "D",
-  "term": "Downward Communication",
-  "def": "Communication from superiors to subordinates, such as orders, policies and instructions.",
-  "chapter": 4
- },
- {
-  "id": "upward-communication",
-  "letter": "U",
-  "term": "Upward Communication",
-  "def": "Communication from subordinates to superiors, such as reports, suggestions and grievances.",
-  "chapter": 4
- },
- {
-  "id": "diagonal-communication",
-  "letter": "D",
-  "term": "Diagonal Communication",
-  "def": "Communication between people at different levels in different departments; fast, but it bypasses the chain of command.",
-  "chapter": 4
- },
- {
-  "id": "communication-network",
-  "letter": "C",
-  "term": "Communication Network",
-  "def": "The pattern of channels among members of a group: chain, wheel, circle or all-channel.",
-  "chapter": 4
- },
- {
-  "id": "semantic-barrier",
-  "letter": "S",
-  "term": "Semantic Barrier",
-  "def": "A breakdown in communication caused by words or symbols with different meanings, jargon, poor translation or unstated assumptions.",
-  "chapter": 4
- },
- {
-  "id": "shannon-weaver-model",
-  "letter": "S",
-  "term": "Shannon–Weaver Model",
-  "def": "A 1949 model of communication from source to destination through a channel, with noise distorting the signal.",
-  "chapter": 4
- },
- {
-  "id": "smcr-model",
-  "letter": "S",
-  "term": "SMCR Model",
-  "def": "David Berlo's 1960 model of source, message, channel and receiver, each shaped by human factors such as skills, attitudes and culture.",
-  "chapter": 4
- },
- {
-  "id": "managerial-economics",
-  "letter": "M",
-  "term": "Managerial Economics",
-  "def": "The integration of economic theory with business practice to help managers make decisions and plan ahead (Spencer and Siegelman); also called business economics.",
-  "chapter": 7
- },
- {
-  "id": "demand-function",
-  "letter": "D",
-  "term": "Demand Function",
-  "def": "An equation stating quantity demanded as depending on own price, related prices, income, tastes, expectations, population and advertising.",
-  "chapter": 7
- },
- {
-  "id": "giffen-good",
-  "letter": "G",
-  "term": "Giffen Good",
-  "def": "A strongly inferior staple taking a large share of a poor household's budget, whose demand rises when its price rises; named by Marshall after Sir Robert Giffen.",
-  "chapter": 7
- },
- {
-  "id": "veblen-good",
-  "letter": "V",
-  "term": "Veblen Good",
-  "def": "A good bought partly because its high price signals status, so demand can rise with price; after Thorstein Veblen's idea of conspicuous consumption (1899).",
-  "chapter": 7
- },
- {
-  "id": "demand-forecasting",
-  "letter": "D",
-  "term": "Demand Forecasting",
-  "def": "Estimating future demand for a product, by survey methods or statistical methods, to plan production, prices and capacity.",
-  "chapter": 7
- },
- {
-  "id": "delphi-method",
-  "letter": "D",
-  "term": "Delphi Method",
-  "def": "A forecasting method in which experts answer anonymously in rounds, seeing a summary of others' views, until their estimates converge.",
-  "chapter": 7
- },
- {
-  "id": "trend-projection",
-  "letter": "T",
-  "term": "Trend Projection",
-  "def": "Forecasting by fitting a trend to past sales, for example by least squares, and extending it into the future.",
-  "chapter": 7
- },
- {
-  "id": "barometric-method",
-  "letter": "B",
-  "term": "Barometric Method",
-  "def": "Forecasting demand from leading indicators that move before it, such as building permits ahead of cement demand.",
-  "chapter": 7
- },
- {
-  "id": "point-elasticity",
-  "letter": "P",
-  "term": "Point Elasticity",
-  "def": "Elasticity at a single point on a demand curve; on a straight line it equals the lower segment divided by the upper segment.",
-  "chapter": 8
- },
- {
-  "id": "arc-elasticity",
-  "letter": "A",
-  "term": "Arc Elasticity",
-  "def": "Elasticity between two points on a demand curve, measured with average price and quantity so the result is the same in either direction.",
-  "chapter": 8
- },
- {
-  "id": "total-outlay-method",
-  "letter": "T",
-  "term": "Total Outlay Method",
-  "def": "Marshall's method of judging elasticity from total spending: if spending rises when price falls, demand is elastic; if unchanged, unitary; if it falls, inelastic.",
-  "chapter": 8
- },
- {
-  "id": "line-organisation",
-  "letter": "L",
-  "term": "Line Organisation",
-  "def": "The simplest form of organisation, in which authority runs straight down a single chain of command.",
-  "chapter": 6
- },
- {
-  "id": "line-and-staff-organisation",
-  "letter": "L",
-  "term": "Line and Staff Organisation",
-  "def": "A form in which line managers hold authority to command and staff specialists advise and serve them.",
-  "chapter": 6
- },
- {
-  "id": "committee-organisation",
-  "letter": "C",
-  "term": "Committee Organisation",
-  "def": "An arrangement in which a group of managers decides jointly on matters referred to it.",
-  "chapter": 6
- },
- {
-  "id": "project-organisation",
-  "letter": "P",
-  "term": "Project Organisation",
-  "def": "A temporary structure drawing specialists from several departments for one time-bound goal, disbanded when it is met.",
-  "chapter": 6
- },
- {
-  "id": "mechanistic-and-organic-structures",
-  "letter": "M",
-  "term": "Mechanistic and Organic Structures",
-  "def": "Burns and Stalker's (1961) contrast between rigid, centralised structures suited to stable conditions and flexible, decentralised ones suited to change.",
-  "chapter": 6
- },
- {
-  "id": "informal-organisation",
-  "letter": "I",
-  "term": "Informal Organisation",
-  "def": "The network of personal and social relationships that grows on its own alongside the formal structure.",
-  "chapter": 6
- },
- {
-  "id": "acceptance-theory-of-authority",
-  "letter": "A",
-  "term": "Acceptance Theory of Authority",
-  "def": "Chester Barnard's view (1938) that an order has authority only if those who receive it accept it.",
-  "chapter": 6
- },
- {
-  "id": "accountability",
-  "letter": "A",
-  "term": "Accountability",
-  "def": "The obligation to answer to a superior for the results of assigned work; it flows upward and cannot be delegated away.",
-  "chapter": 6
- },
- {
-  "id": "parity-of-authority-and-responsibility",
-  "letter": "P",
-  "term": "Parity of Authority and Responsibility",
-  "def": "The principle that the authority given to a person should match the responsibility placed on them.",
-  "chapter": 6
- },
- {
-  "id": "graicunas-formula",
-  "letter": "G",
-  "term": "Graicunas's Formula",
-  "def": "V. A. Graicunas's (1933) count of a manager's possible relationships with n subordinates: n[2^(n−1) + n − 1].",
-  "chapter": 6
- },
- {
-  "id": "centralisation",
-  "letter": "C",
-  "term": "Centralisation",
-  "def": "The systematic and consistent reservation of authority at central points in an organisation (Louis A. Allen).",
-  "chapter": 6
- },
- {
-  "id": "market",
-  "letter": "M",
-  "term": "Market",
-  "def": "In economics, the whole set of buyers and sellers of a commodity in contact with each other, not a particular place.",
-  "chapter": 11
- },
- {
-  "id": "monopsony",
-  "letter": "M",
-  "term": "Monopsony",
-  "def": "A market with a single buyer facing many sellers.",
-  "chapter": 11
- },
- {
-  "id": "bilateral-monopoly",
-  "letter": "B",
-  "term": "Bilateral Monopoly",
-  "def": "A market in which a single seller faces a single buyer, so price is settled by bargaining within limits.",
-  "chapter": 11
- },
- {
-  "id": "marginal-revenue",
-  "letter": "M",
-  "term": "Marginal Revenue",
-  "def": "The change in total revenue from selling one more unit; below price whenever the firm must cut price to sell more.",
-  "chapter": 11
- },
- {
-  "id": "average-revenue",
-  "letter": "A",
-  "term": "Average Revenue",
-  "def": "Total revenue divided by quantity sold, which equals price; the average revenue curve is the firm's demand curve.",
-  "chapter": 11
- },
- {
-  "id": "natural-monopoly",
-  "letter": "N",
-  "term": "Natural Monopoly",
-  "def": "A monopoly arising because economies of scale let one firm supply the whole market more cheaply than several could.",
-  "chapter": 11
- },
- {
-  "id": "excess-capacity",
-  "letter": "E",
-  "term": "Excess Capacity",
-  "def": "Under monopolistic competition, the shortfall between a firm's long-run output and the output at which its average cost would be lowest.",
-  "chapter": 11
- },
- {
-  "id": "duopoly",
-  "letter": "D",
-  "term": "Duopoly",
-  "def": "An oligopoly with two sellers.",
-  "chapter": 11
- },
- {
-  "id": "cournot-model",
-  "letter": "C",
-  "term": "Cournot Model",
-  "def": "Augustin Cournot's 1838 duopoly model in which each firm chooses output taking its rival's as given; each produces one-third of the competitive output.",
-  "chapter": 11
- },
- {
-  "id": "cartel",
-  "letter": "C",
-  "term": "Cartel",
-  "def": "A formal agreement among firms to fix a joint price and share out output, such as OPEC.",
-  "chapter": 11
- },
- {
-  "id": "price-leadership",
-  "letter": "P",
-  "term": "Price Leadership",
-  "def": "Tacit collusion in which firms follow the prices set by a low-cost, dominant or barometric firm.",
-  "chapter": 11
- }
+  {
+    "id": "administrative-principles-fayol",
+    "letter": "A",
+    "term": "Administrative Principles (Fayol)",
+    "def": "A body of general principles of management, such as division of work, unity of command and the scalar chain, that Henri Fayol drew up for administering an organisation as a whole, from the top down.",
+    "chapter": 1
+  },
+  {
+    "id": "agency-theory",
+    "letter": "A",
+    "term": "Agency Theory",
+    "def": "A theory of corporate governance holding that managers (agents) may pursue their own interests at the expense of shareholders (principals), so that monitoring, audits and incentive pay are needed to align the two.",
+    "chapter": 14
+  },
+  {
+    "id": "authority-responsibility",
+    "letter": "A",
+    "term": "Authority & Responsibility",
+    "def": "A principle of Fayol's holding that the right to give orders must be matched by an equal obligation to answer for the results of their use.",
+    "chapter": 1
+  },
+  {
+    "id": "barriers-to-communication",
+    "letter": "B",
+    "term": "Barriers to Communication",
+    "def": "Factors that block, distort or filter a message between sender and receiver, whether physical, psychological, linguistic, cultural, perceptual, organisational or attitudinal in origin.",
+    "chapter": 4
+  },
+  {
+    "id": "budget-line",
+    "letter": "B",
+    "term": "Budget Line",
+    "def": "A line showing all the combinations of two goods that a consumer can buy by spending the whole of a given income at given prices.",
+    "chapter": 10
+  },
+  {
+    "id": "built-in-inflation",
+    "letter": "B",
+    "term": "Built-In Inflation",
+    "def": "Inflation that sustains itself through a wage-price spiral, as workers seek higher wages in expectation of rising prices and firms raise prices to cover the higher wages.",
+    "chapter": 12
+  },
+  {
+    "id": "business-ethics",
+    "letter": "B",
+    "term": "Business Ethics",
+    "def": "The study and practice of applying moral principles to business decisions and conduct, so that what is right is weighed alongside what is profitable or legal.",
+    "chapter": 13
+  },
+  {
+    "id": "consumer-equilibrium",
+    "letter": "C",
+    "term": "Consumer Equilibrium",
+    "def": "The position in which a consumer obtains the greatest satisfaction from a given income at given prices, where the budget line is tangent to the highest attainable indifference curve.",
+    "chapter": 10
+  },
+  {
+    "id": "contingency-theory",
+    "letter": "C",
+    "term": "Contingency Theory",
+    "def": "A theory of management holding that there is no single best way to organise or manage, and that effectiveness depends on fitting structure and style to the environment, technology, size and people.",
+    "chapter": 3
+  },
+  {
+    "id": "corporate-governance",
+    "letter": "C",
+    "term": "Corporate Governance",
+    "def": "The system of rules, practices and processes by which a company is directed and controlled, so that the interests of shareholders, managers and other stakeholders are balanced.",
+    "chapter": 14
+  },
+  {
+    "id": "cross-elasticity-of-demand-xed",
+    "letter": "C",
+    "term": "Cross Elasticity of Demand (XED)",
+    "def": "The ratio of the percentage change in the quantity demanded of one good to the percentage change in the price of a related good; positive for substitutes, negative for complements.",
+    "chapter": 8
+  },
+  {
+    "id": "csr-corporate-social-responsibility",
+    "letter": "C",
+    "term": "CSR (Corporate Social Responsibility)",
+    "def": "A company's responsibility for the effects of its operations on society and the environment, as well as on profit; in India, companies above specified net worth, turnover or profit thresholds must spend on it.",
+    "chapter": 13
+  },
+  {
+    "id": "decentralisation",
+    "letter": "D",
+    "term": "Decentralisation",
+    "def": "The systematic delegation of decision-making authority to the lowest levels of an organisation, except for authority that can be exercised only at central points.",
+    "chapter": 6
+  },
+  {
+    "id": "delegation-of-authority",
+    "letter": "D",
+    "term": "Delegation of Authority",
+    "def": "The process by which a superior assigns tasks to a subordinate and grants the authority needed to perform them, while the superior retains ultimate accountability for the results.",
+    "chapter": 6
+  },
+  {
+    "id": "demand-pull-inflation",
+    "letter": "D",
+    "term": "Demand-Pull Inflation",
+    "def": "Inflation that arises when aggregate demand, the total spending in an economy, exceeds what the economy can supply at current prices.",
+    "chapter": 12
+  },
+  {
+    "id": "deontological-ethics",
+    "letter": "D",
+    "term": "Deontological Ethics",
+    "def": "An ethical theory that judges an action by its conformity to moral duties, rights or principles, regardless of the consequences it produces.",
+    "chapter": 13
+  },
+  {
+    "id": "disinflation",
+    "letter": "D",
+    "term": "Disinflation",
+    "def": "A fall in the rate of inflation, in which the general price level continues to rise but more slowly than before.",
+    "chapter": 12
+  },
+  {
+    "id": "elasticity-of-demand",
+    "letter": "E",
+    "term": "Elasticity of Demand",
+    "def": "A measure of the responsiveness of quantity demanded to a change in one of its determinants, such as the good's own price, consumer income or the price of a related good.",
+    "chapter": 8
+  },
+  {
+    "id": "encoding",
+    "letter": "E",
+    "term": "Encoding",
+    "def": "The stage of the communication process in which the sender turns an idea into symbols, such as words, gestures or visuals, that can be transmitted.",
+    "chapter": 4
+  },
+  {
+    "id": "esprit-de-corps",
+    "letter": "E",
+    "term": "Esprit de Corps",
+    "def": "A principle of Fayol's holding that management should promote team spirit and harmony among employees, since unity of effort is a source of organisational strength.",
+    "chapter": 1
+  },
+  {
+    "id": "ethical-dilemma",
+    "letter": "E",
+    "term": "Ethical Dilemma",
+    "def": "A situation in which a person must choose between two or more options, each supported by a moral value or obligation, so that no option satisfies them all.",
+    "chapter": 13
+  },
+  {
+    "id": "fayols-14-principles",
+    "letter": "F",
+    "term": "Fayol's 14 Principles",
+    "def": "A set of fourteen broad and flexible guidelines for managing an organisation as a whole, covering work and authority, direction, people and order, set out by Henri Fayol in 1916.",
+    "chapter": 1
+  },
+  {
+    "id": "fiscal-policy",
+    "letter": "F",
+    "term": "Fiscal Policy",
+    "def": "The government's use of taxation and public expenditure to influence the level of economic activity, employment and prices.",
+    "chapter": 12
+  },
+  {
+    "id": "formal-communication",
+    "letter": "F",
+    "term": "Formal Communication",
+    "def": "Communication that passes through the officially prescribed channels and hierarchy of an organisation, such as reports, circulars and memos.",
+    "chapter": 4
+  },
+  {
+    "id": "functional-foremanship",
+    "letter": "F",
+    "term": "Functional Foremanship",
+    "def": "A system of supervision, proposed by Taylor, in which each worker is supervised by several specialist foremen, each responsible for one aspect of the work, instead of by one generalist supervisor.",
+    "chapter": 1
+  },
+  {
+    "id": "gdp-deflator",
+    "letter": "G",
+    "term": "GDP Deflator",
+    "def": "A price index covering all goods and services in GDP, calculated as nominal GDP divided by real GDP and multiplied by 100.",
+    "chapter": 12
+  },
+  {
+    "id": "grapevine-communication",
+    "letter": "G",
+    "term": "Grapevine Communication",
+    "def": "The informal network of communication that grows among employees outside the official channels and spreads information, including rumour, rapidly through an organisation.",
+    "chapter": 4
+  },
+  {
+    "id": "gross-domestic-product-gdp",
+    "letter": "G",
+    "term": "Gross Domestic Product (GDP)",
+    "def": "The market value of all final goods and services produced within a country's domestic territory during a year; by the expenditure method, C + I + G + (X − M).",
+    "chapter": 12
+  },
+  {
+    "id": "gross-national-product-gnp",
+    "letter": "G",
+    "term": "Gross National Product (GNP)",
+    "def": "The market value of all final goods and services produced by a country's normal residents during a year, at home and abroad; GDP plus net factor income from abroad.",
+    "chapter": 12
+  },
+  {
+    "id": "hawthorne-studies",
+    "letter": "H",
+    "term": "Hawthorne Studies",
+    "def": "A series of studies (1924–1932) at Western Electric's Hawthorne Works which found that productivity depends on social and psychological factors, not on physical working conditions alone.",
+    "chapter": 3
+  },
+  {
+    "id": "holacracy",
+    "letter": "H",
+    "term": "Holacracy",
+    "def": "A form of organisation in which authority is distributed among self-organising teams, or circles, working through explicitly defined roles and rules instead of a conventional management hierarchy.",
+    "chapter": 6
+  },
+  {
+    "id": "human-skills",
+    "letter": "H",
+    "term": "Human Skills",
+    "def": "The managerial ability, in Katz's classification, to work with and through people by leading, motivating, communicating and resolving conflict; important at every level of management.",
+    "chapter": 1
+  },
+  {
+    "id": "hyperinflation",
+    "letter": "H",
+    "term": "Hyperinflation",
+    "def": "Extremely rapid inflation, commonly taken as a rise in prices of more than 50% a month, that destroys the purchasing power of money and can lead to the collapse of the currency.",
+    "chapter": 12
+  },
+  {
+    "id": "income-elasticity-of-demand-yed",
+    "letter": "I",
+    "term": "Income Elasticity of Demand (YED)",
+    "def": "The ratio of the percentage change in quantity demanded to the percentage change in consumer income; it distinguishes luxuries, necessities and inferior goods.",
+    "chapter": 8
+  },
+  {
+    "id": "indifference-curve",
+    "letter": "I",
+    "term": "Indifference Curve",
+    "def": "A curve joining all the combinations of two goods that give a consumer the same level of satisfaction, so that the consumer is indifferent among them.",
+    "chapter": 10
+  },
+  {
+    "id": "inflation",
+    "letter": "I",
+    "term": "Inflation",
+    "def": "A sustained rise in the general price level of goods and services over a period of time, which reduces the purchasing power of money.",
+    "chapter": 12
+  },
+  {
+    "id": "informal-communication",
+    "letter": "I",
+    "term": "Informal Communication",
+    "def": "Communication that arises from personal and social relationships and flows outside the official channels, such as the grapevine and casual conversation.",
+    "chapter": 4
+  },
+  {
+    "id": "interpersonal-roles",
+    "letter": "I",
+    "term": "Interpersonal Roles",
+    "def": "The group of Mintzberg's managerial roles, figurehead, leader and liaison, that arise from a manager's formal authority and status and concern relationships with others.",
+    "chapter": 1
+  },
+  {
+    "id": "kinked-demand-curve",
+    "letter": "K",
+    "term": "Kinked Demand Curve",
+    "def": "A model of oligopoly pricing in which the demand curve bends at the prevailing price, because rivals match price cuts but not price rises, so prices tend to stay rigid.",
+    "chapter": 11
+  },
+  {
+    "id": "long-run-profitability",
+    "letter": "L",
+    "term": "Long-Run Profitability",
+    "def": "The level of profit a firm can sustain in the long run in a given market structure: normal profit under perfect and monopolistic competition, possibly supernormal profit under oligopoly and monopoly.",
+    "chapter": 11
+  },
+  {
+    "id": "matrix-structure",
+    "letter": "M",
+    "term": "Matrix Structure",
+    "def": "An organisation structure with dual lines of authority, in which employees report both to a functional manager and to a project or product manager.",
+    "chapter": 6
+  },
+  {
+    "id": "monetary-policy",
+    "letter": "M",
+    "term": "Monetary Policy",
+    "def": "The central bank's management of the money supply, credit and interest rates, through tools such as the policy rate and reserve ratios, to achieve price stability and growth.",
+    "chapter": 12
+  },
+  {
+    "id": "monopolistic-competition",
+    "letter": "M",
+    "term": "Monopolistic Competition",
+    "def": "A market structure with many sellers of differentiated products, some control over price for each seller, and free entry and exit.",
+    "chapter": 11
+  },
+  {
+    "id": "monopoly",
+    "letter": "M",
+    "term": "Monopoly",
+    "def": "A market structure with a single seller of a product that has no close substitutes, protected by barriers to entry, so that the firm is a price maker.",
+    "chapter": 11
+  },
+  {
+    "id": "motion-study",
+    "letter": "M",
+    "term": "Motion Study",
+    "def": "A technique of scientific management that analyses the movements made in doing a task in order to eliminate wasteful motions and find the best method of work.",
+    "chapter": 1
+  },
+  {
+    "id": "national-income",
+    "letter": "N",
+    "term": "National Income",
+    "def": "The money value of all final goods and services produced by a country's normal residents during a year, including net factor income from abroad, net of depreciation and measured at factor cost.",
+    "chapter": 12
+  },
+  {
+    "id": "neoclassical-theory",
+    "letter": "N",
+    "term": "Neoclassical Theory",
+    "def": "A school of management thought of the 1920s and 1930s that treats the organisation as a social system and stresses human relations, motivation and morale as determinants of productivity.",
+    "chapter": 3
+  },
+  {
+    "id": "noise-communication",
+    "letter": "N",
+    "term": "Noise (Communication)",
+    "def": "Any physical, psychological or semantic interference that distorts or disrupts the transmission or understanding of a message at any stage of the communication process.",
+    "chapter": 4
+  },
+  {
+    "id": "normal-profit",
+    "letter": "N",
+    "term": "Normal Profit",
+    "def": "The minimum profit needed to keep a firm in an industry in the long run, treated as part of cost; the long-run outcome under perfect and monopolistic competition.",
+    "chapter": 11
+  },
+  {
+    "id": "oecd-principles",
+    "letter": "O",
+    "term": "OECD Principles",
+    "def": "A set of international guidelines on corporate governance covering shareholders' rights and equitable treatment, the role of stakeholders, disclosure and transparency, and the responsibilities of the board.",
+    "chapter": 14
+  },
+  {
+    "id": "oligopoly",
+    "letter": "O",
+    "term": "Oligopoly",
+    "def": "A market structure in which a few sellers supply most of the output, so that each seller's price and output decisions affect the others and the sellers are interdependent.",
+    "chapter": 11
+  },
+  {
+    "id": "open-system",
+    "letter": "O",
+    "term": "Open System",
+    "def": "A system that interacts with its environment, taking in inputs, transforming them into outputs and adjusting through feedback; the systems approach views every organisation in this way.",
+    "chapter": 3
+  },
+  {
+    "id": "order-fayols-principle",
+    "letter": "O",
+    "term": "Order (Fayol's Principle)",
+    "def": "A principle of Fayol's holding that materials and people should be in their proper place at the proper time: a place for everything and everything in its place.",
+    "chapter": 1
+  },
+  {
+    "id": "organisational-chart",
+    "letter": "O",
+    "term": "Organisational Chart",
+    "def": "A diagram of an organisation's structure that shows its positions, departments, levels of hierarchy and lines of authority and reporting.",
+    "chapter": 6
+  },
+  {
+    "id": "per-capita-income-pci",
+    "letter": "P",
+    "term": "Per Capita Income (PCI)",
+    "def": "The average income per person in an economy, calculated as national income divided by total population and used as a rough indicator of the standard of living.",
+    "chapter": 12
+  },
+  {
+    "id": "perfect-competition",
+    "letter": "P",
+    "term": "Perfect Competition",
+    "def": "A market structure with a very large number of buyers and sellers of a homogeneous product, free entry and exit and perfect knowledge, in which each firm is a price taker.",
+    "chapter": 11
+  },
+  {
+    "id": "personal-income-pi",
+    "letter": "P",
+    "term": "Personal Income (PI)",
+    "def": "The income actually received by individuals and households from all sources, including transfer payments, before payment of direct taxes; it excludes retained corporate profits and corporate taxes.",
+    "chapter": 12
+  },
+  {
+    "id": "piece-rate-system",
+    "letter": "D",
+    "term": "Differential Piece-Rate System",
+    "def": "A wage system, devised by Taylor, that pays a higher rate per piece to workers who reach the standard output and a lower rate to those who fall short of it.",
+    "chapter": 1
+  },
+  {
+    "id": "price-discrimination",
+    "letter": "P",
+    "term": "Price Discrimination",
+    "def": "The practice of selling the same product, produced under single control, at different prices to different buyers or markets, where the price difference does not reflect a difference in cost.",
+    "chapter": 11
+  },
+  {
+    "id": "price-elasticity-of-demand-ped",
+    "letter": "P",
+    "term": "Price Elasticity of Demand (PED)",
+    "def": "The ratio of the percentage change in quantity demanded of a good to the percentage change in its own price; demand is elastic when the absolute value exceeds one.",
+    "chapter": 8
+  },
+  {
+    "id": "reverse-dumping",
+    "letter": "R",
+    "term": "Reverse Dumping",
+    "def": "A form of international price discrimination in which a firm sells a product at a higher price abroad than in its home market.",
+    "chapter": 11
+  },
+  {
+    "id": "robert-katzs-managerial-skills",
+    "letter": "R",
+    "term": "Robert Katz's Managerial Skills",
+    "def": "A classification, proposed by Robert Katz in 1955, of the three skills every manager needs, technical, human and conceptual, whose relative importance varies with the level of management.",
+    "chapter": 1
+  },
+  {
+    "id": "running-inflation",
+    "letter": "R",
+    "term": "Running Inflation",
+    "def": "A rapid rate of inflation, roughly 10% to 20% a year, which erodes purchasing power quickly and signals that the economy may be overheating.",
+    "chapter": 12
+  },
+  {
+    "id": "scalar-chain",
+    "letter": "S",
+    "term": "Scalar Chain",
+    "def": "A principle of Fayol's holding that authority and communication should pass along an unbroken line of superiors from the highest to the lowest level of the organisation.",
+    "chapter": 1
+  },
+  {
+    "id": "scientific-management",
+    "letter": "S",
+    "term": "Scientific Management",
+    "def": "An approach to management, developed by F. W. Taylor, that replaces rule of thumb with the systematic study of each task, through time and motion study and standardisation, to raise efficiency.",
+    "chapter": 1
+  },
+  {
+    "id": "stagflation",
+    "letter": "S",
+    "term": "Stagflation",
+    "def": "An economic condition in which high inflation occurs together with high unemployment and stagnant or falling output.",
+    "chapter": 12
+  },
+  {
+    "id": "stewardship-theory",
+    "letter": "S",
+    "term": "Stewardship Theory",
+    "def": "A theory of corporate governance holding that managers are trustworthy stewards who act in the best interests of the company and its owners, not self-interested agents needing close control.",
+    "chapter": 14
+  },
+  {
+    "id": "systems-approach",
+    "letter": "S",
+    "term": "Systems Approach",
+    "def": "A view of management that treats the organisation as an open system of interdependent subsystems interacting with its environment, so that each part must be managed with the whole in view.",
+    "chapter": 3
+  },
+  {
+    "id": "time-motion-study",
+    "letter": "T",
+    "term": "Time & Motion Study",
+    "def": "A technique of scientific management that breaks a task into its elements, analyses the movements and time each requires, and fixes the best method and a standard output.",
+    "chapter": 1
+  },
+  {
+    "id": "total-quality-management-tqm",
+    "letter": "T",
+    "term": "Total Quality Management (TQM)",
+    "def": "A philosophy of management, involving every employee, that seeks customer satisfaction through continuous improvement of products, processes and services.",
+    "chapter": 3
+  },
+  {
+    "id": "transitivity",
+    "letter": "T",
+    "term": "Transitivity",
+    "def": "An assumption of consumer theory holding that a rational consumer's preferences are consistent: if A is preferred to B and B to C, then A is preferred to C.",
+    "chapter": 10
+  },
+  {
+    "id": "trust-vbo",
+    "letter": "T",
+    "term": "Trust (VBO)",
+    "def": "The confidence that stakeholders place in a value-based organisation, built through consistent ethical conduct and shared values and regarded as its core success factor.",
+    "chapter": 14
+  },
+  {
+    "id": "unity-of-command",
+    "letter": "U",
+    "term": "Unity of Command",
+    "def": "A principle of Fayol's holding that each employee should receive orders from one superior only, to avoid confusion and conflicting instructions.",
+    "chapter": 1
+  },
+  {
+    "id": "unity-of-direction",
+    "letter": "U",
+    "term": "Unity of Direction",
+    "def": "A principle of Fayol's holding that each group of activities with the same objective should have one head and one plan.",
+    "chapter": 1
+  },
+  {
+    "id": "utilitarian-approach",
+    "letter": "U",
+    "term": "Utilitarian Approach",
+    "def": "An approach to ethical decision-making that judges an action right if it produces the greatest good for the greatest number of people affected.",
+    "chapter": 13
+  },
+  {
+    "id": "value-added-method",
+    "letter": "V",
+    "term": "Value Added Method",
+    "def": "A method of measuring national income that sums the value added at each stage of production, the value of output minus the value of intermediate inputs, so as to avoid double counting.",
+    "chapter": 12
+  },
+  {
+    "id": "value-based-organisation-vbo",
+    "letter": "V",
+    "term": "Value-Based Organisation (VBO)",
+    "def": "An organisation in which shared ethical values shape culture, leadership and strategy, and in which contribution to society ranks alongside profit.",
+    "chapter": 14
+  },
+  {
+    "id": "virtue-ethics",
+    "letter": "V",
+    "term": "Virtue Ethics",
+    "def": "An ethical theory that judges actions by the moral character they express, such as honesty, courage and fairness, rather than by rules or consequences.",
+    "chapter": 13
+  },
+  {
+    "id": "vision-statement",
+    "letter": "V",
+    "term": "Vision Statement",
+    "def": "A statement of the long-term aspirational direction an organisation seeks for its future, standing at the top of the hierarchy of a value-based organisation.",
+    "chapter": 14
+  },
+  {
+    "id": "walking-inflation",
+    "letter": "W",
+    "term": "Walking Inflation",
+    "def": "A moderate rate of inflation, roughly 3% to 10% a year, which gradually erodes purchasing power and can become a warning of faster inflation.",
+    "chapter": 12
+  },
+  {
+    "id": "wholesale-price-index-wpi",
+    "letter": "W",
+    "term": "Wholesale Price Index (WPI)",
+    "def": "A price index that measures the average change in the prices of goods traded in bulk at the wholesale or producer level; in India it covers goods only, not services.",
+    "chapter": 12
+  },
+  {
+    "id": "management",
+    "letter": "M",
+    "term": "Management",
+    "def": "The process of getting things done through and with people, using an organisation's resources to reach its goals effectively and efficiently.",
+    "chapter": 1
+  },
+  {
+    "id": "effectiveness",
+    "letter": "E",
+    "term": "Effectiveness",
+    "def": "The degree to which an organisation or manager achieves the intended goals; often summed up as doing the right things.",
+    "chapter": 1
+  },
+  {
+    "id": "efficiency",
+    "letter": "E",
+    "term": "Efficiency",
+    "def": "The relationship between outputs and inputs: achieving goals with the least waste of time, money, effort and other resources; often summed up as doing things right.",
+    "chapter": 1
+  },
+  {
+    "id": "levels-of-management",
+    "letter": "L",
+    "term": "Levels of Management",
+    "def": "The tiers of the managerial hierarchy: top management sets objectives and policy, middle management turns policy into plans and coordinates, and first-line management directs day-to-day work.",
+    "chapter": 1
+  },
+  {
+    "id": "gang-plank",
+    "letter": "G",
+    "term": "Gang Plank",
+    "def": "An exception, allowed by Fayol, to the scalar chain: two employees at the same level may deal with each other directly, with their superiors' consent, when following the chain would cause delay.",
+    "chapter": 1
+  },
+  {
+    "id": "informational-roles",
+    "letter": "I",
+    "term": "Informational Roles",
+    "def": "The group of Mintzberg's managerial roles, monitor, disseminator and spokesperson, in which a manager gathers, passes on and transmits information.",
+    "chapter": 1
+  },
+  {
+    "id": "decisional-roles",
+    "letter": "D",
+    "term": "Decisional Roles",
+    "def": "The group of Mintzberg's managerial roles, entrepreneur, disturbance handler, resource allocator and negotiator, in which a manager makes choices and commits the organisation to action.",
+    "chapter": 1
+  },
+  {
+    "id": "conceptual-skills",
+    "letter": "C",
+    "term": "Conceptual Skills",
+    "def": "The managerial ability, in Katz's classification, to see the organisation as a whole, understand how its parts depend on each other and connect strategy to them; most important for top managers.",
+    "chapter": 1
+  },
+  {
+    "id": "technical-skills",
+    "letter": "T",
+    "term": "Technical Skills",
+    "def": "The managerial ability, in Katz's classification, to use the methods, tools and procedures of a specialised field of work; most important for first-line managers.",
+    "chapter": 1
+  },
+  {
+    "id": "posdcorb",
+    "letter": "P",
+    "term": "POSDCORB",
+    "def": "An acronym, coined by Luther Gulick in 1937, for seven executive functions: planning, organising, staffing, directing, co-ordinating, reporting and budgeting.",
+    "chapter": 2
+  },
+  {
+    "id": "planning",
+    "letter": "P",
+    "term": "Planning",
+    "def": "The primary function of management: deciding in advance what to do, how to do it, when to do it and who is to do it.",
+    "chapter": 2
+  },
+  {
+    "id": "planning-premises",
+    "letter": "P",
+    "term": "Planning Premises",
+    "def": "The assumptions about future conditions, both external and internal to the organisation, on which plans are based.",
+    "chapter": 2
+  },
+  {
+    "id": "contingency-plan",
+    "letter": "C",
+    "term": "Contingency Plan",
+    "def": "An alternative plan prepared in advance for use if conditions change or the main plan fails.",
+    "chapter": 2
+  },
+  {
+    "id": "organising",
+    "letter": "O",
+    "term": "Organising",
+    "def": "The function of identifying and grouping the work, defining and delegating authority and responsibility, and establishing relationships so that people can work together toward objectives.",
+    "chapter": 2
+  },
+  {
+    "id": "departmentalisation",
+    "letter": "D",
+    "term": "Departmentalisation",
+    "def": "The grouping of related jobs and activities into departments or units, on a basis such as function, product, territory, customer or process.",
+    "chapter": 2
+  },
+  {
+    "id": "staffing",
+    "letter": "S",
+    "term": "Staffing",
+    "def": "The function of filling the positions in the organisation structure with suitable people and keeping them filled, through manpower planning, recruitment, selection, training, appraisal and development.",
+    "chapter": 2
+  },
+  {
+    "id": "orientation-induction",
+    "letter": "O",
+    "term": "Orientation (Induction)",
+    "def": "The process of introducing a newly placed employee to the job, colleagues, rules, policies and facilities of the organisation.",
+    "chapter": 2
+  },
+  {
+    "id": "directing",
+    "letter": "D",
+    "term": "Directing",
+    "def": "The function of guiding, motivating, supervising and communicating with people so that they work willingly and effectively toward the organisation's goals.",
+    "chapter": 2
+  },
+  {
+    "id": "transactional-leadership",
+    "letter": "T",
+    "term": "Transactional Leadership",
+    "def": "A style of leadership that motivates followers by setting clear goals and exchanging rewards for meeting them and penalties for failing to do so.",
+    "chapter": 2
+  },
+  {
+    "id": "transformational-leadership",
+    "letter": "T",
+    "term": "Transformational Leadership",
+    "def": "A style of leadership that inspires followers to go beyond self-interest and to change, through a shared vision, intellectual stimulation and the leader's own example.",
+    "chapter": 2
+  },
+  {
+    "id": "coordination",
+    "letter": "C",
+    "term": "Coordination",
+    "def": "The orderly arrangement of group effort to provide unity of action in the pursuit of a common purpose; often called the essence of management.",
+    "chapter": 2
+  },
+  {
+    "id": "controlling",
+    "letter": "C",
+    "term": "Controlling",
+    "def": "The function of setting standards, measuring actual performance, comparing it with the standards and taking action to correct significant deviations.",
+    "chapter": 2
+  },
+  {
+    "id": "management-by-exception",
+    "letter": "M",
+    "term": "Management by Exception",
+    "def": "A principle of control under which managers attend only to significant deviations from standards, leaving results within the expected range to routine handling.",
+    "chapter": 2
+  },
+  {
+    "id": "benchmarking",
+    "letter": "B",
+    "term": "Benchmarking",
+    "def": "The systematic comparison of an organisation's performance, products or practices with those of the best performers in its field, in order to identify improvements.",
+    "chapter": 2
+  },
+  {
+    "id": "bureaucracy-weber",
+    "letter": "B",
+    "term": "Bureaucracy (Weber)",
+    "def": "Max Weber's model of organisation based on rational-legal authority, marked by hierarchy, division of labour, written rules, impersonality, appointment on merit, careers and written records.",
+    "chapter": 3
+  },
+  {
+    "id": "theory-z",
+    "letter": "T",
+    "term": "Theory Z",
+    "def": "A model of management, set out by William Ouchi in 1981 and drawn from Japanese practice, stressing long-term employment, collective decision-making and concern for the whole employee.",
+    "chapter": 3
+  },
+  {
+    "id": "downward-communication",
+    "letter": "D",
+    "term": "Downward Communication",
+    "def": "Communication that flows from superiors to subordinates, such as orders, instructions, policies and circulars.",
+    "chapter": 4
+  },
+  {
+    "id": "upward-communication",
+    "letter": "U",
+    "term": "Upward Communication",
+    "def": "Communication that flows from subordinates to superiors, such as reports, suggestions, complaints and grievances.",
+    "chapter": 4
+  },
+  {
+    "id": "diagonal-communication",
+    "letter": "D",
+    "term": "Diagonal Communication",
+    "def": "Communication between people at different levels in different departments; it is fast but bypasses the chain of command.",
+    "chapter": 4
+  },
+  {
+    "id": "communication-network",
+    "letter": "C",
+    "term": "Communication Network",
+    "def": "The pattern of channels through which information flows among the members of a group, such as the chain, wheel, circle and all-channel networks.",
+    "chapter": 4
+  },
+  {
+    "id": "semantic-barrier",
+    "letter": "S",
+    "term": "Semantic Barrier",
+    "def": "A barrier to communication caused by the meaning of words and symbols, such as words with several meanings, jargon, poor translation or unstated assumptions.",
+    "chapter": 4
+  },
+  {
+    "id": "shannon-weaver-model",
+    "letter": "S",
+    "term": "Shannon–Weaver Model",
+    "def": "A linear model of communication, published in 1949, in which a message passes from source through transmitter, channel and receiver to destination, with noise distorting the signal.",
+    "chapter": 4
+  },
+  {
+    "id": "smcr-model",
+    "letter": "S",
+    "term": "SMCR Model",
+    "def": "A model of communication, set out by David Berlo in 1960, built on source, message, channel and receiver, each shaped by factors such as skills, attitudes, knowledge and culture.",
+    "chapter": 4
+  },
+  {
+    "id": "managerial-economics",
+    "letter": "M",
+    "term": "Managerial Economics",
+    "def": "The integration of economic theory with business practice for the purpose of facilitating decision-making and forward planning by management (Spencer and Siegelman); also called business economics.",
+    "chapter": 7
+  },
+  {
+    "id": "demand-function",
+    "letter": "D",
+    "term": "Demand Function",
+    "def": "A mathematical statement of the relationship between the quantity demanded of a good and its determinants: own price, prices of related goods, income, tastes, expectations, population and advertising.",
+    "chapter": 7
+  },
+  {
+    "id": "giffen-good",
+    "letter": "G",
+    "term": "Giffen Good",
+    "def": "An inferior staple that takes a large share of a poor household's budget, so that a rise in its price raises the quantity demanded; named by Marshall after Sir Robert Giffen.",
+    "chapter": 7
+  },
+  {
+    "id": "veblen-good",
+    "letter": "V",
+    "term": "Veblen Good",
+    "def": "A good bought partly because its high price displays status, so that demand may rise as price rises; named after Thorstein Veblen's idea of conspicuous consumption (1899).",
+    "chapter": 7
+  },
+  {
+    "id": "demand-forecasting",
+    "letter": "D",
+    "term": "Demand Forecasting",
+    "def": "The estimation of future demand for a product over a specified period, by survey or statistical methods, so that production, pricing and capacity can be planned.",
+    "chapter": 7
+  },
+  {
+    "id": "delphi-method",
+    "letter": "D",
+    "term": "Delphi Method",
+    "def": "A forecasting method in which a panel of experts answers anonymously in successive rounds, each seeing a summary of the others' views, until their estimates converge.",
+    "chapter": 7
+  },
+  {
+    "id": "trend-projection",
+    "letter": "T",
+    "term": "Trend Projection",
+    "def": "A statistical forecasting method that fits a trend line to past sales data, for example by least squares, and extends it into the future.",
+    "chapter": 7
+  },
+  {
+    "id": "barometric-method",
+    "letter": "B",
+    "term": "Barometric Method",
+    "def": "A forecasting method that predicts demand from leading indicators, economic series that change before demand does, such as building permits ahead of cement demand.",
+    "chapter": 7
+  },
+  {
+    "id": "point-elasticity",
+    "letter": "P",
+    "term": "Point Elasticity",
+    "def": "Elasticity measured at a single point on a demand curve; on a straight-line curve it equals the lower segment divided by the upper segment.",
+    "chapter": 8
+  },
+  {
+    "id": "arc-elasticity",
+    "letter": "A",
+    "term": "Arc Elasticity",
+    "def": "Elasticity measured between two points on a demand curve, using average price and average quantity so that the result is the same in either direction.",
+    "chapter": 8
+  },
+  {
+    "id": "total-outlay-method",
+    "letter": "T",
+    "term": "Total Outlay Method",
+    "def": "A method, due to Marshall, of judging price elasticity from total expenditure: demand is elastic if spending rises when price falls, unitary if it is unchanged, and inelastic if it falls.",
+    "chapter": 8
+  },
+  {
+    "id": "line-organisation",
+    "letter": "L",
+    "term": "Line Organisation",
+    "def": "The simplest form of organisation, in which authority flows vertically from the top to the lowest level through a single chain of command.",
+    "chapter": 6
+  },
+  {
+    "id": "line-and-staff-organisation",
+    "letter": "L",
+    "term": "Line and Staff Organisation",
+    "def": "A form of organisation in which line managers hold the authority to command, while staff specialists advise and assist them without authority over the line.",
+    "chapter": 6
+  },
+  {
+    "id": "committee-organisation",
+    "letter": "C",
+    "term": "Committee Organisation",
+    "def": "A form of organisation in which a group of persons is formally appointed to consider, decide or advise jointly on matters referred to it.",
+    "chapter": 6
+  },
+  {
+    "id": "project-organisation",
+    "letter": "P",
+    "term": "Project Organisation",
+    "def": "A temporary structure that brings together specialists from several departments to achieve one time-bound goal and is disbanded when the goal is met.",
+    "chapter": 6
+  },
+  {
+    "id": "mechanistic-and-organic-structures",
+    "letter": "M",
+    "term": "Mechanistic and Organic Structures",
+    "def": "Burns and Stalker's (1961) contrast between rigid, centralised structures suited to stable conditions and flexible, decentralised ones suited to changing conditions.",
+    "chapter": 6
+  },
+  {
+    "id": "informal-organisation",
+    "letter": "I",
+    "term": "Informal Organisation",
+    "def": "The network of personal and social relationships that arises spontaneously among members of an organisation, alongside the formal structure.",
+    "chapter": 6
+  },
+  {
+    "id": "acceptance-theory-of-authority",
+    "letter": "A",
+    "term": "Acceptance Theory of Authority",
+    "def": "Chester Barnard's view (1938) that an order carries authority only if those who receive it accept it.",
+    "chapter": 6
+  },
+  {
+    "id": "accountability",
+    "letter": "A",
+    "term": "Accountability",
+    "def": "The obligation of a subordinate to answer to a superior for the results of assigned work; it flows upward and cannot be delegated.",
+    "chapter": 6
+  },
+  {
+    "id": "parity-of-authority-and-responsibility",
+    "letter": "P",
+    "term": "Parity of Authority and Responsibility",
+    "def": "A principle of organisation holding that the authority given to a person should be equal to the responsibility placed on that person.",
+    "chapter": 6
+  },
+  {
+    "id": "graicunas-formula",
+    "letter": "G",
+    "term": "Graicunas's Formula",
+    "def": "A formula, set out by V. A. Graicunas in 1933, giving the number of possible relationships between a manager and n subordinates: n[2^(n−1) + n − 1].",
+    "chapter": 6
+  },
+  {
+    "id": "centralisation",
+    "letter": "C",
+    "term": "Centralisation",
+    "def": "The systematic and consistent reservation of authority at central points in an organisation (Louis A. Allen).",
+    "chapter": 6
+  },
+  {
+    "id": "market",
+    "letter": "M",
+    "term": "Market",
+    "def": "The whole set of buyers and sellers of a commodity who are in such close contact that one price tends to prevail, irrespective of any particular place.",
+    "chapter": 11
+  },
+  {
+    "id": "monopsony",
+    "letter": "M",
+    "term": "Monopsony",
+    "def": "A market structure in which a single buyer faces many sellers and can therefore influence the price paid.",
+    "chapter": 11
+  },
+  {
+    "id": "bilateral-monopoly",
+    "letter": "B",
+    "term": "Bilateral Monopoly",
+    "def": "A market in which a single seller faces a single buyer, so that the price is settled by bargaining between limits set by each side.",
+    "chapter": 11
+  },
+  {
+    "id": "marginal-revenue",
+    "letter": "M",
+    "term": "Marginal Revenue",
+    "def": "The change in total revenue from selling one more unit of output; it is less than price whenever the firm must lower its price to sell more.",
+    "chapter": 11
+  },
+  {
+    "id": "average-revenue",
+    "letter": "A",
+    "term": "Average Revenue",
+    "def": "Total revenue divided by the quantity sold, which equals price; the average revenue curve is therefore the firm's demand curve.",
+    "chapter": 11
+  },
+  {
+    "id": "natural-monopoly",
+    "letter": "N",
+    "term": "Natural Monopoly",
+    "def": "A monopoly that arises because economies of scale allow one firm to supply the whole market at a lower cost than two or more firms could.",
+    "chapter": 11
+  },
+  {
+    "id": "excess-capacity",
+    "letter": "E",
+    "term": "Excess Capacity",
+    "def": "The shortfall, under monopolistic competition, between a firm's long-run equilibrium output and the larger output at which its average cost would be at a minimum.",
+    "chapter": 11
+  },
+  {
+    "id": "duopoly",
+    "letter": "D",
+    "term": "Duopoly",
+    "def": "A form of oligopoly in which only two sellers supply the market, so that each firm's price and output decisions directly affect the other.",
+    "chapter": 11
+  },
+  {
+    "id": "cournot-model",
+    "letter": "C",
+    "term": "Cournot Model",
+    "def": "A duopoly model, set out by Augustin Cournot in 1838, in which each firm chooses its output taking the rival's output as given; in the standard case each produces one-third of the competitive output.",
+    "chapter": 11
+  },
+  {
+    "id": "cartel",
+    "letter": "C",
+    "term": "Cartel",
+    "def": "A formal agreement among independent firms to fix a common price, restrict output or share markets, so that together they act like a monopolist; OPEC is an example.",
+    "chapter": 11
+  },
+  {
+    "id": "price-leadership",
+    "letter": "P",
+    "term": "Price Leadership",
+    "def": "A form of tacit collusion in oligopoly in which firms follow the price set by one firm, the price leader, which may be the low-cost, dominant or barometric firm.",
+    "chapter": 11
+  }
 ]
