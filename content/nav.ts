@@ -35,6 +35,7 @@ export const SITE_MAP: NavGroup[] = [
     id: "practise",
     label: "Practise",
     links: [
+      { href: "/learn/study", label: "All study tools", about: "Every way to practise, revise and keep track, on one page", also: "study tools hub features everything resources" },
       { href: "/learn/practice", label: "Practice and review", about: "Mixed questions, timed tests, term cards, and spaced review of what you miss", also: "practice practise questions mcq test timed test mock flashcards cards review spaced repetition" },
       { href: "/learn/revision", label: "Revision sheets", about: "Each chapter on a page: the key points and one line to remember", also: "revision revise notes summary summaries cheat sheet print" },
       { href: "/learn/formulas", label: "Formula sheet", about: "Every formula the chapters use, with worked examples", also: "formula formulas equations ratios calculations worked examples numericals" },

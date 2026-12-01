@@ -72,6 +72,15 @@ h4 { margin: 0; }
 .ci-unit-t h2 { margin: 0; }
 .ci-unit-side { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .ci-stats { color: var(--soft); font-size: var(--fs-ui); font-weight: 600; }
+/* Each unit's chapters fold away, so the page opens short (OpenOnHash unfolds a linked unit). */
+.ci-unit-list { display: flex; flex-direction: column; gap: 28px; }
+.ci-unit-list > summary { align-self: flex-start; padding: 10px 16px; border: 2px solid var(--color-text); color: var(--color-text); font-size: var(--fs-ui); font-weight: 800; cursor: pointer; list-style: none; }
+.ci-unit-list > summary::-webkit-details-marker { display: none; }
+.ci-unit-list > summary::after { content: " +"; }
+.ci-unit-list[open] > summary::after { content: " −"; }
+.ci-unit-list > summary:hover { background: var(--color-surface); }
+.ci-unit-list .ci-unit-close, .ci-unit-list[open] .ci-unit-open { display: none; }
+.ci-unit-list[open] .ci-unit-close { display: inline; }
 .ci-group { display: flex; flex-direction: column; gap: 14px; }
 .ci-group-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
 .ci-group-h h3 { font-size: var(--fs-h5); letter-spacing: -.01em; }
