@@ -85,7 +85,7 @@ const lessons: Lesson[] = [
     summary: {
       points: [
         "1947 Act definition: a dispute connected with employment, terms of employment or conditions of labour between employers and employers, employers and workmen, or workmen and workmen.",
-        "The Industrial Relations Code, 2020 consolidates the 1947 Act; older exam questions still use the 1947 Act's terms.",
+        "The Industrial Relations Code, 2020 consolidates the 1947 Act; older textbooks still use the 1947 Act's terms.",
         "Economic causes: wages, bonus, hours, leave, dismissal. Non-economic: union recognition, victimisation, ill-treatment, sympathy, politics.",
         "Forms: strike, lockout, gherao, picketing; strike kinds include economic, unfair labour practice, sympathy, general, wildcat, sit-down and go-slow.",
         "Prevention: works committee. Settlement: conciliation, adjudication, voluntary arbitration. Collective bargaining is a method of negotiation, not settlement machinery.",

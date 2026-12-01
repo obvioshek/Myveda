@@ -4,8 +4,8 @@ import Planner, { type PlanUnit } from "@/components/learn/Planner";
 import { PLAN_PATH, UNITS, conceptIds } from "@/content/learn";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 
-const title = "Study plan: from today to your exam date · Veda Verse";
-const description = "Choose your exam date and units. The chapters not yet done are shared out week by week, with the last days kept for revision, and the plan adjusts as you read.";
+const title = "Study plan: from today to your target date · Veda Verse";
+const description = "Choose your target date and units. The chapters not yet done are shared out week by week, with the last days kept for revision, and the plan adjusts as you read.";
 
 export const metadata: Metadata = {
   title,
@@ -26,7 +26,7 @@ export default function PlanPage() {
     <PageShell wide note="Spotted a mistake?">
       <header className="wrap ci-hero pr-hero">
         <span className="eyebrow"><i className="sq" aria-hidden="true" />Study plan</span>
-        <h1><span>Your exam date.</span><span className="red">Your weeks until then.</span></h1>
+        <h1><span>Your target date.</span><span className="red">Your weeks until then.</span></h1>
         <p className="lede">Choose the date and the units you need. The chapters not yet done are shared out week by week, with the last days kept for revision. Finish a chapter and the plan moves on.</p>
       </header>
       <Planner units={units} />

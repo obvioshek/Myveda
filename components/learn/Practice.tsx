@@ -335,7 +335,7 @@ export default function Practice() {
               ? "Each card shows a glossary term. Say what it means to yourself, then turn it over and be honest: a term you didn’t know joins your review."
               : what === "recall"
                 ? "You see only a concept’s name. Write down all you remember, then tick off the points of its one-page summary you covered. Recalling from nothing is harder than picking an answer, and it is what makes an idea stay."
-                : "Drawn evenly from every chapter you choose, in no order, the way an exam asks them. Jumping between topics feels harder, and it is why the ideas stay."}
+                : "Drawn evenly from every chapter you choose, in no order, the way real questions arrive. Jumping between topics feels harder, and it is why the ideas stay."}
           </p>
 
           <fieldset className="pr-set">
@@ -368,12 +368,12 @@ export default function Practice() {
           </fieldset>
 
           <details className="pr-more" open={(isExam || onlyWeak || onlyStarted) || undefined}>
-            <summary>More options{isExam || onlyWeak || onlyStarted ? <span className="pr-more-on">: {[isExam && "mock test", onlyWeak && what === "questions" && "weak chapters", onlyStarted && "started chapters"].filter(Boolean).join(", ")}</span> : null}</summary>
+            <summary>More options{isExam || onlyWeak || onlyStarted ? <span className="pr-more-on">: {[isExam && "timed test", onlyWeak && what === "questions" && "weak chapters", onlyStarted && "started chapters"].filter(Boolean).join(", ")}</span> : null}</summary>
             {what === "questions" && (
               <div className="pr-exam">
                 <label className="pr-check">
                   <input type="checkbox" checked={exam} onChange={e => setExam(e.target.checked)} />
-                  <span>Mock test: no answers until you submit</span>
+                  <span>Timed test: no answers until you submit</span>
                 </label>
                 {exam && (
                   <div className="pr-chips" role="group" aria-label="Time limit">
@@ -398,7 +398,7 @@ export default function Practice() {
 
           <div className="btn-row">
             <button type="button" className="btn btn-primary btn-lg" disabled={!pool.length} onClick={startMixed}>
-              {what === "recall" && recalls === null ? "Loading…" : !pool.length ? "Choose a unit" : isExam ? `Start a ${Math.min(howMany, pool.length)}-question mock test` : `Start ${Math.min(howMany, pool.length)} ${noun}`}
+              {what === "recall" && recalls === null ? "Loading…" : !pool.length ? "Choose a unit" : isExam ? `Start a ${Math.min(howMany, pool.length)}-question timed test` : `Start ${Math.min(howMany, pool.length)} ${noun}`}
             </button>
           </div>
         </section>
@@ -781,7 +781,7 @@ function MockRun({ session, setSession }: { session: Session; setSession: (s: Se
   return (
     <div className="pr-run">
       <div className="pr-bar">
-        <span className="label red">{session.kind === "set" ? `Quiz${session.title ? ` · ${session.title}` : ""}` : "Mock test"}</span>
+        <span className="label red">{session.kind === "set" ? `Quiz${session.title ? ` · ${session.title}` : ""}` : "Timed test"}</span>
         <span className="pg"><span className="pg-t">{answeredN} of {n} answered</span></span>
         {left !== null && <span className={left < 60_000 ? "pr-timer low" : "pr-timer"} role="timer" aria-label="Time left">{clock(left)}</span>}
         <button type="button" className="btn btn-primary pr-end" onClick={finish}>Submit</button>
@@ -931,7 +931,7 @@ function Results({ session, dueLeft, onReview, onAgain, onBack }: { session: Ses
           : <button type="button" className="btn btn-primary btn-lg" onClick={onAgain}>{session.kind === "chapter" || session.kind === "set" ? "Take it again" : "Another set"}</button>}
         <button type="button" className="btn btn-secondary btn-lg" onClick={onBack}>Back to practice</button>
       </div>
-      <p className="ci-fine">Everything you have answered adds up on <Link className="link" href="/learn/progress" prefetch={false}>your progress</Link>, with your weak spots. Exam coming? <Link className="link" href="/learn/plan" prefetch={false}>Make a study plan</Link> to the date.</p>
+      <p className="ci-fine">Everything you have answered adds up on <Link className="link" href="/learn/progress" prefetch={false}>your progress</Link>, with your weak spots. Working to a date? <Link className="link" href="/learn/plan" prefetch={false}>Make a study plan</Link> to the date.</p>
     </div>
   );
 }

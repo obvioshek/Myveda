@@ -134,7 +134,7 @@ export default function SiteSearch() {
               </button>
             </div>
             <span className="sr-only" role="status" aria-live="polite">{status}</span>
-            {!q.trim() && rows && <p className="srch-tip">Finds the chapters, every concept and term, the classical texts, and the site’s own pages: try <button type="button" className="srch-try" onClick={() => tryQ("formula sheet")}>formula sheet</button>, <button type="button" className="srch-try" onClick={() => tryQ("mock test")}>mock test</button> or <button type="button" className="srch-try" onClick={() => tryQ("dark mode")}>dark mode</button>.</p>}
+            {!q.trim() && rows && <p className="srch-tip">Finds the chapters, every concept and term, the classical texts, and the site’s own pages: try <button type="button" className="srch-try" onClick={() => tryQ("formula sheet")}>formula sheet</button>, <button type="button" className="srch-try" onClick={() => tryQ("timed test")}>timed test</button> or <button type="button" className="srch-try" onClick={() => tryQ("dark mode")}>dark mode</button>.</p>}
             {!q.trim() && list.length > 0 && <span className="label srch-h">Start with</span>}
             <ul className="srch-list" id={listId} role="listbox" aria-label="Results">
               {list.map((r, i) => (

@@ -13,7 +13,7 @@ const GROUPS: { title: string; keys: [string[], string][] }[] = [
   { title: "Reading a chapter", keys: [[["J"], "Next concept"], [["K"], "Previous concept"]] },
   { title: "Practice questions", keys: [[["1", "4"], "Choose an answer"], [["G"], "Mark it a guess before answering"], [["Enter"], "Next question"]] },
   { title: "Term cards", keys: [[["Space"], "Turn the card"], [["1"], "Not yet"], [["2"], "Knew it"], [["Enter"], "Next card"]] },
-  { title: "Mock test", keys: [[["←", "→"], "Previous or next question"], [["1", "4"], "Choose or change an answer"]] },
+  { title: "Timed test", keys: [[["←", "→"], "Previous or next question"], [["1", "4"], "Choose or change an answer"]] },
 ];
 
 const HASH = "#keys";

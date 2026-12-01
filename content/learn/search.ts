@@ -43,7 +43,7 @@ const cut = (s: string, n: number) => (s.length <= n ? s : `${s.slice(0, n - 1).
 // that teaches a term even when the term is far down its page.
 // The lead-ins every concept shares ("Where it breaks", "In practice") and
 // sums of money are left out: they would match every page alike.
-const LEAD_INS = /^(where it breaks|for exams|a decision|in practice|links|an? (worked )?example|worked example|example|an illustration|why it matters|the example worked out|the project used throughout|back to the|where the idea came from|working it out|don.t confuse|total$)/i;
+const LEAD_INS = /^(where it breaks|key points|more key points|a decision|in practice|links|an? (worked )?example|worked example|example|an illustration|why it matters|the example worked out|the project used throughout|back to the|where the idea came from|working it out|don.t confuse|total$)/i;
 const boldTerms = (html: string) => {
   const seen = new Set<string>();
   for (const m of html.matchAll(/<b>(.*?)<\/b>/g)) {

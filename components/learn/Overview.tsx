@@ -100,7 +100,7 @@ export default function Overview({ units }: { units: OverviewUnit[] }) {
         </div>
         <div className="cell">
           <span className="label red">Study plan</span>
-          {plan ? <PlanCell exam={plan.exam} /> : <><b className="ov-big"><span>No exam date set</span></b><span className="ov-sub"><Link className="link" href="/learn/plan" prefetch={false}>Make a study plan</Link></span></>}
+          {plan ? <PlanCell exam={plan.exam} /> : <><b className="ov-big"><span>No target date set</span></b><span className="ov-sub"><Link className="link" href="/learn/plan" prefetch={false}>Make a study plan</Link></span></>}
         </div>
       </div>
 
@@ -151,7 +151,7 @@ export default function Overview({ units }: { units: OverviewUnit[] }) {
       <section className="ov-notes" aria-labelledby="ov-notes-h">
         <h2 id="ov-notes-h" className="h-xs">Your notes {notes.length > 0 && <span className="ov-count">{notes.length}</span>}</h2>
         {notes.length === 0
-          ? <p className="pr-text">What you write under “Reflect &amp; discuss” collects here, so you can read your own thinking back before an exam.</p>
+          ? <p className="pr-text">What you write under “Reflect &amp; discuss” collects here, so you can read your own thinking back when you revise.</p>
           : (
             <ul>
               {notes.map(n => (
@@ -178,7 +178,7 @@ function PlanCell({ exam }: { exam: Date }) {
   const days = Math.round((exam.getTime() - t.getTime()) / 86_400_000);
   return (
     <>
-      <b className="ov-big">{days > 0 ? <>{days}<span> {days === 1 ? "day" : "days"} to go</span></> : <span>Exam date passed</span>}</b>
+      <b className="ov-big">{days > 0 ? <>{days}<span> {days === 1 ? "day" : "days"} to go</span></> : <span>Target date passed</span>}</b>
       <span className="ov-sub">{exam.toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" })}. <Link className="link" href="/learn/plan" prefetch={false}>{days > 0 ? "See this week" : "Set a new date"}</Link></span>
     </>
   );

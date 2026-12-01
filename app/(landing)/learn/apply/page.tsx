@@ -25,7 +25,7 @@ export default function ApplyPage() {
       <header className="wrap ci-hero">
         <span className="eyebrow"><i className="sq" aria-hidden="true" />Workplace situations</span>
         <h1><span>Apply it.</span><span className="red">Which idea helps here?</span></h1>
-        <p className="lede">Exams and work both ask the same thing: not what an idea is, but where it applies. Each situation below has one idea that helps most. Choose it, then see why, with the concept behind every option and, where one fits, a passage that met the same problem long ago.</p>
+        <p className="lede">Study and work both ask the same thing: not what an idea is, but where it applies. Each situation below has one idea that helps most. Choose it, then see why, with the concept behind every option and, where one fits, a passage that met the same problem long ago.</p>
       </header>
       <div className="wrap ap-list">
         {SCENARIOS.map((s, i) => {

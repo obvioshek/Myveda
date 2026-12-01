@@ -71,7 +71,7 @@ const lessons: Lesson[] = [
     before: {
       q: "Is a company car for a general manager a fringe benefit or a perquisite?",
       choices: [
-        { label: "A fringe benefit", reveal: "In the exam sense, a benefit tied to rank and available only to top executives is a perquisite. Fringe benefits go to employees generally." },
+        { label: "A fringe benefit", reveal: "In the standard sense, a benefit tied to rank and available only to top executives is a perquisite. Fringe benefits go to employees generally." },
         { label: "A perquisite", reveal: "Right. Perquisites are special benefits for top executives." },
       ],
     },

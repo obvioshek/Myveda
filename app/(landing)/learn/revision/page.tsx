@@ -6,7 +6,7 @@ import { REVISION_PATH, UNITS, chapterPath, deva, lessonsFor } from "@/content/l
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 
 const title = "Revision sheets: every concept on one page · Veda Verse";
-const description = "The one-page summary of every concept in each unit, chapter by chapter, with a line to remember. Ready to print or save as a PDF before an exam.";
+const description = "The one-page summary of every concept in each unit, chapter by chapter, with a line to remember. Ready to print or save as a PDF for revision.";
 
 export const metadata: Metadata = {
   title,

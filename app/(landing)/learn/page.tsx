@@ -191,9 +191,9 @@ export default function LearnIndex() {
         <h2 id="ci-more-h" className="h-xs">More ways to study</h2>
         <div className="ci-more-groups">
           <div className="ci-more-g">
-            <span className="label red">For an exam</span>
+            <span className="label red">To a date</span>
             <div className="ci-more-grid">
-              <Link href={PLAN_PATH} prefetch={false}><b>Study plan<Arrow /></b><span>Week by week to your exam date</span></Link>
+              <Link href={PLAN_PATH} prefetch={false}><b>Study plan<Arrow /></b><span>Week by week to your target date</span></Link>
               <Link href={`${REVISION_PATH}/pack`} prefetch={false}><b>Revision pack<Arrow /></b><span>Your units, your weak spots, printed</span></Link>
               <Link href={PROGRESS_PATH} prefetch={false}><b>Your progress<Arrow /></b><span>What is done, what is due</span></Link>
             </div>

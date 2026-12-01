@@ -48,7 +48,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Which list gives the five dimensions of green HRM in order?", "Products and services, workforce, workplace, function or process model, management and governance", ["Employer branding, lifecycle, performance and learning, retention, culture and change", "Recruitment, training, performance, rewards, retention", "Policies, practices, systems, behaviour, outcomes"], "The first option is the green framework. The second option is the list of key strategic dimensions in Strategic HRM, the tempting mix-up, and the others are the HR cycle and a chain of terms."),
       ask("HR in an auto-parts plant moves hiring, appraisal and training records online. Which dimension is this?", "Green function or process model", ["Green products and services", "Green workplace", "Green management and governance"], "Applying sustainability to the traditional HR functions is the function or process model. Green workplace is the tempting choice, but it covers buildings, locations and virtual work, not the HR processes themselves."),
-      ask("A student quotes the five dimensions as a research model by a named author. What is the sound response?", "Call it a framework taught in Indian courses, whose author is rarely named", ["Cite it as a finding from a named journal study", "Drop it, since it has nothing to do with HR", "Treat it as the only accepted model of green HRM"], "The framework is a useful way to organise ideas, but its origin is rarely named, so it should not be quoted as research evidence or as a named study. Dropping it would lose exam content, and it is not the only model of green HRM."),
+      ask("A student quotes the five dimensions as a research model by a named author. What is the sound response?", "Call it a framework taught in Indian courses, whose author is rarely named", ["Cite it as a finding from a named journal study", "Drop it, since it has nothing to do with HR", "Treat it as the only accepted model of green HRM"], "The framework is a useful way to organise ideas, but its origin is rarely named, so it should not be quoted as research evidence or as a named study. Dropping it would lose standard content, and it is not the only model of green HRM."),
     ],
     lens: [],
     reflect: "Take one green step at a workplace you know. Which of the five dimensions does it belong to, and which dimension does the workplace ignore?",
@@ -120,7 +120,7 @@ const lessons: Lesson[] = [
         "Green KPIs work at three levels: activity (did we do it), behaviour (do people act differently), result (did resource use fall).",
         "Set a baseline and report use per employee and the total. Each figure alone can mislead.",
         "Activity is not impact: training 90% of staff is not a lower electricity bill.",
-        "Flexible work can shift energy use rather than cut it. Exams pair green workplace with resource efficiency and flexible work with lower travel emissions.",
+        "Flexible work can shift energy use rather than cut it. Textbooks pair green workplace with resource efficiency and flexible work with lower travel emissions.",
       ],
       memory: "Do it, see it, count it: activity, behaviour, result.",
     },

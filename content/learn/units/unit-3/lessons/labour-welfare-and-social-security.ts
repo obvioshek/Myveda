@@ -86,7 +86,7 @@ const lessons: Lesson[] = [
       points: [
         "Social security: protection against lost earnings from sickness, maternity, injury, old age and unemployment.",
         "Instruments: provident fund (retirement savings), employees' state insurance (medical and cash benefits), gratuity (employer's lump sum), maternity benefit, employee compensation (injury caused by work).",
-        "The Code on Social Security, 2020, in force since 21 November 2025, consolidates the older laws; older exam questions use the old Acts' names.",
+        "The Code on Social Security, 2020, in force since 21 November 2025, consolidates the older laws; older textbooks use the old Acts' names.",
         "Welfare is facilities at or near work; social security protects income and health against life risks.",
         "Coverage gaps remain, especially for informal workers.",
       ],
