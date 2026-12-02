@@ -120,14 +120,6 @@ export const conceptIds = (c: Chapter) => c.blocks.map(b => `${c.slug}#${b.id}`)
 // Chapter numbers in Devanagari, matching the numerals used on the home page.
 export const deva = (n: number) => String(n).replace(/\d/g, d => "०१२३४५६७८९"[Number(d)]);
 
-// The description search results show, under about 160 characters.
-export function chapterDescription(c: Chapter) {
-  if (c.pairings.length === 0) return c.scope;
-  const n = c.pairings.length;
-  const full = `${c.scope} With ${n} cited ${n === 1 ? "passage" : "passages"} from India’s classical texts.`;
-  return full.length <= 160 ? full : c.scope;
-}
-
 // The page title: a descriptive form when it fits in about 65 characters,
 // otherwise the chapter name alone. A chapter with no classical passage doesn't
 // claim to be explained with classical texts.

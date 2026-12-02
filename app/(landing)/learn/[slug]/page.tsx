@@ -13,7 +13,7 @@ import ReadingBar from "@/components/learn/ReadingBar";
 import ChapterStart from "@/components/learn/ChapterStart";
 import GlossaryTips, { type TipTerm } from "@/components/learn/GlossaryTips";
 import { TOOLS } from "@/components/learn/tools";
-import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, PRACTICE_PATH, HOW, LEARN_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterDescription, chapterPath, chapterTitle, deva, evidence, lessonsFor, neighbours, termsForChapter, unitById } from "@/content/learn";
+import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, PRACTICE_PATH, HOW, LEARN_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterPath, chapterTitle, deva, evidence, lessonsFor, neighbours, termsForChapter, unitById } from "@/content/learn";
 import { linkTerms } from "@/content/learn/term-links";
 import { stackTables } from "@/content/learn/stack-tables";
 import { mixupHints } from "@/content/learn/mixups";
@@ -39,7 +39,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const c = chapterBySlug((await params).slug);
   if (!c) return {};
   const title = chapterTitle(c);
-  const description = chapterDescription(c);
+  // The why-it-matters line is what search results and link previews show.
+  const description = WHY[c.slug];
   const path = chapterPath(c.slug);
   return {
     title,
@@ -94,7 +95,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Article", "@id": `${url}#article`, headline: c.title, description: chapterDescription(c), url, inLanguage: "en-IN",
+        "@type": "Article", "@id": `${url}#article`, headline: c.title, description: WHY[c.slug], url, inLanguage: "en-IN",
         about: c.blocks.filter(b => b.title).map(b => ({ "@type": "Thing", name: b.title })),
         isPartOf: { "@id": `${base}/learn#page` }, publisher: { "@id": `${base}/#org` }, author: { "@id": `${base}/#org` },
         mainEntityOfPage: url, timeRequired: `PT${c.minutes}M`,

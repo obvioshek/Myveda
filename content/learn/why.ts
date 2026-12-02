@@ -27,7 +27,7 @@ export const WHY: Record<string, string> = {
   "organisational-culture-and-climate": "Culture decides what people do when no rule applies. Learn how it is built and kept, and you can read a workplace before you join it.",
   "workforce-diversity": "Teams now span ages, regions and countries. Learn to manage difference fairly and to work across cultures without misreading people.",
   "emotions-and-stress": "Stress can cloud judgement before anyone notices it. Learn where it comes from and how to manage it, in yourself and in the people you lead.",
-  "organisational-justice-and-whistleblowing": "People accept a hard outcome more readily when the process behind it was fair. Learn what makes a workplace feel fair, and how wrongdoing can be reported safely.",
+  "organisational-justice-and-whistleblowing": "People accept a hard outcome more readily when the process behind it was fair. Learn what makes a workplace feel fair, and how to report wrongdoing safely.",
   "human-resource-management": "An organisation’s people are the one resource competitors cannot easily copy. HRM is how they are found, grown and kept.",
   "human-resource-planning": "Hire too late and the work stalls; hire too early and money is wasted. Planning tells you who you need, and when.",
   "recruitment-and-selection": "A wrong hire is costly to undo. Learn how to build a strong pool of candidates and choose from it with evidence, not instinct.",
@@ -35,7 +35,7 @@ export const WHY: Record<string, string> = {
   "job-analysis-evaluation-and-design": "Every job description, pay grade and hiring test starts here. Study the job well and the rest of HR has something solid to stand on.",
   "compensation-management": "Pay tells people what an organisation values. Get it right and you attract, keep and motivate the people you need.",
   "strategic-hrm": "Strategy happens only through people. Strategic HRM links every hiring and training choice to where the organisation is heading.",
-  "competency-mapping-and-balanced-scorecard": "Knowing what good work looks like in each role makes hiring, training and appraisal fairer. Competency mapping defines it; the balanced scorecard ties it to strategy.",
+  "competency-mapping-and-balanced-scorecard": "Defining good work for each role makes hiring, training and appraisal fairer. Competency mapping does that; the balanced scorecard ties it to strategy.",
   "performance-management-and-appraisal": "An appraisal shapes pay, promotion and morale. Learn the methods and the common rater errors, so the judgement is fair on both sides of the table.",
   "career-planning-and-development": "A career rarely moves in a straight line. Learn how careers progress, stall and restart, so you can plan your own and help others plan theirs.",
   "talent-management-and-skill-development": "Capable people leave when they stop growing. Learn how organisations find, grow and keep talent, and close skill gaps along the way.",
@@ -128,3 +128,8 @@ export const WHY: Record<string, string> = {
 
 const missing = CHAPTERS.filter(c => !WHY[c.slug]).map(c => c.slug);
 if (missing.length) throw new Error(`No why-it-matters line for: ${missing.join(", ")}`);
+
+// The line is also the chapter's search and share description, so it has to fit
+// in the roughly 160 characters that Google and link previews show.
+const long = Object.entries(WHY).filter(([, v]) => v.length > 160).map(([k]) => k);
+if (long.length) throw new Error(`Why-it-matters line over 160 characters for: ${long.join(", ")}`);
