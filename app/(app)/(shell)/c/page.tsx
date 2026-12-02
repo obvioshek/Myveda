@@ -32,6 +32,9 @@ export default async function CommunitiesPage() {
           <CommunityCards items={mine} />
         </section>
       )}
+      {all.length === 0 && (
+        <p className="muted" style={{ margin: 0 }}>No communities are open yet. They will appear here as hosts start them; until then, questions and answers happen on Home and Discover.</p>
+      )}
       {others.length > 0 && (
         <section className="stack" style={{ gap: 14 }} aria-labelledby="c-more">
           <div className="sec-h"><h2 className="h2s" id="c-more">More to join</h2><span className="muted" style={{ fontSize: 14 }}>A cohort asks you to apply; the hosts decide.</span></div>

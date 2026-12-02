@@ -32,7 +32,7 @@ export async function updateProfile(input: { name: string; line: string; askAbou
     const me = await actingMember();
     const name = input.name.trim();
     if (name.length < 2 || name.length > 60) refuse("Your name should be 2 to 60 characters.");
-    if (input.askAbout.length > 3) refuse("Choose up to three topics to be asked about.");
+    if (input.askAbout.length > 3) refuse("Choose up to three subjects to be asked about.");
     await db.orm.public.User.where({ id: me.id }).update({
       name, initials: initialsOf(name), line: input.line.trim().slice(0, 160) || null,
     });
@@ -52,11 +52,13 @@ export async function setOpenTo(value: string) {
 }
 
 export async function completeOnboarding(input: {
-  topics: string[]; brings: string; askAbout: string[]; follows: string[]; circle: string | null;
+  name: string; topics: string[]; brings: string; askAbout: string[]; follows: string[]; circle: string | null;
 }) {
   return attempt(async () => {
     const me = await actingMember();
-    if (input.topics.length < 3) refuse("Choose three or more topics.");
+    const name = input.name.trim();
+    if (name.length < 2 || name.length > 60) refuse("Your name should be 2 to 60 characters.");
+    if (input.topics.length < 3) refuse("Choose three or more subjects.");
     if (!BRINGS.some(([b]) => b === input.brings)) refuse("Choose what brings you here.");
     await replaceTopics(me.id, input.topics, input.askAbout);
     for (const followeeId of input.follows) {
@@ -71,6 +73,7 @@ export async function completeOnboarding(input: {
       }
     }
     await db.orm.public.User.where({ id: me.id }).update({
+      name, initials: initialsOf(name),
       brings: input.brings,
       openTo: input.brings === "Reading" ? "Just reading" : "Answering questions",
       onboardedAt: instantAt(Date.now()),

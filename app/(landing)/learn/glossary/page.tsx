@@ -30,7 +30,7 @@ export default function GlossaryPage() {
       {
         "@type": "DefinedTermSet", "@id": `${base}${GLOSSARY_PATH}#set`, url: `${base}${GLOSSARY_PATH}`, name: "Management, economics, OB, HRM, accounting and finance glossary",
         inLanguage: "en-IN", publisher: { "@id": `${base}/#org` },
-        hasDefinedTerm: GLOSSARY.map(t => ({ "@type": "DefinedTerm", name: t.term, description: t.def, url: `${base}${GLOSSARY_PATH}#${t.id}`, inDefinedTermSet: `${base}${GLOSSARY_PATH}#set` })),
+        hasDefinedTerm: GLOSSARY.map(t => ({ "@type": "DefinedTerm", "@id": `${base}${GLOSSARY_PATH}#${t.id}`, name: t.term, description: t.def, url: `${base}${GLOSSARY_PATH}#${t.id}`, inDefinedTermSet: `${base}${GLOSSARY_PATH}#set` })),
       },
       {
         "@type": "BreadcrumbList",

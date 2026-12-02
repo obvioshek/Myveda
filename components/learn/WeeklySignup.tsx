@@ -2,6 +2,7 @@
 
 import { useActionState, useState } from "react";
 import { subscribeWeekly, type WeeklyState } from "@/actions/weekly";
+import { track } from "@/components/landing/track";
 
 // The sign-up for "One idea a week": one field, and a confirmation email
 // before anything is sent (actions/weekly.ts). The address is held in state,
@@ -11,7 +12,7 @@ export default function WeeklySignup() {
   const [email, setEmail] = useState("");
   const [state, action, pending] = useActionState<WeeklyState | null, FormData>(async (prev, form) => {
     const res = await subscribeWeekly(prev, form);
-    if (res.ok) setEmail("");
+    if (res.ok) { setEmail(""); track("weekly-signup"); }
     return res;
   }, null);
   const failed = !!state && !state.ok;

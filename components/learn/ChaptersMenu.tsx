@@ -1,5 +1,6 @@
-import { GLOSSARY_PATH, LEARN_PATH, REVISION_PATH, UNITS, chapterPath, conceptIds } from "@/content/learn";
-import ChapterPanel, { type MenuUnit } from "./ChapterPanel";
+import { CHAPTERS, GLOSSARY_PATH, LEARN_PATH, REVISION_PATH, chapterPath } from "@/content/learn";
+import { MENU_PATH } from "@/content/learn/menu";
+import ChapterPanel from "./ChapterPanel";
 
 const MORE = [
   { href: LEARN_PATH, label: "All chapters" },
@@ -7,17 +8,13 @@ const MORE = [
   { href: REVISION_PATH, label: "Revision sheets" },
 ];
 
-// Only what the menu shows: short titles, groups and the concept ids that
-// progress is counted from. Links don't prefetch, so a closed menu downloads
-// nothing.
-const MENU: MenuUnit[] = UNITS.map(u => ({
-  id: u.id, n: u.n, short: u.short,
-  groups: u.groups.map(g => ({ key: g.key, label: g.label })),
-  chapters: u.chapters.map(c => ({ slug: c.slug, href: chapterPath(c.slug), n: c.n, title: c.short ?? c.title, group: c.group, ids: conceptIds(c) })),
-}));
+// Every chapter's address, so the "Chapters" control can show that the reader
+// is on a chapter before the menu's data has loaded.
+const HREFS = CHAPTERS.map(c => chapterPath(c.slug)).join(" ");
 
 // Every chapter, for the header: the wide-screen menu, which brings its own
-// "Chapters" control (a link to the chapter index on narrow screens).
+// "Chapters" control (a link to the chapter index on narrow screens). The
+// chapters themselves load when the menu is first reached for (see menu.ts).
 export default function ChaptersMenu({ href = LEARN_PATH }: { href?: string }) {
-  return <ChapterPanel units={MENU} href={href} more={MORE} />;
+  return <ChapterPanel src={MENU_PATH} hrefs={HREFS} href={href} more={MORE} />;
 }

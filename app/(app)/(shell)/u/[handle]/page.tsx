@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { db } from "@/src/prisma/db";
+import { offeredTopics } from "@/lib/app/topics";
 import ProfileView from "@/components/app/ProfileView";
 import { requireMember } from "@/lib/app/session";
 import { viewerContext } from "@/lib/app/viewer";
@@ -22,7 +23,7 @@ export default async function ProfilePage({ params, searchParams }: {
   ]);
   if (!pr) notFound();
   const t = pick(TABS, one(tab)) ?? "Posts";
-  return <ProfileView pr={pr} tab={t} topics={topics.map(x => x.name)} />;
+  return <ProfileView pr={pr} tab={t} topics={offeredTopics(topics).map(x => x.name)} />;
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ handle: string }> }) {

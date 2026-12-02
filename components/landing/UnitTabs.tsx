@@ -6,21 +6,24 @@ import Arrow from "./Arrow";
 import Progress from "@/components/learn/Progress";
 import { LAST_HREF_KEY, useDevice } from "./device";
 
+// Only the chapters a panel shows travel with the page; the rest of a unit is
+// its count and its chapter addresses (to open on the unit last read). A
+// chapter's progress ids are rebuilt here from its block ids.
 export type TabUnit = {
-  id: string; n: number; title: string; blurb: string;
-  chapters: { slug: string; href: string; n: string; title: string; minutes: number; ids: string[] }[];
+  id: string; n: number; title: string; blurb: string; count: number; hrefs: string;
+  chapters: { slug: string; n: string; no: number; title: string; minutes: number; blocks: string[] }[];
 };
 
 // One unit at a time instead of a wall of every chapter. The tab opens on the
 // unit the reader was last in, if this device remembers one; each chapter shows
-// how far the reader has got. A unit shows its first few chapters and a link
-// to the rest on the chapter index, so the home page stays a short overview.
-// Every panel is in the page, so the links are there without JavaScript too.
-const SHOWN = 6;
+// how far the reader has got. A unit shows its first few chapters (the home
+// page picks them) and a link to the rest on the chapter index, so the home
+// page stays a short overview. Every panel is in the page, so the links are
+// there without JavaScript too.
 export default function UnitTabs({ units }: { units: TabUnit[] }) {
   const last = useDevice(LAST_HREF_KEY);
   const [chosen, setChosen] = useState<string | null>(null);
-  const lastUnit = units.find(u => u.chapters.some(c => last.split("#")[0] === c.href))?.id;
+  const lastUnit = units.find(u => u.hrefs.split(" ").includes(last.split("#")[0]))?.id;
   const active = chosen ?? lastUnit ?? units[0].id;
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
 
@@ -55,7 +58,7 @@ export default function UnitTabs({ units }: { units: TabUnit[] }) {
           >
             <span className="ut-n">Unit {u.n}</span>
             <span className="ut-t">{u.title}</span>
-            <span className="ut-c">{u.chapters.length} chapters</span>
+            <span className="ut-c">{u.count} chapters</span>
           </button>
         ))}
       </div>
@@ -63,18 +66,18 @@ export default function UnitTabs({ units }: { units: TabUnit[] }) {
         <div key={u.id} role="tabpanel" id={`ut-panel-${u.id}`} aria-labelledby={`ut-tab-${u.id}`} hidden={active !== u.id} className="ut-panel">
           <p className="ut-blurb">{u.blurb}</p>
           <ol className="grid g3 chap">
-            {u.chapters.slice(0, SHOWN).map(c => (
+            {u.chapters.map(c => (
               <li key={c.slug} className="cell chap-c">
-                <Link href={c.href} prefetch={false}>
+                <Link href={`/learn/${c.slug}`} prefetch={false}>
                   <span className="chap-n" lang="sa" aria-hidden="true">{c.n}</span>
-                  <span className="chap-body"><span className="chap-t">{c.title}</span><span className="chap-meta">{c.minutes} min<Progress ids={c.ids} compact /></span></span>
+                  <span className="chap-body"><span className="chap-t">{c.title}</span><span className="chap-meta">Chapter {c.no} · {c.minutes} min<Progress ids={c.blocks.map(b => `${c.slug}#${b}`)} compact /></span></span>
                   <Arrow />
                 </Link>
               </li>
             ))}
           </ol>
-          {u.chapters.length > SHOWN && (
-            <Link className="ut-all" href={`/learn#${u.id}`} prefetch={false}>All {u.chapters.length} chapters of Unit {u.n}<Arrow /></Link>
+          {u.count > u.chapters.length && (
+            <Link className="ut-all" href={`/learn#${u.id}`} prefetch={false}>All {u.count} chapters of Unit {u.n}<Arrow /></Link>
           )}
         </div>
       ))}

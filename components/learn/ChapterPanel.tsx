@@ -17,9 +17,21 @@ export type MenuUnit = { id: string; n: number; short: string; groups: { key: st
 // Escape, an outside click or a chosen link, and opens on the current chapter's
 // unit, or else the one the reader was last in. On narrow screens "Chapters" is
 // a plain link to the chapter index.
-export default function ChapterPanel({ units, href, more }: { units: MenuUnit[]; href: string; more: { href: string; label: string }[] }) {
+// The chapters come from a static file, fetched once when the pointer or focus
+// first reaches the control, so most pages never send the full list.
+let cache: Promise<MenuUnit[]> | null = null;
+function loadMenu(src: string) {
+  cache ??= fetch(src).then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json() as Promise<MenuUnit[]>; })
+    .catch(e => { cache = null; throw e; });
+  return cache;
+}
+
+export default function ChapterPanel({ src, hrefs, href, more }: { src: string; hrefs: string; href: string; more: { href: string; label: string }[] }) {
   const path = usePathname();
   const [open, setOpen] = useState(false);
+  const [units, setUnits] = useState<MenuUnit[] | null>(null);
+  const [failed, setFailed] = useState(false);
+  const want = () => { if (!units) loadMenu(src).then(u => { setUnits(u); setFailed(false); }, () => setFailed(true)); };
   const [chosen, setChosen] = useState<string | null>(null);
   const btn = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
@@ -28,10 +40,12 @@ export default function ChapterPanel({ units, href, more }: { units: MenuUnit[];
   const last = useDevice(LAST_KEY);
   const lastHref = useDevice(LAST_HREF_KEY);
 
+  const onChapter = hrefs.split(" ").includes(path);
+  const all = units ?? [];
   const lastSlug = lastHref.split("#")[0];
-  const lastUnit = units.find(u => u.chapters.some(c => c.href === lastSlug))?.id;
-  const hereUnit = units.find(u => u.chapters.some(c => c.href === path))?.id;
-  const active = units.find(u => u.id === (chosen ?? hereUnit ?? lastUnit)) ?? units[0];
+  const lastUnit = all.find(u => u.chapters.some(c => c.href === lastSlug))?.id;
+  const hereUnit = all.find(u => u.chapters.some(c => c.href === path))?.id;
+  const active = all.find(u => u.id === (chosen ?? hereUnit ?? lastUnit)) ?? all[0];
 
   useEffect(() => {
     if (!open) return;
@@ -52,30 +66,35 @@ export default function ChapterPanel({ units, href, more }: { units: MenuUnit[];
   const finished = (u: MenuUnit) => u.chapters.filter(c => state(c) === "done").length;
 
   // Units the syllabus has but the site does not yet (for example 3 and 5).
-  const pending = pendingUnitsLabel(units.map(u => u.n));
+  const pending = units ? pendingUnitsLabel(units.map(u => u.n)) : "";
 
   const onKey = (e: React.KeyboardEvent, i: number) => {
     const step = e.key === "ArrowDown" ? 1 : e.key === "ArrowUp" ? -1 : 0;
-    const end = e.key === "Home" ? 0 : e.key === "End" ? units.length - 1 : -1;
+    const end = e.key === "Home" ? 0 : e.key === "End" ? all.length - 1 : -1;
     if (!step && end < 0) return;
     e.preventDefault();
-    const j = end >= 0 ? end : (i + step + units.length) % units.length;
-    setChosen(units[j].id);
+    const j = end >= 0 ? end : (i + step + all.length) % all.length;
+    setChosen(all[j].id);
     tabs.current[j]?.focus();
   };
 
   return (
     <div className="cmx-wrap">
-      <a className="cmx-link" href={href} aria-current={path === href ? "page" : hereUnit ? "true" : undefined}>Chapters</a>
-      <button ref={btn} type="button" className={`cmx-btn${open ? " on" : ""}${path === href || hereUnit ? " here" : ""}`} aria-expanded={open} aria-controls="cmx-panel" onClick={() => setOpen(o => !o)}>
+      <a className="cmx-link" href={href} aria-current={path === href ? "page" : onChapter ? "true" : undefined}>Chapters</a>
+      <button ref={btn} type="button" className={`cmx-btn${open ? " on" : ""}${path === href || onChapter ? " here" : ""}`} aria-expanded={open} aria-controls="cmx-panel" onPointerEnter={want} onFocus={want} onClick={() => { want(); setOpen(o => !o); }}>
         Chapters
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className={open ? "chev up" : "chev"}><path d="m6 9 6 6 6-6" /></svg>
       </button>
       <div ref={panel} id="cmx-panel" className="menu-panel cmx" hidden={!open} onClick={e => { if ((e.target as HTMLElement).closest("a")) setOpen(false); }}>
+        {!active ? (
+          <div className="wrap cmx-in">
+            <p className="cmx-wait" role="status">{failed ? <>The chapter list didn’t load. <Link href={href} prefetch={false}>Open all chapters</Link>.</> : "Loading the chapters…"}</p>
+          </div>
+        ) : (
         <div className="wrap cmx-in">
           <div className="cmx-side">
             <div className="cmx-units" role="tablist" aria-orientation="vertical" aria-label="Units">
-              {units.map((u, i) => {
+              {all.map((u, i) => {
                 const f = finished(u);
                 return (
                   <button
@@ -133,6 +152,7 @@ export default function ChapterPanel({ units, href, more }: { units: MenuUnit[];
             </div>
           </div>
         </div>
+        )}
       </div>
       {/* The page under the open panel is dimmed; pressing it closes the panel. */}
       {open && <div className="cmx-scrim" aria-hidden="true" />}

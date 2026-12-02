@@ -149,7 +149,7 @@ function Account({ me, meHref, path }: { me: PersonRef; meHref: string; path: st
             <TextSize />
             <Theme />
           </div>
-          <Link href="/welcome?replay=1">Replay onboarding</Link>
+          <Link href="/welcome?replay=1">Change your subjects</Link>
           <Link href="/">About Veda Verse</Link>
           <form action={signOutMember}><button type="submit">Sign out</button></form>
         </div>

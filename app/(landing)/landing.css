@@ -215,10 +215,21 @@ textarea.input { min-height: 96px; padding: 14px 16px; line-height: 25px; resize
 @media (max-width: 479px) { .top-in { gap: 10px; } }
 @media (max-width: 379px) { .top-in { padding-inline: 12px; } .brand { gap: 8px; font-size: var(--fs-body-lg); } .brand .sq { width: 12px; height: 12px; } .srch-btn { padding: 0 9px; } }
 
+/* ---------- Progress meter (components/learn/Progress.tsx) ----------
+   Shared by the home page's unit tabs, the Continue band and every learning
+   page, so it lives here, where all of them load it. */
+.pg { display: inline-flex; align-items: center; gap: 10px; color: var(--body); font-size: var(--fs-ui); font-weight: 600; white-space: nowrap; }
+.pg-bar { position: relative; width: 96px; height: 6px; overflow: hidden; background: color-mix(in srgb, var(--color-text) 14%, transparent); }
+.pg-bar i { position: absolute; inset: 0 auto 0 0; background: var(--color-accent); transition: width .4s var(--ease); }
+.pg.compact { gap: 6px; font-size: var(--fs-xs); }
+.pg.compact .pg-bar { width: 44px; height: 4px; }
+
 /* ---------- Continue band (returning visitors) ---------- */
 .band-continue { background: var(--color-surface); border-bottom: 2px solid var(--color-divider); }
 .band-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-top: 14px; padding-bottom: 14px; font-size: var(--fs-body-sm); }
 .resume { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; font-weight: 700; }
+/* How close the chapter is to done: the same meter as the chapter cards. */
+.band-pg { display: inline-flex; align-items: center; gap: 10px; color: var(--soft); }
 
 /* ---------- Hero ---------- */
 .hero { display: flex; flex-direction: column; gap: 28px; padding-top: clamp(40px, 6vw, 80px); padding-bottom: clamp(56px, 7vw, 96px); }
@@ -581,6 +592,7 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 .cmx-ut { font-size: var(--fs-body-sm); font-weight: 800; line-height: 20px; }
 .cmx-uc { color: var(--soft); font-size: var(--fs-sm); font-weight: 600; }
 .cmx-unit[aria-selected="true"] .cmx-uc { color: inherit; opacity: .8; }
+.cmx-wait { grid-column: 1 / -1; color: var(--soft); font-size: var(--fs-body-sm); }
 .cmx-soon { color: var(--soft); font-size: var(--fs-sm); line-height: 19px; }
 .cmx-more { display: flex; flex-direction: column; gap: 2px; }
 .cmx-more a { padding: 5px 0; color: var(--color-text); font-size: var(--fs-body-sm); font-weight: 800; }
@@ -655,6 +667,7 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 .try-sa { font: clamp(20px, 2vw, 26px)/1.5 var(--font-deva); }
 .try-you { margin-left: auto; padding: 2px 10px; background: var(--color-text); color: var(--color-bg); font-size: var(--fs-xs); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .try-side.red .try-you { background: var(--color-bg); color: var(--color-accent-800); }
+.try-side.red .lp-tag.view { border-color: currentColor; color: inherit; }
 .try-side.mine { box-shadow: inset 0 6px 0 var(--color-text); }
 .try-side.red.mine { box-shadow: inset 0 6px 0 var(--color-bg); }
 .try-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding: 20px clamp(22px, 3vw, 36px); border-top: 2px solid var(--color-text); }
@@ -688,9 +701,11 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 .ut-all { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 12px; color: var(--color-accent-700); font-size: var(--fs-body-sm); font-weight: 800; }
 .chap-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
 .chap-meta { display: flex; align-items: center; gap: 10px; color: var(--soft); font-size: var(--fs-sm); font-weight: 600; }
-@media (min-width: 900px) { .ut-tabs { grid-template-columns: repeat(var(--tabs, 4), minmax(0, 1fr)); } .ut-tab + .ut-tab { border-left: 2px solid var(--color-divider); } }
+/* Ten units do not fit one row: titles ran into the next tab. Two rows of five do. */
+@media (min-width: 900px) { .ut-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); } .ut-tab + .ut-tab { border-left: 2px solid var(--color-divider); } .ut-tab:nth-child(5n + 1) { border-left: 0; } }
+.ut-tab > * { max-width: 100%; }
 
-/* ---------- Home: what the classics add (theme tabs, then a modern idea beside a passage) ---------- */
+/* ---------- Home: what the classical texts add (theme tabs, then a modern idea beside a passage) ---------- */
 .ca { display: flex; flex-direction: column; gap: 16px; margin-top: 8px; }
 .ca-tabs { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 18px; border-top: 2px solid var(--color-text); }
 .ca-tab { min-height: 40px; padding: 8px 14px; border: 2px solid var(--color-divider); background: transparent; color: var(--body); font: 700 14px/1.2 var(--font); cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
@@ -1050,3 +1065,112 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 ::view-transition-old(root) { display: none; }
 ::view-transition-new(root) { animation: none; }
 @media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }
+
+/* Sign in, beside search and the Menu on every page of the learning site. */
+.top-join { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: var(--color-accent-fill); color: var(--on-accent); font-size: var(--fs-ui); font-weight: 800; white-space: nowrap; transition: background-color .2s; }
+.top-join:hover, .top-join:focus-visible { background: var(--color-accent-700); color: var(--on-accent); }
+/* Room for it on a phone: the Glossary link goes first, then the Chapters
+   link (both are in the Menu), and the gaps tighten. */
+@media (max-width: 599px) { .top-in { gap: 12px; } .top-nav .hide-xs { display: none; } }
+@media (max-width: 479px) { .top-in { gap: 8px; } .top-nav { display: none; } .top-join { padding: 0 12px; } }
+@media (max-width: 379px) { .top-in { gap: 6px; } .top-join { padding: 0 9px; } }
+
+/* ---------- What the site offers, under the hero ---------- */
+/* Four counts, each a way into its section below, counted from the content. */
+.offer-sec { padding-bottom: clamp(8px, 2vw, 24px); }
+.offer { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 2px solid var(--color-text); }
+.offer li { border-bottom: 2px solid var(--color-divider); }
+.offer a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 22px 4px 24px; color: var(--color-text); transition: background .2s, box-shadow .2s; }
+.offer a:hover { background: var(--color-surface); box-shadow: inset 0 6px 0 var(--color-accent); color: var(--color-text); }
+.offer-k { font-size: var(--fs-sm); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-700); }
+.offer-n { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: clamp(36px, 4vw, 48px); font-weight: 800; line-height: 1.05; letter-spacing: -.03em; }
+.offer-u { font-size: var(--fs-body); font-weight: 800; letter-spacing: 0; }
+.offer-l { max-width: 32ch; color: var(--body); font-size: var(--fs-body-sm); line-height: 24px; }
+@media (min-width: 560px) { .offer { grid-template-columns: repeat(2, minmax(0, 1fr)); } .offer li:nth-child(odd) a { padding-right: 24px; } .offer li:nth-child(even) { border-left: 2px solid var(--color-divider); } .offer li:nth-child(even) a { padding-left: 24px; } }
+@media (min-width: 1000px) {
+  .offer { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .offer li + li { border-left: 2px solid var(--color-divider); }
+  .offer li a, .offer li:nth-child(odd) a, .offer li:nth-child(even) a { padding: 24px 24px 28px; }
+  .offer li:first-child a { padding-left: 4px; }
+}
+
+/* ---------- Practise: the study tools ---------- */
+.tools { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.tools a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 22px 24px 24px; border: 2px solid var(--color-text); background: var(--color-bg); color: var(--color-text); transition: background .2s, box-shadow .2s, transform .2s; }
+.tools a:hover { background: var(--color-surface); box-shadow: var(--sheet); color: var(--color-text); }
+.tool-m { font-size: var(--fs-xs); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-700); }
+.tool-n { font-size: var(--fs-h5); font-weight: 800; line-height: 1.2; letter-spacing: -.01em; }
+.tool-l { color: var(--body); font-size: var(--fs-body-sm); line-height: 24px; }
+@media (min-width: 560px) { .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .tools { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* The six steps of a concept, as a numbered strip: a sequence drawn, not described. */
+.steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+.steps li { position: relative; display: flex; flex-direction: column; gap: 6px; padding-top: 18px; border-top: 2px solid var(--color-text); }
+.step-n { position: absolute; top: -15px; left: 0; display: grid; place-items: center; width: 28px; height: 28px; background: var(--color-text); color: var(--color-bg); font-size: var(--fs-sm); font-weight: 800; }
+.steps li:nth-child(4) .step-n { background: var(--color-accent-700); color: var(--color-bg); }
+.step-t { font-size: var(--fs-body); font-weight: 800; line-height: 1.25; }
+.step-l { color: var(--body); font-size: var(--fs-body-sm); line-height: 22px; }
+@media (min-width: 640px) { .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .steps { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+
+/* ---------- Begin: a route for each kind of reader ---------- */
+.routes { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 2px solid var(--color-text); }
+.routes li { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 24px 4px 28px; border-bottom: 2px solid var(--color-divider); }
+.route-who { font-size: var(--fs-sm); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-700); }
+.route-t { font-size: var(--fs-h4); line-height: 1.2; letter-spacing: -.015em; }
+.route-l { flex: 1; color: var(--body); font-size: var(--fs-body-sm); line-height: 24px; }
+.routes .btn { margin-top: 6px; }
+@media (min-width: 560px) { .routes { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; } }
+@media (min-width: 1000px) { .routes { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 0; } .routes li { padding: 24px 24px 28px; } .routes li:first-child { padding-left: 4px; } .routes li + li { border-left: 2px solid var(--color-divider); } }
+
+/* ---------- Questions before you begin ---------- */
+.faq { border-top: 2px solid var(--color-text); }
+.faq details { border-bottom: 2px solid var(--color-divider); }
+.faq summary { position: relative; display: flex; align-items: center; min-height: 64px; padding: 16px 48px 16px 0; font-size: var(--fs-body-lg); font-weight: 800; line-height: 1.35; list-style: none; cursor: pointer; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 50%; width: 28px; height: 28px; margin-top: -14px; display: grid; place-items: center; border: 2px solid var(--color-text); font-size: 18px; font-weight: 600; line-height: 1; }
+.faq details[open] summary::after { content: "−"; background: var(--color-text); color: var(--color-bg); }
+.faq summary:hover { color: var(--color-accent-700); }
+.faq details p { max-width: 62ch; padding: 0 48px 22px 0; color: var(--body); font-size: var(--fs-body); line-height: 27px; }
+
+/* Red is kept for actions, the hero's second line, section markers and the one
+   step that sets this site apart (Ancient lens), so those stand out at a glance.
+   Category labels on the home page read in a quiet grey instead. */
+.offer-k, .tool-m, .route-who, .ut-n { color: var(--soft); }
+.ut-tab[aria-selected="true"] .ut-n { color: inherit; }
+
+/* The chapters most others build on: a small bar chart beside the Read button. */
+.hubs { display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 2px solid var(--color-divider); }
+.hubs-h { color: var(--soft); font-size: var(--fs-sm); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.hubs ol { display: flex; flex-direction: column; gap: 8px; }
+.hubs li { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 2.5ch; align-items: center; gap: 12px; font-size: var(--fs-body-sm); font-weight: 700; }
+.hubs li a { color: var(--color-text); text-decoration: underline; text-decoration-color: var(--color-divider); text-underline-offset: 3px; }
+.hubs li a:hover { text-decoration-color: currentColor; }
+.hub-bar { display: block; height: 8px; background: var(--color-surface); }
+.hub-bar i { display: block; height: 100%; background: var(--color-text); }
+.hub-n { color: var(--soft); text-align: right; font-variant-numeric: tabular-nums; }
+.hubs-f { color: var(--soft); font-size: var(--fs-ui); }
+/* The review schedule, drawn as a line of stops. */
+.spaced { display: flex; flex-direction: column; gap: 14px; }
+.spaced figcaption { color: var(--body); font-size: var(--fs-body); line-height: 24px; max-width: 70ch; }
+.spaced ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 12px; }
+.spaced li { position: relative; display: flex; flex-direction: column; gap: 2px; padding-top: 16px; border-top: 2px solid var(--color-text); }
+.spaced li::before { content: ""; position: absolute; top: -7px; left: 0; width: 12px; height: 12px; background: var(--color-text); }
+.spaced li.done::before { background: var(--color-accent-700); }
+.spaced b { font-size: var(--fs-body); font-weight: 800; }
+.spaced span { color: var(--soft); font-size: var(--fs-sm); }
+@media (min-width: 760px) { .spaced ol { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.tool-ex { margin-top: auto; padding: 10px 12px; background: var(--color-surface); font-size: var(--fs-sm); line-height: 1.5; font-variant-numeric: tabular-nums; }
+/* On the home page a passage shows its original and translation; the
+   transliteration waits in the chapter, one click away. */
+.ca-card .ca-quote i { display: none; }
+
+/* ---------- The Sanskrit typeface on the home page ---------- */
+/* Tiro Devanagari Sanskrit is a 180 KB download, and every Sanskrit line on the
+   home page is below the first screen or inside the hero question's hidden
+   answer. Until one comes near the screen (DevaWhenNear sets data-deva) they
+   use the device's own Devanagari, so a phone draws the first screen sooner.
+   The hidden answer isn't drawn until it opens, for the same reason. */
+html:not([data-deva]) .deva-later [lang="sa"] { font-family: "Noto Serif Devanagari", "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", serif; }
+.try .reveal:not(.open) > .reveal-in { content-visibility: hidden; }
+@media print { .try .reveal > .reveal-in { content-visibility: visible !important; } }

@@ -11,7 +11,7 @@ import type { PersonRef } from "@/lib/app/types";
 interface Props {
   replay: boolean;
   topics: string[];
-  initial: { topics: string[]; askAbout: string[]; brings: string; follows: string[]; circle: string | null };
+  initial: { name: string; topics: string[]; askAbout: string[]; brings: string; follows: string[]; circle: string | null };
   people: (PersonRef & { line: string })[];
   circles: { id: string; name: string; week: string; topics: string[] }[];
 }
@@ -22,6 +22,7 @@ const toggle = (arr: string[], v: string, max?: number) =>
 export default function Onboarding({ replay, topics, initial, people, circles }: Props) {
   const router = useRouter();
   const [step, setStep] = useState(1);
+  const [name, setName] = useState(initial.name);
   const [chosen, setChosen] = useState<string[]>(initial.topics);
   const [brings, setBrings] = useState(initial.brings);
   const [askAbout, setAskAbout] = useState<string[]>(initial.askAbout);
@@ -35,13 +36,20 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
   const suggestedCircles = [...circles]
     .sort((a, b) => Number(b.topics.some(t => chosen.includes(t))) - Number(a.topics.some(t => chosen.includes(t))))
     .slice(0, 2);
-  const askOptions = Array.from(new Set([...chosen, ...topics])).slice(0, 8);
-  const nextOff = (step === 1 && chosen.length < 3) || (step === 4 && !guess) || busy;
+  // The subjects just chosen come first; anything no longer offered is left out.
+  const askOptions = Array.from(new Set([...chosen.filter(t => topics.includes(t)), ...topics])).slice(0, 8);
+  // The people-and-communities step only shows when there is someone or
+  // something to follow, so a new community never shows an empty step.
+  const steps = people.length || suggestedCircles.length ? [1, 2, 3, 4] : [1, 2, 4];
+  const at = steps.indexOf(step);
+  const last = at === steps.length - 1;
+  const nameOk = name.trim().length >= 2 && name.trim().length <= 60;
+  const nextOff = (step === 1 && chosen.length < 3) || (step === 2 && !nameOk) || (step === 4 && !guess) || busy;
 
   async function next() {
-    if (step < 4) { setStep(step + 1); return; }
+    if (!last) { setStep(steps[at + 1]); return; }
     setBusy(true);
-    const r = await completeOnboarding({ topics: chosen, brings, askAbout, follows, circle });
+    const r = await completeOnboarding({ name, topics: chosen, brings, askAbout, follows, circle });
     setBusy(false);
     if (!r.ok) { setError(r.error); return; }
     router.push("/home?welcome=1");
@@ -52,16 +60,16 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
       <div className="onb-top">
         <span className="brand"><BrandMark />Veda Verse</span>
         <div className="dots" aria-hidden="true">
-          {[1, 2, 3, 4].map(i => <span key={i} className={i === step ? "now" : i < step ? "done" : ""} />)}
+          {steps.map((i, k) => <span key={i} className={i === step ? "now" : k < at ? "done" : ""} />)}
         </div>
       </div>
       <div className="onb-body">
-        <div className="kicker" style={{ fontSize: 13 }} aria-live="polite">Step {step} of 4</div>
+        <div className="kicker" style={{ fontSize: 13 }} aria-live="polite">Step {at + 1} of {steps.length}</div>
 
         {step === 1 && (
           <>
-            <h1>What are you curious about?</h1>
-            <p className="lede">Choose three or more. They shape your daily Edition.</p>
+            <h1>Which subjects interest you?</h1>
+            <p className="lede">Choose three or more. They decide what your daily Edition brings you, and you can change them at any time.</p>
             <div className="wrap-chips" style={{ gap: 8 }} role="group" aria-label="Topics">
               {topics.map(t => (
                 <button key={t} type="button" className="pill" aria-pressed={chosen.includes(t)} onClick={() => setChosen(toggle(chosen, t))}>
@@ -74,7 +82,22 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
 
         {step === 2 && (
           <>
-            <h1>What brings you here?</h1>
+            <h1>About you</h1>
+            <div className="stack" style={{ gap: 8 }}>
+              <label htmlFor="onbName" style={{ fontWeight: 700, fontSize: 15 }}>Your name</label>
+              <input
+                id="onbName"
+                className="input"
+                type="text"
+                autoComplete="name"
+                maxLength={60}
+                value={name}
+                onChange={e => setName(e.target.value)}
+                aria-describedby="onbNameHint"
+              />
+              <p id="onbNameHint" className="muted" style={{ fontSize: 14, margin: 0 }}>Shown beside your questions and answers. Use the name colleagues know you by.</p>
+            </div>
+            <div style={{ fontWeight: 700, fontSize: 15, marginTop: 8 }}>What brings you here?</div>
             <div className="stack" style={{ gap: 8 }} role="group" aria-label="What brings you here">
               {BRINGS.map(([name, desc]) => (
                 <button key={name} type="button" className="choice" aria-pressed={brings === name} onClick={() => setBrings(name)}>
@@ -84,7 +107,7 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
               ))}
             </div>
             <div style={{ fontWeight: 700, fontSize: 15, marginTop: 8 }}>Ask me about <span className="muted" style={{ fontWeight: 400 }}>(optional, up to 3)</span></div>
-            <p className="muted" style={{ marginTop: -12, fontSize: 14 }}>Questions on these topics will be sent to you.</p>
+            <p className="muted" style={{ marginTop: -12, fontSize: 14 }}>Questions on these subjects will be sent to you.</p>
             <div className="wrap-chips" style={{ gap: 8 }} role="group" aria-label="Ask me about">
               {askOptions.map(t => (
                 <button key={t} type="button" className="pill" aria-pressed={askAbout.includes(t)} onClick={() => setAskAbout(toggle(askAbout, t, 3))}>
@@ -98,6 +121,7 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
         {step === 3 && (
           <>
             <h1>Follow a few people and one community</h1>
+            <p className="lede">Optional. Their posts and questions will appear in your Edition.</p>
             <div className="stack">
               {people.map(p => (
                 <div key={p.id} style={{ display: "flex", alignItems: "center", gap: 14, padding: "14px 0", borderBottom: "2px solid var(--color-divider)" }}>
@@ -125,8 +149,8 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
         {step === 4 && (
           <>
             <h1>One thing before you start</h1>
-            <p className="lede">Every post here says what it rests on. Try one from a piece by the house.</p>
-            <blockquote className="quote">“Many families say the rice-flour kolam began as a daily meal left for ants and birds.”</blockquote>
+            <p className="lede">Every post here says what it rests on. Try it on a line you may have heard: is this Documented or Told?</p>
+            <blockquote className="quote">“Culture eats strategy for breakfast,” as Peter Drucker said.</blockquote>
             <div className="wrap-chips" style={{ gap: 8 }}>
               <button type="button" className="chip basis-btn lb-documented" aria-pressed={guess === "documented"} onClick={() => setGuess("documented")}>✓ Documented</button>
               <button type="button" className="chip basis-btn lb-told" aria-pressed={guess === "told"} onClick={() => setGuess("told")}>❞ Told</button>
@@ -134,8 +158,8 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
             {guess && (
               <p style={{ fontSize: 16, lineHeight: 1.55 }} aria-live="polite">
                 {guess === "told"
-                  ? "Right. It’s widely said, and older than the records that could confirm it. That’s what Told means here: worth keeping, and kept apart from what’s recorded."
-                  : "Close. That the drawings get eaten is documented. That they began as a meal for ants is told — a good story, but not a checkable record."}
+                  ? "Right. The line is widely credited to Peter Drucker, but it has not been traced to anything he wrote. That is what Told means here: worth repeating, and kept apart from what is on record."
+                  : "Not quite. The line is widely credited to Peter Drucker, but it has not been traced to anything he wrote, so it cannot be cited as his. That makes it Told: repeated, not on record."}
               </p>
             )}
           </>
@@ -143,9 +167,9 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
 
         {error && <p className="error" role="alert">{error}</p>}
         <div style={{ display: "flex", alignItems: "center", gap: 12, marginTop: 12 }}>
-          {step > 1 && <button className="btn btn-secondary" type="button" onClick={() => setStep(step - 1)}>Back</button>}
+          {at > 0 && <button className="btn btn-secondary" type="button" onClick={() => setStep(steps[at - 1])}>Back</button>}
           <button className="btn btn-primary" type="button" disabled={nextOff} onClick={next}>
-            {step === 4 ? (busy ? "Saving…" : replay ? "Back to my Edition" : "See my first Edition") : "Continue"}
+            {last ? (busy ? "Saving…" : replay ? "Back to my Edition" : "See my first Edition") : "Continue"}
           </button>
           <form action={skipOnboarding} style={{ marginLeft: "auto" }}>
             <button className="btn btn-ghost" type="submit" style={{ color: "var(--soft)" }}>Skip for now</button>

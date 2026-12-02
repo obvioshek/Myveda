@@ -9,11 +9,15 @@
 // refuses to run once anyone other than the sample people has signed up.
 import { db } from "../src/prisma/db";
 import { instantAt } from "../lib/app/time";
+import { TOPICS } from "../lib/app/topics";
 
 const H = 3600000, D = 24 * H;
 const ago = (ms: number) => instantAt(Date.now() - ms);
 
-const TOPICS = ["Everyday life", "Books", "Food", "Cities", "History", "Education", "Work and leadership", "Customs and traditions", "Design", "Psychology"];
+// The sample people and posts were written before the site turned to
+// management, so the full seed also creates the topics they are filed under.
+// A real deployment gets only the current list (lib/app/topics.ts).
+const SAMPLE_TOPICS = ["Everyday life", "Books", "Food", "Cities", "History", "Education", "Work and leadership", "Customs and traditions", "Design", "Psychology"];
 
 type P = { id: string; name: string; handle: string; initials: string; hue: number; line: string; ask: string[]; curious: string[]; credential?: string; editor?: boolean };
 const PEOPLE: P[] = [
@@ -49,9 +53,9 @@ async function wipe() {
   await o.Membership.where(m => m.userId.in(ids)).deleteAndCount();
 }
 
-async function seedTopics() {
+async function seedTopics(names: readonly string[]) {
   const topic: Record<string, string> = {};
-  for (const name of TOPICS) {
+  for (const name of names) {
     const t = (await db.orm.public.Topic.where({ name }).first()) ?? (await db.orm.public.Topic.create({ name }));
     topic[name] = t.id;
   }
@@ -60,7 +64,7 @@ async function seedTopics() {
 
 async function main() {
   if (process.argv.includes("--topics-only")) {
-    await seedTopics();
+    await seedTopics(TOPICS);
     console.log(`Topics ready: ${TOPICS.join(", ")}.`);
     return;
   }
@@ -76,7 +80,7 @@ async function main() {
   console.log("Seeding Veda Verse…");
   await wipe();
   const o = db.orm.public;
-  const topic = await seedTopics();
+  const topic = await seedTopics([...TOPICS, ...SAMPLE_TOPICS]);
 
   for (const p of PEOPLE) {
     const data = {
