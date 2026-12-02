@@ -17,11 +17,24 @@ import { siteUrl } from "@/lib/site";
 import ThreadPreview from "@/components/landing/ThreadPreview";
 import { COMMUNITY_HREF, COMMUNITY_NOTES, CONTACT_EMAIL, FAQ, ROUTES, SITE_ABOUT, SOCIAL_PROFILES } from "@/content/landing";
 import { buildPracticeBank } from "@/content/learn/practice";
-import { SCENARIOS } from "@/content/learn/scenarios";
+import { allConnections } from "@/content/learn/connections";
 import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, UNITS, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
 import { TEXTS, TEXTS_PATH } from "@/content/learn/texts";
 import { THEMES, pairView } from "@/content/learn/readings";
 import { ABOUT_LINKS, SITE_MAP } from "@/content/nav";
+
+// The six steps every concept is taught in, with the names the lessons use.
+const STEPS = [
+  { t: "Before you read", l: "Make a guess before the idea is named." },
+  { t: "Core idea", l: "Plain words, with a diagram where one helps." },
+  { t: "Check yourself", l: "Questions that show what has stuck." },
+  { t: "Ancient lens", l: "A cited passage on the same problem." },
+  { t: "Reflect & discuss", l: "Apply it to your own work in a line or two." },
+  { t: "One-page summary", l: "The whole concept on a single page." },
+];
+// The two studies behind spaced practice, on PubMed.
+const TESTING_STUDY = "https://pubmed.ncbi.nlm.nih.gov/16507066/";
+const SPACING_STUDY = "https://pubmed.ncbi.nlm.nih.gov/16719566/";
 
 // A section's eyebrow: a big Devanagari numeral, then the label.
 function Eyebrow({ num, children }: { num: string; children: React.ReactNode }) {
@@ -53,23 +66,22 @@ export default function LandingPage() {
   const first = CHAPTERS[0];
   const languages = new Set(TEXTS.flatMap(t => (t.original ? [t.original.lang] : []))).size;
   const questions = buildPracticeBank().questions.length;
+  const links = allConnections().length;
   // The four things the site offers, each counted from the content itself.
   const offer = [
     { href: "#chapters", k: "Read", n: fmt(CHAPTERS.length), unit: "chapters", line: `${fmt(concepts)} concepts across ${UNITS.length} units, each one readable in a few minutes.` },
-    { href: "#practise", k: "Practise", n: fmt(questions), unit: "questions", line: "Timed tests, term cards, and every question you missed, brought back when it is due." },
+    { href: "#practise", k: "Practise", n: fmt(questions), unit: "questions", line: "Test yourself, then meet what you missed again on a spaced schedule." },
     { href: "#texts", k: "Compare", n: fmt(passages), unit: "cited passages", line: `From ${TEXTS.length} classical texts and poets, quoted in ${languages} original languages.` },
     { href: "#community", k: "Ask", n: "4", unit: "ways to say how you know", line: "Lived, Told, My view or Documented: no answer here hides what it rests on." },
   ];
   // The study tools, each with what it does and one fact about it.
+  // The study tools. Level check, the study plan, workplace situations and the
+  // quiz maker are offered under Begin, so they are not repeated here.
   const tools = [
-    { href: "/learn/practice", name: "Practice and review", line: "Mixed questions and timed tests across every unit. Miss one, and it comes back until you get it right.", meta: `${fmt(questions)} questions` },
-    { href: "/learn/check", name: "Level check", line: "Find out what you already know, and what to read first in each unit.", meta: "10 minutes" },
+    { href: "/learn/practice", name: "Practice and review", line: "Mixed questions and timed tests across every unit, and the ones you missed, each on the day it is due.", meta: `${fmt(questions)} questions` },
+    { href: GLOSSARY_PATH, name: "Glossary", line: "Every term defined in one line. Download the set for Anki or a spreadsheet.", meta: `${fmt(GLOSSARY.length)} terms` },
     { href: "/learn/revision", name: "Revision sheets", line: "Every chapter on a single page: the key points, and the one line worth remembering.", meta: `${fmt(CHAPTERS.length)} sheets` },
     { href: "/learn/formulas", name: "Formula sheet", line: "Every formula the chapters use, in one place, with worked examples.", meta: "Worked examples" },
-    { href: GLOSSARY_PATH, name: "Glossary", line: "Every term defined in one line. Download the set for Anki or a spreadsheet.", meta: `${fmt(GLOSSARY.length)} terms` },
-    { href: "/learn/apply", name: "Workplace situations", line: "Real problems from working life. Pick the idea that helps most, then see why.", meta: `${SCENARIOS.length} situations` },
-    { href: "/learn/plan", name: "Study plan", line: "Give it your date. It plans every week until then, ready for your calendar.", meta: "Week by week" },
-    { href: "/learn/quiz", name: "Quiz maker", line: "Build a quiz for your class or study group, and share it as a single link.", meta: "For teachers" },
   ];
   const tabs = UNITS.map(u => ({
     id: u.id, n: u.n, title: u.title, blurb: u.blurb,
@@ -154,15 +166,21 @@ export default function LandingPage() {
             <div className="sec-copy">
               <Eyebrow num="१">Read</Eyebrow>
               <h2 id="chapters-h">Big ideas, in pieces small enough to finish.</h2>
-              <p className="sub">Every concept opens with a question, explains the idea in plain words, checks that it landed, and shows where a classical text faced the same problem.</p>
+              <p className="sub">Each of the {fmt(concepts)} concepts is one short lesson in the same six steps, so you always know what comes next.</p>
             </div>
             <div className="chap-cta">
               <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Browse all {CHAPTERS.length} chapters<Arrow /></Link>
               <p className="tally">Stuck on a term? <Link className="link" href={GLOSSARY_PATH}>The glossary defines {fmt(GLOSSARY.length)} of them</Link>.</p>
               {/* The tabs below skip the unwritten units; say so beside them. */}
+              <p className="tally"><Link className="link" href="/learn/map">See how the chapters connect</Link>: {links} links on one map.</p>
               {pending && <p className="tally">{pending}.</p>}
             </div>
           </div>
+          <ol className="steps" aria-label="The six steps of every concept">
+            {STEPS.map((st, i) => (
+              <li key={st.t}><span className="step-n" aria-hidden="true">{i + 1}</span><span className="step-t">{st.t}</span><span className="step-l">{st.l}</span></li>
+            ))}
+          </ol>
           <UnitTabs units={tabs} />
         </section>
 
@@ -171,11 +189,12 @@ export default function LandingPage() {
             <div className="sec-copy">
               <Eyebrow num="२">Practise</Eyebrow>
               <h2 id="practise-h">Reading it once isn’t knowing it.</h2>
-              <p className="sub">These tools turn every chapter into practice, and bring back what you missed just when it is due for review, until it holds.</p>
+              <p className="sub">Testing yourself helps you remember longer than rereading (<a className="link" href={TESTING_STUDY}>Roediger and Karpicke, 2006</a>), and spacing the tests out beats cramming them together (<a className="link" href={SPACING_STUDY}>Cepeda and colleagues, 2006</a>). The tools below do both.</p>
             </div>
             <div className="chap-cta">
               <Link href="/learn/study" className="btn btn-primary btn-lg wide">See the study tools<Arrow /></Link>
-              <p className="tally">No account needed. Your progress stays on your device, works offline, and moves to a new one with a backup link.</p>
+              <p className="tally">Miss a question and it comes back the next day, then after 3, 7 and 21 days as you get it right.</p>
+              <p className="tally">No account needed. Your progress stays on this device and works offline.</p>
             </div>
           </div>
           <ul className="tools">
@@ -197,7 +216,7 @@ export default function LandingPage() {
               <Eyebrow num="३">Compare</Eyebrow>
               <h2 id="texts-h">Old texts. Sharp arguments. Every passage cited.</h2>
             </div>
-            <p className="sub">Each modern idea sits beside a passage that faced the same question in its own time. See what the passage adds, and where the two part ways. Each pairing is marked Documented or My view, and translations are paraphrased. Pick a theme.</p>
+            <p className="sub">Each modern idea sits beside a passage that faced the same question: see what it adds, and where the two part ways. Pairings are marked Documented or My view, and translations are paraphrased. Pick a theme.</p>
           </div>
           <ClassicsAdd themes={themes} />
           <p className="ca-walk">Found a mistake? <Link className="link" href="/learn/corrections">See every correction</Link><span>Each one is listed with its date.</span></p>

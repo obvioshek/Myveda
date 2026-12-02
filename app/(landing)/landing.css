@@ -1091,6 +1091,15 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 .tool-l { color: var(--body); font-size: var(--fs-body-sm); line-height: 24px; }
 @media (min-width: 560px) { .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1000px) { .tools { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* The six steps of a concept, as a numbered strip: a sequence drawn, not described. */
+.steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+.steps li { position: relative; display: flex; flex-direction: column; gap: 6px; padding-top: 18px; border-top: 2px solid var(--color-text); }
+.step-n { position: absolute; top: -15px; left: 0; display: grid; place-items: center; width: 28px; height: 28px; background: var(--color-text); color: var(--color-bg); font-size: var(--fs-sm); font-weight: 800; }
+.steps li:nth-child(4) .step-n { background: var(--color-accent-700); color: var(--color-bg); }
+.step-t { font-size: var(--fs-body); font-weight: 800; line-height: 1.25; }
+.step-l { color: var(--body); font-size: var(--fs-body-sm); line-height: 22px; }
+@media (min-width: 640px) { .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .steps { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 
 /* ---------- Begin: a route for each kind of reader ---------- */
 .routes { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 2px solid var(--color-text); }
