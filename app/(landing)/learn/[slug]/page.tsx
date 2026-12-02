@@ -24,6 +24,7 @@ import { CORRECTIONS_PATH, correctionsFor } from "@/content/learn/corrections";
 import { siteUrl } from "@/lib/site";
 import { buildFormulaSheet } from "@/content/learn/formulas";
 import { APPLY_PATH, scenariosFor } from "@/content/learn/scenarios";
+import { WHY } from "@/content/learn/why";
 
 // How many formulas each chapter has on the formula sheet.
 const FORMULAS = new Map(buildFormulaSheet().flatMap(u => u.chapters).map(c => [c.slug, c.concepts.reduce((a, x) => a + x.items.filter(i => !i.worked).length, 0)]));
@@ -126,14 +127,17 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
             <span className="ch-numeral" lang="sa" aria-hidden="true">{deva(c.n)}</span>
             <h1>{c.title}</h1>
           </div>
+          <div className="ch-why">
+            <span className="label red">Why it matters</span>
+            <p className="ch-why-l">{WHY[c.slug]}</p>
+            {(usedIn.length > 0 || situations.length > 0) && (
+              <p className="ch-why-f">
+                {usedIn.length > 0 && <>Its ideas come back in {usedIn.length === 1 ? "one other chapter" : `${usedIn.length} other chapters`}, including <Link className="link" href={chapterPath(usedIn[0].slug)} prefetch={false}>{usedIn[0].title}</Link>{usedIn[1] && <> and <Link className="link" href={chapterPath(usedIn[1].slug)} prefetch={false}>{usedIn[1].title}</Link></>}.</>}
+                {situations.length > 0 && <>{usedIn.length > 0 && " "}Try it on a real situation: <Link className="link" href={`${APPLY_PATH}#${situations[0].id}`} prefetch={false}>{situations[0].title}</Link>.</>}
+              </p>
+            )}
+          </div>
           <p className="ch-scope">{c.scope}</p>
-          {(usedIn.length > 0 || situations.length > 0) && (
-            <p className="ch-why">
-              <span className="label red">Why it matters</span>
-              {usedIn.length > 0 && <>Its ideas come back in {usedIn.length === 1 ? "one other chapter" : `${usedIn.length} other chapters`}, including <Link className="link" href={chapterPath(usedIn[0].slug)} prefetch={false}>{usedIn[0].title}</Link>{usedIn[1] && <> and <Link className="link" href={chapterPath(usedIn[1].slug)} prefetch={false}>{usedIn[1].title}</Link></>}.</>}
-              {situations.length > 0 && <>{usedIn.length > 0 && " "}Try it on a real situation: <Link className="link" href={`${APPLY_PATH}#${situations[0].id}`} prefetch={false}>{situations[0].title}</Link>.</>}
-            </p>
-          )}
           {uses.length > 0 && (
             <p className="ch-uses">
               Uses ideas from{" "}

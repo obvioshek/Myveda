@@ -1134,6 +1134,7 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
    what it covers, the facts, then the ways in, each further from the last. */
 .ch-head > .ch-crumbs { margin-bottom: -4px; }
 .ch-scope + .ch-uses { margin-top: -6px; }
+.ch-why + .ch-scope { margin-top: 4px; }
 .ch-meta { margin-top: 4px; }
 .ch-actions { margin-top: 10px; }
 /* A note under a heading or a lede belongs to it: it sits close under, and
@@ -1177,8 +1178,9 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
 }
 
 /* Chapter opening: why it matters and what the chapter holds, before the concepts. */
-.ch-why { max-width: 72ch; color: var(--body); font-size: var(--fs-body-sm); line-height: 23px; }
-.ch-why .label { display: block; margin-bottom: 2px; }
+.ch-why { display: flex; flex-direction: column; gap: 4px; max-width: 72ch; padding-left: 16px; border-left: 4px solid var(--color-accent-700); }
+.ch-why-l { color: var(--color-text); font-size: var(--fs-body-lg); font-weight: 600; line-height: 27px; }
+.ch-why-f { color: var(--soft); font-size: var(--fs-body-sm); line-height: 23px; }
 .ch-outline { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 2px solid var(--color-divider); }
 .ch-outline-h { color: var(--soft); font-size: var(--fs-xs); line-height: 16px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
 .ch-outline ol { margin: 0; padding-left: 24px; columns: 2 300px; column-gap: 40px; list-style: decimal; font-size: var(--fs-body-sm); line-height: 26px; }
