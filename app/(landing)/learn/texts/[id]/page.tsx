@@ -75,9 +75,13 @@ export default async function TextPage({ params }: { params: Promise<{ id: strin
           </dl>
           <div className="prose tx-about">{t.about.map((p, i) => <p key={i}>{p}</p>)}</div>
           <aside className="tx-care" aria-label="Read with care"><b>Read with care.</b> {t.care}</aside>
-          {(t.read.length > 0 || t.further.length > 0) && (
-            <section className="tx-read" aria-labelledby="tx-read-h">
+          {/* Every text says where to read it, or says plainly that we have no
+              checked edition to point to, so a reader can verify a passage. */}
+          <section className="tx-read" aria-labelledby="tx-read-h">
               <h2 id="tx-read-h" className="h-xs">Read it in full</h2>
+              {t.read.length === 0 && t.further.length === 0 && (
+                <p>We haven’t yet checked an edition to point you to, online or in print, so none is listed. Use the reference with each passage below to find it in an edition you trust.</p>
+              )}
               {t.read.length > 0 && (
                 <ul>{t.read.map(r => <li key={r.url}><a className="link ext" href={r.url} target="_blank" rel="noopener noreferrer">{r.label}<Arrow size={14} dir="out" /></a> <span className="ci-fine">(free, opens another site)</span></li>)}</ul>
               )}
@@ -87,8 +91,7 @@ export default async function TextPage({ params }: { params: Promise<{ id: strin
                   <ul>{t.further.map(f => <li key={f}>{f}</li>)}</ul>
                 </>
               )}
-            </section>
-          )}
+          </section>
           <p className="ci-fine">Names with marks such as ā, ṣ or ṛ are explained in <Link className="link" href={READING_GUIDE_PATH} prefetch={false}>how to read the names and terms</Link>.</p>
         </div>
       </div>

@@ -39,7 +39,7 @@ The crawl and test scripts are kept with the project files under
 |---|---|---|---|
 | 1 | Contextual relevance | Content | fixed |
 | 2 | Content consistency | Content | fixed |
-| 3 | Source credibility | Content | todo |
+| 3 | Source credibility | Content | fixed |
 | 4 | Actionability | Content | todo |
 | 5 | Chunking | Learning | todo |
 | 6 | Dual coding | Learning | todo |
@@ -183,3 +183,55 @@ terms, passages, texts, formulas), every stated duration, the house words.
 **Left.** None found.
 
 **Status.** fixed.
+
+### 3. Source credibility
+
+**Definition.** A reader can see where each claim comes from and check it:
+quotations name their author, passages give a reference that finds them in
+an edition, claims about real organisations rest on something checkable,
+and the site says who stands behind it and how mistakes are fixed (Fogg et
+al., 2003, "How do users evaluate the credibility of Web sites?", DUX
+proceedings, found that readers judge credibility largely by such cues).
+
+**Tests.** (a) Every passage has a reference and a mark (documented or
+interpretive). (b) Every text page says where to read the text, or that
+there is no checked edition. (c) A quoted definition names its author.
+(d) Figures and claims about real organisations name a source or are
+framed as illustration. (e) No appeal to unnamed authorities for facts.
+(f) The site shows corrections, a contact, and how reports are handled.
+
+**Sweep.** All 21 text pages; all 460 formal definitions; every sentence in
+the chapter data with a dated figure; every "study notes", "research
+shows", "many textbooks" phrase; every outside link (13, to 7 sites:
+sacred-texts.com, Project Gutenberg, Standard Ebooks, IIT Kanpur's Gita
+Supersite, Columbia's Pritchett pages, SuttaCentral, PubMed); the home
+page's "Can I trust what I read here?", the corrections page, the footer.
+
+**Gaps.**
+- Four text pages (Udānavarga, Raghuvaṃśa, Rahīm, Nārāyaṇa Guru) said
+  nothing about where to read the text, so a reader couldn't tell whether
+  an edition existed or had simply been left out.
+- Entrepreneurship (unit 10) credited five company examples to "study
+  notes", three of them vague (Infosys "innovation labs", SAP Labs India,
+  Hindustan Unilever "hubs") and none checkable from the page.
+- Passed: 460 formal definitions; the 186 that name a source do so by
+  author, and the 274 that don't are the site's own wording in the exam
+  register (the "plain words / formal definition" pair the style guide
+  asks for), none in quotation marks. "Many textbooks" and "some study
+  notes" appear only where the text is contrasting a named source (Kotler,
+  Aaker) with common variants. "Research shows" appears only inside
+  invented examples. Outside links go to public-domain editions or
+  university and government sites.
+
+**Fixes.**
+- Every text page now has its "Read it in full" section; where no edition
+  has been checked it says so and tells the reader to find the passage by
+  its reference in an edition they trust.
+- The intrapreneurship examples are cut to the two that are well
+  documented (ITC's e-Choupal, begun 2000; Google's "20% time").
+
+**Left.** Chapters carry no "last reviewed" date. A date is only honest
+after a real review, so it waits for one (the `reviewed` field proposed in
+design-disciplines.md).
+
+**Status.** fixed, with one item waiting on a human review.
