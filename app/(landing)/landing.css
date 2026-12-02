@@ -1126,3 +1126,29 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
    Category labels on the home page read in a quiet grey instead. */
 .offer-k, .tool-m, .route-who, .ut-n { color: var(--soft); }
 .ut-tab[aria-selected="true"] .ut-n { color: inherit; }
+
+/* The chapters most others build on: a small bar chart beside the Read button. */
+.hubs { display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 2px solid var(--color-divider); }
+.hubs-h { color: var(--soft); font-size: var(--fs-sm); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.hubs ol { display: flex; flex-direction: column; gap: 8px; }
+.hubs li { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 2.5ch; align-items: center; gap: 12px; font-size: var(--fs-body-sm); font-weight: 700; }
+.hubs li a { color: var(--color-text); text-decoration: underline; text-decoration-color: var(--color-divider); text-underline-offset: 3px; }
+.hubs li a:hover { text-decoration-color: currentColor; }
+.hub-bar { display: block; height: 8px; background: var(--color-surface); }
+.hub-bar i { display: block; height: 100%; background: var(--color-text); }
+.hub-n { color: var(--soft); text-align: right; font-variant-numeric: tabular-nums; }
+.hubs-f { color: var(--soft); font-size: var(--fs-ui); }
+/* The review schedule, drawn as a line of stops. */
+.spaced { display: flex; flex-direction: column; gap: 14px; }
+.spaced figcaption { color: var(--body); font-size: var(--fs-body); line-height: 24px; max-width: 70ch; }
+.spaced ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 12px; }
+.spaced li { position: relative; display: flex; flex-direction: column; gap: 2px; padding-top: 16px; border-top: 2px solid var(--color-text); }
+.spaced li::before { content: ""; position: absolute; top: -7px; left: 0; width: 12px; height: 12px; background: var(--color-text); }
+.spaced li.done::before { background: var(--color-accent-700); }
+.spaced b { font-size: var(--fs-body); font-weight: 800; }
+.spaced span { color: var(--soft); font-size: var(--fs-sm); }
+@media (min-width: 760px) { .spaced ol { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.tool-ex { margin-top: auto; padding: 10px 12px; background: var(--color-surface); font-size: var(--fs-sm); line-height: 1.5; font-variant-numeric: tabular-nums; }
+/* On the home page a passage shows its original and translation; the
+   transliteration waits in the chapter, one click away. */
+.ca-card .ca-quote i { display: none; }

@@ -20,7 +20,7 @@ export default function HeroTry({ href, chapter }: { href: string; chapter: stri
   return (
     <div className={done ? "try done" : "try"}>
       <div className="try-ask">
-        <div className="try-top"><span className="label red">One quick question</span><span className="tag tag-accent">Motivation</span></div>
+        <div className="try-top"><span className="label red">One quick question</span><span className="tag">Motivation</span></div>
         <p className="try-q" id="try-q">Why do people really put in effort?</p>
         <div className="try-choices" role="group" aria-labelledby="try-q">
           {CHOICES.map((c, i) => (
@@ -50,6 +50,7 @@ export default function HeroTry({ href, chapter }: { href: string; chapter: stri
             <p><b>Where they differ.</b> Vroom makes the expected result the reason to act. The Gītā asks you to act well without making the result the reason. The verse teaches duty, not motivation, so this pairing is our reading, marked My view.</p>
             <div className="try-links">
               <Link className="more" href={href} prefetch={false}>Read both in {chapter}<Arrow /></Link>
+              <Link className="more" href="/learn/practice" prefetch={false}>Practise more questions<Arrow /></Link>
               <button type="button" className="try-again" onClick={() => setPick(null)}>Answer again</button>
             </div>
           </div>

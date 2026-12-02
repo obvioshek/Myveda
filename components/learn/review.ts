@@ -3,6 +3,7 @@
 import { useMemo } from "react";
 import { useDevice, writeDevice } from "@/components/landing/device";
 import { recordOutcome } from "./stats";
+import { GAPS } from "@/content/learn/review-gaps";
 
 // The reader's review list, kept on this device only. A check question answered
 // wrongly, in a lesson or in practice, joins it and comes back the next day.
@@ -13,7 +14,7 @@ import { recordOutcome } from "./stats";
 export const REVIEW_KEY = "vv-review";
 
 /** Days to wait after a right answer, by how many times in a row it has been right. */
-export const GAPS = [1, 3, 7, 21];
+export { GAPS };
 
 export type ReviewItem = { box: number; due: number };
 export type ReviewList = Record<string, ReviewItem>;

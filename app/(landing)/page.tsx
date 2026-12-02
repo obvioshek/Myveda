@@ -19,6 +19,7 @@ import { COMMUNITY_HREF, COMMUNITY_NOTES, CONTACT_EMAIL, FAQ, ROUTES, SITE_ABOUT
 import { buildPracticeBank } from "@/content/learn/practice";
 import { allConnections } from "@/content/learn/connections";
 import { buildFormulaSheet } from "@/content/learn/formulas";
+import { GAPS } from "@/content/learn/review-gaps";
 import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, UNITS, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
 import { TEXTS, TEXTS_PATH } from "@/content/learn/texts";
 import { THEMES, pairView } from "@/content/learn/readings";
@@ -68,19 +69,29 @@ export default function LandingPage() {
   const languages = new Set(TEXTS.flatMap(t => (t.original ? [t.original.lang] : []))).size;
   const questions = buildPracticeBank().questions.length;
   const links = allConnections().length;
-  const worked = buildFormulaSheet().reduce((a, u) => a + u.worked, 0);
+  const sheet = buildFormulaSheet();
+  const worked = sheet.reduce((a, u) => a + u.worked, 0);
+  // One short worked line from the formula sheet, shown on its card as a sample.
+  const sample = sheet.flatMap(u => u.chapters.flatMap(c => c.concepts.flatMap(k => k.items)))
+    .find(i => i.worked && i.html.includes("₹") && i.html.replace(/<[^>]+>/g, "").length <= 60);
+  // The chapters most others build on, for the small map in the Read section.
+  const degree = new Map<string, number>();
+  for (const l of allConnections()) degree.set(l.to, (degree.get(l.to) ?? 0) + 1);
+  const hubs = [...degree].sort((a, b) => b[1] - a[1]).slice(0, 3)
+    .map(([slug, n]) => ({ c: CHAPTERS.find(x => x.slug === slug)!, n }));
+  const hubMax = Math.max(1, ...hubs.map(h => h.n));
   // The four things the site offers, each counted from the content itself.
   const offer = [
     { href: "#chapters", k: "Read", n: fmt(CHAPTERS.length), unit: "chapters", line: `${fmt(concepts)} concepts across ${UNITS.length} units, each one readable in a few minutes.` },
     { href: "#practise", k: "Practise", n: fmt(questions), unit: "questions", line: "Test yourself, then meet what you missed again on a spaced schedule." },
     { href: "#texts", k: "Compare", n: fmt(passages), unit: "cited passages", line: `From ${TEXTS.length} classical texts and poets, quoted in ${languages} original languages.` },
-    { href: "#community", k: "Ask", n: "4", unit: "ways to say how you know", line: "Lived, Told, My view or Documented: no answer here hides what it rests on." },
+    { href: "#community", k: "Ask", n: "4", unit: "answer labels", line: "Lived, Told, My view or Documented: every answer says what it rests on." },
   ];
   // The study tools, each with what it does and one fact about it.
   // The study tools. Level check, the study plan, workplace situations and the
   // quiz maker are offered under Begin, so they are not repeated here.
   const tools = [
-    { href: "/learn/practice", name: "Practice and review", line: "Mixed questions and timed tests across every unit, and the ones you missed, each on the day it is due.", meta: `${fmt(questions)} questions` },
+    { href: "/learn/practice", name: "Practice and review", line: "Mixed questions and timed tests across every unit, and the ones you missed, each on the day it is due.", meta: "Spaced review" },
     { href: GLOSSARY_PATH, name: "Glossary", line: "Every term defined in one line. Download the set for Anki or a spreadsheet.", meta: `${fmt(GLOSSARY.length)} terms` },
     { href: "/learn/revision", name: "Revision sheets", line: "Every chapter on a single page: the key points, and the one line worth remembering.", meta: `${fmt(CHAPTERS.length)} sheets` },
     { href: "/learn/formulas", name: "Formula sheet", line: "Every formula the chapters use, in one place, each linked to the concept that explains it.", meta: `${fmt(worked)} worked examples` },
@@ -172,9 +183,21 @@ export default function LandingPage() {
             </div>
             <div className="chap-cta">
               <Link href={LEARN_PATH} className="btn btn-secondary btn-lg wide">Browse all {CHAPTERS.length} chapters<Arrow /></Link>
-              <p className="tally">Stuck on a term? <Link className="link" href={GLOSSARY_PATH}>The glossary defines {fmt(GLOSSARY.length)} of them</Link>.</p>
+              <p className="tally">Stuck on a term? <Link className="link" href={GLOSSARY_PATH}>Look it up in the glossary</Link>.</p>
               {/* The tabs below skip the unwritten units; say so beside them. */}
-              <p className="tally"><Link className="link" href="/learn/map">See how the chapters connect</Link>: {links} links on one map.</p>
+              <div className="hubs">
+                <p className="hubs-h">The chapters most others build on</p>
+                <ol>
+                  {hubs.map(({ c, n }) => (
+                    <li key={c.slug}>
+                      <Link href={chapterPath(c.slug)} prefetch={false}>{c.short ?? c.title}</Link>
+                      <span className="hub-bar" aria-hidden="true"><i style={{ width: `${(n / hubMax) * 100}%` }} /></span>
+                      <span className="hub-n">{n}</span>
+                    </li>
+                  ))}
+                </ol>
+                <p className="hubs-f"><Link className="link" href="/learn/map">See the whole map</Link>: {links} links join the {CHAPTERS.length} chapters.</p>
+              </div>
               {pending && <p className="tally">{pending}.</p>}
             </div>
           </div>
@@ -191,14 +214,22 @@ export default function LandingPage() {
             <div className="sec-copy">
               <Eyebrow num="२">Practise</Eyebrow>
               <h2 id="practise-h">Reading it once isn’t knowing it.</h2>
-              <p className="sub">Testing yourself helps you remember longer than rereading (<a className="link" href={TESTING_STUDY}>Roediger and Karpicke, 2006</a>), and spacing the tests out beats cramming them together (<a className="link" href={SPACING_STUDY}>Cepeda and colleagues, 2006</a>). The tools below do both.</p>
+              <p className="sub">Testing yourself, then spacing the tests out, makes an idea last longer than rereading it. The tools below do both.</p>
             </div>
             <div className="chap-cta">
-              <Link href="/learn/study" className="btn btn-secondary btn-lg wide">See the study tools<Arrow /></Link>
-              <p className="tally">Miss a question and it comes back the next day, then after 3, 7 and 21 days as you get it right.</p>
-              <p className="tally">Your progress stays on this device and works offline.</p>
+              <Link href="/learn/practice" className="btn btn-secondary btn-lg wide">Start practising<Arrow /></Link>
+              <p className="tally">The evidence: <a className="link" href={TESTING_STUDY}>Roediger and Karpicke, 2006</a> on testing; <a className="link" href={SPACING_STUDY}>Cepeda and colleagues, 2006</a> on spacing.</p>
+              <p className="tally">Your progress stays on this device and works offline. <Link className="link" href="/learn/study">All study tools</Link></p>
             </div>
           </div>
+          <figure className="spaced">
+            <figcaption>A question you miss comes back the next day. Each right answer sends it further away, until it leaves your list.</figcaption>
+            <ol>
+              <li><b>Missed</b><span>Joins your list</span></li>
+              {GAPS.map((d, i) => <li key={d}><b>{d === 1 ? "1 day" : `${d} days`}</b><span>{i === 0 ? "Comes back" : "If right last time"}</span></li>)}
+              <li className="done"><b>Learned</b><span>Leaves your list</span></li>
+            </ol>
+          </figure>
           <ul className="tools">
             {tools.map(t => (
               <li key={t.href}>
@@ -206,6 +237,7 @@ export default function LandingPage() {
                   <span className="tool-m">{t.meta}</span>
                   <span className="tool-n">{t.name}</span>
                   <span className="tool-l">{t.line}</span>
+                  {t.href === "/learn/formulas" && sample && <span className="tool-ex" dangerouslySetInnerHTML={{ __html: sample.html }} />}
                 </Link>
               </li>
             ))}
@@ -218,10 +250,10 @@ export default function LandingPage() {
               <Eyebrow num="३">Compare</Eyebrow>
               <h2 id="texts-h">Old texts. Sharp arguments. Every passage cited.</h2>
             </div>
-            <p className="sub">Each modern idea sits beside a passage that faced the same question: see what it adds, and where the two part ways. Pairings are marked Documented or My view, and translations are paraphrased. Pick a theme.</p>
+            <p className="sub">Each modern idea sits beside a passage that faced the same question. See what it adds, and where the two part ways. Pick a theme.</p>
           </div>
           <ClassicsAdd themes={themes} />
-          <p className="ca-walk">Found a mistake? <Link className="link" href="/learn/corrections">See every correction</Link><span>Each one is listed with its date.</span></p>
+          <p className="ca-walk">Each pairing is marked Documented or My view, and translations are paraphrased. <Link className="link" href="/learn/corrections">See every correction</Link></p>
           <p className="ca-walk">Quoted so far: {TEXTS.length} texts and poets, in {languages} languages. <Link className="link" href={TEXTS_PATH}>Meet the texts</Link></p>
         </section>
 
@@ -273,7 +305,7 @@ export default function LandingPage() {
         <section className="wrap sec ruled" id="faq" aria-labelledby="faq-h">
           <div className="split">
             <div className="sec-copy">
-              <span className="eyebrow">Questions</span>
+              <Eyebrow num="६">Questions</Eyebrow>
               <h2 id="faq-h">Fair questions, straight answers.</h2>
               <p className="sub">Still wondering about something? Write to <a className="link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
             </div>
