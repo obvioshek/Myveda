@@ -6,6 +6,7 @@ import BrandMark from "@/components/landing/Brand";
 import ContinueBand from "@/components/landing/ContinueBand";
 import HeroTry from "@/components/landing/HeroTry";
 import UnitTabs from "@/components/landing/UnitTabs";
+import DevaWhenNear from "@/components/landing/DevaWhenNear";
 import ClassicsAdd from "@/components/landing/ClassicsAdd";
 import Toast from "@/components/landing/Toast";
 import Arrow from "@/components/landing/Arrow";
@@ -20,7 +21,7 @@ import { buildPracticeBank } from "@/content/learn/practice";
 import { allConnections } from "@/content/learn/connections";
 import { buildFormulaSheet } from "@/content/learn/formulas";
 import { GAPS } from "@/content/learn/review-gaps";
-import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, UNITS, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
+import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, UNITS, chapterPath, deva, pendingUnits } from "@/content/learn";
 import { TEXTS, TEXTS_PATH } from "@/content/learn/texts";
 import { THEMES, pairView } from "@/content/learn/readings";
 import { ABOUT_LINKS, SITE_MAP } from "@/content/nav";
@@ -96,9 +97,12 @@ export default function LandingPage() {
     { href: "/learn/revision", name: "Revision sheets", line: "Every chapter on a single page: the key points, and the one line worth remembering.", meta: `${fmt(CHAPTERS.length)} sheets` },
     { href: "/learn/formulas", name: "Formula sheet", line: "Every formula the chapters use, in one place, each linked to the concept that explains it.", meta: `${fmt(worked)} worked examples` },
   ];
+  // Each unit's tab shows its first six chapters; the rest are a link away.
+  const SHOWN = 6;
   const tabs = UNITS.map(u => ({
     id: u.id, n: u.n, title: u.title, blurb: u.blurb,
-    chapters: u.chapters.map(c => ({ slug: c.slug, href: chapterPath(c.slug), n: deva(c.n), no: c.n, title: c.title, minutes: c.minutes, ids: conceptIds(c) })),
+    count: u.chapters.length, hrefs: u.chapters.map(c => chapterPath(c.slug)).join(" "),
+    chapters: u.chapters.slice(0, SHOWN).map(c => ({ slug: c.slug, n: deva(c.n), no: c.n, title: c.title, minutes: c.minutes, blocks: c.blocks.map(b => b.id) })),
   }));
   const themes = THEMES.map(t => ({ label: t.label, pairs: t.pairs.map(pairView) }));
   // What search engines read about the site itself: who publishes it, what it is
@@ -137,7 +141,8 @@ export default function LandingPage() {
       <SiteHeader />
 
       <PageTransition>
-      <main id="main" tabIndex={-1}>
+      <main id="main" tabIndex={-1} className="deva-later">
+        <DevaWhenNear />
         <ContinueBand />
 
         <section className="wrap hero" aria-labelledby="hero-h">
