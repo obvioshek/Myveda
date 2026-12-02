@@ -1,0 +1,33 @@
+# After each successful production deploy, tell Bing and the other IndexNow
+# search engines which public pages changed (scripts/indexnow.mjs). Vercel
+# reports its deployments to GitHub, which is what starts this workflow.
+name: IndexNow
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "Which pages to send: 'recent' (changed in the last 2 days) or 'all'"
+        default: recent
+        type: choice
+        options: [recent, all]
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Send changed pages to IndexNow
+        run: node scripts/indexnow.mjs ${{ github.event.inputs.scope == 'all' && '--all' || '' }}

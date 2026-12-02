@@ -94,10 +94,21 @@ A new site isn't in Google's index until Google has found it, and that doesn't h
 3. Under **URL inspection**, paste `https://myvedaverse.in/`, then **Request indexing**.
 4. Do the same in [Bing Webmaster Tools](https://www.bing.com/webmasters) (you can import the site from Search Console). Its tag goes in `NEXT_PUBLIC_BING_SITE_VERIFICATION`.
 5. Check progress with a search for `site:myvedaverse.in`. Expect it to appear within a few days, and to rank for the name "Veda Verse" before it ranks for anything broader.
+6. **IndexNow (Bing and others).** After each production deploy, the `IndexNow` GitHub workflow sends the pages whose sitemap date changed in the last two days to Bing, Yandex, Naver, Seznam and Yep, so they visit them straight away. Bing's index also feeds other engines, DuckDuckGo among them. Google doesn't take part; the sitemap from step 2 covers it. The first time, run the workflow by hand from the repository's **Actions** tab with scope **all**, or run `node scripts/indexnow.mjs --all` locally. The key is `public/<key>.txt`; it is public by design, and if you ever replace it, the file's name and contents must stay the same 32 characters. Raising `CONTENT_UPDATED` in `content/learn` is what marks the chapters as changed.
+7. **Profiles on other sites.** Once the LinkedIn page, YouTube channel and Instagram account exist, add their full addresses to `SOCIAL_PROFILES` in `content/landing.ts`. The home page then lists them in its structured data (`sameAs`), which tells search engines and AI tools that they and the site are one organisation, not one of the other businesses with a similar name.
 
 Things that help once it's indexed: links from other sites (a profile page, a post, a college or community page that links to `https://myvedaverse.in`), and new pages for specific concepts, since each is something people can search for.
 
 What the site already does for search, so you don't have to: a fast static home page and static chapter pages (each with its own title, description, canonical and article data), a title and description sized for results, a canonical address, a sitemap and `robots.txt`, structured data naming the site, a branded favicon, and a share image. The product behind sign-in is kept out of the index on purpose.
+
+## 7. Counting visitors
+
+Visitor counts are off until you choose a provider (see `lib/analytics.ts`). Both options count visits without cookies and keep no name, email or network address with the counts, and the privacy notice describes whichever one is on.
+
+- **Umami (recommended).** Free on Umami Cloud's Hobby plan, and it reports the `utm_` tags on shared links, so you can see which post or platform sent each reader. Create an account at [umami.is](https://umami.is), add the website `myvedaverse.in`, copy its website ID, and set `NEXT_PUBLIC_ANALYTICS=umami` and `NEXT_PUBLIC_UMAMI_WEBSITE_ID=<the ID>` on Vercel. If the site's **Tracking code** in Umami shows a script address other than `https://cloud.umami.is/script.js`, also set `NEXT_PUBLIC_UMAMI_SCRIPT_URL` to it. Redeploy.
+- **Vercel Web Analytics.** No new account: open the project on Vercel, choose **Analytics**, then **Enable**, and set `NEXT_PUBLIC_ANALYTICS=vercel`. Redeploy. On the free Hobby plan it shows referring sites but not `utm_` tags.
+
+Only the public pages are counted; the product behind sign-in isn't. To switch providers later, change the variables and redeploy.
 
 ## Using a different host
 
