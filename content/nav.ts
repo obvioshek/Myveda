@@ -39,7 +39,7 @@ export const SITE_MAP: NavGroup[] = [
       { href: "/learn/practice", label: "Practice and review", about: "Mixed questions, timed tests, term cards, and spaced review of what you miss", also: "practice practise questions mcq test timed test mock flashcards cards review spaced repetition" },
       { href: "/learn/revision", label: "Revision sheets", about: "Each chapter on a page: the key points and one line to remember", also: "revision revise notes summary summaries cheat sheet print" },
       { href: "/learn/formulas", label: "Formula sheet", about: "Every formula the chapters use, with worked examples", also: "formula formulas equations ratios calculations worked examples numericals" },
-      { href: "/learn/check", label: "Level check", about: "A 10-minute check: what to skim and what to read first in each unit", also: "where should i start placement test level diagnostic where to begin check" },
+      { href: "/learn/check", label: "Level check", about: "A 20-minute check: what to skim and what to read first in each unit", also: "where should i start placement test level diagnostic where to begin check" },
       { href: "/learn/apply", label: "Workplace situations", about: "12 situations at work: choose the idea that helps most", also: "apply it at work application case study cases situations scenarios workplace" },
       { href: "/learn/quiz", label: "Quiz maker", about: "Choose questions for a class or a study group, and share one link", also: "make a quiz teacher class classroom worksheet question paper share" },
     ],

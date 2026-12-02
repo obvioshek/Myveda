@@ -38,7 +38,7 @@ export default function GlossaryList({ items }: { items: GlossaryItem[] }) {
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
           </span>
         </div>
-        <span className="search-result" role="status" aria-live="polite">{needle ? (shown.length ? `${shown.length} of ${items.length} terms` : "Nothing matches. Try a shorter word.") : ""}</span>
+        <span className="search-result" role="status" aria-live="polite">{needle ? (shown.length ? `${shown.length.toLocaleString("en-IN")} of ${items.length.toLocaleString("en-IN")} terms` : "Nothing matches. Try a shorter word.") : ""}</span>
       </div>
 
       <nav className="gl-rail" aria-label="Jump to a letter">

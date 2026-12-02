@@ -255,7 +255,7 @@ export default function LandingPage() {
               <Eyebrow num="३">Compare</Eyebrow>
               <h2 id="texts-h">Classical texts. Sharp arguments. Every passage cited.</h2>
             </div>
-            <p className="sub">Each modern idea sits beside a passage that faced the same question. See what it adds, and where the two part ways. Pick a theme.</p>
+            <p className="sub">Each modern idea sits beside a passage that faced the same question. See what it adds, and where the two part ways. Choose a theme.</p>
           </div>
           <ClassicsAdd themes={themes} />
           <p className="ca-walk">Each pairing is marked Documented or My view, and translations are paraphrased. <Link className="link" href="/learn/corrections">See every correction</Link></p>

@@ -38,7 +38,7 @@ export default function StudyPage() {
   return (
     <PageShell wide note="Spotted a mistake?">
       <header className="wrap ci-hero">
-        <span className="eyebrow"><i className="sq" aria-hidden="true" />Study tools</span>
+        <span className="eyebrow"><i className="sq" aria-hidden="true" />All study tools</span>
         <h1><span>Every study tool.</span><span className="red">On one page.</span></h1>
         <p className="lede">Read a chapter first. Then use these to practise, revise and keep track. What you do here is kept on this device.</p>
       </header>

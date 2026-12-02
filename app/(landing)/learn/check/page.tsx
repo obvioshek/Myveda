@@ -4,8 +4,16 @@ import PlacementCheck from "@/components/learn/PlacementCheck";
 import { UNITS } from "@/content/learn";
 import { CHECK_PATH, placementQuestions } from "@/content/learn/placement";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
+import { SITE_MAP } from "@/content/nav";
+import { ROUTES } from "@/content/landing";
 
 const questions = placementQuestions();
+// The check's length is stated in the menu (content/nav.ts) and on the home
+// page (content/landing.ts) as well as here; the build stops if they disagree.
+const minutes = Math.round(questions.length / 2);
+for (const [where, line] of [["content/nav.ts", SITE_MAP.flatMap(g => g.links).find(l => l.href === "/learn/check")?.about ?? ""], ["content/landing.ts", ROUTES.find(w => w.href === "/learn/check")?.line ?? ""]]) {
+  if (!line.includes(`${minutes}-minute`)) throw new Error(`${where} should call the level check a ${minutes}-minute check.`);
+}
 const title = "Level check: where should I start? · Veda Verse";
 const description = `${questions.length} questions across the units, about ${Math.round(questions.length / 2)} minutes, then where to start in each unit: what you can skim and what to read first.`;
 

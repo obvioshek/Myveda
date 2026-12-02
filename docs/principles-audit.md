@@ -38,7 +38,7 @@ The crawl and test scripts are kept with the project files under
 | # | Principle | Set | Status |
 |---|---|---|---|
 | 1 | Contextual relevance | Content | fixed |
-| 2 | Content consistency | Content | todo |
+| 2 | Content consistency | Content | fixed |
 | 3 | Source credibility | Content | todo |
 | 4 | Actionability | Content | todo |
 | 5 | Chunking | Learning | todo |
@@ -127,6 +127,58 @@ were read from their components.
 - The two email pages say "This page opens from an email" when there is no
   link, and what to do instead; each has its own description.
 - The six descriptions are 160 characters or fewer.
+
+**Left.** None found.
+
+**Status.** fixed.
+
+### 2. Content consistency
+
+**Definition.** The same thing has the same name, form and number wherever
+it appears, so a reader never wonders whether two labels mean two things
+(Nielsen, 1994, "Consistency and standards", one of the ten usability
+heuristics; the README's "Words, seen as groups" applies it to copy).
+
+**Tests.** (a) One spelling system (British). (b) Each page's menu label is
+its eyebrow. (c) Every link to a page names it as that page names itself.
+(d) Counts and durations agree everywhere and are written the same way.
+(e) The house vocabulary holds: *concept*, *done*, *Choose*, *Start*,
+*Continue*, *the classical texts*. (f) Each unit has one name in each role.
+
+**Sweep.** Every page's text, links and buttons: spelling pairs (12),
+menu label against eyebrow (23 links), every wording used to link to each
+of the 18 main pages, every count claim (chapters, concepts, questions,
+terms, passages, texts, formulas), every stated duration, the house words.
+
+**Gaps.**
+- The level check is "about 20 minutes" on its own page (40 questions) but
+  "A 10-minute check" in the menu's search line and on the home page.
+- The glossary count was printed "1475" in four places, while every other
+  count over 999 has a comma ("1,481 questions").
+- "All study tools" in the menu opened a page whose eyebrow said "Study
+  tools".
+- The home page said "Pick the one you believe" and "Pick a theme"; the
+  house word for a choice is *Choose*.
+- Units have a full and a short name (Unit 8: "Business Statistics and
+  Operations Management" and "Statistics and Operations"). Their use was
+  systematic, full name heading the unit and short name elsewhere, but the
+  rule was written nowhere.
+- Passed: British spelling throughout (American forms only in proper names:
+  World Trade Organization, *Administrative Behavior*); menu labels match
+  eyebrows on 19 of 21 pages (the other two are the home page and the
+  dated weekly page); "lesson" never appears as the interface's word; every
+  count of chapters (119), concepts (492), questions (1,481), texts (21)
+  and passages (299) agrees.
+
+**Fixes.**
+- The level check is a 20-minute check everywhere, and the build stops if
+  the menu or home page disagrees with the check's own length.
+- Glossary counts use `toLocaleString("en-IN")` (1,475), including the
+  search's "x of y terms".
+- The study tools eyebrow reads "All study tools".
+- "Choose the one you believe", "Choose a theme".
+- README: the unit-name rule, the comma rule for counts, and the corrected
+  level-check rule.
 
 **Left.** None found.
 
