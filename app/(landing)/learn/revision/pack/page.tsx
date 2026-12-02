@@ -8,7 +8,7 @@ import { mixupHints } from "@/content/learn/mixups";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 
 const title = "Make a revision pack to print · Veda Verse";
-const description = "Choose units, your started chapters or your weak spots, and what to include: summaries, the mix-ups to avoid, formulas and key terms. Print it or save it as a PDF.";
+const description = "Choose units, your started chapters or your weak spots, and what goes in: summaries, mix-ups to avoid, formulas and key terms. Print it or save it as a PDF.";
 
 export const metadata: Metadata = {
   title,

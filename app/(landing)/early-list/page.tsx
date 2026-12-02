@@ -2,11 +2,12 @@ import Link from "next/link";
 import PageShell from "@/components/landing/PageShell";
 import { confirmEarlyList, removeEarlyList } from "@/actions/earlyList";
 
-export const metadata = { title: "Early list · Veda Verse", robots: { index: false } };
+export const metadata = { title: "Early list · Veda Verse", description: "Confirm or remove your place on the Veda Verse early list.", robots: { index: false } };
 
 const DONE: Record<string, { title: string; body: string }> = {
   confirmed: { title: "You’re on the early list.", body: "Thanks for confirming. You’ll get one email when your invitation is ready, and nothing before then." },
   removed: { title: "Your address is removed.", body: "It’s deleted from the early list, and nothing else about you is kept." },
+  nolink: { title: "This page opens from an email.", body: "It confirms or removes a place on the early list, from the link in its email. To join, use the form on the home page." },
   invalid: { title: "That link has expired.", body: "It may have been used already, or the address was removed after 30 days unconfirmed." },
 };
 
@@ -17,7 +18,7 @@ export default async function EarlyListPage({ searchParams }: { searchParams: Pr
   const result = done ? DONE[done] : undefined;
 
   if (result || !token || (act !== "confirm" && act !== "remove")) {
-    const r = result ?? DONE.invalid;
+    const r = result ?? (token ? DONE.invalid : DONE.nolink);
     return (
       <PageShell>
         <h1>{r.title}</h1>

@@ -3,11 +3,12 @@ import PageShell from "@/components/landing/PageShell";
 import { confirmWeekly, unsubscribeWeekly } from "@/actions/weekly";
 import { WEEKLY_PATH } from "@/content/learn/weekly";
 
-export const metadata = { title: "Weekly email · Veda Verse", robots: { index: false } };
+export const metadata = { title: "Weekly email · Veda Verse", description: "Confirm or stop the One idea a week email.", robots: { index: false } };
 
 const DONE: Record<string, { title: string; body: string }> = {
   confirmed: { title: "You’re signed up.", body: "One idea a week arrives each Monday morning. Every email has a link to stop them." },
   removed: { title: "No more weekly emails.", body: "Your address is deleted from the list. You can still read each week’s idea on the site, or follow the feed." },
+  nolink: { title: "This page opens from an email.", body: "It confirms or stops the weekly email, from the link in one of them. To sign up, use the form under this week’s idea." },
   invalid: { title: "That link has expired.", body: "It may have been used already, or the address was removed after 30 days unconfirmed. You can sign up again under this week’s idea." },
 };
 
@@ -18,7 +19,7 @@ export default async function WeeklyEmailPage({ searchParams }: { searchParams: 
   const result = done ? DONE[done] : undefined;
 
   if (result || !token || (act !== "confirm" && act !== "unsubscribe")) {
-    const r = result ?? DONE.invalid;
+    const r = result ?? (token ? DONE.invalid : DONE.nolink);
     return (
       <PageShell>
         <h1>{r.title}</h1>

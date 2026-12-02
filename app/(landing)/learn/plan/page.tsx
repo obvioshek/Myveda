@@ -5,7 +5,7 @@ import { PLAN_PATH, UNITS, conceptIds } from "@/content/learn";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 
 const title = "Study plan: from today to your target date · Veda Verse";
-const description = "Choose your target date and units. The chapters not yet done are shared out week by week, with the last days kept for revision, and the plan adjusts as you read.";
+const description = "Choose your target date and units. The chapters not yet done are shared out week by week, the last days kept for revision, and the plan adjusts as you read.";
 
 export const metadata: Metadata = {
   title,

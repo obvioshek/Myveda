@@ -14,6 +14,18 @@ export function saveAsk(concept: string, chapter: string) {
   try { localStorage.setItem(ASK_KEY, JSON.stringify({ concept, chapter, at: Date.now() } satisfies PendingAsk)); } catch { /* the link still opens the app */ }
 }
 
+/** Reads the pending question without clearing it: for the sign-in page to
+ *  say what the reader is signing in to ask. */
+export function peekAsk(): PendingAsk | null {
+  try {
+    const v = JSON.parse(localStorage.getItem(ASK_KEY) || "null") as Partial<PendingAsk> | null;
+    if (!v || typeof v.concept !== "string" || typeof v.chapter !== "string" || typeof v.at !== "number") return null;
+    return Date.now() - v.at > ASK_TTL ? null : { concept: v.concept.slice(0, 200), chapter: v.chapter.slice(0, 200), at: v.at };
+  } catch {
+    return null;
+  }
+}
+
 /** Reads and clears the pending question, if there is a fresh one. */
 export function takeAsk(): PendingAsk | null {
   try {

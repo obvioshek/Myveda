@@ -153,7 +153,11 @@ export default function Practice() {
         const params = new URLSearchParams(window.location.search);
         setResumable(savedSession());
         const want = params.get("unit");
-        if (want && b.units.some(u => u.id === want)) setUnits([want]);
+        if (want && b.units.some(u => u.id === want)) {
+          setUnits([want]);
+          // The reader came for this unit, so its practice is the first thing they see.
+          requestAnimationFrame(() => document.getElementById("pr-mixed-h")?.scrollIntoView({ block: "start" }));
+        }
         if (params.get("mode") === "terms") setWhat("terms");
         if (params.get("mode") === "recall") setWhat("recall");
         // "Test yourself on this chapter" starts straight away, once; the

@@ -20,7 +20,7 @@ import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 const WITH_FORMULAS = new Set(buildFormulaSheet().filter(u => u.formulas > 0).map(u => u.id));
 
 const title = "Management chapters, from economics to marketing · Veda Verse";
-const description = `${CHAPTERS.length} chapters on management, economics, OB, HRM, accounting, finance, strategy, marketing, statistics, operations, international business and entrepreneurship, in plain words, with India’s classical texts where they met the same problem.`;
+const description = `${CHAPTERS.length} chapters on management, from economics and HR to finance and marketing, in plain words, with India’s classical texts where they met the same problem.`;
 
 export const metadata: Metadata = {
   title,
