@@ -307,12 +307,12 @@ Medians: 34 words and 3 sentences a paragraph, 4 items a list, 4 concepts
 a chapter, 491 words a concept outside "Go deeper".
 
 **Gaps.**
-- Ten step sequences or option sets were written as runs of sentences:
+- Nine step sequences or option sets were written as runs of sentences:
   HRM's six operative functions, two career-planning processes, JIT
   purchasing, market logistics planning, the green-HRM decision's three
-  options, the 7S illustration, two job-sequencing worked examples' steps,
+  options, the 7S illustration, a job-sequencing worked example's steps,
   and the last steps of selection.
-- Nine paragraphs ran past 100 words by holding two ideas (the Code on
+- Ten paragraphs ran past 100 words by holding two ideas (the Code on
   Wages after the pay split, the labour codes after the 1926 Act, the old
   AS changes after the Ind AS changes, IMF lending after its governance,
   sampling steps after the population terms, the labour variance after
@@ -332,7 +332,7 @@ a chapter, 491 words a concept outside "Go deeper".
   which is already chunked.
 
 **Fixes.**
-- The ten sequences are numbered or bulleted lists; the grouped-data
+- The nine sequences are numbered or bulleted lists; the grouped-data
   example lists its four results.
 - The ten two-idea paragraphs are split where the idea changes.
 - Tool-group labels are headings (h2 on the study tools page, h3 under
