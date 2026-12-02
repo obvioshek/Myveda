@@ -58,7 +58,7 @@ export default function LandingPage() {
     { href: "#chapters", k: "Read", n: fmt(CHAPTERS.length), unit: "chapters", line: `${fmt(concepts)} ideas across ${UNITS.length} units, each one readable in a few minutes.` },
     { href: "#practise", k: "Practise", n: fmt(questions), unit: "questions", line: "Timed tests, term cards, and every question you missed, brought back when it is due." },
     { href: "#texts", k: "Compare", n: fmt(passages), unit: "cited passages", line: `From ${TEXTS.length} classical texts and poets, quoted in ${languages} original languages.` },
-    { href: "#community", k: "Ask", n: "4", unit: "ways to say how you know", line: "Lived, told, an opinion, or a cited source: no answer here hides what it rests on." },
+    { href: "#community", k: "Ask", n: "4", unit: "ways to say how you know", line: "Lived, Told, My view or Documented: no answer here hides what it rests on." },
   ];
   // The study tools, each with what it does and one fact about it.
   const tools = [
@@ -116,9 +116,9 @@ export default function LandingPage() {
         <ContinueBand />
 
         <section className="wrap hero" aria-labelledby="hero-h">
-          <h1 id="hero-h"><span>Learn management.</span><span className="red">Then test it against the classics.</span></h1>
+          <h1 id="hero-h"><span>Learn management.</span>{" "}<span className="red">Then test it against the classics.</span></h1>
           <div className="split intro">
-            <p className="lede">{CHAPTERS.length} short chapters that make management make sense, one idea at a time. Practise until it sticks, see where India’s classical texts agreed or pushed back, and ask people who will tell you exactly how they know.</p>
+            <p className="lede">{CHAPTERS.length} short chapters that make management clear, one idea at a time. Practise until it sticks, see where India’s classical texts agreed or pushed back, and ask people who will tell you exactly how they know.</p>
             <div className="hero-actions">
               <div className="btn-row">
                 <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Start reading, free<Arrow /></Link>
@@ -171,7 +171,7 @@ export default function LandingPage() {
             <div className="sec-copy">
               <Eyebrow num="२">Practise</Eyebrow>
               <h2 id="practise-h">Reading it once isn’t knowing it.</h2>
-              <p className="sub">What you read once fades fast. These tools turn every chapter into practice, and bring back what you missed just when it is due for review.</p>
+              <p className="sub">These tools turn every chapter into practice, and bring back what you missed just when it is due for review, until it holds.</p>
             </div>
             <div className="chap-cta">
               <Link href="/learn/study" className="btn btn-primary btn-lg wide">See the study tools<Arrow /></Link>
@@ -195,13 +195,13 @@ export default function LandingPage() {
           <div className="split end">
             <div className="sec-copy">
               <Eyebrow num="३">Read two ways</Eyebrow>
-              <h2 id="texts-h">Old texts. Sharp arguments. Every line cited.</h2>
+              <h2 id="texts-h">Old texts. Sharp arguments. Every passage cited.</h2>
             </div>
             <p className="sub">Each modern idea sits beside a passage that faced the same question in its own time. See what the passage adds, and where the two part ways. Read as arguments, not scripture. Pick a theme.</p>
           </div>
           <ClassicsAdd themes={themes} />
           <p className="ca-walk">New to the classics? <Link className="link" href={START_WALK_PATH}>Take the five-step walk</Link><span>About 15 minutes.</span></p>
-          <p className="ca-walk">Quoted so far: {TEXTS.length} texts and poets, in {languages} languages. <Link className="link" href={TEXTS_PATH}>Meet the voices</Link></p>
+          <p className="ca-walk">Quoted so far: {TEXTS.length} texts and poets, in {languages} languages. <Link className="link" href={TEXTS_PATH}>Meet the texts</Link></p>
         </section>
 
         <section className="talk" id="community" aria-labelledby="community-h">
@@ -233,7 +233,7 @@ export default function LandingPage() {
           <div className="split end">
             <div className="sec-copy">
               <Eyebrow num="५">Begin</Eyebrow>
-              <h2 id="begin-h">Why are you here? Start there.</h2>
+              <h2 id="begin-h">What brought you here? Start there.</h2>
             </div>
             <p className="sub">Four ways in, one for each reason people come. Every one is open now, with no account.</p>
           </div>

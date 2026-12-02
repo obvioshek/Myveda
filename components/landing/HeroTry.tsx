@@ -19,7 +19,7 @@ export default function HeroTry({ href, chapter }: { href: string; chapter: stri
   return (
     <div className={done ? "try done" : "try"}>
       <div className="try-ask">
-        <div className="try-top"><span className="label red">A 20-second question</span><span className="tag tag-accent">Motivation</span></div>
+        <div className="try-top"><span className="label red">One quick question</span><span className="tag tag-accent">Motivation</span></div>
         <p className="try-q" id="try-q">Why do people really put in effort?</p>
         <div className="try-choices" role="group" aria-labelledby="try-q">
           {CHOICES.map((c, i) => (
