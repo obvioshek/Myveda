@@ -1,5 +1,6 @@
 import { redirect } from "next/navigation";
 import { db } from "@/src/prisma/db";
+import { offeredTopics } from "@/lib/app/topics";
 import Shell from "@/components/app/Shell";
 import { requireMember } from "@/lib/app/session";
 import { personRef, viewerContext } from "@/lib/app/viewer";
@@ -24,7 +25,7 @@ export default async function ShellLayout({ children }: { children: React.ReactN
       me={personRef(me)}
       circles={circles}
       hasUnread={!!unread}
-      topics={topics.map(t => t.name)}
+      topics={offeredTopics(topics).map(t => t.name)}
       audiences={[{ value: "public", label: "Public · topic" }, ...circles.map(c => ({ value: c.slug, label: c.name }))]}
     >
       {children}

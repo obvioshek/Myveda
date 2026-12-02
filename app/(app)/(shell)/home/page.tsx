@@ -4,6 +4,7 @@ import { db } from "@/src/prisma/db";
 import FeedPost from "@/components/app/FeedPost";
 import OpenTo from "@/components/app/OpenTo";
 import WelcomeToast from "@/components/app/WelcomeToast";
+import StartHere from "@/components/app/StartHere";
 import { requireMember } from "@/lib/app/session";
 import { viewerContext } from "@/lib/app/viewer";
 import { edition, followingFeed, openQuestionsFor } from "@/lib/app/feed";
@@ -64,13 +65,14 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
           </div>
         ))}
         {!following && rest.length <= 3 && moduleQs.length > 0 && <OpenQuestionsModule qs={moduleQs.slice(0, 2)} />}
-        {entries.length === 0 && (
-          <p className="muted" style={{ padding: "24px 0" }}>
-            {following ? "Nothing new from the people, topics and circles you follow." : "Your Edition fills as you follow topics, people and circles."}
-          </p>
+        {entries.length === 0 && following && (
+          <p className="muted" style={{ padding: "24px 0" }}>Nothing new from the people, subjects and communities you follow.</p>
+        )}
+        {entries.length === 0 && !following && (
+          <StartHere profileHref={`/u/${encodeURIComponent(me.handle ?? me.id)}`} hasLine={!!me.line} />
         )}
 
-        <div className="feed-end">
+        {(entries.length > 0 || following) && <div className="feed-end">
           <h3>{following ? "You’re up to date." : "That’s today’s Edition."}</h3>
           <p>{following
             ? `That’s everything since your last visit, ${visitPhrase(lastSeen, tz)}.`
@@ -79,7 +81,7 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
             {v.topicNames[0] && <Link className="btn btn-secondary" href={`/t/${encodeURIComponent(v.topicNames[0])}`}>Go deeper in {v.topicNames[0]}</Link>}
             <Link className="btn btn-secondary" href="/discover">Help with an open question</Link>
           </div>
-        </div>
+        </div>}
       </div>
 
       <aside className="aside" aria-label="Your questions and communities">

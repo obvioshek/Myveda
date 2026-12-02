@@ -1,6 +1,7 @@
 import { one, type Param } from "@/lib/app/params";
 import { redirect } from "next/navigation";
 import { db } from "@/src/prisma/db";
+import { offeredTopics } from "@/lib/app/topics";
 import Onboarding from "@/components/app/Onboarding";
 import { requireMember } from "@/lib/app/session";
 import { personRef, viewerContext } from "@/lib/app/viewer";
@@ -26,13 +27,17 @@ export default async function WelcomePage({ searchParams }: { searchParams: Prom
     .slice(0, 4)
     .map(u => ({ ...personRef(u), line: u.line ?? "" }));
 
+  // Only subjects still offered start ticked, so "three or more" counts what
+  // the member can see; saving drops follows of topics no longer offered.
+  const offered = offeredTopics(topics).map(t => t.name);
   return (
     <Onboarding
       replay={!!replay}
-      topics={topics.map(t => t.name)}
+      topics={offered}
       initial={{
-        topics: v.topicNames,
-        askAbout: v.expertiseNames,
+        name: me.name,
+        topics: v.topicNames.filter(n => offered.includes(n)),
+        askAbout: v.expertiseNames.filter(n => offered.includes(n)),
         brings: me.brings ?? "Asking",
         follows: people.filter(p => v.following.has(p.id)).map(p => p.id),
         circle: v.circles[0]?.id ?? null,

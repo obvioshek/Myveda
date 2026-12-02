@@ -62,6 +62,9 @@ export default function SiteHeader() {
             </div>
             <div className="pmenu-scrim" aria-hidden="true" />
           </details>
+          {/* Last, apart from the Search and Menu pair. A member who is already
+              signed in goes straight on to Home. */}
+          <Link className="top-join" href="/signin" prefetch={false}>Sign in</Link>
         </div>
       </header>
       <HeaderHide />

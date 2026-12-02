@@ -743,3 +743,20 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
   .btn-primary:hover:not(:disabled) { background-color: var(--color-accent-fill); background-image: linear-gradient(var(--accent-hover), var(--accent-hover)); background-repeat: no-repeat; background-size: 100% 100%; }
   .btn-primary:active:not(:disabled) { background-image: none; background-color: var(--accent-press); }
 }
+
+/* ---------- Home: getting started (an empty Edition) ---------- */
+.start { margin: 8px 0 24px; padding: 28px 28px 8px; background: var(--color-bg); border: 2px solid var(--color-text); box-shadow: var(--sheet); }
+.start h2 { margin-top: 8px; font-size: 26px; line-height: 1.2; letter-spacing: -.02em; }
+.start-lede { margin: 8px 0 0; color: var(--body); font-size: var(--fs-body-sm); }
+.start-steps { margin: 20px 0 0; padding: 0; list-style: none; }
+.start-steps li { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 18px 0; border-top: 2px solid var(--color-divider); }
+.start-n { display: grid; place-items: center; width: 32px; height: 32px; background: var(--color-text); color: var(--color-bg); font-weight: 800; font-size: 15px; }
+.start-t { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.start-t b { font-size: 16px; }
+.start-t span { color: var(--body); font-size: 14px; line-height: 1.5; }
+@media (max-width: 640px) {
+  .start { padding: 22px 18px 4px; }
+  .start h2 { font-size: 22px; }
+  .start-steps li { grid-template-columns: 32px minmax(0, 1fr); }
+  .start-steps li .btn { grid-column: 2; justify-self: start; }
+}

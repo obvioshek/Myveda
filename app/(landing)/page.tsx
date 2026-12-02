@@ -84,11 +84,12 @@ export default function LandingPage() {
             <div className="hero-actions">
               <div className="btn-row">
                 <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Start reading<Arrow /></Link>
-                <a href="#community" className="btn btn-secondary btn-lg">See the community<Arrow dir="down" /></a>
+                <a href={COMMUNITY_HREF} className="btn btn-secondary btn-lg">Join the community<Arrow /></a>
               </div>
               <ul className="promise" aria-label="What to expect">
                 <li>No fee, no account to read</li>
                 <li>No likes, no follower counts</li>
+                <li>Sign in by email, no password</li>
               </ul>
             </div>
           </div>
@@ -144,7 +145,7 @@ export default function LandingPage() {
               </ol>
               <div className="talk-cta">
                 <a className="btn btn-primary btn-lg wide" href={COMMUNITY_HREF}>Join the community<Arrow /></a>
-                <span className="talk-fine">Reading never needs an account. Asking and answering do.</span>
+                <span className="talk-fine">Reading never needs an account. Asking and answering do: sign in with your email address, with no password to create.</span>
               </div>
             </div>
           </div>

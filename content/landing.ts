@@ -19,7 +19,7 @@ export const SOCIAL_PROFILES: readonly string[] = [];
 
 // The community lives in the app. Signed-in members land on their home;
 // anyone else is sent to sign in first.
-export const COMMUNITY_HREF = "/home";
+export const COMMUNITY_HREF = "/signin";
 
 // The notes beside the example thread, numbered to match its markers. Each is
 // a rule the app enforces (see the README's "Rules the backend enforces"): keep

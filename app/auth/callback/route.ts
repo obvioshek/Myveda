@@ -9,6 +9,14 @@ function safeNext(next: string | null) {
   return next && next.startsWith('/') && !next.startsWith('//') ? next : '/'
 }
 
+// A first guess at a new member's name from their email address, which they
+// confirm or correct in onboarding: "asha.verma42@…" becomes "Asha Verma".
+function nameFromEmail(email: string | undefined) {
+  const words = (email?.split('@')[0] ?? '').split(/[._+-]+/).map(w => w.replace(/\d+/g, '')).filter(Boolean)
+  const name = words.map(w => w[0].toUpperCase() + w.slice(1).toLowerCase()).join(' ').slice(0, 60).trim()
+  return name.length >= 2 ? name : 'Member'
+}
+
 async function freeHandle(name: string) {
   const base = name.toLowerCase().replace(/[^a-z0-9]+/g, '').slice(0, 20) || 'member'
   for (let i = 0; i < 50; i++) {
@@ -34,7 +42,7 @@ export async function GET(request: Request) {
         try {
           const existing = await db.orm.public.User.where({ id: user.id }).first()
           if (!existing) {
-            const name = user.email?.split('@')[0] || 'Member'
+            const name = nameFromEmail(user.email)
             await db.orm.public.User.create({
               id: user.id,
               name,

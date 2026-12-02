@@ -1,6 +1,7 @@
 import { one, type Param } from "@/lib/app/params";
 import Link from "next/link";
 import { db } from "@/src/prisma/db";
+import { offeredTopics } from "@/lib/app/topics";
 import DiscoverSearch from "@/components/app/DiscoverSearch";
 import CommunityCards from "@/components/app/CommunityCards";
 import Rows from "@/components/app/Rows";
@@ -57,20 +58,33 @@ export default async function DiscoverPage({ searchParams }: { searchParams: Pro
         </section>
       )}
       <section className="stack" style={{ gap: 10 }}>
-        <h2 className="h2s">Topics</h2>
+        <h2 className="h2s">Subjects</h2>
         <div className="wrap-chips" style={{ gap: 8 }}>
-          {topics.map(t => <Link key={t.id} className="pill soft" href={`/t/${encodeURIComponent(t.name)}`}>{t.name}</Link>)}
+          {offeredTopics(topics).map(t => <Link key={t.id} className="pill soft" href={`/t/${encodeURIComponent(t.name)}`}>{t.name}</Link>)}
         </div>
       </section>
+      {communities.length > 0 && (
+        <section className="stack" style={{ gap: 10 }}>
+          <h2 className="h2s">Communities</h2>
+          <CommunityCards items={communities} />
+        </section>
+      )}
+      {articles.length > 0 && (
+        <section className="stack">
+          <h2 className="h2s" style={{ marginBottom: 6 }}>From the house</h2>
+          {articles.map(a => (
+            <Link key={a.id} className="row" href={`/read/${a.slug}`}><b>{a.title}</b><span className="sub">{a.dek}</span></Link>
+          ))}
+        </section>
+      )}
       <section className="stack" style={{ gap: 10 }}>
-        <h2 className="h2s">Communities</h2>
-        <CommunityCards items={communities} />
-      </section>
-      <section className="stack">
-        <h2 className="h2s" style={{ marginBottom: 6 }}>From the house</h2>
-        {articles.map(a => (
-          <Link key={a.id} className="row" href={`/read/${a.slug}`}><b>{a.title}</b><span className="sub">{a.dek}</span></Link>
-        ))}
+        <h2 className="h2s">From the chapters</h2>
+        <p className="muted" style={{ margin: 0 }}>Every concept on the learning site can start a question here. Read one, then ask about what it leaves open.</p>
+        <div className="wrap-chips" style={{ gap: 8 }}>
+          <Link className="btn btn-secondary" href="/learn">All chapters</Link>
+          <Link className="btn btn-secondary" href="/learn/glossary">Glossary</Link>
+          <Link className="btn btn-secondary" href="/learn/practice">Practice</Link>
+        </div>
       </section>
     </div>
   );
