@@ -65,6 +65,7 @@ export default function Pack({ units, chapters }: { units: { id: string; n: numb
       <div className="wrap pk" data-no-sum={!parts.has("sum") || undefined} data-no-mx={!parts.has("mx") || undefined} data-no-fx={!parts.has("fx") || undefined} data-no-terms={!parts.has("terms") || undefined}>
         {shown.length === 0 ? <p className="sub no-print">No chapters match. Choose more units, or all chapters.</p> : shown.map(c => <div key={c.slug}>{c.node}</div>)}
       </div>
+      {shown.length > 0 && <div className="wrap btn-row no-print fx-foot"><PrintButton label="Print the pack or save it as a PDF" /></div>}
     </>
   );
 }

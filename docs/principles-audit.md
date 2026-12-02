@@ -40,7 +40,7 @@ The crawl and test scripts are kept with the project files under
 | 1 | Contextual relevance | Content | fixed |
 | 2 | Content consistency | Content | fixed |
 | 3 | Source credibility | Content | fixed |
-| 4 | Actionability | Content | todo |
+| 4 | Actionability | Content | fixed |
 | 5 | Chunking | Learning | todo |
 | 6 | Dual coding | Learning | todo |
 | 7 | Cognitive load | Learning | todo |
@@ -235,3 +235,50 @@ after a real review, so it waits for one (the `reviewed` field proposed in
 design-disciplines.md).
 
 **Status.** fixed, with one item waiting on a human review.
+
+### 4. Actionability
+
+**Definition.** Every page, section and empty state leaves the reader with
+something to do next, and every control says what it does. Norman's "gulf
+of execution" (Norman, 2013, *The Design of Everyday Things*, revised
+edition, ch. 2) is the distance between what a reader wants and the action
+the interface offers; a page that ends without a next step, or a control
+named by a noun, widens it.
+
+**Tests.** (a) The end of each page's main content offers a next step.
+(b) Every action button begins with a verb; buttons that are choices name
+the choice. (c) Every empty state says how to fill it and links there.
+(d) Each concept ends in a next step.
+
+**Sweep.** The last link, button and text of the main content on 31
+templates (`ends.cjs`); every distinct button label on the site (280
+labels, outside chapter answers); every empty-state message in the
+learning site and the community (21, the community read from source).
+
+**Gaps.**
+- The revision notes and the map of the chapters ended on content, with
+  nothing after it.
+- The revision pack, which can run to hundreds of printed pages, had its
+  print button only at the top.
+- Progress: "Where you're weakest", when empty, said to answer questions
+  "in practice" without linking there.
+- Community: the following feed, when empty, and an empty reading history
+  ended without a way on.
+- Passed: every action button starts with a verb (Copy, Share, Mark as
+  done, Start, Send, Open, Make, Add, Save, Print, Report); the noun
+  buttons are choices (units, themes, answer options, filters), which name
+  the choice. Every concept ends with "Next" to the following concept, and
+  the last with the chapter's next step. The quiz, plan, practice and
+  search empty states each name the action.
+
+**Fixes.**
+- Revision notes end with "Test yourself in practice"; the map ends by
+  pointing to the foundational chapters and to the study plan.
+- The pack has a second print button at its end (not printed).
+- "practice" in the weak-spots empty state is a link.
+- The empty following feed links to Discover; an empty reading history
+  says what will appear and links to Discover.
+
+**Left.** None found.
+
+**Status.** fixed.

@@ -126,7 +126,7 @@ export default function LibraryView({ lib, tab }: { lib: LibraryData; tab: (type
               ? <Link key={h.key} className="row" href={h.href}>{h.title}<span className="sub">{h.when}</span></Link>
               : <div key={h.key} className="row static">{h.title}<span className="sub">{h.when}</span></div>
           )) : <p className="muted" style={{ fontSize: 15 }}>History is off. Nothing you read is recorded.</p>}
-          {keep && lib.history.length === 0 && <p className="muted">Nothing read yet.</p>}
+          {keep && lib.history.length === 0 && <p className="muted">Nothing read yet. Posts you open are listed here; <Link className="link" href="/discover">start on Discover</Link>.</p>}
         </>
       )}
     </div>

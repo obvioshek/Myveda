@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import PageShell from "@/components/landing/PageShell";
 import Arrow from "@/components/landing/Arrow";
 import MapExplorer, { type MapNode } from "@/components/learn/MapExplorer";
-import { CHAPTERS, UNITS, chapterPath } from "@/content/learn";
+import { CHAPTERS, PLAN_PATH, UNITS, chapterPath } from "@/content/learn";
 import { allConnections } from "@/content/learn/connections";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 
@@ -74,6 +74,7 @@ export default function MapPage() {
           </table>
         </div></div>
       </section>
+      <p className="wrap ci-fine fx-foot">Choosing what to read next? Start with the chapters most others build on, listed above, then <Link className="link" href={PLAN_PATH}>make a study plan</Link> to pace the rest.</p>
     </PageShell>
   );
 }

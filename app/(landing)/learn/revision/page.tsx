@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import PageShell from "@/components/landing/PageShell";
 import PrintButton from "@/components/learn/PrintButton";
-import { REVISION_PATH, UNITS, chapterPath, deva, lessonsFor } from "@/content/learn";
+import { PRACTICE_PATH, REVISION_PATH, UNITS, chapterPath, deva, lessonsFor } from "@/content/learn";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 
 const title = "Revision sheets: every concept on one page · Veda Verse";
@@ -61,6 +61,7 @@ export default function RevisionPage() {
           })}
         </section>
       ))}
+      <p className="wrap ci-fine fx-foot">Read it through? <Link className="link" href={PRACTICE_PATH}>Test yourself in practice</Link>: what you miss comes back for review until it sticks.</p>
     </PageShell>
   );
 }
