@@ -18,6 +18,8 @@ const PATHS: Record<string, React.ReactNode> = {
   lock: (<><rect width="18" height="11" x="3" y="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></>),
   user: (<><circle cx="12" cy="8" r="5" /><path d="M20 21a8 8 0 0 0-16 0" /></>),
   x: (<><path d="M18 6 6 18" /><path d="m6 6 12 12" /></>),
+  // An envelope with square corners, as nothing in the design is rounded.
+  mail: (<><rect width="20" height="16" x="2" y="4" /><path d="m2 6 10 7 10-7" /></>),
 };
 
 export default function Icon({ name, size = 18, fill = false }: { name: keyof typeof PATHS | string; size?: number; fill?: boolean }) {

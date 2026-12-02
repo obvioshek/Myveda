@@ -1,41 +1,116 @@
 'use client';
 
-import { useActionState } from 'react';
-import { signInWithEmail } from '../actions/auth';
+import { useActionState, useEffect, useRef, useState } from 'react';
+import { signInWithEmail, type SignInState } from '../actions/auth';
+import Arrow from './landing/Arrow';
+import Icon from './app/Icon';
 
-const initialState = {
-  success: '',
-  error: '',
-};
+const initialState: SignInState = { status: 'idle', email: '', error: '', sentAt: 0 };
 
-export default function SignInForm() {
-  const [state, formAction, pending] = useActionState(signInWithEmail, initialState);
+// The mail service sends one link a minute to an address, so "Send the link
+// again" waits that long after each link.
+const RESEND_WAIT = 60;
 
-  if (state.success) {
-    return <p role="status"><b>{state.success}</b> The link signs you in on this device.</p>;
+// Sign-in by email link, in two steps on one page: the address, then "check
+// your email" with the address shown, a way to correct it, and a resend.
+export default function SignInForm({ notice }: { notice?: string }) {
+  // "sentAt" is stamped with this device's clock, so the wait below counts
+  // from the moment the reader saw the confirmation, whatever the server's time.
+  const [state, formAction, pending] = useActionState(async (prev: SignInState, data: FormData) => {
+    const next = await signInWithEmail(prev, data);
+    return next.status === 'sent' ? { ...next, sentAt: Date.now() } : next;
+  }, initialState);
+  // The link the reader chose to replace with another address.
+  const [dismissed, setDismissed] = useState(0);
+  const [now, setNow] = useState(0);
+  const input = useRef<HTMLInputElement>(null);
+  const heading = useRef<HTMLHeadingElement>(null);
+
+  const sent = state.status === 'sent' && state.sentAt !== dismissed;
+  const wait = sent ? Math.min(RESEND_WAIT, Math.max(0, RESEND_WAIT - Math.floor((now - state.sentAt) / 1000))) : 0;
+
+  // A clock for the wait, running only while the confirmation shows.
+  useEffect(() => {
+    if (!sent) return;
+    const tick = () => setNow(Date.now());
+    const t = setInterval(tick, 1000);
+    const first = setTimeout(tick, 0);
+    return () => { clearInterval(t); clearTimeout(first); };
+  }, [sent, state.sentAt]);
+
+  // Focus follows the step: the confirmation's heading once a link is sent,
+  // the field when there is something to correct in it.
+  useEffect(() => {
+    if (sent) heading.current?.focus();
+  }, [sent, state.sentAt]);
+  useEffect(() => {
+    if (state.status === 'error') input.current?.focus();
+  }, [state]);
+
+  if (sent) {
+    return (
+      <div className="si-step" aria-live="polite">
+        <span className="si-icon" aria-hidden="true"><Icon name="mail" size={22} /></span>
+        <h1 ref={heading} tabIndex={-1}>Check your email</h1>
+        <p className="si-lede">
+          We have sent a sign-in link to <b className="si-addr">{state.email}</b>. Open the link on this device to finish signing in.
+        </p>
+        <ul className="si-notes">
+          <li>The link works once and expires after a short time.</li>
+          <li>If it has not arrived within a few minutes, look in your spam or promotions folder.</li>
+        </ul>
+        <div className="si-actions">
+          <form action={formAction}>
+            <input type="hidden" name="email" value={state.email} />
+            <button className="btn btn-secondary si-wide" type="submit" disabled={pending || wait > 0}>
+              {pending ? 'Sending…' : wait > 0 ? `Send the link again in ${wait}s` : 'Send the link again'}
+            </button>
+          </form>
+          <button
+            className="btn btn-ghost"
+            type="button"
+            onClick={() => { setDismissed(state.sentAt); requestAnimationFrame(() => input.current?.focus()); }}
+          >
+            Use a different email address
+          </button>
+        </div>
+      </div>
+    );
   }
 
+  const error = state.status === 'error' ? state.error : '';
+
   return (
-    <form action={formAction} noValidate>
-      <p><b>Sign in with your email.</b> We send a one-time link — no password to remember.</p>
-      <label className="jlab" htmlFor="signinMail" style={{ marginTop: '.85em' }}>Your email address</label>
-      <input
-        id="signinMail"
-        className="cin input"
-        type="email"
-        name="email"
-        inputMode="email"
-        autoComplete="email"
-        placeholder="you@example.com"
-        required
-        disabled={pending}
-        aria-invalid={state.error ? true : undefined}
-        aria-describedby={state.error ? 'signinErr' : undefined}
-      />
-      {state.error && <p id="signinErr" role="alert" style={{ marginTop: '.6em', color: 'var(--gerua-lit)' }}>{state.error}</p>}
-      <button className="btn btn-p btn-primary" type="submit" disabled={pending}>
-        <span>{pending ? 'Sending…' : 'Email me a sign-in link'}</span>
-      </button>
-    </form>
+    <div className="si-step">
+      <h1>Sign in to Veda Verse</h1>
+      <p className="si-lede">Enter your email address and we will send you a secure sign-in link. There is no password to create or remember.</p>
+      {notice && !error && <p className="si-notice" role="status">{notice}</p>}
+      <form action={formAction} noValidate className="si-form" aria-busy={pending || undefined}>
+        <label className="si-label" htmlFor="signinMail">Email address</label>
+        <input
+          ref={input}
+          id="signinMail"
+          className="input si-input"
+          type="email"
+          name="email"
+          inputMode="email"
+          autoComplete="email"
+          autoCapitalize="none"
+          spellCheck={false}
+          placeholder="name@example.com"
+          defaultValue={state.email}
+          required
+          readOnly={pending}
+          aria-invalid={error ? true : undefined}
+          aria-describedby={error ? 'signinErr' : undefined}
+        />
+        {error && <p id="signinErr" className="si-error" role="alert">{error}</p>}
+        <button className="btn btn-primary si-wide si-submit" type="submit" disabled={pending}>
+          <span>{pending ? 'Sending the link…' : 'Continue with email'}</span>
+          {!pending && <Arrow />}
+        </button>
+      </form>
+      <p className="si-fine">New to Veda Verse? The same link creates your account.</p>
+    </div>
   );
 }

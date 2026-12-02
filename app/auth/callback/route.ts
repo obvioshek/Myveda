@@ -58,6 +58,7 @@ export async function GET(request: Request) {
     }
   }
 
-  // return the user to an error page with instructions
-  return NextResponse.redirect(`${origin}/?error=AuthFailed`)
+  // The link was expired, already used or broken: back to sign-in, which says
+  // so and offers a new one.
+  return NextResponse.redirect(`${origin}/signin?error=link`)
 }
