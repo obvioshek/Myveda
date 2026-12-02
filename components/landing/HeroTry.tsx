@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import Arrow from "./Arrow";
+import { Tag } from "@/components/learn/Evidence";
 
 // The hero's example, as something to do rather than read: the visitor answers
 // one question first, then sees the modern theory and the classical verse side
@@ -35,18 +36,18 @@ export default function HeroTry({ href, chapter }: { href: string; chapter: stri
         <div className="reveal-in">
           <div className="try-sides">
             <div className={pick === 0 ? "try-side mine" : "try-side"}>
-              <div className="try-top"><span className="label">A · Modern · Victor Vroom, 1964</span>{pick === 0 && <span className="try-you">You</span>}</div>
+              <div className="try-top"><span className="label">A · Modern · Victor Vroom, Work and Motivation, 1964</span>{pick === 0 && <span className="try-you">You</span>}</div>
               <p className="try-name">Expectancy theory</p>
               <p className="try-say">People put in effort when they believe it will lead to a result, and that the result is worth having.</p>
             </div>
             <div className={pick === 1 ? "try-side red mine" : "try-side red"}>
-              <div className="try-top"><span className="label">B · Classical · Bhagavad Gītā 2.47</span>{pick === 1 && <span className="try-you">You</span>}</div>
+              <div className="try-top"><span className="label">B · Classical · Bhagavad Gītā 2.47</span><Tag kind="view" />{pick === 1 && <span className="try-you">You</span>}</div>
               <p className="try-sa" lang="sa">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।</p>
-              <p className="try-say">“Your right is to the action alone, never to its fruits.”</p>
+              <p className="try-say">“Your right is to action alone, never to its fruits.”</p>
             </div>
           </div>
           <div className="try-foot">
-            <p><b>Where they differ.</b> Vroom makes the expected result the reason to act. The Gītā asks you to act well without making the result the reason.</p>
+            <p><b>Where they differ.</b> Vroom makes the expected result the reason to act. The Gītā asks you to act well without making the result the reason. The verse teaches duty, not motivation, so this pairing is our reading, marked My view.</p>
             <div className="try-links">
               <Link className="more" href={href} prefetch={false}>Read both in {chapter}<Arrow /></Link>
               <button type="button" className="try-again" onClick={() => setPick(null)}>Answer again</button>

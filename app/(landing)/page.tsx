@@ -18,7 +18,7 @@ import ThreadPreview from "@/components/landing/ThreadPreview";
 import { COMMUNITY_HREF, COMMUNITY_NOTES, CONTACT_EMAIL, FAQ, ROUTES, SITE_ABOUT, SOCIAL_PROFILES } from "@/content/landing";
 import { buildPracticeBank } from "@/content/learn/practice";
 import { SCENARIOS } from "@/content/learn/scenarios";
-import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, START_WALK_PATH, UNITS, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
+import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, UNITS, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
 import { TEXTS, TEXTS_PATH } from "@/content/learn/texts";
 import { THEMES, pairView } from "@/content/learn/readings";
 import { ABOUT_LINKS, SITE_MAP } from "@/content/nav";
@@ -55,7 +55,7 @@ export default function LandingPage() {
   const questions = buildPracticeBank().questions.length;
   // The four things the site offers, each counted from the content itself.
   const offer = [
-    { href: "#chapters", k: "Read", n: fmt(CHAPTERS.length), unit: "chapters", line: `${fmt(concepts)} ideas across ${UNITS.length} units, each one readable in a few minutes.` },
+    { href: "#chapters", k: "Read", n: fmt(CHAPTERS.length), unit: "chapters", line: `${fmt(concepts)} concepts across ${UNITS.length} units, each one readable in a few minutes.` },
     { href: "#practise", k: "Practise", n: fmt(questions), unit: "questions", line: "Timed tests, term cards, and every question you missed, brought back when it is due." },
     { href: "#texts", k: "Compare", n: fmt(passages), unit: "cited passages", line: `From ${TEXTS.length} classical texts and poets, quoted in ${languages} original languages.` },
     { href: "#community", k: "Ask", n: "4", unit: "ways to say how you know", line: "Lived, Told, My view or Documented: no answer here hides what it rests on." },
@@ -158,7 +158,7 @@ export default function LandingPage() {
             </div>
             <div className="chap-cta">
               <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Browse all {CHAPTERS.length} chapters<Arrow /></Link>
-              <p className="tally">{concepts} concepts · {passages} cited passages · <Link className="link" href={GLOSSARY_PATH}>{GLOSSARY.length} glossary terms</Link></p>
+              <p className="tally">Stuck on a term? <Link className="link" href={GLOSSARY_PATH}>The glossary defines {fmt(GLOSSARY.length)} of them</Link>.</p>
               {/* The tabs below skip the unwritten units; say so beside them. */}
               {pending && <p className="tally">{pending}.</p>}
             </div>
@@ -175,7 +175,7 @@ export default function LandingPage() {
             </div>
             <div className="chap-cta">
               <Link href="/learn/study" className="btn btn-primary btn-lg wide">See the study tools<Arrow /></Link>
-              <p className="tally">No sign-up. Your progress stays on your device, works offline, and moves to a new one with a backup link.</p>
+              <p className="tally">No account needed. Your progress stays on your device, works offline, and moves to a new one with a backup link.</p>
             </div>
           </div>
           <ul className="tools">
@@ -194,20 +194,20 @@ export default function LandingPage() {
         <section className="wrap sec ruled" id="texts" aria-labelledby="texts-h">
           <div className="split end">
             <div className="sec-copy">
-              <Eyebrow num="३">Read two ways</Eyebrow>
+              <Eyebrow num="३">Compare</Eyebrow>
               <h2 id="texts-h">Old texts. Sharp arguments. Every passage cited.</h2>
             </div>
-            <p className="sub">Each modern idea sits beside a passage that faced the same question in its own time. See what the passage adds, and where the two part ways. Read as arguments, not scripture. Pick a theme.</p>
+            <p className="sub">Each modern idea sits beside a passage that faced the same question in its own time. See what the passage adds, and where the two part ways. Each pairing is marked Documented or My view, and translations are paraphrased. Pick a theme.</p>
           </div>
           <ClassicsAdd themes={themes} />
-          <p className="ca-walk">New to the classics? <Link className="link" href={START_WALK_PATH}>Take the five-step walk</Link><span>About 15 minutes.</span></p>
+          <p className="ca-walk">Found a mistake? <Link className="link" href="/learn/corrections">See every correction</Link><span>Each one is listed with its date.</span></p>
           <p className="ca-walk">Quoted so far: {TEXTS.length} texts and poets, in {languages} languages. <Link className="link" href={TEXTS_PATH}>Meet the texts</Link></p>
         </section>
 
         <section className="talk" id="community" aria-labelledby="community-h">
           <div className="wrap talk-in">
             <div className="talk-head">
-              <Eyebrow num="४">Community</Eyebrow>
+              <Eyebrow num="४">Ask</Eyebrow>
               <h2 id="community-h">Ask anything. Every answer shows its working.</h2>
               <p className="sub">No feed to scroll forever: notifications wait out the night, and each day’s Edition has an end.</p>
             </div>
