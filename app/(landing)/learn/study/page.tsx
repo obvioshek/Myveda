@@ -46,7 +46,7 @@ export default function StudyPage() {
         <div className="ci-more-groups">
           {GROUPS.map(g => (
             <div key={g.label} className="ci-more-g">
-              <span className="label red">{g.label}</span>
+              <h2 className="label red">{g.label}</h2>
               <p className="ci-fine">{g.blurb}</p>
               <div className="ci-more-grid">
                 {g.links.map(l => <Link key={l.href} href={l.href} prefetch={false}><b>{l.label}<Arrow /></b><span>{l.about}</span></Link>)}

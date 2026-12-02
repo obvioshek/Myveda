@@ -41,7 +41,7 @@ The crawl and test scripts are kept with the project files under
 | 2 | Content consistency | Content | fixed |
 | 3 | Source credibility | Content | fixed |
 | 4 | Actionability | Content | fixed |
-| 5 | Chunking | Learning | todo |
+| 5 | Chunking | Learning | fixed |
 | 6 | Dual coding | Learning | todo |
 | 7 | Cognitive load | Learning | todo |
 | 8 | Concept mapping | Learning | todo |
@@ -280,5 +280,65 @@ learning site and the community (21, the community read from source).
   says what will appear and links to Discover.
 
 **Left.** None found.
+
+**Status.** fixed.
+
+### 5. Chunking
+
+**Definition.** Working memory holds only a few units at once, about four
+(Cowan, 2001, "The magical number 4 in short-term memory", Behavioral and
+Brain Sciences 24(1)), though grouping lets each unit carry more (Miller,
+1956, "The magical number seven, plus or minus two", Psychological Review
+63(2)). So content comes in groups a reader can hold: one idea a
+paragraph, parallel items as a list, long lists in labelled groups.
+
+**Tests.** (a) A paragraph holds one idea: at most about six sentences and
+100 words, except formal definitions, which are one unit. (b) A sequence of
+parallel steps or options is a list, not a run of sentences. (c) A list or
+menu group has at most nine items; longer sets are grouped under labels.
+(d) A chapter has at most nine concepts, and a concept's main text
+(outside "Go deeper") reads in one sitting. (e) Each group on a page has a
+heading a screen reader can find.
+
+**Sweep.** Every paragraph, list and table in the 492 concepts (5,665
+paragraphs, 178 lists, 682 tables); the menu's three groups; the chapter
+index's unit and sub-unit groups; the headings of every long page.
+Medians: 34 words and 3 sentences a paragraph, 4 items a list, 4 concepts
+a chapter, 491 words a concept outside "Go deeper".
+
+**Gaps.**
+- Ten step sequences or option sets were written as runs of sentences:
+  HRM's six operative functions, two career-planning processes, JIT
+  purchasing, market logistics planning, the green-HRM decision's three
+  options, the 7S illustration, two job-sequencing worked examples' steps,
+  and the last steps of selection.
+- Nine paragraphs ran past 100 words by holding two ideas (the Code on
+  Wages after the pay split, the labour codes after the 1926 Act, the old
+  AS changes after the Ind AS changes, IMF lending after its governance,
+  sampling steps after the population terms, the labour variance after
+  the material one, mix and yield's answer after its data, two new
+  sequencing rules after a worked example, the plant option after
+  licensing, Merrick after Taylor). The grouped-data example held mean,
+  median, mode and a check in one paragraph.
+- The study tools page and the chapter index labelled their tool groups
+  with styled text, not headings, so the groups could not be reached by
+  heading.
+- Passed: every list has nine items or fewer; menu groups have 7, 7 and 5
+  links; units with many chapters are split into sub-units of at most
+  seven; chapters have four concepts at the median and nine at most; the
+  glossary is grouped A to Z and long pages by unit and chapter. The
+  longest concept (theories of wage determination, about 1,000 words
+  outside "Go deeper") is mostly a seven-row table, one row per theory,
+  which is already chunked.
+
+**Fixes.**
+- The ten sequences are numbered or bulleted lists; the grouped-data
+  example lists its four results.
+- The ten two-idea paragraphs are split where the idea changes.
+- Tool-group labels are headings (h2 on the study tools page, h3 under
+  "More ways to study").
+
+**Left.** One "Don't confuse" note in human resource planning is 117
+words; it compares two lists and reads as one point, so it stays whole.
 
 **Status.** fixed.

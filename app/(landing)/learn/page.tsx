@@ -196,7 +196,7 @@ export default function LearnIndex() {
         <h2 id="ci-more-h" className="h-xs">More ways to study <Link className="link" href="/learn/study" prefetch={false}>See all study tools</Link></h2>
         <div className="ci-more-groups">
           <div className="ci-more-g">
-            <span className="label red">To a date</span>
+            <h3 className="label red">To a date</h3>
             <div className="ci-more-grid">
               <Link href={PLAN_PATH} prefetch={false}><b>Study plan<Arrow /></b><span>Week by week to your target date</span></Link>
               <Link href={`${REVISION_PATH}/pack`} prefetch={false}><b>Revision pack<Arrow /></b><span>Your units, your weak spots, printed</span></Link>
@@ -204,7 +204,7 @@ export default function LearnIndex() {
             </div>
           </div>
           <div className="ci-more-g">
-            <span className="label red">Going further</span>
+            <h3 className="label red">Going further</h3>
             <div className="ci-more-grid">
               <Link href="/learn/apply" prefetch={false}><b>Workplace situations<Arrow /></b><span>Which idea helps here?</span></Link>
               <Link href={TEXTS_PATH} prefetch={false}><b>The classical texts<Arrow /></b><span>What each is, and how to say the names</span></Link>
