@@ -127,6 +127,13 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
             <h1>{c.title}</h1>
           </div>
           <p className="ch-scope">{c.scope}</p>
+          {(usedIn.length > 0 || situations.length > 0) && (
+            <p className="ch-why">
+              <span className="label red">Why it matters</span>
+              {usedIn.length > 0 && <>Its ideas come back in {usedIn.length === 1 ? "one other chapter" : `${usedIn.length} other chapters`}, including <Link className="link" href={chapterPath(usedIn[0].slug)} prefetch={false}>{usedIn[0].title}</Link>{usedIn[1] && <> and <Link className="link" href={chapterPath(usedIn[1].slug)} prefetch={false}>{usedIn[1].title}</Link></>}.</>}
+              {situations.length > 0 && <>{usedIn.length > 0 && " "}Try it on a real situation: <Link className="link" href={`${APPLY_PATH}#${situations[0].id}`} prefetch={false}>{situations[0].title}</Link>.</>}
+            </p>
+          )}
           {uses.length > 0 && (
             <p className="ch-uses">
               Uses ideas from{" "}
@@ -135,6 +142,12 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
               ))}
               . <a className="link" href="#connects">Which ideas</a>
             </p>
+          )}
+          {lessons && lessons.length > 1 && (
+            <nav className="ch-outline" aria-labelledby="ch-outline-h">
+              <h2 id="ch-outline-h" className="ch-outline-h">In this chapter</h2>
+              <ol>{lessons.map(l => <li key={l.blockId}><a href={`#${l.blockId}`}>{l.name}</a></li>)}</ol>
+            </nav>
           )}
           <div className="ch-meta">
             <span>{c.blocks.length} {c.blocks.length === 1 ? "concept" : "concepts"}</span>
@@ -212,6 +225,16 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
             </section>
           )}
 
+          {lessons && (
+            <section id="summary" className="ch-part ch-sum" aria-labelledby="ch-sum-h">
+              <div className="ch-part-head"><span className="label red">{showLens ? "Part three" : "Part two"}</span><h2 id="ch-sum-h">Chapter summary</h2></div>
+              <ol className="ch-sum-list">
+                {lessons.map(l => <li key={l.blockId}><a href={`#${l.blockId}`}>{l.name}</a><span>{l.summary.memory}</span></li>)}
+              </ol>
+              <p className="ci-fine"><Link className="link" href={`${REVISION_PATH}#rv-${c.slug}`} prefetch={false}>The revision sheet</Link> has every point from this chapter on one page, to read or print.</p>
+            </section>
+          )}
+
           {checks > 0 && (
             <section className="ch-test" aria-labelledby="ch-test-h">
               <div>
@@ -222,6 +245,23 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
               <Link className="btn btn-primary btn-lg" href={`${PRACTICE_PATH}?chapter=${c.slug}`} prefetch={false}>Start the chapter test<Arrow /></Link>
             </section>
           )}
+
+          <nav className="ch-next" aria-label="Chapters">
+            {prev ? (
+              <Link href={chapterPath(prev.slug)} className="cell" rel="prev">
+                <span className="label"><Arrow size={14} dir="back" />Previous · Chapter {prev.n}</span><b>{prev.title}</b>
+              </Link>
+            ) : <span className="cell ch-none" aria-hidden="true" />}
+            {next ? (
+              <Link href={chapterPath(next.slug)} className="cell ch-fwd" rel="next">
+                <span className="label">Next · Chapter {next.n}</span><b>{next.title}</b><span className="ch-go"><Arrow /></span>
+              </Link>
+            ) : (
+              <Link href={LEARN_PATH} className="cell ch-fwd">
+                <span className="label">That was the last chapter of Unit {unit.n}</span><b>Back to all chapters</b><span className="ch-go"><Arrow /></span>
+              </Link>
+            )}
+          </nav>
 
           {/* The rest of the site that serves this chapter, found where it is
               needed rather than only in the Menu. */}
@@ -246,22 +286,6 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
             </section>
           )}
 
-          <nav className="ch-next" aria-label="Chapters">
-            {prev ? (
-              <Link href={chapterPath(prev.slug)} className="cell" rel="prev">
-                <span className="label"><Arrow size={14} dir="back" />Previous · Chapter {prev.n}</span><b>{prev.title}</b>
-              </Link>
-            ) : <span className="cell ch-none" aria-hidden="true" />}
-            {next ? (
-              <Link href={chapterPath(next.slug)} className="cell ch-fwd" rel="next">
-                <span className="label">Next · Chapter {next.n}</span><b>{next.title}</b><span className="ch-go"><Arrow /></span>
-              </Link>
-            ) : (
-              <Link href={LEARN_PATH} className="cell ch-fwd">
-                <span className="label">That was the last chapter of Unit {unit.n}</span><b>Back to all chapters</b><span className="ch-go"><Arrow /></span>
-              </Link>
-            )}
-          </nav>
 
           {texts.length > 0 && (
             <p className="ch-texts ch-texts-l">

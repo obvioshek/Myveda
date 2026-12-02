@@ -1175,3 +1175,25 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
   @keyframes done-bar { from { border-left-color: transparent; } }
   .ls.done { animation: done-bar var(--t-enter) var(--ease); }
 }
+
+/* Chapter opening: why it matters and what the chapter holds, before the concepts. */
+.ch-why { max-width: 72ch; color: var(--body); font-size: var(--fs-body-sm); line-height: 23px; }
+.ch-why .label { display: block; margin-bottom: 2px; }
+.ch-outline { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 2px solid var(--color-divider); }
+.ch-outline-h { color: var(--soft); font-size: var(--fs-xs); line-height: 16px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+.ch-outline ol { margin: 0; padding-left: 24px; columns: 2 300px; column-gap: 40px; list-style: decimal; font-size: var(--fs-body-sm); line-height: 26px; }
+.ch-outline li { break-inside: avoid; }
+.ch-outline li::marker { color: var(--soft); font-weight: 700; }
+.ch-outline a { color: var(--color-text); text-decoration: underline; text-decoration-color: var(--color-divider); text-underline-offset: 3px; }
+.ch-outline a:hover { text-decoration-color: currentColor; }
+/* Chapter summary: one line worth remembering from each concept. */
+.ch-sum { scroll-margin-top: 140px; }
+.ch-sum-list { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; counter-reset: sum; }
+.ch-sum-list li { display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 2px 12px; padding: 12px 0; border-bottom: 1px solid var(--color-divider); counter-increment: sum; }
+.ch-sum-list li::before { content: counter(sum); grid-row: span 2; color: var(--soft); font-weight: 800; font-variant-numeric: tabular-nums; }
+.ch-sum-list a { color: var(--color-text); font-weight: 700; text-decoration: underline; text-decoration-color: var(--color-divider); text-underline-offset: 3px; }
+.ch-sum-list span { color: var(--body); line-height: 23px; }
+@media (min-width: 760px) {
+  .ch-sum-list li { grid-template-columns: 3ch minmax(0, 18rem) minmax(0, 1fr); gap: 0 20px; }
+  .ch-sum-list li::before { grid-row: auto; }
+}
