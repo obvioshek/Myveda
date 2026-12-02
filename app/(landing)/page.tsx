@@ -18,6 +18,7 @@ import ThreadPreview from "@/components/landing/ThreadPreview";
 import { COMMUNITY_HREF, COMMUNITY_NOTES, CONTACT_EMAIL, FAQ, ROUTES, SITE_ABOUT, SOCIAL_PROFILES } from "@/content/landing";
 import { buildPracticeBank } from "@/content/learn/practice";
 import { allConnections } from "@/content/learn/connections";
+import { buildFormulaSheet } from "@/content/learn/formulas";
 import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, UNITS, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
 import { TEXTS, TEXTS_PATH } from "@/content/learn/texts";
 import { THEMES, pairView } from "@/content/learn/readings";
@@ -26,7 +27,7 @@ import { ABOUT_LINKS, SITE_MAP } from "@/content/nav";
 // The six steps every concept is taught in, with the names the lessons use.
 const STEPS = [
   { t: "Before you read", l: "Make a guess before the idea is named." },
-  { t: "Core idea", l: "Plain words, with a diagram where one helps." },
+  { t: "Core idea", l: "Plain words, with a diagram or a worked calculation where one helps." },
   { t: "Check yourself", l: "Questions that show what has stuck." },
   { t: "Ancient lens", l: "A cited passage on the same problem." },
   { t: "Reflect & discuss", l: "Apply it to your own work in a line or two." },
@@ -67,6 +68,7 @@ export default function LandingPage() {
   const languages = new Set(TEXTS.flatMap(t => (t.original ? [t.original.lang] : []))).size;
   const questions = buildPracticeBank().questions.length;
   const links = allConnections().length;
+  const worked = buildFormulaSheet().reduce((a, u) => a + u.worked, 0);
   // The four things the site offers, each counted from the content itself.
   const offer = [
     { href: "#chapters", k: "Read", n: fmt(CHAPTERS.length), unit: "chapters", line: `${fmt(concepts)} concepts across ${UNITS.length} units, each one readable in a few minutes.` },
@@ -81,11 +83,11 @@ export default function LandingPage() {
     { href: "/learn/practice", name: "Practice and review", line: "Mixed questions and timed tests across every unit, and the ones you missed, each on the day it is due.", meta: `${fmt(questions)} questions` },
     { href: GLOSSARY_PATH, name: "Glossary", line: "Every term defined in one line. Download the set for Anki or a spreadsheet.", meta: `${fmt(GLOSSARY.length)} terms` },
     { href: "/learn/revision", name: "Revision sheets", line: "Every chapter on a single page: the key points, and the one line worth remembering.", meta: `${fmt(CHAPTERS.length)} sheets` },
-    { href: "/learn/formulas", name: "Formula sheet", line: "Every formula the chapters use, in one place, with worked examples.", meta: "Worked examples" },
+    { href: "/learn/formulas", name: "Formula sheet", line: "Every formula the chapters use, in one place, each linked to the concept that explains it.", meta: `${fmt(worked)} worked examples` },
   ];
   const tabs = UNITS.map(u => ({
     id: u.id, n: u.n, title: u.title, blurb: u.blurb,
-    chapters: u.chapters.map(c => ({ slug: c.slug, href: chapterPath(c.slug), n: deva(c.n), title: c.title, minutes: c.minutes, ids: conceptIds(c) })),
+    chapters: u.chapters.map(c => ({ slug: c.slug, href: chapterPath(c.slug), n: deva(c.n), no: c.n, title: c.title, minutes: c.minutes, ids: conceptIds(c) })),
   }));
   const themes = THEMES.map(t => ({ label: t.label, pairs: t.pairs.map(pairView) }));
   // What search engines read about the site itself: who publishes it, what it is
@@ -169,7 +171,7 @@ export default function LandingPage() {
               <p className="sub">Each of the {fmt(concepts)} concepts is one short lesson in the same six steps, so you always know what comes next.</p>
             </div>
             <div className="chap-cta">
-              <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Browse all {CHAPTERS.length} chapters<Arrow /></Link>
+              <Link href={LEARN_PATH} className="btn btn-secondary btn-lg wide">Browse all {CHAPTERS.length} chapters<Arrow /></Link>
               <p className="tally">Stuck on a term? <Link className="link" href={GLOSSARY_PATH}>The glossary defines {fmt(GLOSSARY.length)} of them</Link>.</p>
               {/* The tabs below skip the unwritten units; say so beside them. */}
               <p className="tally"><Link className="link" href="/learn/map">See how the chapters connect</Link>: {links} links on one map.</p>
@@ -192,9 +194,9 @@ export default function LandingPage() {
               <p className="sub">Testing yourself helps you remember longer than rereading (<a className="link" href={TESTING_STUDY}>Roediger and Karpicke, 2006</a>), and spacing the tests out beats cramming them together (<a className="link" href={SPACING_STUDY}>Cepeda and colleagues, 2006</a>). The tools below do both.</p>
             </div>
             <div className="chap-cta">
-              <Link href="/learn/study" className="btn btn-primary btn-lg wide">See the study tools<Arrow /></Link>
+              <Link href="/learn/study" className="btn btn-secondary btn-lg wide">See the study tools<Arrow /></Link>
               <p className="tally">Miss a question and it comes back the next day, then after 3, 7 and 21 days as you get it right.</p>
-              <p className="tally">No account needed. Your progress stays on this device and works offline.</p>
+              <p className="tally">Your progress stays on this device and works offline.</p>
             </div>
           </div>
           <ul className="tools">
@@ -228,7 +230,6 @@ export default function LandingPage() {
             <div className="talk-head">
               <Eyebrow num="४">Ask</Eyebrow>
               <h2 id="community-h">Ask anything. Every answer shows its working.</h2>
-              <p className="sub">No feed to scroll forever: notifications wait out the night, and each day’s Edition has an end.</p>
             </div>
             <ThreadPreview />
             <div className="talk-notes">
@@ -242,7 +243,7 @@ export default function LandingPage() {
               </ol>
               <div className="talk-cta">
                 <a className="btn btn-primary btn-lg wide" href={COMMUNITY_HREF}>Join the community<Arrow /></a>
-                <span className="talk-fine">Reading never needs an account. To ask and answer, sign in with your email address. There is no password to create.</span>
+                <span className="talk-fine">To ask and answer, sign in with your email address. There is no password to create.</span>
               </div>
             </div>
           </div>
@@ -254,7 +255,7 @@ export default function LandingPage() {
               <Eyebrow num="५">Begin</Eyebrow>
               <h2 id="begin-h">What brought you here? Start there.</h2>
             </div>
-            <p className="sub">Four ways in, one for each reason people come. Every one is open now, with no account.</p>
+            <p className="sub">Four ways in, one for each reason people come.</p>
           </div>
           <ul className="routes">
             {ROUTES.map(r => (

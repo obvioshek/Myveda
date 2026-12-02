@@ -1120,3 +1120,9 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 .faq details[open] summary::after { content: "−"; background: var(--color-text); color: var(--color-bg); }
 .faq summary:hover { color: var(--color-accent-700); }
 .faq details p { max-width: 62ch; padding: 0 48px 22px 0; color: var(--body); font-size: var(--fs-body); line-height: 27px; }
+
+/* Red is kept for actions, the hero's second line, section markers and the one
+   step that sets this site apart (Ancient lens), so those stand out at a glance.
+   Category labels on the home page read in a quiet grey instead. */
+.offer-k, .tool-m, .route-who, .ut-n { color: var(--soft); }
+.ut-tab[aria-selected="true"] .ut-n { color: inherit; }

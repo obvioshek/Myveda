@@ -8,7 +8,7 @@ import { LAST_HREF_KEY, useDevice } from "./device";
 
 export type TabUnit = {
   id: string; n: number; title: string; blurb: string;
-  chapters: { slug: string; href: string; n: string; title: string; minutes: number; ids: string[] }[];
+  chapters: { slug: string; href: string; n: string; no: number; title: string; minutes: number; ids: string[] }[];
 };
 
 // One unit at a time instead of a wall of every chapter. The tab opens on the
@@ -67,7 +67,7 @@ export default function UnitTabs({ units }: { units: TabUnit[] }) {
               <li key={c.slug} className="cell chap-c">
                 <Link href={c.href} prefetch={false}>
                   <span className="chap-n" lang="sa" aria-hidden="true">{c.n}</span>
-                  <span className="chap-body"><span className="chap-t">{c.title}</span><span className="chap-meta">{c.minutes} min<Progress ids={c.ids} compact /></span></span>
+                  <span className="chap-body"><span className="chap-t">{c.title}</span><span className="chap-meta">Chapter {c.no} · {c.minutes} min<Progress ids={c.ids} compact /></span></span>
                   <Arrow />
                 </Link>
               </li>
