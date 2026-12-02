@@ -14,7 +14,9 @@ import TextSize from "@/components/learn/TextSize";
 import Theme from "@/components/learn/Theme";
 import { siteUrl } from "@/lib/site";
 import ThreadPreview from "@/components/landing/ThreadPreview";
-import { COMMUNITY_HREF, COMMUNITY_NOTES, CONTACT_EMAIL, SITE_ABOUT, SOCIAL_PROFILES } from "@/content/landing";
+import { COMMUNITY_HREF, COMMUNITY_NOTES, CONTACT_EMAIL, FAQ, ROUTES, SITE_ABOUT, SOCIAL_PROFILES } from "@/content/landing";
+import { buildPracticeBank } from "@/content/learn/practice";
+import { SCENARIOS } from "@/content/learn/scenarios";
 import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, START_WALK_PATH, UNITS, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
 import { TEXTS, TEXTS_PATH } from "@/content/learn/texts";
 import { THEMES, pairView } from "@/content/learn/readings";
@@ -28,6 +30,7 @@ function Eyebrow({ num, children }: { num: string; children: React.ReactNode }) 
 }
 
 const YEAR = new Date().getFullYear();
+const fmt = (n: number) => n.toLocaleString("en-IN");
 
 export default function LandingPage() {
   const base = siteUrl();
@@ -37,6 +40,25 @@ export default function LandingPage() {
   const pending = pendingUnits();
   const first = CHAPTERS[0];
   const languages = new Set(TEXTS.flatMap(t => (t.original ? [t.original.lang] : []))).size;
+  const questions = buildPracticeBank().questions.length;
+  // The four things the site offers, each counted from the content itself.
+  const offer = [
+    { href: "#chapters", k: "Read", n: fmt(CHAPTERS.length), unit: "chapters", line: `${fmt(concepts)} concepts in ${UNITS.length} units, each read in a few minutes.` },
+    { href: "#practise", k: "Practise", n: fmt(questions), unit: "questions", line: "Timed tests, term cards, and spaced review of what you miss." },
+    { href: "#texts", k: "Compare", n: fmt(passages), unit: "cited passages", line: `From ${TEXTS.length} classical texts and poets, in ${languages} languages.` },
+    { href: "#community", k: "Ask", n: "4", unit: "ways to say how you know", line: "Lived, Told, My view or Documented: every answer in the community says which." },
+  ];
+  // The study tools, each with what it does and one fact about it.
+  const tools = [
+    { href: "/learn/practice", name: "Practice and review", line: "Mixed questions and timed tests across every unit. What you miss returns when it is due for review.", meta: `${fmt(questions)} questions` },
+    { href: "/learn/check", name: "Level check", line: "Shows what to skim and what to read first in each unit.", meta: "10 minutes" },
+    { href: "/learn/revision", name: "Revision sheets", line: "Each chapter on one page: the key points and one line to remember.", meta: `${fmt(CHAPTERS.length)} sheets` },
+    { href: "/learn/formulas", name: "Formula sheet", line: "Every formula the chapters use, with worked examples.", meta: "Worked examples" },
+    { href: GLOSSARY_PATH, name: "Glossary", line: "Every term defined in a line, with Anki and spreadsheet downloads.", meta: `${fmt(GLOSSARY.length)} terms` },
+    { href: "/learn/apply", name: "Workplace situations", line: "Situations from working life: choose the idea that helps most.", meta: `${SCENARIOS.length} situations` },
+    { href: "/learn/plan", name: "Study plan", line: "A week-by-week plan to your target date, ready for your calendar.", meta: "Week by week" },
+    { href: "/learn/quiz", name: "Quiz maker", line: "Choose questions for a class or study group, and share them as one link.", meta: "For teachers" },
+  ];
   const tabs = UNITS.map(u => ({
     id: u.id, n: u.n, title: u.title, blurb: u.blurb,
     chapters: u.chapters.map(c => ({ slug: c.slug, href: chapterPath(c.slug), n: deva(c.n), title: c.title, minutes: c.minutes, ids: conceptIds(c) })),
@@ -64,6 +86,10 @@ export default function LandingPage() {
         isPartOf: { "@id": `${base}/#site` }, about: { "@id": `${base}/#org` }, inLanguage: "en-IN",
         description: "Management concepts in plain words, one idea at a time, beside cited passages from India’s classical texts, from the Arthashastra and the Thirukkural to Kabir and Basavanna, in their own languages.",
       },
+      {
+        "@type": "FAQPage", "@id": `${base}/#faq`, isPartOf: { "@id": `${base}/#page` },
+        mainEntity: FAQ.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      },
     ],
   };
 
@@ -80,7 +106,7 @@ export default function LandingPage() {
         <section className="wrap hero" aria-labelledby="hero-h">
           <h1 id="hero-h"><span>Management is new.</span><span className="red">Its questions are not.</span></h1>
           <div className="split intro">
-            <p className="lede">Management in plain words, one idea at a time, with a cited passage beside it wherever India’s classical texts met the same problem. Then ask about it in a community where every answer says how the writer knows.</p>
+            <p className="lede">Ten units of management, explained one idea at a time in plain words. Practise what you read, compare it with a cited passage wherever India’s classical texts met the same problem, and ask about it in a community where every answer says how the writer knows.</p>
             <div className="hero-actions">
               <div className="btn-row">
                 <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Start reading<Arrow /></Link>
@@ -94,6 +120,21 @@ export default function LandingPage() {
             </div>
           </div>
           <HeroTry href={`${chapterPath("values-learning-and-motivation")}#motivation`} chapter="Values, Learning and Motivation" />
+        </section>
+
+        <section className="wrap offer-sec" aria-labelledby="offer-h">
+          <h2 id="offer-h" className="sr-only">What Veda Verse offers</h2>
+          <ul className="offer">
+            {offer.map(o => (
+              <li key={o.k}>
+                <a href={o.href}>
+                  <span className="offer-k">{o.k}</span>
+                  <span className="offer-n">{o.n}<span className="offer-u">{o.unit}</span></span>
+                  <span className="offer-l">{o.line}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className="wrap sec ruled" id="chapters" aria-labelledby="chapters-h">
@@ -113,10 +154,35 @@ export default function LandingPage() {
           <UnitTabs units={tabs} />
         </section>
 
+        <section className="wrap sec ruled" id="practise" aria-labelledby="practise-h">
+          <div className="split end">
+            <div className="sec-copy">
+              <Eyebrow num="२">Practise</Eyebrow>
+              <h2 id="practise-h">Practise until it holds.</h2>
+              <p className="sub">Reading an idea once is not knowing it. These tools turn every chapter into practice, and bring back what you missed when it is due for review.</p>
+            </div>
+            <div className="chap-cta">
+              <Link href="/learn/study" className="btn btn-primary btn-lg wide">See all study tools<Arrow /></Link>
+              <p className="tally">No account needed. Progress stays on your device, works offline, and moves to another with a backup link.</p>
+            </div>
+          </div>
+          <ul className="tools">
+            {tools.map(t => (
+              <li key={t.href}>
+                <Link href={t.href} prefetch={false}>
+                  <span className="tool-m">{t.meta}</span>
+                  <span className="tool-n">{t.name}</span>
+                  <span className="tool-l">{t.line}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         <section className="wrap sec ruled" id="texts" aria-labelledby="texts-h">
           <div className="split end">
             <div className="sec-copy">
-              <Eyebrow num="२">Read two ways</Eyebrow>
+              <Eyebrow num="३">Read two ways</Eyebrow>
               <h2 id="texts-h">Classical texts, read as arguments, not scripture.</h2>
             </div>
             <p className="sub">Each modern idea sits beside a passage that met the same question in its own time: what the passage adds, and where the two differ. Choose a theme.</p>
@@ -129,7 +195,7 @@ export default function LandingPage() {
         <section className="talk" id="community" aria-labelledby="community-h">
           <div className="wrap talk-in">
             <div className="talk-head">
-              <Eyebrow num="३">Community</Eyebrow>
+              <Eyebrow num="४">Community</Eyebrow>
               <h2 id="community-h">Ask, answer, and say how you know.</h2>
               <p className="sub">No endless scrolling: notifications wait out the night, and each day’s Edition ends.</p>
             </div>
@@ -147,6 +213,45 @@ export default function LandingPage() {
                 <a className="btn btn-primary btn-lg wide" href={COMMUNITY_HREF}>Join the community<Arrow /></a>
                 <span className="talk-fine">Reading never needs an account. Asking and answering do: sign in with your email address, with no password to create.</span>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="wrap sec" id="begin" aria-labelledby="begin-h">
+          <div className="split end">
+            <div className="sec-copy">
+              <Eyebrow num="५">Begin</Eyebrow>
+              <h2 id="begin-h">Start where you are.</h2>
+            </div>
+            <p className="sub">Four ways in, depending on why you came. Every one is open now, with no account.</p>
+          </div>
+          <ul className="routes">
+            {ROUTES.map(r => (
+              <li key={r.href}>
+                <span className="route-who">{r.who}</span>
+                <h3 className="route-t">{r.title}</h3>
+                <p className="route-l">{r.line}</p>
+                <Link href={r.href} prefetch={false} className="btn btn-secondary">{r.cta}<Arrow /></Link>
+              </li>
+            ))}
+          </ul>
+          <p className="ca-walk">Prefer one idea at a time? <Link className="link" href="/learn/weekly">One idea a week</Link><span>Each Monday, on the site, by email or by feed.</span></p>
+        </section>
+
+        <section className="wrap sec ruled" id="faq" aria-labelledby="faq-h">
+          <div className="split">
+            <div className="sec-copy">
+              <span className="eyebrow">Questions</span>
+              <h2 id="faq-h">Before you begin.</h2>
+              <p className="sub">Something not answered here? Write to <a className="link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+            </div>
+            <div className="faq">
+              {FAQ.map(f => (
+                <details key={f.q}>
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
             </div>
           </div>
         </section>

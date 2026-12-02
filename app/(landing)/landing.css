@@ -1061,3 +1061,52 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 @media (max-width: 599px) { .top-in { gap: 12px; } .top-nav .hide-xs { display: none; } }
 @media (max-width: 479px) { .top-in { gap: 8px; } .top-nav { display: none; } .top-join { padding: 0 12px; } }
 @media (max-width: 379px) { .top-in { gap: 6px; } .top-join { padding: 0 9px; } }
+
+/* ---------- What the site offers, under the hero ---------- */
+/* Four counts, each a way into its section below, counted from the content. */
+.offer-sec { padding-bottom: clamp(8px, 2vw, 24px); }
+.offer { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 2px solid var(--color-text); }
+.offer li { border-bottom: 2px solid var(--color-divider); }
+.offer a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 22px 4px 24px; color: var(--color-text); transition: background .2s, box-shadow .2s; }
+.offer a:hover { background: var(--color-surface); box-shadow: inset 0 6px 0 var(--color-accent); color: var(--color-text); }
+.offer-k { font-size: var(--fs-sm); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-700); }
+.offer-n { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: clamp(36px, 4vw, 48px); font-weight: 800; line-height: 1.05; letter-spacing: -.03em; }
+.offer-u { font-size: var(--fs-body); font-weight: 800; letter-spacing: 0; }
+.offer-l { max-width: 32ch; color: var(--body); font-size: var(--fs-body-sm); line-height: 24px; }
+@media (min-width: 560px) { .offer { grid-template-columns: repeat(2, minmax(0, 1fr)); } .offer li:nth-child(odd) a { padding-right: 24px; } .offer li:nth-child(even) { border-left: 2px solid var(--color-divider); } .offer li:nth-child(even) a { padding-left: 24px; } }
+@media (min-width: 1000px) {
+  .offer { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .offer li + li { border-left: 2px solid var(--color-divider); }
+  .offer li a, .offer li:nth-child(odd) a, .offer li:nth-child(even) a { padding: 24px 24px 28px; }
+  .offer li:first-child a { padding-left: 4px; }
+}
+
+/* ---------- Practise: the study tools ---------- */
+.tools { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.tools a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 22px 24px 24px; border: 2px solid var(--color-text); background: var(--color-bg); color: var(--color-text); transition: background .2s, box-shadow .2s, transform .2s; }
+.tools a:hover { background: var(--color-surface); box-shadow: var(--sheet); color: var(--color-text); }
+.tool-m { font-size: var(--fs-xs); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-700); }
+.tool-n { font-size: var(--fs-h5); font-weight: 800; line-height: 1.2; letter-spacing: -.01em; }
+.tool-l { color: var(--body); font-size: var(--fs-body-sm); line-height: 24px; }
+@media (min-width: 560px) { .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .tools { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ---------- Begin: a route for each kind of reader ---------- */
+.routes { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 2px solid var(--color-text); }
+.routes li { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 24px 4px 28px; border-bottom: 2px solid var(--color-divider); }
+.route-who { font-size: var(--fs-sm); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-700); }
+.route-t { font-size: var(--fs-h4); line-height: 1.2; letter-spacing: -.015em; }
+.route-l { flex: 1; color: var(--body); font-size: var(--fs-body-sm); line-height: 24px; }
+.routes .btn { margin-top: 6px; }
+@media (min-width: 560px) { .routes { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; } }
+@media (min-width: 1000px) { .routes { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 0; } .routes li { padding: 24px 24px 28px; } .routes li:first-child { padding-left: 4px; } .routes li + li { border-left: 2px solid var(--color-divider); } }
+
+/* ---------- Questions before you begin ---------- */
+.faq { border-top: 2px solid var(--color-text); }
+.faq details { border-bottom: 2px solid var(--color-divider); }
+.faq summary { position: relative; display: flex; align-items: center; min-height: 64px; padding: 16px 48px 16px 0; font-size: var(--fs-body-lg); font-weight: 800; line-height: 1.35; list-style: none; cursor: pointer; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 50%; width: 28px; height: 28px; margin-top: -14px; display: grid; place-items: center; border: 2px solid var(--color-text); font-size: 18px; font-weight: 600; line-height: 1; }
+.faq details[open] summary::after { content: "−"; background: var(--color-text); color: var(--color-bg); }
+.faq summary:hover { color: var(--color-accent-700); }
+.faq details p { max-width: 62ch; padding: 0 48px 22px 0; color: var(--body); font-size: var(--fs-body); line-height: 27px; }
