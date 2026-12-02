@@ -19,8 +19,8 @@ export default function HeroTry({ href, chapter }: { href: string; chapter: stri
   return (
     <div className={done ? "try done" : "try"}>
       <div className="try-ask">
-        <div className="try-top"><span className="label red">Try one idea</span><span className="tag tag-accent">Motivation</span></div>
-        <p className="try-q" id="try-q">Why do people put in effort?</p>
+        <div className="try-top"><span className="label red">A 20-second question</span><span className="tag tag-accent">Motivation</span></div>
+        <p className="try-q" id="try-q">Why do people really put in effort?</p>
         <div className="try-choices" role="group" aria-labelledby="try-q">
           {CHOICES.map((c, i) => (
             <button key={c} type="button" className={pick === i ? "try-c on" : "try-c"} aria-pressed={pick === i} aria-controls="try-answer" onClick={() => setPick(i)}>
@@ -28,7 +28,7 @@ export default function HeroTry({ href, chapter }: { href: string; chapter: stri
             </button>
           ))}
         </div>
-        <p className="try-hint" aria-live="polite">{done ? "Here is who agrees with you, and who doesn’t." : "Choose the answer closer to what you believe."}</p>
+        <p className="try-hint" aria-live="polite">{done ? "Here is who agrees with you, and who doesn’t." : "Pick the one you believe. One is a 1964 theory; the other is far older."}</p>
       </div>
 
       <div className={done ? "reveal slow open" : "reveal slow"} id="try-answer" inert={!done}>

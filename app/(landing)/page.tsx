@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import SiteHeader from "@/components/landing/SiteHeader";
 import PageTransition from "@/components/landing/PageTransition";
@@ -32,6 +33,17 @@ function Eyebrow({ num, children }: { num: string; children: React.ReactNode }) 
 const YEAR = new Date().getFullYear();
 const fmt = (n: number) => n.toLocaleString("en-IN");
 
+// The home page's own title and summary, for search results and link previews.
+// Kept under about 60 and 160 characters, and counted from the content.
+const TITLE = "Veda Verse: modern management, old arguments, free to learn";
+const SUMMARY = `${fmt(CHAPTERS.length)} short chapters of management, ${fmt(buildPracticeBank().questions.length)} practice questions, and cited passages from India’s classical texts. Free, no account.`;
+export const metadata: Metadata = {
+  title: TITLE,
+  description: SUMMARY,
+  openGraph: { title: TITLE, description: SUMMARY, url: "/", siteName: "Veda Verse", locale: "en_IN", type: "website" },
+  twitter: { card: "summary_large_image", title: TITLE, description: SUMMARY },
+};
+
 export default function LandingPage() {
   const base = siteUrl();
   const concepts = CHAPTERS.reduce((a, c) => a + c.blocks.length, 0);
@@ -43,21 +55,21 @@ export default function LandingPage() {
   const questions = buildPracticeBank().questions.length;
   // The four things the site offers, each counted from the content itself.
   const offer = [
-    { href: "#chapters", k: "Read", n: fmt(CHAPTERS.length), unit: "chapters", line: `${fmt(concepts)} concepts in ${UNITS.length} units, each read in a few minutes.` },
-    { href: "#practise", k: "Practise", n: fmt(questions), unit: "questions", line: "Timed tests, term cards, and spaced review of what you miss." },
-    { href: "#texts", k: "Compare", n: fmt(passages), unit: "cited passages", line: `From ${TEXTS.length} classical texts and poets, in ${languages} languages.` },
-    { href: "#community", k: "Ask", n: "4", unit: "ways to say how you know", line: "Lived, Told, My view or Documented: every answer in the community says which." },
+    { href: "#chapters", k: "Read", n: fmt(CHAPTERS.length), unit: "chapters", line: `${fmt(concepts)} ideas across ${UNITS.length} units, each one readable in a few minutes.` },
+    { href: "#practise", k: "Practise", n: fmt(questions), unit: "questions", line: "Timed tests, term cards, and every question you missed, brought back when it is due." },
+    { href: "#texts", k: "Compare", n: fmt(passages), unit: "cited passages", line: `From ${TEXTS.length} classical texts and poets, quoted in ${languages} original languages.` },
+    { href: "#community", k: "Ask", n: "4", unit: "ways to say how you know", line: "Lived, told, an opinion, or a cited source: no answer here hides what it rests on." },
   ];
   // The study tools, each with what it does and one fact about it.
   const tools = [
-    { href: "/learn/practice", name: "Practice and review", line: "Mixed questions and timed tests across every unit. What you miss returns when it is due for review.", meta: `${fmt(questions)} questions` },
-    { href: "/learn/check", name: "Level check", line: "Shows what to skim and what to read first in each unit.", meta: "10 minutes" },
-    { href: "/learn/revision", name: "Revision sheets", line: "Each chapter on one page: the key points and one line to remember.", meta: `${fmt(CHAPTERS.length)} sheets` },
-    { href: "/learn/formulas", name: "Formula sheet", line: "Every formula the chapters use, with worked examples.", meta: "Worked examples" },
-    { href: GLOSSARY_PATH, name: "Glossary", line: "Every term defined in a line, with Anki and spreadsheet downloads.", meta: `${fmt(GLOSSARY.length)} terms` },
-    { href: "/learn/apply", name: "Workplace situations", line: "Situations from working life: choose the idea that helps most.", meta: `${SCENARIOS.length} situations` },
-    { href: "/learn/plan", name: "Study plan", line: "A week-by-week plan to your target date, ready for your calendar.", meta: "Week by week" },
-    { href: "/learn/quiz", name: "Quiz maker", line: "Choose questions for a class or study group, and share them as one link.", meta: "For teachers" },
+    { href: "/learn/practice", name: "Practice and review", line: "Mixed questions and timed tests across every unit. Miss one, and it comes back until you get it right.", meta: `${fmt(questions)} questions` },
+    { href: "/learn/check", name: "Level check", line: "Find out what you already know, and what to read first in each unit.", meta: "10 minutes" },
+    { href: "/learn/revision", name: "Revision sheets", line: "Every chapter on a single page: the key points, and the one line worth remembering.", meta: `${fmt(CHAPTERS.length)} sheets` },
+    { href: "/learn/formulas", name: "Formula sheet", line: "Every formula the chapters use, in one place, with worked examples.", meta: "Worked examples" },
+    { href: GLOSSARY_PATH, name: "Glossary", line: "Every term defined in one line. Download the set for Anki or a spreadsheet.", meta: `${fmt(GLOSSARY.length)} terms` },
+    { href: "/learn/apply", name: "Workplace situations", line: "Real problems from working life. Pick the idea that helps most, then see why.", meta: `${SCENARIOS.length} situations` },
+    { href: "/learn/plan", name: "Study plan", line: "Give it your date. It plans every week until then, ready for your calendar.", meta: "Week by week" },
+    { href: "/learn/quiz", name: "Quiz maker", line: "Build a quiz for your class or study group, and share it as a single link.", meta: "For teachers" },
   ];
   const tabs = UNITS.map(u => ({
     id: u.id, n: u.n, title: u.title, blurb: u.blurb,
@@ -82,7 +94,7 @@ export default function LandingPage() {
         url: `${base}/`, publisher: { "@id": `${base}/#org` }, inLanguage: "en-IN",
       },
       {
-        "@type": "WebPage", "@id": `${base}/#page`, url: `${base}/`, name: "Veda Verse: learn management beside India’s classical texts",
+        "@type": "WebPage", "@id": `${base}/#page`, url: `${base}/`, name: TITLE,
         isPartOf: { "@id": `${base}/#site` }, about: { "@id": `${base}/#org` }, inLanguage: "en-IN",
         description: "Management concepts in plain words, one idea at a time, beside cited passages from India’s classical texts, from the Arthashastra and the Thirukkural to Kabir and Basavanna, in their own languages.",
       },
@@ -104,17 +116,17 @@ export default function LandingPage() {
         <ContinueBand />
 
         <section className="wrap hero" aria-labelledby="hero-h">
-          <h1 id="hero-h"><span>Management is new.</span><span className="red">Its questions are not.</span></h1>
+          <h1 id="hero-h"><span>Learn management.</span><span className="red">Then test it against the classics.</span></h1>
           <div className="split intro">
-            <p className="lede">Ten units of management, explained one idea at a time in plain words. Practise what you read, compare it with a cited passage wherever India’s classical texts met the same problem, and ask about it in a community where every answer says how the writer knows.</p>
+            <p className="lede">{CHAPTERS.length} short chapters that make management make sense, one idea at a time. Practise until it sticks, see where India’s classical texts agreed or pushed back, and ask people who will tell you exactly how they know.</p>
             <div className="hero-actions">
               <div className="btn-row">
-                <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Start reading<Arrow /></Link>
+                <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Start reading, free<Arrow /></Link>
                 <a href={COMMUNITY_HREF} className="btn btn-secondary btn-lg">Join the community<Arrow /></a>
               </div>
               <ul className="promise" aria-label="What to expect">
-                <li>No fee, no account to read</li>
-                <li>No likes, no follower counts</li>
+                <li>Free, with no account to read</li>
+                <li>No ads, no likes, no follower counts</li>
                 <li>Sign in by email, no password</li>
               </ul>
             </div>
@@ -141,11 +153,11 @@ export default function LandingPage() {
           <div className="split end">
             <div className="sec-copy">
               <Eyebrow num="१">Read</Eyebrow>
-              <h2 id="chapters-h">{CHAPTERS.length} chapters, one idea at a time.</h2>
-              <p className="sub">Each concept takes a few minutes: a question before you read, the core idea in plain words, a quick check, and the Ancient lens wherever a classical text meets it.</p>
+              <h2 id="chapters-h">Big ideas, in pieces small enough to finish.</h2>
+              <p className="sub">Every concept opens with a question, explains the idea in plain words, checks that it landed, and shows where a classical text faced the same problem.</p>
             </div>
             <div className="chap-cta">
-              <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Open all chapters<Arrow /></Link>
+              <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Browse all {CHAPTERS.length} chapters<Arrow /></Link>
               <p className="tally">{concepts} concepts · {passages} cited passages · <Link className="link" href={GLOSSARY_PATH}>{GLOSSARY.length} glossary terms</Link></p>
               {/* The tabs below skip the unwritten units; say so beside them. */}
               {pending && <p className="tally">{pending}.</p>}
@@ -158,12 +170,12 @@ export default function LandingPage() {
           <div className="split end">
             <div className="sec-copy">
               <Eyebrow num="२">Practise</Eyebrow>
-              <h2 id="practise-h">Practise until it holds.</h2>
-              <p className="sub">Reading an idea once is not knowing it. These tools turn every chapter into practice, and bring back what you missed when it is due for review.</p>
+              <h2 id="practise-h">Reading it once isn’t knowing it.</h2>
+              <p className="sub">What you read once fades fast. These tools turn every chapter into practice, and bring back what you missed just when it is due for review.</p>
             </div>
             <div className="chap-cta">
-              <Link href="/learn/study" className="btn btn-primary btn-lg wide">See all study tools<Arrow /></Link>
-              <p className="tally">No account needed. Progress stays on your device, works offline, and moves to another with a backup link.</p>
+              <Link href="/learn/study" className="btn btn-primary btn-lg wide">See the study tools<Arrow /></Link>
+              <p className="tally">No sign-up. Your progress stays on your device, works offline, and moves to a new one with a backup link.</p>
             </div>
           </div>
           <ul className="tools">
@@ -183,21 +195,21 @@ export default function LandingPage() {
           <div className="split end">
             <div className="sec-copy">
               <Eyebrow num="३">Read two ways</Eyebrow>
-              <h2 id="texts-h">Classical texts, read as arguments, not scripture.</h2>
+              <h2 id="texts-h">Old texts. Sharp arguments. Every line cited.</h2>
             </div>
-            <p className="sub">Each modern idea sits beside a passage that met the same question in its own time: what the passage adds, and where the two differ. Choose a theme.</p>
+            <p className="sub">Each modern idea sits beside a passage that faced the same question in its own time. See what the passage adds, and where the two part ways. Read as arguments, not scripture. Pick a theme.</p>
           </div>
           <ClassicsAdd themes={themes} />
-          <p className="ca-walk">New to reading classical texts this way? <Link className="link" href={START_WALK_PATH}>Take the five-step walk</Link><span>About 15 minutes.</span></p>
-          <p className="ca-walk">Quoted so far: {TEXTS.length} texts and poets, in {languages} languages. <Link className="link" href={TEXTS_PATH}>Meet the texts</Link></p>
+          <p className="ca-walk">New to the classics? <Link className="link" href={START_WALK_PATH}>Take the five-step walk</Link><span>About 15 minutes.</span></p>
+          <p className="ca-walk">Quoted so far: {TEXTS.length} texts and poets, in {languages} languages. <Link className="link" href={TEXTS_PATH}>Meet the voices</Link></p>
         </section>
 
         <section className="talk" id="community" aria-labelledby="community-h">
           <div className="wrap talk-in">
             <div className="talk-head">
               <Eyebrow num="४">Community</Eyebrow>
-              <h2 id="community-h">Ask, answer, and say how you know.</h2>
-              <p className="sub">No endless scrolling: notifications wait out the night, and each day’s Edition ends.</p>
+              <h2 id="community-h">Ask anything. Every answer shows its working.</h2>
+              <p className="sub">No feed to scroll forever: notifications wait out the night, and each day’s Edition has an end.</p>
             </div>
             <ThreadPreview />
             <div className="talk-notes">
@@ -211,7 +223,7 @@ export default function LandingPage() {
               </ol>
               <div className="talk-cta">
                 <a className="btn btn-primary btn-lg wide" href={COMMUNITY_HREF}>Join the community<Arrow /></a>
-                <span className="talk-fine">Reading never needs an account. Asking and answering do: sign in with your email address, with no password to create.</span>
+                <span className="talk-fine">Reading never needs an account. To ask and answer, sign in with your email address. There is no password to create.</span>
               </div>
             </div>
           </div>
@@ -221,9 +233,9 @@ export default function LandingPage() {
           <div className="split end">
             <div className="sec-copy">
               <Eyebrow num="५">Begin</Eyebrow>
-              <h2 id="begin-h">Start where you are.</h2>
+              <h2 id="begin-h">Why are you here? Start there.</h2>
             </div>
-            <p className="sub">Four ways in, depending on why you came. Every one is open now, with no account.</p>
+            <p className="sub">Four ways in, one for each reason people come. Every one is open now, with no account.</p>
           </div>
           <ul className="routes">
             {ROUTES.map(r => (
@@ -235,15 +247,15 @@ export default function LandingPage() {
               </li>
             ))}
           </ul>
-          <p className="ca-walk">Prefer one idea at a time? <Link className="link" href="/learn/weekly">One idea a week</Link><span>Each Monday, on the site, by email or by feed.</span></p>
+          <p className="ca-walk">Short on time? <Link className="link" href="/learn/weekly">One idea a week</Link><span>Every Monday, on the site, by email or by feed.</span></p>
         </section>
 
         <section className="wrap sec ruled" id="faq" aria-labelledby="faq-h">
           <div className="split">
             <div className="sec-copy">
               <span className="eyebrow">Questions</span>
-              <h2 id="faq-h">Before you begin.</h2>
-              <p className="sub">Something not answered here? Write to <a className="link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+              <h2 id="faq-h">Fair questions, straight answers.</h2>
+              <p className="sub">Still wondering about something? Write to <a className="link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
             </div>
             <div className="faq">
               {FAQ.map(f => (
@@ -263,7 +275,7 @@ export default function LandingPage() {
               <p className="motto-en">“Let noble thoughts come to us from every side.” <span className="nowrap">Ṛgveda 1.89.1</span></p>
             </div>
             <div className="closing-cta">
-              <h2 id="closing-h">Read one idea. Then ask about it.</h2>
+              <h2 id="closing-h">Start with one idea. See where it takes you.</h2>
               <div className="btn-row">
                 <Link href={chapterPath(first.slug)} className="btn btn-light btn-lg">Start with Chapter 1<Arrow /></Link>
                 <a href={COMMUNITY_HREF} className="btn btn-outline-light btn-lg">Join the community</a>
