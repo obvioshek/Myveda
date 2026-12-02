@@ -46,6 +46,7 @@ What's left is choosing a host, adding the DNS records and filling in the settin
    | `NEXT_PUBLIC_SITE_URL` | `https://myvedaverse.in` |
    | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM` | the SMTP settings of a real mailbox (step 4; a forwarding-only address can't send) |
    | `CRON_SECRET` | any long random string, for example from `openssl rand -hex 32` |
+   | `MARKETING_DIGEST_TO` | optional: the address that gets each Sunday's post drafts (section 8) |
 
    The email settings send the weekly email, its confirmations and problem reports; without them the site still works but sends nothing. `CRON_SECRET` lets the daily cron in `vercel.json` call `/api/weekly`, which sends the weekly email. A second daily cron, `/api/keepalive`, runs one small query so a free Supabase project is never paused for inactivity; it works without the secret and is locked to Vercel once the secret is set. Vercel passes it along on its own. Don't set `DEMO_LOGIN`. On a live site it would let anyone act as any member.
 3. Deploy. Every push to `master` then deploys automatically, and each production deploy brings the database up to date first (see step 1.3). If the database can't be reached, the deploy fails and the previous version stays live.
@@ -109,6 +110,13 @@ Visitor counts are off until you choose a provider (see `lib/analytics.ts`). Bot
 - **Vercel Web Analytics.** No new account: open the project on Vercel, choose **Analytics**, then **Enable**, and set `NEXT_PUBLIC_ANALYTICS=vercel`. Redeploy. On the free Hobby plan it shows referring sites but not `utm_` tags.
 
 Only the public pages are counted; the product behind sign-in isn't. To switch providers later, change the variables and redeploy.
+
+## 8. Weekly post drafts
+
+Every Sunday at 08:00 IST the site drafts the coming week's social posts from its own "One idea a week" and checks them (see `MARKETING.md`). Two things carry them to you, and neither posts anything:
+
+- **Email.** Set `MARKETING_DIGEST_TO` on Vercel to your own address and redeploy. The Sunday cron `/api/marketing-digest` then emails you the drafts, using the email settings and `CRON_SECRET` from section 2.
+- **GitHub.** The **Marketing weekly** workflow puts the same drafts in its run summary and as a download, and checks every page in the sitemap. If a draft or a page has a problem, the run fails and GitHub emails you.
 
 ## Using a different host
 

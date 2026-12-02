@@ -13,7 +13,10 @@
     "contract:emit": "prisma contract emit",
     "db:migrate": "prisma db migrate",
     "db:seed": "tsx prisma/seed-app.ts",
-    "db:seed:topics": "tsx prisma/seed-app.ts --topics-only"
+    "db:seed:topics": "tsx prisma/seed-app.ts --topics-only",
+    "marketing:drafts": "tsx scripts/marketing/drafts.ts",
+    "marketing:check": "tsx scripts/marketing/drafts.ts --week next --check 52",
+    "site:check": "node scripts/marketing/site-check.mjs"
   },
   "dependencies": {
     "@prisma/orm-postgres": "^8.0.0-rc.11",
