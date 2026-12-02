@@ -13,11 +13,7 @@ h4 { margin: 0; }
 .ev-meter { display: inline-flex; flex-wrap: wrap; gap: 3px; }
 .ev-meter i { width: 9px; height: 9px; background: var(--color-text); }
 .ev-meter i.v { background: transparent; box-shadow: inset 0 0 0 2px var(--color-text); }
-.pg { display: inline-flex; align-items: center; gap: 10px; color: var(--body); font-size: var(--fs-ui); font-weight: 600; white-space: nowrap; }
-.pg-bar { position: relative; width: 96px; height: 6px; overflow: hidden; background: color-mix(in srgb, var(--color-text) 14%, transparent); }
-.pg-bar i { position: absolute; inset: 0 auto 0 0; background: var(--color-accent); transition: width .4s var(--ease); }
-.pg.compact { gap: 6px; font-size: var(--fs-xs); }
-.pg.compact .pg-bar { width: 44px; height: 4px; }
+/* The progress meter (.pg) is shared with the home page, so it lives in landing.css. */
 
 /* ---------- Index ---------- */
 .ci-hero { display: flex; flex-direction: column; gap: 20px; padding-top: clamp(36px, 6vw, 72px); padding-bottom: clamp(24px, 3vw, 40px); }

@@ -26,7 +26,7 @@ export default function PrivacyPage() {
         <li><b>Reading offline:</b> pages you open, and every chapter if you press “Save all chapters”, are kept in your browser’s cache so they open without a connection. This happens on your device only, and clearing your browser’s site data removes them.</li>
         <li>We don’t use advertising or tracking cookies.</li>
         {analytics && (
-          <li><b>Counting visits:</b> we count visits to these public pages with {analytics.name}, to learn which pages help and which links bring readers. It records the page, the site or campaign link that led there, and the browser, device type and country. It uses no cookies and keeps no name, email or network address with the counts. Pages behind sign-in are not counted.</li>
+          <li><b>Counting visits:</b> we count visits to these public pages with {analytics.name}, to learn which pages help and which links bring readers. It records the page, the site or campaign link that led there, and the browser, device type and country. It also counts a few named steps, such as opening a concept, marking one done or starting a chapter test, with the chapter they happened in and nothing about you. It uses no cookies and keeps no name, email or network address with the counts. Pages behind sign-in are not counted.</li>
         )}
       </ul>
 

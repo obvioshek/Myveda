@@ -13,6 +13,7 @@ import Listen from "./Listen";
 import MixupHint from "./MixupHint";
 import ReadingTip from "./ReadingTip";
 import ReportProblem from "./ReportProblem";
+import { track, trackOpen } from "@/components/landing/track";
 
 function Part({ children }: { children: React.ReactNode }) {
   return <span className="part"><i className="sq" aria-hidden="true" />{children}</span>;
@@ -90,11 +91,17 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
   const id = `${slug}#${lesson.blockId}`;
   const doneSet = useDone();
   const done = doneSet.has(id);
-  // Marking this concept done: say so, and say when it completes the chapter.
+  // Marking this concept done: say so, and how close the chapter now is to
+  // done, since a goal in sight pulls harder than one far off (the goal-gradient
+  // effect; see docs/design-disciplines.md). The last one says the chapter is done.
   const markDone = () => {
     setDone(id, true);
     const before = [...doneSet].filter(x => x.startsWith(`${slug}#`) && x !== id).length;
-    showToast(before + 1 === total ? `That’s every concept in ${chapter}. Well done.` : `${lesson.name}: marked as done.`);
+    const left = total - (before + 1);
+    track("concept-done", { chapter: slug });
+    if (left <= 0) track("chapter-done", { chapter: slug });
+    showToast(left <= 0 ? `That’s every concept in ${chapter}. Well done.`
+      : `${lesson.name}: done. ${left} more ${left === 1 ? "finishes" : "finish"} the chapter.`);
   };
   const noteKey = `${NOTE_PREFIX}${path}#${lesson.blockId}`;
   const note = useDevice(noteKey);
@@ -109,20 +116,22 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
     const check = () => {
       if (decoded(window.location.hash.slice(1)) !== lesson.blockId) return;
       setOpen(true);
-      openConcept(lesson.name, false, `${path}#${lesson.blockId}`);
+      openConcept(lesson.name, false, `${path}#${lesson.blockId}`, { title: chapter, total });
+      trackOpen(slug, id);
       window.setTimeout(() => document.getElementById(lesson.blockId)?.scrollIntoView({ block: "start" }), 120);
     };
     check();
     window.addEventListener("hashchange", check);
     return () => window.removeEventListener("hashchange", check);
-  }, [lesson.blockId, lesson.name, path]);
+  }, [lesson.blockId, lesson.name, path, chapter, total, slug, id]);
 
   useEffect(() => onAllLessons(setOpen), []);
 
   const toggle = () => {
     if (open) { setOpen(false); return; }
     setOpen(true);
-    openConcept(lesson.name, true, `${path}#${lesson.blockId}`);
+    openConcept(lesson.name, true, `${path}#${lesson.blockId}`, { title: chapter, total });
+    trackOpen(slug, id);
   };
 
   const answered = (i: number, ok: boolean) => {
@@ -248,7 +257,7 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
                     </button>
                   ) : (
-                    <Link className={done ? "btn btn-primary ls-next" : "btn btn-secondary ls-next"} href={`/learn/practice?chapter=${slug}`} prefetch={false}>
+                    <Link className={done ? "btn btn-primary ls-next" : "btn btn-secondary ls-next"} href={`/learn/practice?chapter=${slug}`} prefetch={false} data-track="chapter-test" data-track-chapter={slug}>
                       <span><span className="ls-next-k">Last concept</span> Test yourself on the chapter</span>
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
                     </Link>

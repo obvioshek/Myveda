@@ -1,6 +1,7 @@
 import Script from "next/script";
 import { analyticsProvider } from "@/lib/analytics";
 import { PRIMARY_DOMAIN } from "@/lib/site";
+import TrackClicks from "./TrackClicks";
 
 // Loads the visitor-count script chosen in lib/analytics.ts, on the public
 // pages only (the signed-in product doesn't include this). Renders nothing
@@ -11,6 +12,7 @@ export default function SiteAnalytics() {
 
   if (provider.kind === "umami") {
     return (
+      <>
       <Script
         id="vv-analytics"
         src={provider.scriptUrl}
@@ -21,6 +23,8 @@ export default function SiteAnalytics() {
         data-domains={`${PRIMARY_DOMAIN},www.${PRIMARY_DOMAIN}`}
         data-do-not-track="true"
       />
+      <TrackClicks />
+      </>
     );
   }
 
@@ -31,6 +35,7 @@ export default function SiteAnalytics() {
         {"window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}"}
       </Script>
       <Script id="vv-analytics" src="/_vercel/insights/script.js" strategy="afterInteractive" />
+      <TrackClicks />
     </>
   );
 }

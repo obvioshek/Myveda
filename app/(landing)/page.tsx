@@ -146,13 +146,13 @@ export default function LandingPage() {
         <ContinueBand />
 
         <section className="wrap hero" aria-labelledby="hero-h">
-          <h1 id="hero-h"><span>Learn management.</span>{" "}<span className="red">Then test it against the classics.</span></h1>
+          <h1 id="hero-h"><span>Learn management.</span>{" "}<span className="red">Then test it against the classical texts.</span></h1>
           <div className="split intro">
             <p className="lede">{CHAPTERS.length} short chapters that make management clear, one idea at a time. Practise until it sticks, see where India’s classical texts agreed or pushed back, and ask people who will tell you exactly how they know.</p>
             <div className="hero-actions">
               <div className="btn-row">
-                <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide">Start reading, free<Arrow /></Link>
-                <a href={COMMUNITY_HREF} className="btn btn-secondary btn-lg">Join the community<Arrow /></a>
+                <Link href={LEARN_PATH} className="btn btn-primary btn-lg wide" data-track="home-start-reading" data-track-at="hero">Start reading, free<Arrow /></Link>
+                <a href={COMMUNITY_HREF} className="btn btn-secondary btn-lg" data-track="community-join" data-track-at="hero">Join the community<Arrow /></a>
               </div>
               <ul className="promise" aria-label="What to expect">
                 <li>Free, with no account to read</li>
@@ -184,7 +184,7 @@ export default function LandingPage() {
             <div className="sec-copy">
               <Eyebrow num="१">Read</Eyebrow>
               <h2 id="chapters-h">Big ideas, in pieces small enough to finish.</h2>
-              <p className="sub">Each of the {fmt(concepts)} concepts is one short lesson in the same six steps, so you always know what comes next.</p>
+              <p className="sub">Each of the {fmt(concepts)} concepts takes a few minutes and follows the same six steps, so you always know what comes next.</p>
             </div>
             <div className="chap-cta">
               <Link href={LEARN_PATH} className="btn btn-secondary btn-lg wide">Browse all {CHAPTERS.length} chapters<Arrow /></Link>
@@ -253,7 +253,7 @@ export default function LandingPage() {
           <div className="split end">
             <div className="sec-copy">
               <Eyebrow num="३">Compare</Eyebrow>
-              <h2 id="texts-h">Old texts. Sharp arguments. Every passage cited.</h2>
+              <h2 id="texts-h">Classical texts. Sharp arguments. Every passage cited.</h2>
             </div>
             <p className="sub">Each modern idea sits beside a passage that faced the same question. See what it adds, and where the two part ways. Pick a theme.</p>
           </div>
@@ -279,7 +279,7 @@ export default function LandingPage() {
                 ))}
               </ol>
               <div className="talk-cta">
-                <a className="btn btn-primary btn-lg wide" href={COMMUNITY_HREF}>Join the community<Arrow /></a>
+                <a className="btn btn-primary btn-lg wide" href={COMMUNITY_HREF} data-track="community-join" data-track-at="ask">Join the community<Arrow /></a>
                 <span className="talk-fine">To ask and answer, sign in with your email address. There is no password to create.</span>
               </div>
             </div>
@@ -334,8 +334,8 @@ export default function LandingPage() {
             <div className="closing-cta">
               <h2 id="closing-h">Start with one idea. See where it takes you.</h2>
               <div className="btn-row">
-                <Link href={chapterPath(first.slug)} className="btn btn-light btn-lg">Start with Chapter 1<Arrow /></Link>
-                <a href={COMMUNITY_HREF} className="btn btn-outline-light btn-lg">Join the community</a>
+                <Link href={chapterPath(first.slug)} className="btn btn-light btn-lg" data-track="home-start-reading" data-track-at="closing">Start with Chapter 1<Arrow /></Link>
+                <a href={COMMUNITY_HREF} className="btn btn-outline-light btn-lg" data-track="community-join" data-track-at="closing">Join the community</a>
               </div>
             </div>
           </div>

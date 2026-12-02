@@ -215,10 +215,21 @@ textarea.input { min-height: 96px; padding: 14px 16px; line-height: 25px; resize
 @media (max-width: 479px) { .top-in { gap: 10px; } }
 @media (max-width: 379px) { .top-in { padding-inline: 12px; } .brand { gap: 8px; font-size: var(--fs-body-lg); } .brand .sq { width: 12px; height: 12px; } .srch-btn { padding: 0 9px; } }
 
+/* ---------- Progress meter (components/learn/Progress.tsx) ----------
+   Shared by the home page's unit tabs, the Continue band and every learning
+   page, so it lives here, where all of them load it. */
+.pg { display: inline-flex; align-items: center; gap: 10px; color: var(--body); font-size: var(--fs-ui); font-weight: 600; white-space: nowrap; }
+.pg-bar { position: relative; width: 96px; height: 6px; overflow: hidden; background: color-mix(in srgb, var(--color-text) 14%, transparent); }
+.pg-bar i { position: absolute; inset: 0 auto 0 0; background: var(--color-accent); transition: width .4s var(--ease); }
+.pg.compact { gap: 6px; font-size: var(--fs-xs); }
+.pg.compact .pg-bar { width: 44px; height: 4px; }
+
 /* ---------- Continue band (returning visitors) ---------- */
 .band-continue { background: var(--color-surface); border-bottom: 2px solid var(--color-divider); }
 .band-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-top: 14px; padding-bottom: 14px; font-size: var(--fs-body-sm); }
 .resume { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; font-weight: 700; }
+/* How close the chapter is to done: the same meter as the chapter cards. */
+.band-pg { display: inline-flex; align-items: center; gap: 10px; color: var(--soft); }
 
 /* ---------- Hero ---------- */
 .hero { display: flex; flex-direction: column; gap: 28px; padding-top: clamp(40px, 6vw, 80px); padding-bottom: clamp(56px, 7vw, 96px); }
@@ -694,7 +705,7 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 @media (min-width: 900px) { .ut-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); } .ut-tab + .ut-tab { border-left: 2px solid var(--color-divider); } .ut-tab:nth-child(5n + 1) { border-left: 0; } }
 .ut-tab > * { max-width: 100%; }
 
-/* ---------- Home: what the classics add (theme tabs, then a modern idea beside a passage) ---------- */
+/* ---------- Home: what the classical texts add (theme tabs, then a modern idea beside a passage) ---------- */
 .ca { display: flex; flex-direction: column; gap: 16px; margin-top: 8px; }
 .ca-tabs { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 18px; border-top: 2px solid var(--color-text); }
 .ca-tab { min-height: 40px; padding: 8px 14px; border: 2px solid var(--color-divider); background: transparent; color: var(--body); font: 700 14px/1.2 var(--font); cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }

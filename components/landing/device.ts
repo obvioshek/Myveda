@@ -9,6 +9,10 @@ import { useSyncExternalStore } from "react";
 
 export const LAST_KEY = "vv-last";
 export const LAST_HREF_KEY = "vv-last-href";
+// The chapter that concept belongs to, and how many concepts it has, so
+// "Where you left off" can say how close the chapter is to done.
+export const LAST_CH_KEY = "vv-last-ch";
+export const LAST_OF_KEY = "vv-last-of";
 // The study plan's settings, and a lesson's reflection note ("vv-note:<chapter path>#<block id>").
 export const PLAN_KEY = "vv-plan";
 export const NOTE_PREFIX = "vv-note:";
@@ -54,8 +58,10 @@ export function onToast(handler: (message: string) => void) {
 // only cover the text the reader just opened.
 const TOLD_KEY = "vv-continue-told";
 
-export function openConcept(name: string, announce: boolean, href: string) {
+export function openConcept(name: string, announce: boolean, href: string, chapter?: { title: string; total: number }) {
   writeDevice(LAST_HREF_KEY, href);
+  writeDevice(LAST_CH_KEY, chapter?.title ?? "");
+  writeDevice(LAST_OF_KEY, chapter ? String(chapter.total) : "");
   writeDevice(LAST_KEY, name);
   if (!announce) return;
   try {

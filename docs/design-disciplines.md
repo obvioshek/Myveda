@@ -1,0 +1,204 @@
+# Veda Verse against nine design disciplines
+
+This document audits the learning site (home page, sign-in, member area and chapters) against nine design disciplines. For each it records what the site already does, what changed in this round of work, and what cannot be settled without real readers. It also holds the site's content model, its editorial rules, the funnel the site counts, and protocols for the studies still to run.
+
+Two rules govern it. A claim about the site names the file that makes it true. A claim about research names a source that was checked when this was written; no source is cited from memory.
+
+## Summary
+
+| Discipline | Before this round | This round | Needs real readers |
+| --- | --- | --- | --- |
+| Behavioural design | Defaults and reminders, no progress framing | Goal-gradient progress on the return band and the done message | Whether the framing changes completion |
+| Emotional design | Strong at the visceral and behavioural levels | Mapped below; no change needed | Reflective level: interviews |
+| Interaction design | Covered in the README conventions | Open-inbox step on sign-in | Usability test |
+| Information architecture | One site map, glossary, connections | Chapter, concept and term graph in structured data | Card sort, tree test |
+| Visual psychology | Covered in the README conventions | Progress meter styles fixed on the home page | Five-second test |
+| Content strategy | House vocabulary written down, not enforced | Content model written; retired words checked on every build | Comprehension check |
+| Conversion optimisation | Visitor counts only | Named funnel steps, with placement | A/B tests, once traffic allows |
+| Human-centred design | Accessibility checks | Protocols below | All of it |
+| Design systems | Tokens in two stylesheets, unguarded | Drift check, DTCG token file, atomic inventory | None |
+
+## 1. Behavioural design
+
+**Nudge theory and choice architecture.** A choice architecture is the way options are presented, and it changes what people choose even when the options do not change. Defaults are its strongest tool: Johnson and Goldstein (2003) found organ-donor consent far higher where consent was the default than where it had to be chosen.
+
+What the site already does:
+
+- The default path is the next concept. Each concept ends with one button to the next, and the last ends with the chapter test (`components/learn/LessonCard.tsx`).
+- Returning readers see one action, not a menu: "Continue" (`components/landing/ContinueBand.tsx`).
+- Review is scheduled for the reader, not left to them: questions fall due and the header shows the count (`components/learn/DueBadge.tsx`).
+
+**Behavioural economics: goal gradient.** Effort rises as a goal comes closer. Kivetz, Urminsky and Zheng (2006) showed this with a café loyalty card: customers bought coffee more often the nearer they were to a free one. Nunes and Drèze (2006) found that a card showing progress already made was completed more often than an equivalent card starting from zero (the endowed-progress effect).
+
+Changed in this round:
+
+- The return band now says how near the reader's chapter is to done: "4 of 7 done in Planning, 3 to go", with a bar (`ContinueBand.tsx`). The device remembers the chapter and its size when a concept opens (`components/landing/device.ts`).
+- Marking a concept done now says how many remain: "Forecasting: done. 2 more finish the chapter." The last one says the chapter is complete (`LessonCard.tsx`).
+
+Endowed progress is deliberately not used. It works by counting steps the reader did not take, and the site does not overstate progress.
+
+**Implementation intentions.** A plan that names when and where ("when X happens, I will do Y") makes action more likely than a goal alone (Gollwitzer, 1999). The study planner and its calendar file (`components/learn/Planner.tsx`, `ics.ts`) already turn a goal into dated sessions.
+
+Needs real readers: whether progress framing raises completion. See the A/B plan in section 7.
+
+## 2. Emotional design
+
+Norman (2004) describes three levels at which a design is felt.
+
+| Level | What it is | Where the site meets it |
+| --- | --- | --- |
+| Visceral | The first, pre-conscious impression of look and feel | A restrained palette of one red on warm greys, a serif for reading, Devanagari only where the text is quoted, generous space. Dark theme set before first paint |
+| Behavioural | The pleasure and effectiveness of use | Fast pages, J and K between concepts, progress saved without an account, forms that keep what was typed, actions that can be undone |
+| Reflective | What the product says about its user, on reflection | Every passage cited to its text and verse; a corrections page; a "Cite this" button. The reader is treated as someone who checks sources |
+
+Nothing was changed here. The reflective level, in particular, can only be checked by asking readers (section 8).
+
+## 3. Interaction design
+
+**Affordances and signifiers.** An affordance is what an object allows; a signifier is the visible cue that tells you so. The README's "Looking pressable" convention covers this: buttons look raised and change on press, links in sentences are underlined, and nothing that can be tapped is under 24px.
+
+**Microinteractions.** A microinteraction is a single small task with a trigger, rules, feedback and an end state. The site's are listed under "Feedback" and "Finish" in the README: the loading line, cards that darken when tapped, the done toast, haptics on phones, and timings taken from tokens (`--t-*`, `--ease-*`).
+
+Changed in this round:
+
+- After a sign-in link is sent, the next step is to find it. For the five largest mail services the page now offers "Open Gmail" (or Outlook, Yahoo Mail, iCloud Mail, Proton Mail), opening the inbox in a new tab (`components/SignInForm.tsx`). This removes the step of leaving the site and finding the mail app.
+- The done toast now carries progress, not only confirmation (section 1).
+
+## 4. Information architecture
+
+**Taxonomy.** The site has one hierarchy: Unit → Chapter → Concept. Units carry groups (a chapter's `group` key) so a unit's chapters cluster. Every page is listed once in `content/nav.ts`, in three groups: Learn, Practise, Keep track.
+
+**Ontology.** An ontology states how things relate, not only how they nest. The site already knew that chapters use ideas from other chapters (`content/learn/connections.ts`) and that terms belong to chapters. Changed in this round, those relations are now published as structured data that search engines and other tools can read:
+
+- Each chapter is an `Article` and a `LearningResource` that `teaches` its concepts, is `about` its glossary terms (each a `DefinedTerm` with a stable address), and `isBasedOn` the chapters whose ideas it uses (`app/(landing)/learn/[slug]/page.tsx`).
+- Each glossary term has the same stable address on the glossary page, so the two pages describe one term, not two (`app/(landing)/learn/glossary/page.tsx`).
+
+**Card sorting.** Not done; it needs readers. Protocol in section 8.
+
+## 5. Visual psychology
+
+**Gestalt, figure-ground, visual perception.** The README records how the site applies proximity, similarity, continuity, figure-ground, common fate and Prägnanz, with Hick's, Fitts's and Jakob's laws.
+
+Changed in this round: a defect. The progress meter on the home page's unit tabs had no styles, because its rules lived in the chapters' stylesheet, which the home page does not load. The meter's rules now live in `landing.css`, shared by both, so the meter reads as one figure on both pages.
+
+## 6. Content strategy
+
+### Content model
+
+| Type | Holds | Rules |
+| --- | --- | --- |
+| Unit | Title, short title, blurb, groups, texts used | Stable `id` such as `unit-1` |
+| Chapter | Title, short title, scope, group, blocks, pairings, lens note | `slug` is its address and never changes |
+| Concept (a titled block, with its lesson) | Why line, explanation, check | Six steps in a fixed order; the why line is at most 160 characters, because it is also the search description |
+| Pairing | A modern idea, a classical idea, explanation, quote | `kind` is `documented` (the text says it) or `view` (an interpretation); the page labels which |
+| Passage | Verse, translation, reference | Always cited to text and verse |
+| Term | Term, definition, chapter | Stable `id`; one entry, reused everywhere |
+| Connection | Chapter A uses ideas from chapter B | Generated, not hand-written |
+| Correction | What was wrong, what it now says, date | Public, on the corrections page |
+
+### Editorial governance
+
+- **Vocabulary.** The house words are written down in the README ("Words, seen as groups"). Changed in this round: retired phrases are checked on every build by `scripts/check-design.mjs`, which fails the deploy and says what to write instead. Three retired words had crept into the home page's copy ("the classics", "old texts" and "lesson") and were fixed; the first two are now checked. "Lesson" is still a word in the code, so it is checked by eye.
+- **Claims.** The `documented` and `view` labels keep what a text says apart from what the site argues.
+- **Corrections.** Errors are corrected in public, with a date.
+- **Proposed: a reviewed date.** A chapter could carry the date a subject expert last reviewed it, shown on the page. It is not added, because a date is only honest once a real review has taken place. When one does, add `reviewed?: string` to `ChapterSource` and show it beside the chapter's sources.
+
+## 7. Conversion optimisation
+
+### The funnel the site counts
+
+Changed in this round. With a visitor-count provider set (`lib/analytics.ts`), the site counts named steps. Each carries at most the chapter and the place on the page, nothing about the reader, and the privacy page says so. Steps are defined in `components/landing/track.ts`; links mark themselves with `data-track`.
+
+| Step | Counted when |
+| --- | --- |
+| `home-start-reading` | "Start reading" on the home page (`at`: hero or closing) |
+| `concept-open` | A concept opens, once per concept per visit |
+| `concept-done` | A concept is marked done |
+| `chapter-done` | The last concept of a chapter is marked done |
+| `chapter-test` | A chapter test is started from its chapter |
+| `weekly-signup` | The weekly email sign-up succeeds |
+| `community-join` | Any "Join the community" link (`at`: hero, ask or closing) |
+
+The reading funnel is home-start-reading → concept-open → concept-done → chapter-done → chapter-test. The placement field lets the hero and closing buttons be compared without a test.
+
+Provider notes, checked against each provider's documentation: Umami accepts named events with data on every plan; Vercel's custom events need a Pro or Enterprise plan.
+
+### Friction reduction
+
+Each step a reader must take to reach value is a place they can stop. Already removed: an account is not needed to read, practise or keep progress. Removed in this round: finding the sign-in email (section 3).
+
+### A/B testing plan
+
+Not run; it needs traffic. The first candidate is the progress framing in section 1 against a plain "Done" message, measured by `chapter-done` per reader who opens a chapter's first concept.
+
+Sample size for a two-sided test at α = 0.05 and 80% power, by the standard two-proportion formula:
+
+| Baseline completion | Effect to detect | Readers per arm |
+| --- | --- | --- |
+| 10% | to 12% | 3,841 |
+| 10% | to 13% | 1,774 |
+| 30% | to 33% | 3,763 |
+
+Rules, following Kohavi, Tang and Xu (2020): fix the sample size before starting, run whole weeks, do not stop early because a result looks significant, check that the two arms received the expected share of readers before reading the result, and name one primary metric in advance. Until a single test can reach these numbers in about four weeks, use the funnel counts and the usability test instead.
+
+## 8. Human-centred design
+
+Nothing in this section has been done. Each needs real readers, and none can be claimed from code.
+
+### Usability test (five readers)
+
+Nielsen and Landauer (1993) modelled how many usability problems each extra tester finds; on that model, five testers find most problems that are common, and several small rounds find more than one large one.
+
+- **Who:** five readers new to the site, at least two on phones.
+- **How:** moderated, 30 minutes, thinking aloud; the moderator does not help.
+- **Tasks:**
+  1. From the home page, find what the site teaches and start reading.
+  2. Finish one concept and mark it done.
+  3. Find what the glossary says about a term from that concept.
+  4. Come back later and continue where you left off.
+  5. Sign in to the community.
+  6. Find the passage a concept quotes and copy its citation.
+- **Measure:** completion, time, errors, and one sentence on how it felt (the reflective level).
+- **Report:** each problem with how many readers met it and how badly.
+
+### Card sort and tree test
+
+- **Open card sort** (15 readers): cards are the site's 20 or so pages and tools; readers group and name them. Compare their groups with the three in `content/nav.ts`.
+- **Tree test** (30 readers): the menu as a plain tree, with eight "where would you find…" tasks. Record success and the first click. A first-click rate under two thirds on a task marks a label to change.
+
+### Design thinking
+
+The order is: understand (interviews and the usability test), define (the problems, ranked), make (the smallest change), test (again with five readers). This round covered only the making; the rest needs readers.
+
+## 9. Design systems
+
+**Design tokens.** The site's colours, sizes, timings and type sizes are tokens in two stylesheets: `app/(landing)/landing.css` for learning and `app/(app)/product.css` for the community. Changed in this round:
+
+- `scripts/check-design.mjs` runs on every deploy and fails if a token both sheets declare has a different value in either theme.
+- `design/tokens.json` holds the tokens in the W3C Design Tokens Community Group format (Format Module 2025.10, its first stable version). Run `npm run tokens` after changing the CSS; the deploy fails if the file is out of date.
+
+**Atomic design.** Frost's model has atoms, molecules, organisms, templates and pages. The site's components sort as follows.
+
+| Level | Components |
+| --- | --- |
+| Atoms | Tokens, `Arrow`, `Brand`, `Icon`, `DueBadge`, `.pg` meter |
+| Molecules | `Progress`, `PassageQuote`, `CiteThis`, `SharePassage`, `Listen`, `TextSize`, `Theme`, `Toast`, `WeeklySignup`, `SignInForm`, `FeedPost` |
+| Organisms | `SiteHeader`, `ContinueBand`, `UnitTabs`, `LessonCard`, `ChapterStart`, `Pairings`, `Practice`, `Planner`, `SiteSearch`, `MapExplorer`, `Composer` |
+| Templates | `PageShell`, the landing layout, the community `Shell` |
+| Pages | `app/(landing)/…`, `app/(app)/…` |
+
+**Component library.** The components live in `components/landing`, `components/learn` and `components/app`. They are not published separately; with one product, a separate package would add work without a second user.
+
+## Sources
+
+- Frost, B. *Atomic Design*, chapter 2, "Atomic design methodology". atomicdesign.bradfrost.com
+- Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. *American Psychologist*.
+- Johnson, E. J., and Goldstein, D. (2003). Do defaults save lives? *Science*.
+- Kivetz, R., Urminsky, O., and Zheng, Y. (2006). The goal-gradient hypothesis resurrected. *Journal of Marketing Research*.
+- Kohavi, R., Tang, D., and Xu, Y. (2020). *Trustworthy Online Controlled Experiments*. Cambridge University Press.
+- Nielsen, J., and Landauer, T. K. (1993). A mathematical model of the finding of usability problems. *Proceedings of INTERCHI '93*. doi:10.1145/169059.169166
+- Norman, D. A. (2004). *Emotional Design: Why We Love (or Hate) Everyday Things*. Basic Books.
+- Nunes, J. C., and Drèze, X. (2006). The endowed progress effect. *Journal of Consumer Research*, 32(4), 504–512.
+- Umami documentation, "Tracker functions". docs.umami.is/docs/tracker-functions
+- Vercel documentation, "Custom events". vercel.com/docs/analytics/custom-events
+- W3C Design Tokens Community Group (2025). Design Tokens Format Module 2025.10. w3.org/community/reports/design-tokens/CG-FINAL-format-20251028/

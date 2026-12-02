@@ -18,7 +18,7 @@ export default function ChapterStart({ slug, items, fallback }: {
   if (!items.length) return <a className="btn btn-primary" href={fallback.href}>{fallback.label}<Arrow /></a>;
   const left = items.filter(it => !done.has(`${slug}#${it.id}`));
   if (!left.length) {
-    return <Link className="btn btn-primary" href={`/learn/practice?chapter=${slug}`} prefetch={false}>All done: test yourself on the chapter<Arrow /></Link>;
+    return <Link className="btn btn-primary" href={`/learn/practice?chapter=${slug}`} prefetch={false} data-track="chapter-test" data-track-chapter={slug}>All done: test yourself on the chapter<Arrow /></Link>;
   }
   const started = left.length < items.length;
   return (

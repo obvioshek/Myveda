@@ -2,8 +2,21 @@
 
 import { useActionState, useEffect, useRef, useState } from 'react';
 import { signInWithEmail, type SignInState } from '../actions/auth';
-import Arrow from './landing/Arrow';
+import Arrow, { NewTab } from './landing/Arrow';
 import Icon from './app/Icon';
+
+// The web inbox of the commonest free mail services, found from the address,
+// so the step after "Check your email" is one press instead of a search for
+// the right tab or app. Other addresses get no button: guessing a company's
+// mail would send the reader somewhere wrong.
+const INBOXES: [RegExp, string, string][] = [
+  [/@(gmail|googlemail)\.com$/i, 'Gmail', 'https://mail.google.com/mail/u/0/#inbox'],
+  [/@(outlook|hotmail|live|msn)\.[a-z.]+$/i, 'Outlook', 'https://outlook.live.com/mail/0/inbox'],
+  [/@(yahoo|ymail|rocketmail)\.[a-z.]+$/i, 'Yahoo Mail', 'https://mail.yahoo.com/'],
+  [/@(icloud|me|mac)\.com$/i, 'iCloud Mail', 'https://www.icloud.com/mail'],
+  [/@(proton\.me|protonmail\.com|pm\.me)$/i, 'Proton Mail', 'https://mail.proton.me/'],
+];
+const inboxFor = (email: string) => INBOXES.find(([re]) => re.test(email.trim()));
 
 const initialState: SignInState = { status: 'idle', email: '', error: '', sentAt: 0 };
 
@@ -48,6 +61,7 @@ export default function SignInForm({ notice }: { notice?: string }) {
   }, [state]);
 
   if (sent) {
+    const inbox = inboxFor(state.email);
     return (
       <div className="si-step" aria-live="polite">
         <span className="si-icon" aria-hidden="true"><Icon name="mail" size={22} /></span>
@@ -60,6 +74,11 @@ export default function SignInForm({ notice }: { notice?: string }) {
           <li>If it has not arrived within a few minutes, look in your spam or promotions folder.</li>
         </ul>
         <div className="si-actions">
+          {inbox && (
+            <a className="btn btn-primary si-wide" href={inbox[2]} target="_blank" rel="noopener noreferrer">
+              <span>Open {inbox[1]}</span><NewTab />
+            </a>
+          )}
           <form action={formAction}>
             <input type="hidden" name="email" value={state.email} />
             <button className="btn btn-secondary si-wide" type="submit" disabled={pending || wait > 0}>
