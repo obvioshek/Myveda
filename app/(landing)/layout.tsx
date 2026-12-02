@@ -8,6 +8,7 @@ import { TEXT_SIZE_SCRIPT } from "@/components/learn/TextSize";
 import { THEME_SCRIPT } from "@/components/learn/Theme";
 import NavProgress from "@/components/landing/NavProgress";
 import Haptics from "@/components/landing/Haptics";
+import SiteAnalytics from "@/components/landing/SiteAnalytics";
 
 // Titles stay under about 60 characters and the description under about 160,
 // which is what search results show before cutting them off.
@@ -74,6 +75,7 @@ export default function LandingLayout({ children }: { children: React.ReactNode 
         <Haptics />
         {children}
         <OfflineSupport />
+        <SiteAnalytics />
       </body>
     </html>
   );

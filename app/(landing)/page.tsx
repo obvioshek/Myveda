@@ -14,7 +14,7 @@ import TextSize from "@/components/learn/TextSize";
 import Theme from "@/components/learn/Theme";
 import { siteUrl } from "@/lib/site";
 import ThreadPreview from "@/components/landing/ThreadPreview";
-import { COMMUNITY_HREF, COMMUNITY_NOTES, CONTACT_EMAIL, SITE_ABOUT } from "@/content/landing";
+import { COMMUNITY_HREF, COMMUNITY_NOTES, CONTACT_EMAIL, SITE_ABOUT, SOCIAL_PROFILES } from "@/content/landing";
 import { CHAPTERS, GLOSSARY, GLOSSARY_PATH, LEARN_PATH, START_WALK_PATH, UNITS, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
 import { TEXTS, TEXTS_PATH } from "@/content/learn/texts";
 import { THEMES, pairView } from "@/content/learn/readings";
@@ -52,7 +52,8 @@ export default function LandingPage() {
         "@type": "Organization", "@id": `${base}/#org`, name: "Veda Verse", alternateName: ["My Veda Verse", "myvedaverse.in"],
         url: `${base}/`, email: CONTACT_EMAIL, logo: { "@type": "ImageObject", url: `${base}/logo.png`, width: 512, height: 512 },
         description: "An independent team in India explaining management concepts beside India’s classical texts.",
-        areaServed: "IN", knowsLanguage: ["en"],
+        areaServed: "IN", knowsLanguage: ["en", "hi"],
+        ...(SOCIAL_PROFILES.length ? { sameAs: [...SOCIAL_PROFILES] } : {}),
       },
       {
         "@type": "WebSite", "@id": `${base}/#site`, name: "Veda Verse", alternateName: ["My Veda Verse", "myvedaverse.in"],

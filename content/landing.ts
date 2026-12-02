@@ -9,6 +9,14 @@ export const CONTACT_EMAIL = "admin@myvedaverse.in";
 // PageShell's), so the site describes itself the same way everywhere.
 export const SITE_ABOUT = "Management concepts in plain words, read beside India’s classical texts wherever they meet. Made by an independent team in India.";
 
+// The site's own profiles on other platforms, listed in the home page's
+// structured data ("sameAs") so search engines and AI tools can tell they
+// belong to this site and not to another business with a similar name. Add
+// each full profile address here once the account exists, for example
+// "https://www.linkedin.com/company/myvedaverse". Leave out any profile that
+// doesn't exist yet: an address that leads nowhere does more harm than none.
+export const SOCIAL_PROFILES: readonly string[] = [];
+
 // The community lives in the app. Signed-in members land on their home;
 // anyone else is sent to sign in first.
 export const COMMUNITY_HREF = "/home";
