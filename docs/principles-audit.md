@@ -68,7 +68,7 @@ The crawl and test scripts are kept with the project files under
 | 29 | Signifiers | Interaction design | fixed |
 | 30 | Taxonomy | Information architecture | fixed |
 | 31 | Ontology | Information architecture | fixed |
-| 32 | Gestalt grouping | Visual psychology | todo |
+| 32 | Gestalt grouping | Visual psychology | fixed |
 | 33 | Figure and ground | Visual psychology | todo |
 | 34 | Visual perception (contrast, size, legibility) | Visual psychology | todo |
 | 35 | Content modelling | Content strategy | todo |
@@ -1919,5 +1919,33 @@ context; it is listed for the content governance principle (36).
 - "Affect" (Unit 2, chapter 8) has no term: the word is also a verb in that chapter, so it would link wrongly.
 - 12 of the new terms do not link, because each is named only in its own concept's heading, which the linker leaves alone. They still appear in the glossary and in the chapter's structured data.
 - Never-linked terms: 354 of 1,526, carried to P36.
+
+**Status.** Fixed.
+
+## 32. Gestalt grouping (Visual psychology)
+
+**Definition.** Readers group what sits close together, and what shares a boundary, as one thing. Source: Aurora Harley, Nielsen Norman Group, "Proximity Principle in Visual Design" (2 Aug 2020) and "The Principle of Common Region" (12 Jul 2020), both read in full. The similarity article could not be read (the site refused the request), so similarity is judged here from the two articles' own examples only.
+
+**Tests.**
+1. A heading sits nearer its own section than the section before it: the space above is larger than the space below. A kicker or meta line above a heading is part of the heading and is excluded; so is any break already drawn by a rule or border.
+2. A form label sits nearer its own field than that field sits to the next label in the same form.
+3. Controls of different kinds (actions that start work, links that look something up) form separate groups, and a group does not break into a stray item at any width.
+
+**Sweep.** Every static page at 1280 and 390 pixels wide, all 119 chapters and all 21 text pages at 390 (the narrow width is where the NN/g article says groupings break), with a probe that measures the inked space above and below every heading and between every label and field, plus screenshots of each flag.
+
+**Gaps.**
+- On every text page at phone width, "The N passages the chapters quote" sat 35 pixels below the reading list and 38 above its own first passage, so it read as part of neither.
+- On the chapter index at desktop width, each unit's four links wrapped into a row of three and an orphan "Glossary" on a line of its own, offset from the others by its padding: two action buttons and two reference links shown as one group, then broken.
+
+**Fixes.**
+- Text pages: the reading section now ends with 56 to 72 pixels before the next section, so the passages heading clearly opens what follows.
+- Chapter index: each unit now has two groups. The buttons (Revision sheets, Practice questions) send the reader to work; a separate row of text links (Formula sheet, Glossary) holds the references, aligned with the buttons' left edge.
+
+**Passed.**
+- All form labels on the site sit 6 to 8 pixels from their field and at least twice that from the next label (the calculator fields, the reflection notes, the forms on sign-in, the early list and the weekly email). The four flags on chapter pages were the probe's error: it compared labels in different lessons that share a position on the page.
+- Every other heading has more space above than below. The two flags on the revision sheets were the probe's error: those sections are drawn only when scrolled to, so their measured size was a placeholder; on screen each chapter heading has 37 pixels above and 19 below.
+- Common region: concept cards, revision cards, the term card and the footer each draw one boundary round one group, and none puts unrelated items in one box.
+
+**Left.** Nothing for this principle.
 
 **Status.** Fixed.

@@ -68,6 +68,7 @@ h4 { margin: 0; }
 .ci-unit-t h2 { margin: 0; }
 .ci-unit-side { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .ci-stats { color: var(--soft); font-size: var(--fs-ui); font-weight: 600; }
+.ci-unit-refs { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0; color: var(--color-accent-700); font-size: var(--fs-ui); }
 /* Each unit's chapters fold away, so the page opens short (OpenOnHash unfolds a linked unit). */
 .ci-unit-list { display: flex; flex-direction: column; gap: 28px; }
 .ci-unit-list > summary { align-self: flex-start; padding: 10px 16px; border: 2px solid var(--color-text); color: var(--color-text); font-size: var(--fs-ui); font-weight: 800; cursor: pointer; list-style: none; }
@@ -863,7 +864,9 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
   .tx-n { grid-column: 4; text-align: right; }
 }
 .tx-hero h1 span.tx-h-og { margin-top: 10px; font-size: clamp(30px, 4vw, 52px); font-weight: 400; letter-spacing: 0; line-height: 1.3; }
-.tx-body { padding-bottom: clamp(32px, 5vw, 56px); }
+/* More space before a new section than inside one (principle 32): on a phone the
+   passages heading sat as near the reading list above as the passages below. */
+.tx-body { padding-bottom: clamp(56px, 6vw, 72px); }
 .tx-main { display: flex; flex-direction: column; gap: 22px; max-width: 880px; }
 .tx-facts { display: grid; grid-template-columns: minmax(0, 1fr); margin: 0; border-top: 2px solid var(--color-text); }
 .tx-facts > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px 20px; padding: 12px 0; border-bottom: 2px solid var(--color-divider); }

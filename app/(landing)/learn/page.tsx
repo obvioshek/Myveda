@@ -156,9 +156,13 @@ export default function LearnIndex() {
                 <div className="btn-row">
                   <Link className="btn btn-secondary" href={`${REVISION_PATH}#${u.id}`}>Revision sheets</Link>
                   <Link className="btn btn-secondary" href={`${PRACTICE_PATH}?unit=${u.id}`} prefetch={false}>Practice questions</Link>
-                  {WITH_FORMULAS.has(u.id) && <Link className="btn btn-ghost" href={`${FORMULAS_PATH}#${u.id}`} prefetch={false}>Formula sheet</Link>}
-                  <Link className="btn btn-ghost" href={GLOSSARY_PATH}>Glossary</Link>
                 </div>
+                {/* Two kinds of action, two groups (principle 32): the buttons send
+                    the reader to work, the links below are references to look up. */}
+                <p className="ci-unit-refs">
+                  {WITH_FORMULAS.has(u.id) && <Link className="link" href={`${FORMULAS_PATH}#${u.id}`} prefetch={false}>Formula sheet</Link>}
+                  <Link className="link" href={GLOSSARY_PATH}>Glossary</Link>
+                </p>
               </div>
             </div>
 
