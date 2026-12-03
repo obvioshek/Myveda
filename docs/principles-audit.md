@@ -64,7 +64,7 @@ The crawl and test scripts are kept with the project files under
 | 25 | Behavioural economics | Behavioural design | fixed |
 | 26 | Norman's three levels | Emotional design | fixed |
 | 27 | Microinteractions | Interaction design | fixed |
-| 28 | Affordances | Interaction design | todo |
+| 28 | Affordances | Interaction design | fixed |
 | 29 | Signifiers | Interaction design | todo |
 | 30 | Taxonomy | Information architecture | todo |
 | 31 | Ontology | Information architecture | todo |
@@ -1642,5 +1642,66 @@ to a server action.
 **Left.** The sign-in page renders without its form in this build (no
 database here), so its pending state was checked in the code, not in a
 browser.
+
+**Status.** fixed.
+
+## 28. Affordances (Interaction design)
+
+**Definition.** The term is Gibson's (*The Senses Considered as Perceptual
+Systems*, 1966; developed in *The Ecological Approach to Visual Perception*,
+1979): what the environment offers an actor. Norman brought it to design in
+*The Design of Everyday Things* (1988; revised and expanded edition 2013,
+Basic Books per Wikipedia's reference list, which also names MIT Press in
+another reference). In design use, what counts is the perceived affordance:
+the actions a person can readily see are possible. Read: the Wikipedia
+article "Affordance" and Norman's preface to the revised edition on jnd.org,
+not the books. The preface notes that affordances confuse more than they help
+on screens, which is why principle 29 (signifiers) follows.
+
+**Tests.**
+- Links in running text (inside a paragraph, list item, table cell or
+  quotation, with other text around them) that are neither underlined nor
+  otherwise set apart, so that colour or nothing at all marks them.
+- Links, buttons and summaries whose cursor is not a pointer.
+- False affordances: elements with a pointer cursor that do nothing,
+  underlined text that is not a link, and button-styled elements that are not
+  controls.
+- Text fields and menus with no visible edge, and disabled buttons that look
+  the same as working ones.
+- Phone-width screenshots of every list flagged, read at rest (no hover).
+
+**Sweep.** 178 pages: every chapter, every text, the static pages and the
+Hindi pages.
+
+**Gaps.**
+1. Four lists of whole-row links showed their titles in body text colour,
+   with nothing at rest to say a row could be tapped: the colour appeared
+   only on hover, which a phone does not have. They were the "Uses ideas
+   from" and "Used by" lists on every chapter (362 links over 118 pages), the
+   earlier weeks on the weekly page, the timeline of texts, and the weeks of a
+   study plan.
+
+**Fixes.**
+1. In those four lists the linked title now takes the site's link colour at
+   rest, and gains an underline on hover. The row highlight on hover stays.
+
+**Passed.**
+- No false affordances: no pointer cursor on anything inert, no underlined
+  text that is not a link, no button-styled element that is not a control.
+- Every link, button and summary shows a pointer, except the glossary terms
+  in chapter text (119), which show the help cursor and a dotted underline:
+  pressing one opens a definition card, so the cursor matches the action.
+- "Read it in its chapter" and the other "more" links are in the link colour,
+  bold, with an arrow; the Hindi glossary's chapter links are in the link
+  colour and bold.
+- Every text field and menu sits in a bordered box (2 px), and menus keep the
+  browser's own arrow.
+- No disabled button looks like a working one.
+- Axe on the weekly page, a chapter, the texts page and the plan page at
+  1280 px light and dark and at 390 px: no violations, so the new link colour
+  meets contrast in both themes.
+
+**Left.** None for this principle. The glossary terms open a card but do not
+tell assistive technology so; that is a signifier and goes to principle 29.
 
 **Status.** fixed.
