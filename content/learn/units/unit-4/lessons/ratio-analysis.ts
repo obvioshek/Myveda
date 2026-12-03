@@ -45,7 +45,7 @@ const lessons: Lesson[] = [
     check: [
       ask("The debtors turnover ratio uses credit sales and debtors. It is a…", "Composite ratio", ["Income statement ratio", "Balance sheet ratio", "Solvency ratio"], "Credit sales come from the statement of profit and loss and debtors from the balance sheet, so it mixes the two."),
       ask("Firm A earns ₹50,000 on sales of ₹5,00,000. Its net profit ratio is…", "10%", ["1%", "50%", "₹50,000"], "₹50,000 ÷ ₹5,00,000 × 100 = 10%."),
-      ask("Which is a limitation of ratio analysis?", "It leaves out qualitative factors such as management quality", ["It cannot be computed", "It uses only non-money figures", "It always agrees with the cash flow"], "Ratios are built from money figures, so qualitative factors do not appear."),
+      ask("Which is a limitation of ratio analysis?", "It ignores qualitative factors such as management", ["It cannot be computed from published accounts", "It uses only non-money figures from reports", "It always agrees with the cash flow statement"], "Ratios are built from money figures, so qualitative factors do not appear."),
     ],
     lens: [],
     reflect: "If a firm’s ratios all improved this year, what would you ask to make sure the improvement is real?",
@@ -73,9 +73,9 @@ const lessons: Lesson[] = [
     lead: "The current ratio is current assets ÷ current liabilities, the quick ratio leaves out inventory, and the cash ratio uses cash alone. For Kaveri they are 2.25, 1.25 and 0.5.",
     check: [
       ask("Kaveri has current assets of ₹18,00,000, inventory of ₹8,00,000 and current liabilities of ₹8,00,000. Its quick ratio is…", "1.25 : 1", ["2.25 : 1", "0.5 : 1", "1 : 1"], "(₹18,00,000 − ₹8,00,000) ÷ ₹8,00,000 = 1.25. The 2.25 figure is the current ratio, which keeps the inventory in."),
-      ask("Why does the quick ratio leave out inventory?", "Stock can take months to become cash and may sell below cost", ["Stock is not an asset", "Stock is always worthless", "Inventory is a long-term item"], "Stock is a current asset, but it is the slowest to turn into cash. The quick ratio counts only what can be paid out soon."),
+      ask("Why does the quick ratio leave out inventory?", "Stock may take months to sell, and may sell below cost", ["Stock is not an asset in the balance sheet", "Stock is always worthless to a lender", "Inventory is a long-term item, not current"], "Stock is a current asset, but it is the slowest to turn into cash. The quick ratio counts only what can be paid out soon."),
       ask("A firm has current assets of ₹6,00,000, of which ₹3,60,000 is stock, and current liabilities of ₹3,00,000. Its quick ratio is…", "0.8 : 1", ["2 : 1", "1.2 : 1", "0.5 : 1"], "(₹6,00,000 − ₹3,60,000) ÷ ₹3,00,000 = 0.8. The current ratio, 2 : 1, looks fine, and the quick ratio shows it leans on selling stock."),
-      ask("Closing stock is ₹8,00,000 and working capital ₹10,00,000. The stock-working capital ratio is…", "0.8 (80%)", ["1.25", "0.2", "8"], "₹8,00,000 ÷ ₹10,00,000 = 0.8. Four-fifths of the working capital rests on stock."),
+      ask("Closing stock is ₹8,00,000 and working capital ₹10,00,000. The stock-working capital ratio is…", "0.8 (80%)", ["1.25 (125%)", "0.2 (20%)", "8 (800%)"], "₹8,00,000 ÷ ₹10,00,000 = 0.8. Four-fifths of the working capital rests on stock."),
     ],
     lens: [
       { pairing: 0, adds: "What matters is not the size of income but whether it covers what goes out.", differs: "The couplet compares flows of income and spending. Liquidity ratios compare current assets with current liabilities at one date, so the link is a reading." },
@@ -105,7 +105,7 @@ const lessons: Lesson[] = [
     lead: "Gross and net profit ratios divide by sales, return on assets by total assets and return on equity by shareholders’ funds. For Kaveri they are 30%, 8.4%, 10.5% and 17.5%.",
     check: [
       ask("Kaveri’s net profit is ₹4,20,000 and shareholders’ equity is ₹24,00,000. Its return on equity is…", "17.5%", ["10.5%", "8.4%", "30%"], "₹4,20,000 ÷ ₹24,00,000 × 100 = 17.5%. The 10.5% figure divides by total assets of ₹40,00,000 instead."),
-      ask("Why is Kaveri’s return on equity higher than its return on assets?", "Part of the assets are paid for with debt, so equity is the smaller base", ["Equity earns more than assets", "Tax is lower on equity", "Sales are counted twice"], "The same profit is divided by ₹24,00,000 of equity rather than ₹40,00,000 of assets. Borrowing therefore raises ROE, and the risk."),
+      ask("Why is Kaveri’s return on equity higher than its return on assets?", "Debt pays for part of the assets, so equity is a smaller base", ["Equity always earns more than the assets do", "Tax is charged at a lower rate on equity", "Sales are counted twice in the equity figure"], "The same profit is divided by ₹24,00,000 of equity rather than ₹40,00,000 of assets. Borrowing therefore raises ROE, and the risk."),
       ask("Kaveri’s net profit is ₹4,20,000 and it has 1,00,000 shares priced at ₹63. Its P/E ratio is…", "15", ["0.067", "4.2", "63"], "Earnings per share are ₹4.20, and ₹63 ÷ ₹4.20 = 15. The ₹4.20 itself is the EPS, not the ratio."),
     ],
     lens: [],
@@ -134,7 +134,7 @@ const lessons: Lesson[] = [
     lead: "Operating ratio = (cost of goods + operating expenses) ÷ sales; operating profit ratio is its complement. ROCE = EBIT ÷ capital employed. EPS is profit after preference dividend ÷ equity shares.",
     check: [
       ask("Cost of goods sold ₹35,00,000, operating expenses ₹8,00,000 and sales ₹50,00,000. The operating ratio is…", "86%", ["70%", "14%", "16%"], "(₹35,00,000 + ₹8,00,000) ÷ ₹50,00,000 = 86%. The 14% is the operating profit ratio."),
-      ask("EBIT is ₹7,00,000, equity ₹24,00,000 and long-term debt ₹8,00,000. ROCE is…", "About 21.9%", ["29.2%", "17.5%", "8.4%"], "Capital employed is ₹32,00,000, and ₹7,00,000 ÷ ₹32,00,000 = 21.9%. Dividing by equity alone gives 29.2%."),
+      ask("EBIT is ₹7,00,000, equity ₹24,00,000 and long-term debt ₹8,00,000. ROCE is…", "21.9%", ["29.2%", "17.5%", "8.4%"], "Capital employed is ₹32,00,000, and ₹7,00,000 ÷ ₹32,00,000 = 21.9%. Dividing by equity alone gives 29.2%."),
       ask("Profit is ₹4,20,000 on 1,00,000 shares. After a bonus issue of one share for four, EPS becomes…", "₹3.36", ["₹4.20", "₹5.25", "₹4.00"], "₹4,20,000 ÷ 1,25,000 = ₹3.36. Profit did not change; it was spread over more shares."),
     ],
     lens: [],
@@ -164,7 +164,7 @@ const lessons: Lesson[] = [
     check: [
       ask("A firm’s cost of goods sold is ₹9,00,000 and its average inventory is ₹1,50,000. Inventory turnover is…", "6 times", ["0.17 times", "9 times", "60 times"], "₹9,00,000 ÷ ₹1,50,000 = 6. Dividing the other way gives 0.17, and it would mean nothing as a turnover."),
       ask("Kaveri’s debtors turnover is 8 times. About how many days does it take to collect?", "45.6 days", ["8 days", "365 days", "91 days"], "365 ÷ 8 = 45.6 days. The 8 itself is a count of times a year, not days."),
-      ask("Inventory turnover is calculated on cost of goods sold rather than sales because…", "Stock is carried at cost, so the numerator should be at cost too", ["Sales are not reliable", "Cost is always the larger figure", "Inventory includes the profit"], "Dividing sales (which include profit) by stock at cost overstates the speed. Using cost compares like with like."),
+      ask("Inventory turnover is calculated on cost of goods sold rather than sales because…", "Stock is carried at cost, so both should be at cost", ["Sales figures are not reliable enough", "Cost is always the larger of the two figures", "Inventory already includes the profit margin"], "Dividing sales (which include profit) by stock at cost overstates the speed. Using cost compares like with like."),
       ask("Sales are ₹6,40,000, gross profit is 25% on cost, and average stock is ₹60,000. Stock turnover is about…", "8.5 times", ["10.7 times", "2.7 times", "6.4 times"], "Cost of goods sold is ₹6,40,000 × 100/125 = ₹5,12,000, and ₹5,12,000 ÷ ₹60,000 = 8.5 times. Using sales as the numerator gives 10.7."),
     ],
     lens: [],

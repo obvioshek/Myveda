@@ -420,6 +420,21 @@ export function passagesFrom(id: string): TextPassage[] {
   return out;
 }
 
+/**
+ * A text's passages, with those that quote the same words in one group. Two
+ * chapters can read one verse against two concepts; the text's page then
+ * prints the verse once, beside both concepts, rather than twice in a row
+ * (principle 18, redundancy). Each concept keeps its own tag, since one
+ * reading may be documented and the other a view.
+ */
+export function passageGroups(id: string): TextPassage[][] {
+  const m = new Map<string, TextPassage[]>();
+  for (const p of passagesFrom(id)) {
+    m.set(p.quote, [...(m.get(p.quote) ?? []), p]);
+  }
+  return [...m.values()];
+}
+
 export const textById = (id: string) => TEXTS.find(t => t.id === id);
 
 /** Texts cited in a chapter, in the order they first appear. */

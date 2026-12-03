@@ -39,7 +39,10 @@
     "letter": "E",
     "term": "Evidence-Based HRM",
     "def": "An approach to HR decision-making that relies on systematic data, analytics and research findings, rather than intuition or custom, to choose and evaluate people practices.",
-    "chapter": 1
+    "chapter": 1,
+    "aliases": [
+      "evidence-based"
+    ]
   },
   {
     "id": "external-recruitment",
@@ -186,7 +189,10 @@
     "letter": "R",
     "term": "Ranking System",
     "def": "A non-quantitative job evaluation method that compares whole jobs with one another and arranges them in order of overall worth, without measuring how far apart they are.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "ranking"
+    ]
   },
   {
     "id": "recruitment",
@@ -354,7 +360,10 @@
     "letter": "L",
     "term": "Learning and Growth Perspective",
     "def": "The balanced scorecard perspective that measures the organisation's capacity to improve through employee skills and training, information systems and culture; customer retention belongs to the customer perspective instead.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "learning and growth"
+    ]
   },
   {
     "id": "position-analysis-questionnaire-paq",
@@ -536,7 +545,10 @@
     "letter": "C",
     "term": "Circumferential Movement",
     "def": "A career move, in Schein's cone, across a functional or technical boundary at the same level of the hierarchy, such as from a loans desk to a treasury desk.",
-    "chapter": 10
+    "chapter": 10,
+    "aliases": [
+      "circumferential"
+    ]
   },
   {
     "id": "nine-box-grid",
@@ -711,7 +723,10 @@
     "letter": "G",
     "term": "Gallup Engagement Groups",
     "def": "A classification of employees by Gallup into three groups: engaged, not engaged (giving time but not energy or passion) and actively disengaged (unhappy and undermining colleagues' efforts).",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "Gallup’s typology"
+    ]
   },
   {
     "id": "job-demands-resources-model",
@@ -725,14 +740,20 @@
     "letter": "K",
     "term": "Kahn's Dimensions of Engagement",
     "def": "The three ways, identified by William Kahn (1990), in which people employ and express themselves in their work roles: physically, cognitively and emotionally.",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "Kahn's three dimensions"
+    ]
   },
   {
     "id": "kahns-psychological-conditions",
     "letter": "K",
     "term": "Kahn's Psychological Conditions",
     "def": "The three psychological conditions that Kahn identified as necessary for engagement: meaningfulness (a return on investing oneself), safety (showing oneself without fear) and availability (having the resources to invest).",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "Kahn's three conditions"
+    ]
   },
   {
     "id": "work-engagement",
@@ -942,7 +963,10 @@
     "letter": "P",
     "term": "Pluralist Approach",
     "def": "A view of the organisation as a coalition of groups with different interests, in which conflict between management and workers is normal and is managed through collective bargaining.",
-    "chapter": 14
+    "chapter": 14,
+    "aliases": [
+      "pluralist"
+    ]
   },
   {
     "id": "strike",
@@ -956,7 +980,10 @@
     "letter": "U",
     "term": "Unitary Approach",
     "def": "A view of the organisation as one team with a common purpose and a single source of authority, management, in which conflict is rare and blamed on poor communication or troublemakers.",
-    "chapter": 14
+    "chapter": 14,
+    "aliases": [
+      "unitary"
+    ]
   },
   {
     "id": "agency-shop",
@@ -1117,14 +1144,20 @@
     "letter": "P",
     "term": "Paternalistic Theory",
     "def": "A theory of labour welfare, also called the trusteeship theory, holding that the employer holds the business in trust and should care for workers as a guardian cares for wards.",
-    "chapter": 16
+    "chapter": 16,
+    "aliases": [
+      "paternalistic"
+    ]
   },
   {
     "id": "placating-theory",
     "letter": "P",
     "term": "Placating Theory",
     "def": "A theory of labour welfare holding that timely welfare measures are offered to pacify organised, demanding workers before they press further claims.",
-    "chapter": 16
+    "chapter": 16,
+    "aliases": [
+      "placating"
+    ]
   },
   {
     "id": "policing-theory",
@@ -1187,7 +1220,10 @@
     "letter": "M",
     "term": "Marginal Productivity Theory",
     "def": "A theory of wages, associated with Clark and Wicksteed, holding that a firm employs workers up to the point where the value of the last worker's extra output equals the wage.",
-    "chapter": 17
+    "chapter": 17,
+    "aliases": [
+      "marginal productivity"
+    ]
   },
   {
     "id": "merricks-multiple-piece-rate",
@@ -1236,14 +1272,20 @@
     "letter": "S",
     "term": "Subsistence Wage Theory",
     "def": "A theory of wages, associated with David Ricardo, holding that wages settle at the natural price of labour, just enough to keep workers alive and their numbers steady; later called the iron law of wages.",
-    "chapter": 17
+    "chapter": 17,
+    "aliases": [
+      "subsistence wage"
+    ]
   },
   {
     "id": "surplus-value-theory",
     "letter": "S",
     "term": "Surplus Value Theory",
     "def": "A theory of wages, from Karl Marx, holding that labour power is bought at about the cost of maintaining the worker, while the employer keeps the surplus value the worker produces above that cost.",
-    "chapter": 17
+    "chapter": 17,
+    "aliases": [
+      "surplus value"
+    ]
   },
   {
     "id": "wage-fund-theory",
@@ -1264,7 +1306,10 @@
     "letter": "E",
     "term": "Ethnocentric Approach",
     "def": "A staffing approach in which key posts at head office and in subsidiaries go to parent country nationals and head office takes the main decisions, leaving subsidiaries little autonomy.",
-    "chapter": 18
+    "chapter": 18,
+    "aliases": [
+      "ethnocentric"
+    ]
   },
   {
     "id": "expatriate",
@@ -1278,7 +1323,10 @@
     "letter": "G",
     "term": "Geocentric Approach",
     "def": "A staffing approach in which key posts anywhere, head office included, go to the best person regardless of nationality, so that the firm operates as one global network.",
-    "chapter": 18
+    "chapter": 18,
+    "aliases": [
+      "geocentric"
+    ]
   },
   {
     "id": "host-country-national-hcn",
@@ -1320,14 +1368,20 @@
     "letter": "P",
     "term": "Polycentric Approach",
     "def": "A staffing approach in which each subsidiary is managed by host country nationals as a distinct national unit with more local autonomy, while parent country nationals hold the key posts at head office.",
-    "chapter": 18
+    "chapter": 18,
+    "aliases": [
+      "polycentric"
+    ]
   },
   {
     "id": "regiocentric-approach",
     "letter": "R",
     "term": "Regiocentric Approach",
     "def": "A staffing approach in which key posts go to managers from the region where the unit operates; staff move within the region but seldom to head office.",
-    "chapter": 18
+    "chapter": 18,
+    "aliases": [
+      "regiocentric"
+    ]
   },
   {
     "id": "repatriation",
@@ -1362,7 +1416,10 @@
     "letter": "A",
     "term": "AMO Model",
     "def": "A model holding that performance, here green behaviour, depends on employees having the ability, the motivation and the opportunity to act.",
-    "chapter": 19
+    "chapter": 19,
+    "aliases": [
+      "AMO"
+    ]
   },
   {
     "id": "five-dimensions-of-green-hrm",
@@ -1440,5 +1497,74 @@
     "term": "Triple Bottom Line",
     "def": "A framework that judges organisational performance on three dimensions, people, planet and profit, rather than on profit alone; used with the sustainability goals as a common language for reporting.",
     "chapter": 19
+  },
+  {
+    "id": "compensation-management",
+    "letter": "C",
+    "term": "Compensation Management",
+    "def": "The systematic process of determining and administering the rewards employees receive for their contribution: direct monetary rewards, indirect monetary rewards (benefits) and non-monetary rewards.",
+    "chapter": 6
+  },
+  {
+    "id": "pay-package",
+    "letter": "P",
+    "term": "Pay Package",
+    "def": "The total of the payments and benefits an employee receives for employment; in India it generally comprises basic pay, dearness and other allowances, incentives, and fringe benefits including perquisites.",
+    "chapter": 6
+  },
+  {
+    "id": "dearness-allowance-da",
+    "letter": "D",
+    "term": "Dearness Allowance (DA)",
+    "def": "A cost-of-living allowance that follows price rises, paid to protect real wages.",
+    "chapter": 6
+  },
+  {
+    "id": "fringe-benefit",
+    "letter": "F",
+    "term": "Fringe Benefit",
+    "def": "A supplementary, non-wage benefit, chiefly retirement, health, insurance or leave, that employees receive in addition to regular wages: an indirect monetary reward.",
+    "chapter": 6
+  },
+  {
+    "id": "perquisite",
+    "letter": "P",
+    "term": "Perquisite",
+    "def": "A special benefit, in cash or in kind, made available only to an organisation’s top executives.",
+    "chapter": 6
+  },
+  {
+    "id": "employees-compensation-act-1923",
+    "letter": "E",
+    "term": "Employees’ Compensation Act, 1923",
+    "def": "An Indian social security statute that makes the employer liable to compensate an employee, or the employee’s dependants, for injury or death from an accident arising out of and in the course of employment, and for specified occupational diseases; formerly the Workmen’s Compensation Act.",
+    "chapter": 6
+  },
+  {
+    "id": "incentive-plan",
+    "letter": "I",
+    "term": "Incentive Plan",
+    "def": "A scheme of variable pay that links an employee’s earnings to performance against a predetermined standard of output or time, so that higher efficiency yields higher earnings.",
+    "chapter": 6
+  },
+  {
+    "id": "halsey-premium-plan",
+    "letter": "H",
+    "term": "Halsey Premium Plan",
+    "def": "An incentive plan, devised by F. A. Halsey, that pays the time wage plus 50% of the wage for the time saved against the standard time.",
+    "chapter": 6,
+    "aliases": [
+      "Halsey"
+    ]
+  },
+  {
+    "id": "rowan-plan",
+    "letter": "R",
+    "term": "Rowan Plan",
+    "def": "James Rowan’s incentive plan, which pays the time wage plus a bonus equal to the time wage multiplied by the share of standard time saved, so that the bonus rises until half the standard time is saved.",
+    "chapter": 6,
+    "aliases": [
+      "Rowan"
+    ]
   }
 ]

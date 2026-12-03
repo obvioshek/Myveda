@@ -5,13 +5,13 @@ import { db } from "@/src/prisma/db";
 import { actingMember } from "@/lib/app/session";
 import { attempt, refuse } from "@/lib/app/result";
 import { notify, notifyMentions } from "@/lib/app/notify";
-import { REPLY_RELATIONS, SOURCE_VERDICTS, suggestBasis } from "@/lib/app/labels";
+import { REPLY_RELATIONS, SOURCE_VERDICTS, isShareBasis, namesASource, suggestBasis } from "@/lib/app/labels";
 
 // A reply to a note or a house piece. It says how it relates, and a
 // disagreement has to give its reason.
 export async function postResponse(input: {
   target: "note" | "article"; targetId: string; relation: string; body: string;
-  anchor?: string | null; reason?: string | null; onResponseId?: string | null;
+  anchor?: string | null; reason?: string | null; onResponseId?: string | null; basis?: string | null;
 }) {
   return attempt(async () => {
     const me = await actingMember();
@@ -21,7 +21,9 @@ export async function postResponse(input: {
     if (body.length > 4000) refuse("Keep a reply under 4,000 characters.");
     const reason = input.reason?.trim() || null;
     if (input.relation === "Disagrees" && !reason) refuse("Give your reason to disagree.");
-    const basis = input.relation === "Asks" ? "asking" : suggestBasis(body);
+    // The member's label; a suggestion only if none came with the reply.
+    const basis = input.relation === "Asks" ? "asking" : isShareBasis(input.basis) ? input.basis : suggestBasis(body);
+    if (basis === "documented" && !namesASource(body)) refuse("A Documented reply says where it can be checked: a page, a link or a record. Add one, or choose another label.");
 
     let ownerId: string | null = null, href = "/home", what = "";
     if (input.target === "note") {

@@ -7,7 +7,7 @@ import { APPLY_PATH, SCENARIOS, scenarioView } from "@/content/learn/scenarios";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 
 const title = "Workplace situations: which management idea helps? · Veda Verse";
-const description = `${SCENARIOS.length} short workplace situations from across India. Choose the idea that helps most, then see why, with the concept and a classical passage that met the same problem.`;
+const description = `${SCENARIOS.length} workplace situations from across India. Choose the idea that helps most, then see why, with the concept and a classical passage that met the same problem.`;
 
 export const metadata: Metadata = {
   title,

@@ -74,7 +74,7 @@ const lessons: Lesson[] = [
     check: [
       ask("The non-parametric alternative to the independent-samples t-test is the…", "Mann–Whitney U test", ["Wilcoxon signed-rank test", "Friedman test", "F-test"], "Mann–Whitney compares two unrelated groups using ranks."),
       ask("Kruskal–Wallis H test is the non-parametric counterpart of…", "One-way ANOVA", ["Paired t-test", "Pearson correlation", "Z-test"], "It compares three or more independent groups."),
-      ask("Which is a condition for applying the chi-square test?", "Expected frequency of at least 5 in each cell", ["Data must be percentages", "Population must be normal", "Sample size below 10"], "Small expected counts make chi-square unreliable; use Fisher’s exact test instead."),
+      ask("Which is a condition for applying the chi-square test?", "Expected frequency of at least 5 in each cell", ["Data must be in percentages, not counts", "The population must be normally distributed", "The sample size must be below 10"], "Small expected counts make chi-square unreliable; use Fisher’s exact test instead."),
     ],
     lens: [],
     reflect: "Customer satisfaction is often measured on a 1–5 scale. Would you analyse it with parametric or non-parametric tests? Defend your choice.",

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { track, type Step } from "./track";
+import { track, trackRouteDone, type Route, type Step } from "./track";
 
 // Counts a press on any link or button marked data-track="<step>", with
 // data-track-chapter when the step belongs to a chapter and data-track-at for
@@ -16,6 +16,7 @@ export default function TrackClicks() {
       const data: Record<string, string> = {};
       const chapter = el.getAttribute("data-track-chapter");
       const at = el.getAttribute("data-track-at");
+      if (el.getAttribute("data-track") === "route-done" && at) return trackRouteDone(at as Route);
       if (chapter) data.chapter = chapter;
       if (at) data.at = at;
       track(el.getAttribute("data-track") as Step, Object.keys(data).length ? data : undefined);

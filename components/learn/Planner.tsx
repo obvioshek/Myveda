@@ -7,6 +7,7 @@ import Progress from "./Progress";
 import { useDone } from "./progress";
 import { dueIds, useReview } from "./review";
 import { buildIcs, download, type IcsEvent } from "./ics";
+import UnitChips from "./UnitChips";
 
 // A study plan worked back from an exam date. The reader's unfinished chapters,
 // in syllabus order, are shared out over the weeks before the exam so each week
@@ -133,13 +134,7 @@ export default function Planner({ units }: { units: PlanUnit[] }) {
         </div>
         <fieldset className="pr-set pl-units">
           <legend className="label">Units to cover</legend>
-          <div className="pr-chips">
-            {units.map(u => (
-              <button key={u.id} type="button" className="pr-chip" aria-pressed={chosen.includes(u.id)} onClick={() => save({ units: chosen.includes(u.id) ? chosen.filter(x => x !== u.id) : [...chosen, u.id] })}>
-                <b>Unit {u.n}</b> {u.short}
-              </button>
-            ))}
-          </div>
+          <UnitChips units={units} chosen={chosen} onChange={ids => save({ units: ids.length === units.length ? null : ids })} />
         </fieldset>
       </div>
 

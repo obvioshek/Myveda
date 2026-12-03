@@ -44,7 +44,7 @@ const lessons: Lesson[] = [
     lead: "Y − Ȳ = bᵧₓ(X − X̄); X − X̄ = bₓᵧ(Y − Ȳ). r = ±√(bᵧₓbₓᵧ); coefficients share a sign; both cannot exceed 1. Lines meet at the means. R² = r².",
     check: [
       ask("If bᵧₓ = 1.6, which value of bₓᵧ is possible?", "0.4", ["0.8", "1.2", "−0.4"], "Their product must be ≤ 1 and of the same sign: 1.6 × 0.4 = 0.64."),
-      ask("The two regression lines intersect at…", "The means (X̄, Ȳ)", ["The origin", "The modes", "(1, 1)"], "Both lines pass through the point of means."),
+      ask("The two regression lines intersect at…", "The means (X̄, Ȳ)", ["The origin (0, 0)", "The modes of X and Y", "The point (1, 1)"], "Both lines pass through the point of means."),
       ask("r = 0.7. The share of variation in Y explained by X is…", "49%", ["70%", "84%", "30%"], "R² = 0.7² = 0.49."),
     ],
     lens: [],

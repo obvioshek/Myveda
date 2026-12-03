@@ -44,8 +44,8 @@ const lessons: Lesson[] = [
     },
     lead: "MM (1961): with perfect markets, no taxes or costs and a fixed investment policy, dividend policy does not affect firm value. Investors can make homemade dividends.",
     check: [
-      ask("According to MM, the value of a firm depends on…", "Its investment decisions and earning power", ["Its dividend payout ratio", "Its bonus issues", "The number of shareholders"], "Value comes from what the firm invests in, not how it splits the profit."),
-      ask("Which is NOT an assumption of the MM dividend theory?", "Investors prefer dividends to capital gains", ["No taxes", "Perfect capital markets", "Fixed investment policy"], "MM assume investors are indifferent between dividends and capital gains."),
+      ask("According to MM, the value of a firm depends on…", "Its investment decisions and earning power", ["Its dividend payout ratio each year", "Its bonus issues and share splits", "The number of its shareholders"], "Value comes from what the firm invests in, not how it splits the profit."),
+      ask("Which is NOT an assumption of the MM dividend theory?", "Investors prefer dividends to capital gains", ["No taxes on dividends or capital gains", "Perfect capital markets with rational investors", "A fixed investment policy for the firm"], "MM assume investors are indifferent between dividends and capital gains."),
       ask("An investor wants ₹5,000 cash from a firm that pays no dividend. Under MM she can…", "Sell shares worth ₹5,000", ["Demand a special dividend", "Wait for a bonus issue", "Do nothing; she cannot get cash"], "Selling shares creates a homemade dividend, at no cost in a perfect market."),
     ],
     lens: [],
@@ -73,7 +73,7 @@ const lessons: Lesson[] = [
     },
     lead: "Walter: P = [D + (r ÷ k)(E − D)] ÷ k. r > k: retain; r < k: pay out; r = k: irrelevant. Gordon: P = E(1 − b) ÷ (k − br). Bird in the hand: certain dividends are valued more.",
     check: [
-      ask("Walter’s formula for the market price per share is…", "P = [D + (r ÷ k)(E − D)] ÷ k", ["P = D₁ ÷ (k − g)", "P = E × P/E", "P = (D + E) ÷ k"], "The (r ÷ k)(E − D) term values retained earnings at the firm’s return."),
+      ask("Walter’s formula for the market price per share is…", "P = [D + (r ÷ k)(E − D)] ÷ k", ["P = D₁ ÷ (k − g)", "P = [D + (k ÷ r)(E − D)] ÷ k", "P = [D + (r ÷ k)(E + D)] ÷ k"], "The (r ÷ k)(E − D) term values retained earnings at the firm’s return."),
       ask("Under Walter, a firm whose return on investment is below its cost of capital should…", "Pay out all its earnings", ["Retain all its earnings", "Issue bonus shares", "Ignore dividends"], "Retained money would earn less than shareholders can earn elsewhere."),
       ask("E = ₹10, D = ₹4, r = 15%, k = 10%. Walter’s price is…", "₹130", ["₹100", "₹150", "₹40"], "(4 + 1.5 × 6) ÷ 0.10 = 13 ÷ 0.10 = ₹130."),
     ],

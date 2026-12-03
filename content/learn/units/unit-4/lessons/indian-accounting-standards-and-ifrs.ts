@@ -14,9 +14,9 @@ const lessons: Lesson[] = [
     },
     lead: "Accounting standards give uniformity, comparability, transparency and guidance for auditors. India has two sets, AS and Ind AS. Ind AS are converged with IFRS: in harmony with them, not a copy. ICAI drafts, NFRA advises and the Ministry of Corporate Affairs notifies.",
     check: [
-      ask("‘Convergence’ with IFRS means…", "Aiming for harmony with IFRS, with changes where Indian conditions need them", ["Copying IFRS word for word", "Ignoring IFRS", "Adopting IFRS only for banks"], "Convergence is not complete adoption. India kept the right to modify a standard where necessary."),
-      ask("Who notifies Ind AS as rules?", "The Ministry of Corporate Affairs", ["The IASB", "A stock exchange", "The company’s auditor"], "ICAI drafts and NFRA advises, but the Ministry of Corporate Affairs notifies the standards."),
-      ask("Which is a main purpose of accounting standards?", "Comparability of statements across firms and years", ["To raise firms’ profits", "To remove the need for audits", "To fix share prices"], "Standards do not change profit or replace audit. They make accounts comparable and reliable."),
+      ask("‘Convergence’ with IFRS means…", "Following IFRS closely, with changes for Indian conditions", ["Copying IFRS word for word, with no changes", "Ignoring IFRS and keeping the older Indian standards", "Adopting IFRS in full, but only for banks"], "Convergence is not complete adoption. India kept the right to modify a standard where necessary."),
+      ask("Who notifies Ind AS as rules?", "The Ministry of Corporate Affairs", ["The IASB, which writes IFRS", "The stock exchanges", "The company’s statutory auditor"], "ICAI drafts and NFRA advises, but the Ministry of Corporate Affairs notifies the standards."),
+      ask("Which is a main purpose of accounting standards?", "Comparability of statements across firms and years", ["To raise firms’ reported profits each year", "To remove the need for an external audit", "To fix the share prices of listed firms"], "Standards do not change profit or replace audit. They make accounts comparable and reliable."),
     ],
     lens: [
       { pairing: 0, adds: "Recording every inflow and outflow under agreed heads is the starting point of trustworthy accounts.", differs: "Kauṭilya sets heads for a single state treasury. Accounting standards such as Ind AS and IFRS are common rules of recognition, measurement and disclosure for many firms, so the link is a reading." },

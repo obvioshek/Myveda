@@ -44,7 +44,7 @@ const lessons: Lesson[] = [
     lead: "Equity shares carry ownership, votes and a variable dividend. Preference shares carry a fixed dividend and priority, usually without a vote. Retained earnings are profits reinvested.",
     check: [
       ask("Which source carries a fixed dividend and ranks before equity, usually without voting rights?", "Preference shares", ["Equity shares", "Retained earnings", "Debentures"], "Preference shares are a hybrid of equity and debt. Debentures are loans, not shares."),
-      ask("An advantage of retained earnings is that they…", "Need no issue, no outsiders and no repayment", ["Are unlimited in amount", "Have no cost at all", "Carry a fixed interest rate"], "They are limited to what the firm earns, and they have an opportunity cost: the dividend forgone."),
+      ask("An advantage of retained earnings is that they…", "Need no issue, no outsiders and no repayment", ["Are unlimited in amount for any firm", "Have no cost at all to the shareholders", "Carry a fixed interest rate each year"], "They are limited to what the firm earns, and they have an opportunity cost: the dividend forgone."),
       ask("The main drawback of equity for the founder is…", "Dilution of control", ["A fixed interest burden", "A repayment date", "A tax-deductible cost"], "New shareholders share votes and profit. Equity carries no interest and no repayment."),
     ],
     lens: [],

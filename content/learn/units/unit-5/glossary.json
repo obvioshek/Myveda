@@ -53,7 +53,10 @@
     "letter": "B",
     "term": "Bird-in-the-Hand Theory",
     "def": "A dividend relevance theory, associated with Myron Gordon and John Lintner, holding that risk-averse investors value certain current dividends above uncertain future capital gains, so a higher payout raises share value.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "bird-in-the-hand"
+    ]
   },
   {
     "id": "black-scholes-pricing-model",
@@ -249,7 +252,10 @@
     "letter": "H",
     "term": "Horizontal Merger",
     "def": "A merger between firms at the same stage of production in the same industry, usually competitors, aimed at increasing market share and achieving economies of scale.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "horizontal"
+    ]
   },
   {
     "id": "inflation-as-a-reason-for-time-preference",
@@ -367,7 +373,7 @@
     "id": "post-merger-integration",
     "letter": "P",
     "term": "Post-Merger Integration",
-    "def": "The final and often most difficult phase of a merger, focused on successfully aligning the cultures, systems, and employees of the combined organizations.",
+    "def": "The final and often most difficult phase of a merger, focused on successfully aligning the cultures, systems, and employees of the combined organisations.",
     "chapter": 8
   },
   {
@@ -431,7 +437,10 @@
     "letter": "R",
     "term": "Reverse Merger",
     "def": "A transaction in which a private company merges into an already publicly listed company to gain a stock market listing quickly, bypassing the standard IPO process.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "reverse"
+    ]
   },
   {
     "id": "risk-premium",
@@ -557,6 +566,9 @@
     "letter": "V",
     "term": "Vertical Merger",
     "def": "A merger between companies operating at different stages of the same supply chain, aimed at controlling costs and reducing dependency on external parties.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "vertical"
+    ]
   }
 ]

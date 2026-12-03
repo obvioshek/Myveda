@@ -4,7 +4,10 @@
     "letter": "A",
     "term": "Achievement Need",
     "def": "A motive, in McClelland's needs theory, to excel and to accomplish challenging but attainable goals against a standard of excellence, with a preference for personal responsibility and prompt feedback.",
-    "chapter": 3
+    "chapter": 3,
+    "aliases": [
+      "need for achievement"
+    ]
   },
   {
     "id": "affiliation-need",
@@ -12,6 +15,13 @@
     "term": "Affiliation Need",
     "def": "A motive, in McClelland's needs theory, to establish and maintain warm, friendly and close relationships with others and to be liked and accepted by them.",
     "chapter": 3
+  },
+  {
+    "id": "approaches-to-diversity",
+    "letter": "A",
+    "term": "Approaches to Diversity",
+    "def": "The rationales by which an organisation justifies and directs its diversity efforts; Thomas and Ely (1996) named three: discrimination and fairness, access and legitimacy, and learning and effectiveness.",
+    "chapter": 7
   },
   {
     "id": "attitude",
@@ -25,21 +35,30 @@
     "letter": "A",
     "term": "Autocratic Leadership",
     "def": "A leadership style in which the leader takes decisions alone and directs members closely, allowing them little or no participation; it suits emergencies but tends to lower morale and initiative.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "autocratic"
+    ]
   },
   {
     "id": "behaviourist-theory-personality",
     "letter": "B",
     "term": "Behaviourist Theory (Personality)",
     "def": "A theory holding that personality is a set of learned behaviour patterns acquired through conditioning and reinforcement from the environment, rather than the product of internal drives or traits.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "behaviourist"
+    ]
   },
   {
     "id": "big-five-model-ocean",
     "letter": "B",
     "term": "Big Five Model (OCEAN)",
     "def": "A trait model of personality that describes individual differences along five broad dimensions: openness to experience, conscientiousness, extraversion, agreeableness and neuroticism (low emotional stability).",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "Big Five"
+    ]
   },
   {
     "id": "bureaucratic-management",
@@ -63,11 +82,11 @@
     "chapter": 3
   },
   {
-    "id": "contingency-theory-unit-2",
+    "id": "complementary-transaction",
     "letter": "C",
-    "term": "Contingency Theory",
-    "def": "A management theory holding that there is no single best way to organise or manage, because the appropriate structure and style depend on situational factors such as environment, technology, size and task.",
-    "chapter": 1
+    "term": "Complementary Transaction",
+    "def": "A transaction in which the response comes from the ego state the stimulus addressed and returns to the ego state that sent it, so that the lines of communication run parallel and the sender gets the expected response.",
+    "chapter": 5
   },
   {
     "id": "contrast-effect",
@@ -77,11 +96,42 @@
     "chapter": 2
   },
   {
+    "id": "cross-cultural-organisational-behaviour",
+    "letter": "C",
+    "term": "Cross-cultural Organisational Behaviour",
+    "def": "The study of how cultural differences affect the behaviour of people in multicultural and international workplaces.",
+    "chapter": 7
+  },
+  {
+    "id": "crossed-transaction",
+    "letter": "C",
+    "term": "Crossed Transaction",
+    "def": "A transaction in which the reply comes from an unexpected ego state, causing misunderstanding or conflict.",
+    "chapter": 5
+  },
+  {
+    "id": "cultural-intelligence",
+    "letter": "C",
+    "term": "Cultural Intelligence",
+    "def": "A person’s capability to adapt and function effectively in culturally unfamiliar settings, close to Earley and Ang’s (2003) formulation.",
+    "chapter": 7
+  },
+  {
+    "id": "culture-shock",
+    "letter": "C",
+    "term": "Culture Shock",
+    "def": "The anxiety and disorientation a person feels on entering an unfamiliar culture, when the familiar signs and cues of social interaction no longer apply; Kalervo Oberg made the term widely known in 1960.",
+    "chapter": 7
+  },
+  {
     "id": "democratic-leadership",
     "letter": "D",
     "term": "Democratic Leadership",
     "def": "A leadership style in which the leader involves members in discussion and decision-making, delegates authority and encourages participation, while keeping responsibility for the final decision.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "democratic"
+    ]
   },
   {
     "id": "distributive-justice",
@@ -89,6 +139,48 @@
     "term": "Distributive Justice",
     "def": "The perceived fairness of the outcomes people receive, such as pay, rewards and resources, and of how they are allocated, judged by principles such as equity, equality or need.",
     "chapter": 9
+  },
+  {
+    "id": "diversity-management",
+    "letter": "D",
+    "term": "Diversity Management",
+    "def": "The processes and programmes by which managers make members of an organisation more aware of, and sensitive to, the needs and differences of others, so that people who differ can contribute and be treated fairly.",
+    "chapter": 7
+  },
+  {
+    "id": "dominant-culture",
+    "letter": "D",
+    "term": "Dominant Culture",
+    "def": "The core values that most members of an organisation accept, often shaped by its founders and top management.",
+    "chapter": 6
+  },
+  {
+    "id": "drama-triangle",
+    "letter": "D",
+    "term": "Drama Triangle",
+    "def": "Karpman’s model of a game in which the players take the roles of Persecutor, Rescuer and Victim and switch between them.",
+    "chapter": 5
+  },
+  {
+    "id": "emotion",
+    "letter": "E",
+    "term": "Emotion",
+    "def": "A brief, intense feeling directed at someone or something, such as joy, anger or fear.",
+    "chapter": 8
+  },
+  {
+    "id": "emotional-intelligence-ei",
+    "letter": "E",
+    "term": "Emotional Intelligence (EI)",
+    "def": "The ability to recognise, understand and manage one’s own emotions and those of others.",
+    "chapter": 8
+  },
+  {
+    "id": "emotional-labour",
+    "letter": "E",
+    "term": "Emotional Labour",
+    "def": "The effort of managing and displaying the emotions that a job requires in interactions at work, which may differ from those the employee actually feels (Arlie Hochschild, 1983).",
+    "chapter": 8
   },
   {
     "id": "external-whistleblowing",
@@ -110,6 +202,13 @@
     "term": "Forming",
     "def": "The first stage in Tuckman's model of group development, in which members get to know one another and the task, behaviour is cautious and polite, and goals, roles and leadership remain unclear.",
     "chapter": 4
+  },
+  {
+    "id": "game-ta",
+    "letter": "G",
+    "term": "Game (TA)",
+    "def": "In transactional analysis, a repeated series of transactions with a hidden motive and a predictable bad outcome.",
+    "chapter": 5
   },
   {
     "id": "group-cohesiveness",
@@ -154,11 +253,25 @@
     "chapter": 3
   },
   {
+    "id": "high-and-low-context-cultures",
+    "letter": "H",
+    "term": "High- and Low-context Cultures",
+    "def": "Hall’s distinction between cultures in which meaning sits in the setting, the relationship, tone and silence (high-context) and those in which it sits in the explicit words (low-context).",
+    "chapter": 7,
+    "aliases": [
+      "high-context",
+      "low-context"
+    ]
+  },
+  {
     "id": "humanistic-theory-personality",
     "letter": "H",
     "term": "Humanistic Theory (Personality)",
     "def": "A theory of personality, associated with Rogers and Maslow, that emphasises free will, the person's inherent capacity for growth and the drive towards self-actualisation, rather than unconscious forces or conditioning.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "humanistic"
+    ]
   },
   {
     "id": "hygiene-factors",
@@ -166,6 +279,13 @@
     "term": "Hygiene Factors",
     "def": "Features of the job context, such as base pay, company policy, supervision and working conditions, which in Herzberg's theory prevent dissatisfaction when adequate but do not by themselves motivate.",
     "chapter": 3
+  },
+  {
+    "id": "illusory-correlation",
+    "letter": "I",
+    "term": "Illusory Correlation",
+    "def": "A cognitive bias in which people perceive an association between two events when in reality there is none.",
+    "chapter": 8
   },
   {
     "id": "informal-groups",
@@ -189,6 +309,13 @@
     "chapter": 9
   },
   {
+    "id": "interpersonal-behaviour",
+    "letter": "I",
+    "term": "Interpersonal Behaviour",
+    "def": "The pattern of communication and interaction between two or more people, conveyed through verbal and non-verbal means, by which they respond to and influence one another.",
+    "chapter": 5
+  },
+  {
     "id": "interpretation",
     "letter": "I",
     "term": "Interpretation",
@@ -210,11 +337,21 @@
     "chapter": 2
   },
   {
+    "id": "johari-window",
+    "letter": "J",
+    "term": "Johari Window",
+    "def": "Joseph Luft and Harrington Ingham’s map of self-awareness, which sorts what is known about a person into four panes (open, blind, hidden and unknown) by whether it is known to the self and to others.",
+    "chapter": 5
+  },
+  {
     "id": "laissez-faire-leadership",
     "letter": "L",
     "term": "Laissez-Faire Leadership",
     "def": "A leadership style in which the leader gives minimal direction and leaves decisions largely to members; it can suit highly skilled, self-motivated professionals but often leads to drift elsewhere.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "laissez-faire"
+    ]
   },
   {
     "id": "leadership",
@@ -231,6 +368,23 @@
     "chapter": 3
   },
   {
+    "id": "life-position",
+    "letter": "L",
+    "term": "Life Position",
+    "def": "In transactional analysis, a person’s basic stance towards self and others; “I’m OK, you’re OK” is the healthy position.",
+    "chapter": 5
+  },
+  {
+    "id": "life-script",
+    "letter": "L",
+    "term": "Life Script",
+    "def": "In transactional analysis, a largely unconscious life plan, formed in childhood under parental influence, that shapes later decisions, relationships and behaviour.",
+    "chapter": 5,
+    "aliases": [
+      "script"
+    ]
+  },
+  {
     "id": "mbti-myers-briggs-type-indicator",
     "letter": "M",
     "term": "MBTI (Myers-Briggs Type Indicator)",
@@ -243,6 +397,13 @@
     "term": "McClelland's Needs Theory",
     "def": "A motivation theory holding that three learned needs, for achievement, affiliation and power, vary in strength between individuals and shape their behaviour and the kind of work they prefer.",
     "chapter": 3
+  },
+  {
+    "id": "mood",
+    "letter": "M",
+    "term": "Mood",
+    "def": "A less intense, longer-lasting feeling that often arises without a specific cause and colours perception and behaviour over time.",
+    "chapter": 8
   },
   {
     "id": "motivation",
@@ -273,11 +434,25 @@
     "chapter": 3
   },
   {
+    "id": "organisational-climate",
+    "letter": "O",
+    "term": "Organisational Climate",
+    "def": "The shared perception that members hold of their organisation and work environment, especially of its policies, practices and the behaviour it rewards; unlike culture, it describes how the environment is experienced now.",
+    "chapter": 6
+  },
+  {
     "id": "organisational-commitment",
     "letter": "O",
     "term": "Organisational Commitment",
     "def": "An attitude reflecting the degree to which an employee identifies with an organisation and its goals and wishes to remain a member; higher commitment is associated with lower absenteeism and turnover.",
     "chapter": 2
+  },
+  {
+    "id": "organisational-culture",
+    "letter": "O",
+    "term": "Organisational Culture",
+    "def": "A system of shared meaning, made of values, beliefs and norms held by members, that distinguishes an organisation from other organisations (Robbins and Judge).",
+    "chapter": 6
   },
   {
     "id": "organisational-justice",
@@ -319,14 +494,10 @@
     "letter": "P",
     "term": "Psychoanalytic Theory",
     "def": "A theory of personality, developed by Freud, holding that behaviour is driven largely by unconscious forces arising from the interaction of the id, ego and superego and shaped by early childhood experiences.",
-    "chapter": 2
-  },
-  {
-    "id": "scientific-management-unit-2",
-    "letter": "S",
-    "term": "Scientific Management",
-    "def": "An approach to management, developed by F. W. Taylor, that uses systematic observation and measurement of work to find and standardise the most efficient method of performing each task.",
-    "chapter": 1
+    "chapter": 2,
+    "aliases": [
+      "psychoanalytic"
+    ]
   },
   {
     "id": "selective-perception",
@@ -340,7 +511,17 @@
     "letter": "S",
     "term": "Social Learning Theory",
     "def": "A theory of learning, developed by Bandura, holding that people learn by observing others' behaviour and its consequences, through the processes of attention, retention, reproduction and motivation.",
-    "chapter": 3
+    "chapter": 3,
+    "aliases": [
+      "social learning"
+    ]
+  },
+  {
+    "id": "socialisation",
+    "letter": "S",
+    "term": "Socialisation",
+    "def": "The process by which new employees learn the values, norms and expected behaviours of an organisation and adapt to its culture, moving from outsider to accepted member.",
+    "chapter": 6
   },
   {
     "id": "stereotyping",
@@ -355,6 +536,41 @@
     "term": "Storming",
     "def": "The second stage in Tuckman's model of group development, marked by conflict as members resist constraints, test boundaries and contest roles and leadership.",
     "chapter": 4
+  },
+  {
+    "id": "stress",
+    "letter": "S",
+    "term": "Stress",
+    "def": "A dynamic condition in which a person faces an opportunity, a demand or a resource related to what they desire, and for which the outcome is perceived as both uncertain and important.",
+    "chapter": 8
+  },
+  {
+    "id": "stress-management",
+    "letter": "S",
+    "term": "Stress Management",
+    "def": "The use of individual and organisational techniques to prevent, reduce or cope with harmful stress, so that demands stay within people’s capacity to cope.",
+    "chapter": 8
+  },
+  {
+    "id": "stroke-ta",
+    "letter": "S",
+    "term": "Stroke (TA)",
+    "def": "In transactional analysis, a unit of recognition that a person seeks from others and gives to them.",
+    "chapter": 5
+  },
+  {
+    "id": "strong-culture",
+    "letter": "S",
+    "term": "Strong Culture",
+    "def": "A culture in which the organisation’s core values are both intensely held and widely shared (Robbins and Judge).",
+    "chapter": 6
+  },
+  {
+    "id": "subculture",
+    "letter": "S",
+    "term": "Subculture",
+    "def": "A smaller culture within a department, location or profession, which combines the organisation’s values with local experience.",
+    "chapter": 6
   },
   {
     "id": "systems-theory",
@@ -378,11 +594,32 @@
     "chapter": 1
   },
   {
+    "id": "time-management",
+    "letter": "T",
+    "term": "Time Management",
+    "def": "The planning and control of how time is allocated among activities, by ranking tasks by importance and urgency and scheduling them, so as to work more effectively and reduce strain.",
+    "chapter": 8
+  },
+  {
     "id": "trait-theory",
     "letter": "T",
     "term": "Trait Theory",
     "def": "A theory of personality that describes individuals in terms of stable, measurable characteristics (traits) that are consistent across situations, as in Allport's work and the Big Five model.",
     "chapter": 2
+  },
+  {
+    "id": "transactional-analysis-ta",
+    "letter": "T",
+    "term": "Transactional Analysis (TA)",
+    "def": "Eric Berne’s theory of personality and social interaction, which analyses each exchange between people in terms of the ego states (Parent, Adult and Child) from which the stimulus and the response come.",
+    "chapter": 5
+  },
+  {
+    "id": "ulterior-transaction",
+    "letter": "U",
+    "term": "Ulterior Transaction",
+    "def": "A transaction that carries two messages at once: an apparent social one and a hidden psychological one.",
+    "chapter": 5
   },
   {
     "id": "vrooms-expectancy-theory",
@@ -404,5 +641,12 @@
     "term": "Whistleblowing",
     "def": "The disclosure by current or former members of an organisation of illegal, immoral or illegitimate practices under its control to persons or bodies able to act, so as to protect ethical, legal and public interests.",
     "chapter": 9
+  },
+  {
+    "id": "workforce-diversity",
+    "letter": "W",
+    "term": "Workforce Diversity",
+    "def": "The presence in an organisation of employees who differ in characteristics such as age, gender, race, religion, ethnicity, physical ability and background, together with recognition of and respect for those differences.",
+    "chapter": 7
   }
 ]

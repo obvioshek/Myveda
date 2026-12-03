@@ -10,6 +10,7 @@
 // parallel, offered for reflection). Keep that distinction when adding to it.
 
 import { lessonProblems, type Lesson } from "./lesson-kit";
+import { UNNAMED_TERMS } from "./glossary-review";
 import { pendingUnitsLabel } from "./pending";
 import { typesetDeep } from "./typeset";
 import type { Chapter, Term, Unit } from "./types";
@@ -18,19 +19,46 @@ import { UNIT_SOURCES } from "./units";
 export type { Block, Chapter, GroupInfo, Kind, Pairing, Term, Unit } from "./types";
 export type { Check, Lesson, LensNote } from "./lesson-kit";
 
+// How references are numbered, for the texts whose numbering needs saying.
+const REF_STYLE: [string, string][] = [
+  ["arthashastra", "Arthaśāstra references follow Kangle’s critical edition"],
+  ["bhagavad-gita", "Bhagavad Gītā references are chapter.verse"],
+  ["tirukkural", "Tirukkuṟaḷ references are couplet numbers"],
+];
+
+/**
+ * The note on translations and references. Given the texts a chapter quotes,
+ * it explains the numbering of those texts only, so a chapter that quotes the
+ * Ṛgveda does not explain how the Arthaśāstra is cited (principle 19,
+ * coherence). With no list it covers every text, for pages about all of them.
+ */
+export function translationNote(ids?: string[]): string {
+  const styles = REF_STYLE.filter(([id]) => !ids || ids.includes(id)).map(([, s]) => s);
+  return [
+    "Translations are paraphrases.",
+    styles.length ? `${styles.join("; ")}.` : "",
+    "Check each reference against your own edition before quoting it in submitted work.",
+  ].filter(Boolean).join(" ");
+}
+
 // How passages are marked, shown on every chapter.
 export const HOW = {
   documented: "The passage exists in a named text, and the modern concept is a fair reading of what it says.",
   view: "An interpretive parallel. The text does not discuss the modern concept; the link is a reading offered for reflection, not a claim about what the authors meant.",
-  translations: "Translations are paraphrases. Arthaśāstra references follow Kangle’s critical edition; Bhagavad Gītā references are chapter.verse; Tirukkuṟaḷ references are couplet numbers. Check each reference against your own edition before quoting it in submitted work.",
+  translations: translationNote(),
 };
 
-// Edit when chapter text changes; the sitemap reports it as the last-modified date.
-export const CONTENT_UPDATED = "2026-10-18";
+// The date chapter text last changed. Every chapter's "Cite this" and the
+// sitemap's last-modified date show it, so bump it in the same commit as any
+// change under content/learn/units. scripts/check-design.mjs fails the deploy
+// when the units were committed later than this date.
+export const CONTENT_UPDATED = "2026-12-03";
 
 export const LEARN_PATH = "/learn";
 export const GLOSSARY_PATH = "/learn/glossary";
 export const REVISION_PATH = "/learn/revision";
+// One revision page per unit; a chapter's sheet is the #rv-<slug> section on it.
+export const revisionPath = (unitId: string) => `${REVISION_PATH}/${unitId}`;
 export const PRACTICE_PATH = "/learn/practice";
 export const FORMULAS_PATH = "/learn/formulas";
 export const PLAN_PATH = "/learn/plan";
@@ -142,6 +170,15 @@ const UNSAFE = [
   [/\son[a-z]+\s*=/i, "an event-handler attribute"],
   [/(href|src|xlink:href|action)\s*=\s*["']?\s*(javascript|data|vbscript):/i, "a script or data URL"],
 ] as const;
+// The content holds what a thing is, not how it looks (principle 35): no inline
+// styles, and no runs of non-breaking spaces standing in for layout. Two formulas
+// are two lines, so the formula sheet can list them apart.
+const PRESENTATION = [
+  [/\sstyle\s*=/i, "a style attribute"],
+  [/&nbsp;|\u00a0{2,}/, "spacing made of non-breaking spaces"],
+  // House style (README, "Editorial standards"): say "for example" or "that is".
+  [/\b(e\.g\.|i\.e\.|etc\.)/i, "a Latin abbreviation (e.g., i.e., etc.)"],
+] as const;
 function strings(v: unknown, out: string[] = []): string[] {
   if (typeof v === "string") out.push(v);
   else if (Array.isArray(v)) for (const x of v) strings(x, out);
@@ -151,7 +188,23 @@ function strings(v: unknown, out: string[] = []): string[] {
 function unsafe(where: string, value: unknown, out: string[]) {
   for (const text of strings(value)) {
     for (const [re, what] of UNSAFE) if (re.test(text)) out.push(`${where} contains ${what}: ${text.slice(0, 80)}`);
+    for (const [re, what] of PRESENTATION) if (re.test(text)) out.push(`${where} contains ${what}: ${text.slice(0, 80)}`);
   }
+}
+
+// A glossary term is named in the chapter it belongs to, by its name, its
+// abbreviation or one of its aliases (principle 36). Terms that are not yet are
+// listed in glossary-review.ts, a queue for the editor: a new term must be named
+// in its chapter, and a term that now is named must leave the queue, so the list
+// only shrinks.
+const norm = (s: string) => ` ${s.toLowerCase().replace(/<[^>]+>/g, " ").replace(/&amp;|&/g, " and ").replace(/[’'`]s\b/g, "").replace(/[‐‑–—-]/g, " ").replace(/[^a-z0-9 ]/g, " ").replace(/\b(\w+?)s\b/g, "$1").replace(/\s+/g, " ").trim()} `;
+export function unnamedTerms(): string[] {
+  const text = new Map(CHAPTERS.map(c => [c.slug, norm([c.title, ...c.blocks.map(b => `${b.title ?? ""} ${b.html}`), ...c.pairings.flatMap(p => p.text)].join(" "))]));
+  return GLOSSARY.filter(t => {
+    const names = [t.term.replace(/\s*\(.*?\)/g, ""), ...(t.term.match(/\(([^)]*)\)/)?.slice(1) ?? []), ...(t.aliases ?? [])];
+    const body = text.get(t.chapterSlug) ?? "";
+    return !names.some(n => norm(n).trim() && body.includes(norm(n)));
+  }).map(t => t.id);
 }
 
 function problems(): string[] {
@@ -167,7 +220,9 @@ function problems(): string[] {
   for (const c of CHAPTERS) if (RESERVED.has(c.slug)) out.push(`chapter slug "${c.slug}" is reserved`);
   for (const u of UNIT_SOURCES) {
     const keys = new Set(u.groups.map(g => g.key));
+    u.chapters.forEach((c, i) => { if (c.n !== i + 1) out.push(`${u.id}: chapter ${c.slug} is numbered ${c.n}, expected ${i + 1}`); });
     for (const c of u.chapters) {
+      for (const p of c.pairings) if (p.kind !== "documented" && p.kind !== "view") out.push(`${u.id}/${c.slug}: a passage has unknown kind "${p.kind}"`);
       if (!keys.has(c.group)) out.push(`${u.id}: chapter ${c.slug} is in unknown group "${c.group}"`);
       seen(`${u.id}: block id in ${c.slug}`, c.blocks.map(b => b.id));
       const lessons = u.lessons[c.slug];
@@ -178,6 +233,9 @@ function problems(): string[] {
     for (const t of u.glossary) if (!u.chapters.some(c => c.n === t.chapter)) out.push(`${u.id}: term "${t.term}" points at missing chapter ${t.chapter}`);
     unsafe(`${u.id} glossary`, u.glossary, out);
   }
+  const unnamed = new Set(unnamedTerms());
+  for (const id of unnamed) if (!UNNAMED_TERMS.has(id)) out.push(`glossary term ${id} is not named in its chapter: use its name there, or give it an alias the chapter uses`);
+  for (const id of UNNAMED_TERMS) if (!unnamed.has(id)) out.push(`glossary term ${id} is now named in its chapter (or gone): take it off glossary-review.ts`);
   return out;
 }
 const found = problems();

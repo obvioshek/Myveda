@@ -15,8 +15,8 @@ const lessons: Lesson[] = [
     lead: "A budget is a quantitative plan for a period. Budgetary control compares actual with budget, analyses variances and takes corrective action, in a loop that revises the next plan.",
     check: [
       ask("Which is the correct order in budgetary control?", "Set objectives, prepare budgets, compare actual, analyse variances, act", ["Compare actual, set objectives, prepare budgets, act", "Act, prepare budgets, analyse variances, compare actual", "Prepare budgets, act, set objectives, compare actual"], "Objectives come first, then the budgets. Only then can actual results be compared and the variances analysed and acted on."),
-      ask("The one limit that decides which budget is drawn up first is called…", "The key (or limiting) budget factor", ["The master budget", "The flexible budget", "The cash budget"], "For many firms it is sales; for others it is material or plant capacity."),
-      ask("Which is not a function of a budget?", "Increasing the firm’s selling price automatically", ["Planning", "Coordination", "Control"], "A budget plans, coordinates, controls and helps evaluate performance. It does not change prices by itself."),
+      ask("The one limit that decides which budget is drawn up first is called…", "The key (or limiting) budget factor", ["The master (summary) budget", "The flexible (variable) budget", "The cash (receipts and payments) budget"], "For many firms it is sales; for others it is material or plant capacity."),
+      ask("Which is not a function of a budget?", "Raising selling prices automatically", ["Planning the firm’s activities", "Coordinating departments", "Controlling performance against plan"], "A budget plans, coordinates, controls and helps evaluate performance. It does not change prices by itself."),
     ],
     lens: [
       { pairing: 0, adds: "Wealth is guarded when spending is kept within known means.", differs: "Valluvar counsels a person on giving. A budget is a quantitative plan for a period, with actual results compared against it, so the link is a reading." },

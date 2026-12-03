@@ -134,7 +134,7 @@ const lessons: Lesson[] = [
     check: [
       ask("A trader’s stock cost ₹2,40,000 and could now be sold, after costs, for ₹2,10,000. At what value does it go into the accounts?", "₹2,10,000", ["₹2,40,000", "₹2,25,000", "₹30,000"], "The rule is the lower of cost and net realisable value, so ₹2,10,000, and the loss of ₹30,000 is recognised now."),
       ask("The same stock could instead be sold, after costs, for ₹2,70,000. At what value does it go into the accounts?", "₹2,40,000", ["₹2,70,000", "₹30,000", "₹2,55,000"], "Gains are not anticipated. The stock stays at cost, and the ₹30,000 appears only when it is sold."),
-      ask("A company changes its depreciation method to show a higher profit and says nothing. Which convention is broken most clearly?", "Consistency, because the method changed without a stated reason", ["Materiality", "Conservatism, because profit went up", "Business entity"], "Conservatism is about recognising losses early, not about a method change. A change without reason or disclosure breaks consistency, and disclosure too."),
+      ask("A company changes its depreciation method to show a higher profit and says nothing. Which convention is broken most clearly?", "Consistency, as the method changed unexplained", ["Materiality, because the amount is large", "Conservatism, because profit went up", "Business entity, because the owner gains"], "Conservatism is about recognising losses early, not about a method change. A change without reason or disclosure breaks consistency, and disclosure too."),
     ],
     lens: [],
     reflect: "Which of the four conventions would matter most to you if you were a bank deciding whether to lend to a firm, and why?",
@@ -162,7 +162,7 @@ const lessons: Lesson[] = [
     lead: "Accounting standards are official rules for how items are recorded and shown; ICAI recommends them, the Government notifies them, and India has two sets, AS and Ind AS.",
     check: [
       ask("Which pair deals with cash flow statements?", "AS 3 and Ind AS 7", ["AS 9 and Ind AS 115", "AS 2 and Ind AS 116", "AS 19 and Ind AS 110"], "AS 9 and Ind AS 115 are revenue, AS 2 is inventories and Ind AS 116 is leases, and AS 19 is leases while Ind AS 110 is consolidation."),
-      ask("After ICAI recommends a standard for companies, who notifies it?", "The Central Government, after consulting NFRA", ["ICAI alone", "SEBI", "The Reserve Bank of India"], "Under section 133 of the Companies Act, 2013, the Central Government prescribes the standards. ICAI recommends and NFRA is consulted."),
+      ask("After ICAI recommends a standard for companies, who notifies it?", "The Central Government, after consulting NFRA", ["ICAI alone, by its own notification", "SEBI, as the market regulator", "The Reserve Bank of India"], "Under section 133 of the Companies Act, 2013, the Central Government prescribes the standards. ICAI recommends and NFRA is consulted."),
       ask("A listed company asks which set of standards it must follow. The answer is…", "Ind AS", ["AS, because AS is mandatory for every company", "Neither; listed companies follow only SEBI rules", "Either, by choice"], "Ind AS apply to listed companies and to larger unlisted ones; other companies follow AS."),
     ],
     lens: [],

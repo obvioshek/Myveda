@@ -6,7 +6,7 @@ import { TRANSFER_PATH } from "@/content/learn";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 
 const title = "Move your progress to another device · Veda Verse";
-const description = "Your progress, review list, study plan and notes stay in this browser. Carry them to another device with a code, a link or a file, without an account and without sending them to us.";
+const description = "Your progress, review list, study plan and notes stay in this browser. Carry them to another device with a code, a link or a file, with no account needed.";
 
 export const metadata: Metadata = {
   title,

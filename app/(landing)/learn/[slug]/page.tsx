@@ -13,7 +13,7 @@ import ReadingBar from "@/components/learn/ReadingBar";
 import ChapterStart from "@/components/learn/ChapterStart";
 import GlossaryTips, { type TipTerm } from "@/components/learn/GlossaryTips";
 import { TOOLS } from "@/components/learn/tools";
-import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, PRACTICE_PATH, HOW, LEARN_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterPath, chapterTitle, deva, evidence, lessonsFor, neighbours, termsForChapter, unitById } from "@/content/learn";
+import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, PRACTICE_PATH, HOW, LEARN_PATH, UNITS, chapterBySlug, chapterPath, chapterTitle, deva, evidence, lessonsFor, neighbours, revisionPath, termsForChapter, translationNote, unitById } from "@/content/learn";
 import { linkTerms } from "@/content/learn/term-links";
 import { stackTables } from "@/content/learn/stack-tables";
 import { mixupHints } from "@/content/learn/mixups";
@@ -58,6 +58,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
   if (!c) notFound();
   const unit = unitById(c.unit)!;
   const texts = textsInChapter(c.slug);
+  const note = translationNote(texts.map(x => x.id));
   const fixes = correctionsFor(chapterPath(c.slug));
   const base = siteUrl();
   const url = `${base}${chapterPath(c.slug)}`;
@@ -100,7 +101,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
         // DefinedTermSet uses), and the chapters it builds on.
         "@type": ["Article", "LearningResource"], "@id": `${url}#article`, headline: c.title, description: WHY[c.slug], url, inLanguage: "en-IN",
         learningResourceType: "Chapter", teaches: c.blocks.filter(b => b.title).map(b => b.title!),
-        about: terms.map(t => ({ "@type": "DefinedTerm", "@id": `${base}${GLOSSARY_PATH}#${t.id}`, name: t.term, inDefinedTermSet: { "@id": `${base}${GLOSSARY_PATH}#set` } })),
+        about: terms.map(t => ({ "@type": "DefinedTerm", "@id": `${base}${GLOSSARY_PATH}#${t.id}`, name: t.term, description: t.def, inDefinedTermSet: { "@id": `${base}${GLOSSARY_PATH}#set` } })),
         ...(uses.length ? { isBasedOn: uses.map(u => ({ "@id": `${base}${chapterPath(u.slug)}#article` })) } : {}),
         isPartOf: { "@id": `${base}/learn#page` }, publisher: { "@id": `${base}/#org` }, author: { "@id": `${base}/#org` },
         mainEntityOfPage: url, timeRequired: `PT${c.minutes}M`,
@@ -219,7 +220,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
                 </div>
               );
             })}
-            {lessons && ev.total > 0 && <p className="ci-fine">{HOW.translations}</p>}
+            {lessons && ev.total > 0 && <p className="ci-fine">{note}</p>}
           </section>
 
           {showLens && (
@@ -231,7 +232,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
               </div>
               {c.lensNote && <p className="cue">{c.lensNote}</p>}
               <Pairings slug={c.slug} items={loose} />
-              <p className="ci-fine">{HOW.translations}</p>
+              <p className="ci-fine">{note}</p>
             </section>
           )}
 
@@ -241,7 +242,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
               <ol className="ch-sum-list">
                 {lessons.map(l => <li key={l.blockId}><a href={`#${l.blockId}`}>{l.name}</a><span>{l.summary.memory}</span></li>)}
               </ol>
-              <p className="ci-fine"><Link className="link" href={`${REVISION_PATH}#rv-${c.slug}`} prefetch={false}>The revision sheet</Link> has every point from this chapter on one page, to read or print.</p>
+              <p className="ci-fine"><Link className="link" href={`${revisionPath(c.unit)}#rv-${c.slug}`} prefetch={false}>The revision sheet</Link> has every point from this chapter on one page, to read or print.</p>
             </section>
           )}
 
@@ -261,7 +262,11 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
               <Link href={chapterPath(prev.slug)} className="cell" rel="prev">
                 <span className="label"><Arrow size={14} dir="back" />Previous · Chapter {prev.n}</span><b>{prev.title}</b>
               </Link>
-            ) : <span className="cell ch-none" aria-hidden="true" />}
+            ) : (
+              <Link href={`${LEARN_PATH}#${unit.id}`} className="cell" prefetch={false}>
+                <span className="label"><Arrow size={14} dir="back" />The first chapter of Unit {unit.n}</span><b>All chapters in this unit</b>
+              </Link>
+            )}
             {next ? (
               <Link href={chapterPath(next.slug)} className="cell ch-fwd" rel="next">
                 <span className="label">Next · Chapter {next.n}</span><b>{next.title}</b><span className="ch-go"><Arrow /></span>
@@ -278,7 +283,6 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
           <nav className="ci-more ch-also" aria-labelledby="ch-also-h">
             <h2 id="ch-also-h" className="h-xs">More for this chapter</h2>
             <div className="ci-more-grid">
-              {lessons && <Link href={`${REVISION_PATH}#rv-${c.slug}`} prefetch={false}><b>Revision sheet<Arrow /></b><span>Every concept on one page, to read or print</span></Link>}
               {formulas > 0 && <Link href={`${FORMULAS_PATH}#fx-${c.slug}`} prefetch={false}><b>Formulas<Arrow /></b><span>{formulas === 1 ? "The formula" : `All ${formulas} formulas`} on the formula sheet, with worked examples</span></Link>}
               {situations.length > 0 && <Link href={`${APPLY_PATH}#${situations[0].id}`} prefetch={false}><b>Workplace situations<Arrow /></b><span>{situations.length === 1 ? "A situation" : `${situations.length} situations`} where its ideas help</span></Link>}
               {(uses.length > 0 || usedIn.length > 0) && <Link href={`/learn/map#${c.slug}`} prefetch={false}><b>Map of the chapters<Arrow /></b><span>The chapters it builds on and leads to</span></Link>}
@@ -288,7 +292,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
           {(uses.length > 0 || usedIn.length > 0) && (
             <section id="connects" className="ch-conn" aria-labelledby="connects-h">
               <h2 id="connects-h" className="h-xs">How this chapter connects</h2>
-              <p className="ci-fine">Worked out from the glossary terms each chapter uses. A chapter is listed when two or more terms are shared.</p>
+              <p className="ci-fine">A chapter is listed when the text of either names the other, with the sentence that says how, or when the two share two or more glossary terms, which are listed.</p>
               <div className="ch-conn-cols">
                 {uses.length > 0 && <Connections label="Uses ideas from" items={uses} many={many} />}
                 {usedIn.length > 0 && <Connections label="Its ideas are used in" items={usedIn} many={many} />}
@@ -328,7 +332,7 @@ function Connections({ label, items, many }: { label: string; items: ChapterLink
         {items.map(l => (
           <li key={l.slug}>
             <Link href={chapterPath(l.slug)} prefetch={false}>{many && <span className="ci-pu">Unit {l.unitN}</span>}<b>{l.title}</b></Link>
-            <span>{l.terms.join(" · ")}</span>
+            <span>{l.why ?? l.terms.join(" · ")}</span>
           </li>
         ))}
       </ul>

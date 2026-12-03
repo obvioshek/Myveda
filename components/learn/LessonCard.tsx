@@ -14,6 +14,7 @@ import MixupHint from "./MixupHint";
 import ReadingTip from "./ReadingTip";
 import ReportProblem from "./ReportProblem";
 import { track, trackOpen } from "@/components/landing/track";
+import { summaryCard } from "@/content/learn/summary-card";
 
 function Part({ children }: { children: React.ReactNode }) {
   return <span className="part"><i className="sq" aria-hidden="true" />{children}</span>;
@@ -25,8 +26,17 @@ const Tick = () => (
 
 // The first answer to a question counts for the review list: a wrong one puts
 // it there for tomorrow. Trying again after seeing the answer changes nothing.
-function Question({ check, n, rid, mixups, onAnswer }: { check: Check; n: number; rid: string; mixups: string[]; onAnswer: (right: boolean) => void }) {
+// "Answer from memory first": when on, each question hides its choices until
+// the reader asks for them, so the answer is recalled before it is recognised.
+// Recall from memory strengthens retention more than picking from a list
+// (Roediger and Karpicke, 2006). The setting stays on this device.
+const RECALL_KEY = "learn-recall-first";
+
+function Question({ check, n, rid, mixups, keep, onAnswer }: { check: Check; n: number; rid: string; mixups: string[]; keep: boolean; onAnswer: (right: boolean) => void }) {
   const [picked, setPicked] = useState<number | null>(null);
+  const recallFirst = useDevice(RECALL_KEY) === "1";
+  const [shown, setShown] = useState(false);
+  const covered = recallFirst && !shown && picked === null;
   const [line, setLine] = useState<string | null>(null);
   const first = useRef(true);
   const id = useId();
@@ -36,13 +46,19 @@ function Question({ check, n, rid, mixups, onAnswer }: { check: Check; n: number
     onAnswer(i === check.answer);
     if (first.current) {
       first.current = false;
-      setLine(recordedLine(recordAnswer(rid, i === check.answer)));
+      setLine(recordedLine(recordAnswer(rid, i === check.answer, keep)));
     }
   };
   return (
     <div className="ck">
       <p className="ck-q" id={id}>{n}. {check.q}</p>
-      <div className="ck-opts" role="group" aria-labelledby={id}>
+      {covered && (
+        <div className="ck-cover">
+          <p>Say your answer to yourself first.</p>
+          <button type="button" className="btn btn-secondary ck-show" onClick={() => setShown(true)}>Show the choices</button>
+        </div>
+      )}
+      <div className={covered ? "ck-opts is-covered" : "ck-opts"} role="group" aria-labelledby={id} hidden={covered}>
         {check.options.map((o, i) => {
           const state = picked === i ? (right ? " right" : " wrong") : "";
           return (
@@ -59,6 +75,16 @@ function Question({ check, n, rid, mixups, onAnswer }: { check: Check; n: number
         </div>
       </div>
     </div>
+  );
+}
+
+function RecallFirst() {
+  const on = useDevice(RECALL_KEY) === "1";
+  return (
+    <label className="pr-check ck-mode">
+      <input type="checkbox" checked={on} onChange={e => writeDevice(RECALL_KEY, e.target.checked ? "1" : "")} />
+      <span>Answer from memory first: hide the choices until I ask for them</span>
+    </label>
   );
 }
 
@@ -127,6 +153,31 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
 
   useEffect(() => onAllLessons(setOpen), []);
 
+  // A closed concept stays findable. Its body is hidden "until found", so the
+  // browser's find-in-page and links to a passage (#:~:text=) still reach the
+  // text, and opening it happens on the match (Nielsen, 2006: deferred content
+  // must stay reachable). Answers inside stay inert until a choice is made.
+  const bodyIn = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = bodyIn.current;
+    if (!el) return;
+    const found = () => {
+      setOpen(true);
+      openConcept(lesson.name, false, `${path}#${lesson.blockId}`, { title: chapter, total });
+      trackOpen(slug, id);
+    };
+    el.addEventListener("beforematch", found);
+    return () => el.removeEventListener("beforematch", found);
+  }, [lesson.name, lesson.blockId, path, chapter, total, slug, id]);
+  useEffect(() => {
+    const el = bodyIn.current;
+    if (!el) return;
+    if (open) { el.removeAttribute("hidden"); return; }
+    // Wait for the close to finish sliding before the body is set aside.
+    const t = window.setTimeout(() => el.setAttribute("hidden", "until-found"), el.isConnected && el.offsetHeight ? 650 : 0);
+    return () => window.clearTimeout(t);
+  }, [open]);
+
   const toggle = () => {
     if (open) { setOpen(false); return; }
     setOpen(true);
@@ -150,8 +201,9 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
     else window.location.hash = next.id;
   };
 
+  const card = summaryCard(lesson);
   const copy = async () => {
-    const text = [`${lesson.name}`, "", ...lesson.summary.points.map(p => `• ${p}`), "", `Remember: ${lesson.summary.memory}`, "", "From Veda Verse, myvedaverse.in"].join("\n");
+    const text = [`${lesson.name}`, "", ...(card.lead ? [card.lead, ""] : []), ...card.points.map(p => `• ${p}`), "", `Remember: ${lesson.summary.memory}`, "", "From Veda Verse, myvedaverse.in"].join("\n");
     try { await navigator.clipboard.writeText(text); showToast("Summary copied."); } catch { showToast("Couldn’t copy. Select the text and copy it instead."); }
   };
 
@@ -171,8 +223,8 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
         </button>
       </div>
 
-      <div className={open ? "reveal slow open" : "reveal slow"} id={bodyId} inert={!open}>
-        <div className="reveal-in">
+      <div className={open ? "reveal slow open" : "reveal slow"} id={bodyId}>
+        <div className="reveal-in" ref={bodyIn}>
           <div className="ls-body">
             {open && <ReadingTip />}
             <div className="ls-before">
@@ -206,7 +258,8 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
             <div className="part-row">
               <Part>Check yourself</Part>
               <div className="ls-checks">
-                {lesson.check.map((c, i) => <Question key={c.q} check={c} n={i + 1} rid={questionId(slug, lesson.blockId, c.k ?? c.q)} mixups={mixups} onAnswer={ok => answered(i, ok)} />)}
+                <RecallFirst />
+                {lesson.check.map((c, i) => <Question key={c.q} check={c} n={i + 1} rid={questionId(slug, lesson.blockId, c.k ?? c.q)} mixups={mixups} keep={i === lesson.check.length - 1} onAnswer={ok => answered(i, ok)} />)}
               </div>
             </div>
 
@@ -228,7 +281,7 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
                 </div>
                 <p className="ls-ask">
                   Still unsure, or see it differently?{" "}
-                  <Link className="link" href="/home" prefetch={false} onClick={() => saveAsk(lesson.name, chapter)}>Ask the community about this</Link>
+                  <Link className="link" href="/home" prefetch={false} onClick={() => saveAsk(lesson.name, chapter)} data-track="community-join" data-track-at="concept" data-track-chapter={slug}>Ask the community about this</Link>
                   <span className="ls-ask-note">You’ll sign in first if you haven’t. Your note above stays private.</span>
                 </p>
               </div>
@@ -240,7 +293,10 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
                 <div className="pair-2">
                   <div className="cell">
                     <span className="story-h">{lesson.name}</span>
-                    <ul className="ls-points">{lesson.summary.points.map(p => <li key={p}>{p}</li>)}</ul>
+                    {/* The idea first, the line to remember last: the two places a
+                        reader recalls best (principle 15). */}
+                    {card.lead && <p className="ls-lead">{card.lead}</p>}
+                    <ul className="ls-points">{card.points.map(p => <li key={p}>{p}</li>)}</ul>
                   </div>
                   <div className="cell red">
                     <span className="story-h">Remember</span>

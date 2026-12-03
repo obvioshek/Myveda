@@ -73,7 +73,7 @@ const lessons: Lesson[] = [
     lead: "The fund flow statement explains the change in working capital, the cash flow statement the change in cash. Narmada’s working capital rose ₹50,000 and its cash fell ₹10,000; both statements are right.",
     check: [
       ask("Narmada’s operating cash is ₹1,20,000, investing −₹1,50,000 and financing +₹20,000. The net change in cash is…", "−₹10,000", ["+₹10,000", "−₹1,10,000", "₹0"], "₹1,20,000 − ₹1,50,000 + ₹20,000 = −₹10,000. Opening cash was ₹1,10,000, so closing cash is ₹1,00,000."),
-      ask("A firm sells goods on credit. What happens to working capital and to cash this year?", "Working capital rises; cash is unchanged until the debtor pays", ["Both rise", "Working capital falls; cash rises", "Neither changes"], "A debtor is a current asset, so working capital rises. No cash has come in yet."),
+      ask("A firm sells goods on credit. What happens to working capital and to cash this year?", "Working capital rises; cash waits until the debtor pays", ["Both working capital and cash rise at once", "Working capital falls; cash rises at once", "Neither changes until the debtor pays"], "A debtor is a current asset, so working capital rises. No cash has come in yet."),
       ask("Which statement classifies flows into operating, investing and financing?", "The cash flow statement", ["The fund flow statement", "The schedule of working capital changes", "The trial balance"], "The fund flow statement lists sources and applications. Only the cash flow statement sorts by activity."),
     ],
     lens: [

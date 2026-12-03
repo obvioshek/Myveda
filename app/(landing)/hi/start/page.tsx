@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import PageShell from "@/components/landing/PageShell";
 import Arrow from "@/components/landing/Arrow";
-import HiNav, { HiTag } from "@/components/hi/HiNav";
+import HiNav from "@/components/hi/HiNav";
+import { Tag } from "@/components/learn/Evidence";
 import { HI_GLOSSARY_PATH, HI_START_PATH, hiWalk } from "@/content/hi";
 import { deva } from "@/content/learn";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
@@ -53,7 +54,7 @@ export default function HindiWalk() {
                   <div><dt>दोनों कहाँ अलग हैं</dt><dd>{s.differs}</dd></div>
                 </dl>
                 <div className="ca-foot">
-                  <HiTag kind={s.kind} />
+                  <Tag kind={s.kind} lang="hi" />
                   <Link className="more" href={s.href} prefetch={false}>पूरा पाठ पढ़ें (अंग्रेज़ी में): <span lang="en">{s.concept}, {s.chapter}</span><Arrow /></Link>
                 </div>
               </div>

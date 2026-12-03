@@ -2,6 +2,8 @@
 // practise, or keep track. The header's menu on phones and the footer both
 // list these, so a page is found in the same place from anywhere. Keep each
 // group short; a page that fits none probably belongs in an existing one.
+// In each group the page most readers want comes first and the overview of
+// the group comes last, the two places a list is remembered best.
 // A label is the page's name: a noun phrase in sentence case (only "Start
 // here" is a verb), and the page's eyebrow repeats it, so the words a reader
 // clicked are the first words they see.
@@ -35,13 +37,13 @@ export const SITE_MAP: NavGroup[] = [
     id: "practise",
     label: "Practise",
     links: [
-      { href: "/learn/study", label: "All study tools", about: "Every way to practise, revise and keep track, on one page", also: "study tools hub features everything resources" },
       { href: "/learn/practice", label: "Practice and review", about: "Mixed questions, timed tests, term cards, and spaced review of what you miss", also: "practice practise questions mcq test timed test mock flashcards cards review spaced repetition" },
       { href: "/learn/revision", label: "Revision sheets", about: "Each chapter on a page: the key points and one line to remember", also: "revision revise notes summary summaries cheat sheet print" },
       { href: "/learn/formulas", label: "Formula sheet", about: "Every formula the chapters use, with worked examples", also: "formula formulas equations ratios calculations worked examples numericals" },
-      { href: "/learn/check", label: "Level check", about: "A 10-minute check: what to skim and what to read first in each unit", also: "where should i start placement test level diagnostic where to begin check" },
+      { href: "/learn/check", label: "Level check", about: "A 20-minute check: what to skim and what to read first in each unit", also: "where should i start placement test level diagnostic where to begin check" },
       { href: "/learn/apply", label: "Workplace situations", about: "12 situations at work: choose the idea that helps most", also: "apply it at work application case study cases situations scenarios workplace" },
       { href: "/learn/quiz", label: "Quiz maker", about: "Choose questions for a class or a study group, and share one link", also: "make a quiz teacher class classroom worksheet question paper share" },
+      { href: "/learn/study", label: "All study tools", about: "Every way to practise, revise and keep track, on one page", also: "study tools hub features everything resources" },
     ],
   },
   {

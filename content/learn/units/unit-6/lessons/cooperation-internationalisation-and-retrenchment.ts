@@ -48,7 +48,7 @@ const lessons: Lesson[] = [
     check: [
       ask("High pressure for cost reduction and low pressure for local responsiveness suggests…", "A global strategy", ["A multi-domestic strategy", "An international strategy", "A transnational strategy"], "Standardised products worldwide give maximum efficiency. Transnational is the cell where both pressures are high."),
       ask("A snacks firm changes its recipes and pack sizes for each country it sells in, and cost pressure is low. Its strategy is…", "Multi-domestic", ["Global", "International", "Transnational"], "Tailoring to each local market under low cost pressure is multi-domestic. International would export the home product with little change."),
-      ask("Which entry mode gives a firm the most control abroad, and also the most risk?", "A wholly owned subsidiary", ["Exporting", "Licensing", "A joint venture"], "It sits at the top of the ladder: the firm owns and runs the foreign business alone. A joint venture shares control and risk with a partner."),
+      ask("Which entry mode gives a firm the most control abroad, and also the most risk?", "A wholly owned subsidiary", ["Exporting from home", "Licensing a local firm", "A joint venture with a local partner"], "It sits at the top of the ladder: the firm owns and runs the foreign business alone. A joint venture shares control and risk with a partner."),
     ],
     lens: [],
     reflect: "Think of a global food or clothing brand in your country. Does it sell the same product everywhere or adapt it locally?",

@@ -7,6 +7,7 @@ import { Avatar } from "@/components/app/bits";
 import { completeOnboarding, skipOnboarding } from "@/actions/app/profile";
 import { BRINGS } from "@/lib/app/labels";
 import type { PersonRef } from "@/lib/app/types";
+import SubmitButton from "@/components/SubmitButton";
 
 interface Props {
   replay: boolean;
@@ -19,6 +20,9 @@ interface Props {
 const toggle = (arr: string[], v: string, max?: number) =>
   arr.includes(v) ? arr.filter(x => x !== v) : max && arr.length >= max ? arr : [...arr, v];
 
+// The steps after a first sign-in: about you, the subjects of interest, a few
+// people and one community to follow, and a last word before starting. It can
+// be skipped, and replayed later from settings.
 export default function Onboarding({ replay, topics, initial, people, circles }: Props) {
   const router = useRouter();
   const [step, setStep] = useState(1);
@@ -172,7 +176,7 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
             {last ? (busy ? "Saving…" : replay ? "Back to my Edition" : "See my first Edition") : "Continue"}
           </button>
           <form action={skipOnboarding} style={{ marginLeft: "auto" }}>
-            <button className="btn btn-ghost" type="submit" style={{ color: "var(--soft)" }}>Skip for now</button>
+            <SubmitButton className="btn btn-ghost" style={{ color: "var(--soft)" }} pending="Skipping…">Skip for now</SubmitButton>
           </form>
         </div>
       </div>

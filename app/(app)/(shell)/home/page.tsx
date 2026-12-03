@@ -66,7 +66,7 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
         ))}
         {!following && rest.length <= 3 && moduleQs.length > 0 && <OpenQuestionsModule qs={moduleQs.slice(0, 2)} />}
         {entries.length === 0 && following && (
-          <p className="muted" style={{ padding: "24px 0" }}>Nothing new from the people, subjects and communities you follow.</p>
+          <p className="muted" style={{ padding: "24px 0" }}>Nothing new from the people, subjects and communities you follow. <Link className="link" href="/discover">Find more to follow on Discover</Link>.</p>
         )}
         {entries.length === 0 && !following && (
           <StartHere profileHref={`/u/${encodeURIComponent(me.handle ?? me.id)}`} hasLine={!!me.line} />

@@ -15,8 +15,7 @@ const unit: UnitSource = {
   groups: [
     { key: "describing", label: "Describing data", blurb: "Averages and spread: the numbers that summarise a set of data." },
     { key: "inference", label: "Probability and inference", blurb: "Chance, sampling, testing claims with samples, and relationships between variables." },
-    { key: "operations", label: "Operations management", blurb: "Turning inputs into outputs: where to locate, how to lay out, and how to plan and schedule work." },
-    { key: "quality", label: "Quality management", blurb: "Controlling and improving quality, from control charts to Six Sigma." },
+    { key: "operations", label: "Operations and quality management", blurb: "Turning inputs into outputs: where to locate, how to lay out, how to plan and schedule work, and how to control and improve quality." },
     { key: "or", label: "Operations research", blurb: "Mathematical tools for shipping, queues and project schedules." },
   ],
   textsUsed: data.textsUsed,

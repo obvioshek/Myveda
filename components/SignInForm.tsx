@@ -1,6 +1,7 @@
 'use client';
 
 import { useActionState, useEffect, useRef, useState } from 'react';
+import { peekAsk } from '@/components/learn/ask';
 import { signInWithEmail, type SignInState } from '../actions/auth';
 import Arrow, { NewTab } from './landing/Arrow';
 import Icon from './app/Icon';
@@ -38,6 +39,14 @@ export default function SignInForm({ notice }: { notice?: string }) {
   const [now, setNow] = useState(0);
   const input = useRef<HTMLInputElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
+  // A reader who pressed "Ask the community about this" or "Discuss" on the
+  // learning site came here to ask about one concept; the page says which, so
+  // the detour through sign-in keeps its point.
+  const [asking, setAsking] = useState('');
+  useEffect(() => {
+    const t = setTimeout(() => setAsking(peekAsk()?.concept ?? ''), 0);
+    return () => clearTimeout(t);
+  }, []);
 
   const sent = state.status === 'sent' && state.sentAt !== dismissed;
   const wait = sent ? Math.min(RESEND_WAIT, Math.max(0, RESEND_WAIT - Math.floor((now - state.sentAt) / 1000))) : 0;
@@ -103,6 +112,7 @@ export default function SignInForm({ notice }: { notice?: string }) {
     <div className="si-step">
       <h1>Sign in to Veda Verse</h1>
       <p className="si-lede">Enter your email address and we will send you a secure sign-in link. There is no password to create or remember.</p>
+      {asking && !notice && !error && <p className="si-notice">Once you’re in, your question about <b>{asking}</b> opens ready to write.</p>}
       {notice && !error && <p className="si-notice" role="status">{notice}</p>}
       <form action={formAction} noValidate className="si-form" aria-busy={pending || undefined}>
         <label className="si-label" htmlFor="signinMail">Email address</label>

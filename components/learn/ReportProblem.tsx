@@ -67,8 +67,8 @@ export default function ReportProblem({ what, label = "Report a problem", kind }
               <p className="rp-what"><span className="label">About</span>{what}</p>
               <fieldset className="rp-kinds">
                 <legend className="label">What’s wrong</legend>
-                {REPORT_KINDS.map((k, i) => (
-                  <label key={k} className="rp-kind"><input type="radio" name="kind" value={k} required defaultChecked={kind ? k === kind : i === 0} />{k}</label>
+                {REPORT_KINDS.map(k => (
+                  <label key={k} className="rp-kind"><input type="radio" name="kind" value={k} required defaultChecked={kind ? k === kind : undefined} />{k}</label>
                 ))}
               </fieldset>
               <label className="rp-lab" htmlFor={`${id}-d`}>What should it say, or what did you notice?</label>

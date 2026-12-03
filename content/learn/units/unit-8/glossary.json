@@ -67,7 +67,10 @@
     "letter": "C",
     "term": "Case Study Method",
     "def": "A data-collection technique involving an in-depth exploration of an individual or group over an extended period, typically using multiple sources of evidence.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "case study"
+    ]
   },
   {
     "id": "centre-of-gravity-method",
@@ -144,7 +147,10 @@
     "letter": "C",
     "term": "Combined Standard Deviation",
     "def": "A standard deviation computed for two or more groups taken together, derived from each group’s size, mean and standard deviation without returning to the original observations.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "combined SD"
+    ]
   },
   {
     "id": "conditional-probability",
@@ -291,7 +297,10 @@
     "letter": "F",
     "term": "Factor Rating Method",
     "def": "A site-selection technique that lists relevant location factors, assigns each a weight, scores every candidate site on each factor and chooses the site with the highest weighted total.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "factor rating"
+    ]
   },
   {
     "id": "fcfs-first-come-first-served",
@@ -326,7 +335,10 @@
     "letter": "F",
     "term": "Fixed Position Layout",
     "def": "A facility layout in which the product remains in one place and workers, materials and equipment are brought to it, used for very large or immovable products such as ships and buildings.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "fixed-position"
+    ]
   },
   {
     "id": "forecasting",
@@ -522,7 +534,10 @@
     "letter": "M",
     "term": "Multiplication Law of Probability",
     "def": "A rule of probability stating that the probability of two events both occurring is P(A ∩ B) = P(A) × P(B | A), which reduces to P(A) × P(B) when the events are independent.",
-    "chapter": 3
+    "chapter": 3,
+    "aliases": [
+      "multiplication"
+    ]
   },
   {
     "id": "multistage-sampling",
@@ -977,7 +992,10 @@
     "letter": "S",
     "term": "Stratified Random Sampling",
     "def": "A probability sampling method in which the population is divided into homogeneous, non-overlapping groups (strata), such as age or income groups, and a random sample is drawn from each.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "stratified"
+    ]
   },
   {
     "id": "structured-observation",
@@ -1103,7 +1121,10 @@
     "letter": "W",
     "term": "Weighted Average (W.M.)",
     "def": "An average in which each observation is multiplied by a weight reflecting its relative importance before being summed and divided by the total of the weights.",
-    "chapter": 1
+    "chapter": 1,
+    "aliases": [
+      "weighted mean"
+    ]
   },
   {
     "id": "weighted-factor-rating",

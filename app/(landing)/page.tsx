@@ -223,12 +223,12 @@ export default function LandingPage() {
             </div>
             <div className="chap-cta">
               <Link href="/learn/practice" className="btn btn-secondary btn-lg wide">Start practising<Arrow /></Link>
-              <p className="tally">The evidence: <a className="link" href={TESTING_STUDY}>Roediger and Karpicke, 2006</a> on testing; <a className="link" href={SPACING_STUDY}>Cepeda and colleagues, 2006</a> on spacing.</p>
+              <p className="tally">The evidence: <a className="link ext" href={TESTING_STUDY}>Roediger and Karpicke, 2006<Arrow size={14} dir="out" /><span className="sr-only"> (on PubMed)</span></a> on testing; <a className="link ext" href={SPACING_STUDY}>Cepeda and colleagues, 2006<Arrow size={14} dir="out" /><span className="sr-only"> (on PubMed)</span></a> on spacing.</p>
               <p className="tally">Your progress stays on this device and works offline. <Link className="link" href="/learn/study">All study tools</Link></p>
             </div>
           </div>
           <figure className="spaced">
-            <figcaption>A question you miss comes back the next day. Each right answer sends it further away, until it leaves your list.</figcaption>
+            <figcaption>A question you miss goes on your review list and comes back the next day. Each right answer sends it further away, until it leaves the list.</figcaption>
             <ol>
               <li><b>Missed</b><span>Joins your list</span></li>
               {GAPS.map((d, i) => <li key={d}><b>{d === 1 ? "1 day" : `${d} days`}</b><span>{i === 0 ? "Comes back" : "If right last time"}</span></li>)}
@@ -255,7 +255,7 @@ export default function LandingPage() {
               <Eyebrow num="३">Compare</Eyebrow>
               <h2 id="texts-h">Classical texts. Sharp arguments. Every passage cited.</h2>
             </div>
-            <p className="sub">Each modern idea sits beside a passage that faced the same question. See what it adds, and where the two part ways. Pick a theme.</p>
+            <p className="sub">Each modern idea sits beside a passage that faced the same question. See what it adds, and where the two part ways. Choose a theme.</p>
           </div>
           <ClassicsAdd themes={themes} />
           <p className="ca-walk">Each pairing is marked Documented or My view, and translations are paraphrased. <Link className="link" href="/learn/corrections">See every correction</Link></p>
@@ -300,7 +300,7 @@ export default function LandingPage() {
                 <span className="route-who">{r.who}</span>
                 <h3 className="route-t">{r.title}</h3>
                 <p className="route-l">{r.line}</p>
-                <Link href={r.href} prefetch={false} className="btn btn-secondary">{r.cta}<Arrow /></Link>
+                <Link href={r.href} prefetch={false} className="btn btn-secondary" data-track="route-start" data-track-at={r.href.split("/").pop()}>{r.cta}<Arrow /></Link>
               </li>
             ))}
           </ul>

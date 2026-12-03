@@ -64,7 +64,7 @@ export default function SiteHeader() {
           </details>
           {/* Last, apart from the Search and Menu pair. A member who is already
               signed in goes straight on to Home. */}
-          <Link className="top-join" href="/signin" prefetch={false}>Sign in</Link>
+          <Link className="top-join" href="/signin" prefetch={false} data-track="community-join" data-track-at="header">Sign in</Link>
         </div>
       </header>
       <HeaderHide />

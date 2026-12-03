@@ -72,8 +72,8 @@ const lessons: Lesson[] = [
     },
     lead: "New products move through eight steps that drop weak ideas while they are cheap to drop, and buyers then adopt them in waves.",
     check: [
-      ask("Which of Kotler and Armstrong's eight steps do short lists often leave out?", "Marketing strategy development", ["Test marketing", "Business analysis", "Idea screening"], "Kotler and Armstrong give eight steps; many study notes give seven and skip step 4. Test marketing is always listed, at step 7."),
-      ask("A dairy shows 200 households a description and a picture of a spiced buttermilk that it has not yet made. Which step is this?", "Concept development and testing", ["Test marketing", "Product development", "Idea screening"], "Customers react to a description before the product exists, so it is a concept test. Test marketing sells the real product in a few places."),
+      ask("Which of Kotler and Armstrong's eight steps do short lists often leave out?", "Marketing strategy development", ["Test marketing in a few cities", "Business analysis of sales and profit", "Idea screening against criteria"], "Kotler and Armstrong give eight steps; many study notes give seven and skip step 4. Test marketing is always listed, at step 7."),
+      ask("A dairy shows 200 households a description and a picture of a spiced buttermilk that it has not yet made. Which step is this?", "Concept development and testing", ["Test marketing in a few towns", "Product development and trials", "Idea screening by managers"], "Customers react to a description before the product exists, so it is a concept test. Test marketing sells the real product in a few places."),
       ask("A product will eventually have 1,000 buyers. By Rogers's shares, how many are innovators and early adopters together?", "160", ["135", "500", "25"], "Innovators 2.5% (25) plus early adopters 13.5% (135) make 16%, or 160. 135 counts early adopters alone."),
     ],
     lens: [

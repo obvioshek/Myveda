@@ -36,7 +36,7 @@ export const COMMUNITY_NOTES = [
 // Each names a real page and says only what that page does.
 export const ROUTES = [
   { who: "New to management", title: "See how it all works in 15 minutes", line: "Five ideas, each beside a classical passage. The quickest way to find out whether this is for you.", href: "/learn/start", cta: "Start here" },
-  { who: "Studying a course", title: "Find out what you already know", line: "A 10-minute check shows what to skim and what to read first in each unit. The study plan then paces you, week by week, to your date.", href: "/learn/check", cta: "Check your level" },
+  { who: "Studying a course", title: "Find out what you already know", line: "A 20-minute check shows what to skim and what to read first in each unit. The study plan then paces you, week by week, to your date.", href: "/learn/check", cta: "Check your level" },
   { who: "Managing at work", title: "Solve a real workplace problem", line: "Twelve situations from working life. Choose the idea that helps most, see why, then bring your own question to the community.", href: "/learn/apply", cta: "See the situations" },
   { who: "Teaching a class", title: "Build a class quiz in minutes", line: "Choose questions from any unit for a class or study group, and share them as one link. Revision sheets give each chapter on a page.", href: "/learn/quiz", cta: "Make a quiz" },
 ] as const;

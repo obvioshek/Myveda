@@ -15,7 +15,7 @@ const lessons: Lesson[] = [
     lead: "Financial management plans, raises, uses and controls a firm’s funds. Its objectives are profit maximisation, wealth maximisation, liquidity and risk minimisation, and its decisions are investment, financing and dividend.",
     check: [
       ask("Which question belongs to the financing decision?", "How should the project be paid for: debt or equity?", ["Which machine should we buy?", "How much of the profit should we pay out?", "What did we earn last year?"], "The financing decision is the debt-equity mix. The machine is investment; the payout is dividend; last year’s earnings are reporting."),
-      ask("Wealth maximisation differs from profit maximisation because it…", "Considers the timing, size and risk of future cash flows", ["Ignores profit altogether", "Looks only at this year", "Is only for listed firms"], "Profit maximisation looks at one year’s profit. Wealth maximisation looks at the value of the business, which depends on the cash flows over time and their risk."),
+      ask("Wealth maximisation differs from profit maximisation because it…", "Weighs the timing, size and risk of cash flows", ["Ignores profit altogether as a measure", "Looks only at this year’s accounting profit", "Applies only to listed firms, not others"], "Profit maximisation looks at one year’s profit. Wealth maximisation looks at the value of the business, which depends on the cash flows over time and their risk."),
       ask("‘Maintaining enough cash for short-term liabilities’ is which objective?", "Liquidity management", ["Risk minimisation", "Wealth maximisation", "Profit maximisation"], "It concerns paying what is due in the near term. Risk minimisation is identifying and reducing threats."),
     ],
     lens: [
@@ -45,7 +45,7 @@ const lessons: Lesson[] = [
     },
     lead: "The functions are planning and forecasting, investment, financing, liquidity and working capital, risk management, dividend policy, and reporting. The financial manager plans, raises capital, controls, advises and ensures compliance.",
     check: [
-      ask("Evaluating projects using NPV, IRR and payback belongs to which function?", "Investment decision (capital budgeting)", ["Liquidity management", "Dividend policy", "Risk management"], "Capital budgeting is the function that judges long-term projects."),
+      ask("Evaluating projects using NPV, IRR and payback belongs to which function?", "Investment decision (capital budgeting)", ["Liquidity management (working capital)", "Dividend policy (payout decision)", "Risk management (hedging)"], "Capital budgeting is the function that judges long-term projects."),
       ask("Which of these is part of the financial manager’s role?", "Budget control and variance analysis", ["Selecting the firm’s products", "Setting employees’ pay scales alone", "Drawing the factory layout"], "Monitoring and control, through budgets and variance analysis, is part of the role."),
       ask("Hedging, insurance and diversification are tools of…", "Risk management", ["Dividend policy", "Capital budgeting", "Working capital management"], "They reduce exposure to market and credit risks."),
     ],

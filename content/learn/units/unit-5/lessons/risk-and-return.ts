@@ -14,7 +14,7 @@ const lessons: Lesson[] = [
     },
     lead: "Expected return = Σ pR; risk = standard deviation of returns. Higher risk needs a higher expected return. Diversifying across assets that do not move together lowers portfolio risk.",
     check: [
-      ask("Which measures the total risk of a share?", "Standard deviation of returns", ["Beta", "Dividend yield", "Face value"], "Standard deviation measures total spread. Beta measures only market (systematic) risk."),
+      ask("Which measures the total risk of a share?", "Standard deviation of returns", ["Beta against the market index", "Dividend yield on the share", "Face value of the share"], "Standard deviation measures total spread. Beta measures only market (systematic) risk."),
       ask("Returns of 20% and 0% are equally likely. The expected return is…", "10%", ["20%", "0%", "5%"], "0.5 × 20 + 0.5 × 0 = 10%."),
       ask("Diversification reduces risk most when the assets’ returns are…", "Negatively correlated", ["Perfectly positively correlated", "Identical", "All in one industry"], "When one falls as the other rises, losses offset gains. Perfectly correlated assets give no benefit."),
     ],
@@ -45,7 +45,7 @@ const lessons: Lesson[] = [
     },
     lead: "Total risk = systematic (market-wide, non-diversifiable) + unsystematic (firm-specific, diversifiable). Investors are rewarded only for systematic risk, which beta measures.",
     check: [
-      ask("Which is an example of systematic risk?", "A rise in interest rates across the economy", ["A strike at one company", "A failed product launch", "Fraud by one firm’s managers"], "Interest-rate changes affect almost all assets; the others hit one firm."),
+      ask("Which is an example of systematic risk?", "A rise in interest rates across the economy", ["A strike at one company’s main plant", "A failed product launch by one firm", "Fraud by one firm’s senior managers"], "Interest-rate changes affect almost all assets; the others hit one firm."),
       ask("A factory fire at one company is…", "Unsystematic risk", ["Systematic risk", "Interest-rate risk", "Market risk"], "It is specific to one firm and can be diversified away."),
       ask("A well-diversified portfolio still carries…", "Systematic risk", ["Unsystematic risk", "No risk at all", "Only business risk"], "Diversification removes specific risk, leaving the market-wide part."),
     ],

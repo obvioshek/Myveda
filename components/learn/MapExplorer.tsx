@@ -7,7 +7,12 @@ import Arrow from "@/components/landing/Arrow";
 // One chapter at the centre: the chapters whose ideas it builds on, and the
 // ones that build on it. Choosing any of them moves it to the centre. A
 // chapter's own page links to /learn/map#<its slug>, which opens on it.
-export type MapNode = { slug: string; title: string; unitN: number; uses: { slug: string; n: number }[]; usedBy: { slug: string; n: number }[] };
+// Each link carries its label: the sentence in the text that names the other
+// chapter, or else the glossary terms the two share.
+export type MapEdge = { slug: string; n: number; terms: string[]; why?: string };
+export type MapNode = { slug: string; title: string; unitN: number; uses: MapEdge[]; usedBy: MapEdge[] };
+
+const label = (l: MapEdge) => l.why ?? `Shared terms: ${l.terms.slice(0, 3).join(", ")}${l.terms.length > 3 ? ` and ${l.terms.length - 3} more` : ""}`;
 
 function onHash(change: () => void) {
   window.addEventListener("hashchange", change);
@@ -20,16 +25,16 @@ export default function MapExplorer({ nodes, start }: { nodes: MapNode[]; start:
   const by = new Map(nodes.map(n => [n.slug, n]));
   const c = by.get(chosen ?? (by.has(hash) ? hash : start)) ?? nodes[0];
   const units = [...new Set(nodes.map(n => n.unitN))];
-  const side = (list: { slug: string; n: number }[], label: string, empty: string) => (
+  const side = (list: MapEdge[], heading: string, empty: string) => (
     <div className="mx-side">
-      <span className="label">{label}</span>
+      <span className="label">{heading}</span>
       {list.length === 0 ? <p className="ci-fine">{empty}</p> : (
         <ul>
           {list.map(l => {
             const o = by.get(l.slug)!;
             return (
               <li key={l.slug}>
-                <button type="button" onClick={() => setAt(l.slug)}><b>{o.title}</b><span>Unit {o.unitN} · {l.n} shared terms</span><span className="sr-only">Put it at the centre.</span><Arrow /></button>
+                <button type="button" onClick={() => setAt(l.slug)}><b>{o.title}</b><span>Unit {o.unitN}</span><span className="mx-why">{label(l)}</span><span className="sr-only">Put it at the centre.</span><Arrow /></button>
               </li>
             );
           })}
@@ -51,13 +56,13 @@ export default function MapExplorer({ nodes, start }: { nodes: MapNode[]; start:
         </select></div>
       </div>
       <div className="mxp-grid" aria-live="polite">
-        {side(c.uses, "Builds on", "It doesn’t lean on another chapter’s terms: a good place to start.")}
+        {side(c.uses, "Builds on", "It builds on no other chapter: a good place to start.")}
         <div className="mxp-c">
           <span className="label red">Unit {c.unitN}</span>
           <b>{c.title}</b>
           <Link className="more" href={`/learn/${c.slug}`} prefetch={false}>Open the chapter<Arrow /></Link>
         </div>
-        {side(c.usedBy, "Leads to", "No later chapter uses its terms much.")}
+        {side(c.usedBy, "Leads to", "No later chapter builds on it.")}
       </div>
     </div>
   );

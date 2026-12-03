@@ -47,7 +47,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Choosing between making a component in-house and buying it is a…", "Process decision", ["Quality decision", "Scheduling decision", "Marketing decision"], "Make-or-buy is part of designing how the product is made."),
       ask("Which is a short-term operational decision?", "Deciding this week’s production schedule", ["Choosing a plant location", "Selecting the production technology", "Setting long-term capacity"], "Scheduling is day-to-day; the others commit the firm for years."),
-      ask("Coordinating suppliers, production, warehousing and distribution is…", "Supply chain management", ["Line balancing", "Benchmarking", "Job evaluation"], "SCM manages the flow from suppliers to customers."),
+      ask("Coordinating suppliers, production, warehousing and distribution is…", "Supply chain management", ["Assembly line balancing", "Competitive benchmarking", "Job evaluation and grading"], "SCM manages the flow from suppliers to customers."),
     ],
     lens: [],
     reflect: "Which competitive priority does a business you know lead on: cost, quality, speed or flexibility? How does its operation show it?",

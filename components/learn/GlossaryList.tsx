@@ -4,12 +4,14 @@ import Link from "next/link";
 import { useEffect, useId, useState } from "react";
 import { decoded } from "@/lib/app/params";
 
-export type GlossaryItem = { id: string; letter: string; term: string; def: string; chapterN: number; chapterTitle: string; chapterHref: string; unitN?: number };
+export type GlossaryChapter = { n: number; title: string; href: string; unitN?: number };
+/** A term; `ch` is its chapter's position in the list of chapters sent with it. */
+export type GlossaryItem = { id: string; letter: string; term: string; def: string; ch: number };
 
 // The A to Z list with a filter box. Every term is in the page from the start,
 // so search engines and readers without scripts see all of it; the box only
 // hides what doesn't match.
-export default function GlossaryList({ items }: { items: GlossaryItem[] }) {
+export default function GlossaryList({ items, chapters }: { items: GlossaryItem[]; chapters: GlossaryChapter[] }) {
   const [q, setQ] = useState("");
   const [here, setHere] = useState("");
   const id = useId();
@@ -38,7 +40,7 @@ export default function GlossaryList({ items }: { items: GlossaryItem[] }) {
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
           </span>
         </div>
-        <span className="search-result" role="status" aria-live="polite">{needle ? (shown.length ? `${shown.length} of ${items.length} terms` : "Nothing matches. Try a shorter word.") : ""}</span>
+        <span className="search-result" role="status" aria-live="polite">{needle ? (shown.length ? `${shown.length.toLocaleString("en-IN")} of ${items.length.toLocaleString("en-IN")} terms` : "Nothing matches. Try a shorter word.") : ""}</span>
       </div>
 
       <nav className="gl-rail" aria-label="Jump to a letter">
@@ -51,15 +53,15 @@ export default function GlossaryList({ items }: { items: GlossaryItem[] }) {
         <section key={l} id={`letter-${l}`} className="gl-sec" aria-label={`Terms beginning with ${l}`}>
           <h2 className="gl-l" aria-hidden="true">{l}</h2>
           <dl>
-            {shown.filter(t => t.letter === l).map(t => (
+            {shown.filter(t => t.letter === l).map(t => { const c = chapters[t.ch]; return (
               <div key={t.id} id={t.id} className={t.id === here ? "gl-row on" : "gl-row"}>
                 <dt>{t.term}</dt>
                 <dd>
                   <p>{t.def}</p>
-                  <Link className="gl-ch" href={t.chapterHref} prefetch={false}>{t.unitN ? `Unit ${t.unitN}, ` : ""}Chapter {t.chapterN}: {t.chapterTitle}</Link>
+                  <Link className="gl-ch" href={c.href} prefetch={false}>{c.unitN ? `Unit ${c.unitN}, ` : ""}Chapter {c.n}: {c.title}</Link>
                 </dd>
               </div>
-            ))}
+            ); })}
           </dl>
         </section>
       ))}

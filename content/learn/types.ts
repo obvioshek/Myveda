@@ -33,11 +33,20 @@ export type ChapterSource = {
   /** One of the unit's group keys. */
   group: string;
   blocks: Block[];
-  lensNote: string | null;
+  /** A note on how the classical passages relate to this chapter, when they relate only by theme. */
+  lensNote?: string;
   pairings: Pairing[];
 };
 
-export type TermSource = { id: string; letter: string; term: string; def: string; chapter: number };
+export type TermSource = {
+  id: string; letter: string; term: string; def: string; chapter: number;
+  /**
+   * Other names the chapter's text uses for this term ("Big Five" for "Big
+   * Five Model (OCEAN)"). The term keeps one preferred name; these only let
+   * the text link to it. They link inside the term's own chapter only.
+   */
+  aliases?: string[];
+};
 
 export type UnitSource = {
   /** Stable id, such as "unit-1". */

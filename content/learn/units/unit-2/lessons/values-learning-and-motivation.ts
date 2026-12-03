@@ -47,7 +47,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Which is a terminal value in Rokeach's scheme?", "Inner harmony", ["Honesty", "Responsibility", "Politeness"], "Inner harmony is an end-state a person strives for. Honesty, responsibility and politeness are ways of behaving, so they are instrumental values."),
       ask("A borrower offers a loan officer a gift. Honesty says refuse it; politeness says accept it. In Rokeach's terms, this is a conflict between…", "Two instrumental values", ["Two terminal values", "A terminal and an instrumental value", "A value and an attitude"], "Honesty and politeness are both modes of conduct, so both are instrumental. Neither is an end-state, so no terminal value is involved."),
-      ask("An employee says, \"I dislike the new gift policy.\" This is best described as…", "An attitude towards one particular thing", ["A terminal value", "An instrumental value", "A stable personality trait"], "It evaluates one specific policy, so it is an attitude, and it can change easily. A value is broader and more stable, such as \"honesty matters\"."),
+      ask("An employee says, \"I dislike the new gift policy.\" This is best described as…", "An attitude towards one particular thing", ["A terminal value about life’s goals", "An instrumental value about conduct", "A stable personality trait of the employee"], "It evaluates one specific policy, so it is an attitude, and it can change easily. A value is broader and more stable, such as \"honesty matters\"."),
     ],
     lens: [
       { pairing: 0, adds: "A list of ten ways of acting rightly, most of them means rather than ends.", differs: "Manu presents them as marks of dharma. Rokeach separates end goals from the means of reaching them; the mapping is a reading." },

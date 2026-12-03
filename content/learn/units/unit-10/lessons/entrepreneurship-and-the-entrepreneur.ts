@@ -16,7 +16,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Joseph Schumpeter described the entrepreneur mainly as an…", "Innovator", ["Imitator", "Investor", "Employee"], "He stressed new combinations of products, methods, markets and organisation."),
       ask("Accepting financial and market uncertainty is the entrepreneur’s role as…", "Risk bearer", ["Organiser", "Advisor", "Implementer"], "Bearing uncertainty is central to the entrepreneur’s reward."),
-      ask("Muhammad Yunus’s microfinance work is cited as the entrepreneur as…", "Problem solver for social needs", ["Pure risk bearer", "Imitator", "Drone"], "It addressed a social need through a new model."),
+      ask("Muhammad Yunus’s microfinance work is cited as the entrepreneur as…", "Problem solver for social needs", ["Pure risk bearer for profit", "Imitator of proven ideas", "Drone who resists change"], "It addressed a social need through a new model."),
     ],
     lens: [
       { pairing: 0, adds: "Every venture begins with waking to an opportunity and accepting a hard path.", differs: "The Upaniṣad calls the seeker to self-knowledge. An entrepreneur spots an opportunity, bears risk and organises resources to create a business, so the link is a reading." },
@@ -76,7 +76,7 @@ const lessons: Lesson[] = [
     lead: "Contributions: mobilising capital, generating employment, balanced regional development, reducing concentration of economic power, raising innovation and productivity.",
     check: [
       ask("Spreading industry to backward areas is the contribution called…", "Balanced regional development", ["Capital mobilisation", "Reducing concentration of power", "Innovation"], "It reduces gaps between regions."),
-      ask("Broadening ownership through many small firms helps to…", "Reduce concentration of economic power", ["Raise import duties", "Lower literacy", "Increase inflation"], "Wealth and control are spread more widely."),
+      ask("Broadening ownership through many small firms helps to…", "Reduce concentration of economic power", ["Raise import duties on finished goods", "Lower literacy in rural areas", "Increase inflation in the economy"], "Wealth and control are spread more widely."),
       ask("Pooling household savings into new enterprises is…", "Mobilising capital", ["Diffusion", "Line balancing", "Devaluation"], "Savings become productive investment."),
     ],
     lens: [],

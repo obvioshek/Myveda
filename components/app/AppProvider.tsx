@@ -11,6 +11,9 @@ import { useLayer } from "@/components/landing/layer";
 type Undo = (() => void | Promise<unknown>) | undefined;
 interface PromptSpec { title: string; body?: string; placeholder?: string; submit: string; multiline?: boolean; initial?: string }
 
+// What every screen of the member area shares, through useApp(): the toast (with
+// an optional undo), the composer, the report dialog, a one-line prompt, and
+// run(), which sends a server action and shows its error if it fails.
 interface AppApi {
   toast: (text: string, undo?: Undo) => void;
   openCompose: (prefill?: Partial<DraftInput>) => void;

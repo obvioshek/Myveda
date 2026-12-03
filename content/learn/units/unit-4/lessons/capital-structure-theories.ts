@@ -15,8 +15,8 @@ const lessons: Lesson[] = [
     lead: "NI theory: Ke and Kd fixed, so more debt lowers Ko and raises value. NOI theory: Ko fixed, so value = EBIT ÷ Ko whatever the debt.",
     check: [
       ask("Under the NOI theory, EBIT is ₹6,00,000 and Ko is 12%. The value of the firm is…", "₹50,00,000", ["₹72,00,000", "₹6,00,000", "₹40,00,000"], "V = EBIT ÷ Ko = ₹6,00,000 ÷ 0.12 = ₹50,00,000. Dividing by 15% would give the ₹40,00,000 of the NI no-debt case."),
-      ask("Which is the right order of logic under the NI approach?", "Ke and Kd are constant; leverage lowers Ko; lower Ko raises value; value is maximised by maximum debt", ["Leverage raises Ko; value falls; Ke rises", "Value is constant; Ko rises; Kd rises", "Ke rises; Ko is constant; value is constant"], "NI assumes constant costs, so the cheaper debt lowers the average cost and so raises value."),
-      ask("Under NOI, debt rises from nil to ₹20,00,000, with Ko 12% and Kd 10%, and equity falls to ₹30,00,000. Ke is…", "About 13.3%", ["12%", "10%", "15%"], "Earnings for equity are ₹6,00,000 − ₹2,00,000 = ₹4,00,000, and ₹4,00,000 ÷ ₹30,00,000 = 13.3%."),
+      ask("Which is the right order of logic under the NI approach?", "Ke and Kd constant; debt lowers Ko; value rises; maximum debt is best", ["Leverage raises Ko; value falls; minimum debt is best", "Kd rises with debt; Ko rises; value is maximised at no debt", "Ke rises with debt; Ko is constant; value is constant at any debt"], "NI assumes constant costs, so the cheaper debt lowers the average cost and so raises value."),
+      ask("Under NOI, debt rises from nil to ₹20,00,000, with Ko 12% and Kd 10%, and equity falls to ₹30,00,000. Ke is…", "13.3%", ["12%", "10%", "15%"], "Earnings for equity are ₹6,00,000 − ₹2,00,000 = ₹4,00,000, and ₹4,00,000 ÷ ₹30,00,000 = 13.3%."),
     ],
     lens: [],
     reflect: "If a lender charged 10% up to ₹20 lakh and 14% beyond, which theory would the pattern support?",
@@ -43,7 +43,7 @@ const lessons: Lesson[] = [
     },
     lead: "Proposition I: with no taxes, VL = VU. Proposition II: Ke = Ko + (Ko − Kd) × D/E. With taxes, VL = VU + T × D.",
     check: [
-      ask("Ko = 12%, Kd = 10%, D/E = 0.67. By Proposition II, Ke is…", "About 13.3%", ["12%", "14%", "10%"], "12% + (12% − 10%) × 0.67 = 13.3%."),
+      ask("Ko = 12%, Kd = 10%, D/E = 0.67. By Proposition II, Ke is…", "13.3%", ["12%", "14%", "10%"], "12% + (12% − 10%) × 0.67 = 13.3%."),
       ask("An unlevered firm is worth ₹50,00,000. With tax at 25% and permanent debt of ₹20,00,000, the levered firm is worth…", "₹55,00,000", ["₹50,00,000", "₹70,00,000", "₹45,00,000"], "The tax shield is 25% × ₹20,00,000 = ₹5,00,000, so VL = ₹50,00,000 + ₹5,00,000."),
       ask("Without taxes, the M–M theory says that the WACC…", "Stays constant at any debt-equity ratio", ["Falls steadily as debt rises", "Rises steadily as debt rises", "Is zero"], "Cheaper debt is offset exactly by the dearer equity, so the overall cost is unchanged."),
     ],
@@ -74,9 +74,9 @@ const lessons: Lesson[] = [
     },
     lead: "Trade-off balances the tax shield against distress costs. Pecking order prefers internal funds, then debt, then equity. Agency cost uses debt to discipline managers. Market timing issues equity when it is overvalued.",
     check: [
-      ask("Under the pecking order theory, new equity is used…", "Last, when internal funds and debt are not enough", ["First, to avoid debt", "Only to pay dividends", "In equal proportion to debt"], "Managers know more than outsiders, so a new issue sends a negative signal. Retained earnings come first, then debt."),
-      ask("The trade-off theory sets the optimal debt ratio where…", "The marginal tax benefit equals the marginal cost of distress", ["Debt is 100%", "There is no debt", "Equity cost equals debt cost"], "Beyond that point, each extra rupee of debt costs more than the tax it saves."),
-      ask("According to the agency cost theory, debt’s fixed payments…", "Discipline managers, but monitoring costs offset some of the gain", ["Remove all conflicts", "Have no effect on managers", "Always raise the share price"], "Debt takes cash out of managers’ control, but covenants and risk-shifting add costs."),
+      ask("Under the pecking order theory, new equity is used…", "Last, once internal funds and debt run out", ["First, to avoid taking on any debt", "Only to pay dividends to shareholders", "In equal proportion to new debt"], "Managers know more than outsiders, so a new issue sends a negative signal. Retained earnings come first, then debt."),
+      ask("The trade-off theory sets the optimal debt ratio where…", "Marginal tax benefit equals marginal distress cost", ["Debt is 100% of the capital structure", "There is no debt in the capital structure", "The cost of equity equals the cost of debt"], "Beyond that point, each extra rupee of debt costs more than the tax it saves."),
+      ask("According to the agency cost theory, debt’s fixed payments…", "Discipline managers, but monitoring costs offset part of it", ["Remove all conflicts between owners and managers", "Have no effect on how managers behave", "Always raise the share price, whatever the cost"], "Debt takes cash out of managers’ control, but covenants and risk-shifting add costs."),
     ],
     lens: [
       { pairing: 0, adds: "Officials who handle funds will find it hard not to take some, so audits, rotation of posts and an accounts office are prescribed.", differs: "The text is about the king’s officials, not company managers. The link to the way debt disciplines managers in agency cost theory is a reading." },

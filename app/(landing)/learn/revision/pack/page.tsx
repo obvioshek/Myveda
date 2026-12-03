@@ -6,9 +6,10 @@ import { CHAPTERS, REVISION_PATH, UNITS, chapterPath, lessonsFor, termsForChapte
 import { buildFormulaSheet } from "@/content/learn/formulas";
 import { mixupHints } from "@/content/learn/mixups";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
+import { summaryCard } from "@/content/learn/summary-card";
 
 const title = "Make a revision pack to print · Veda Verse";
-const description = "Choose units, your started chapters or your weak spots, and what to include: summaries, the mix-ups to avoid, formulas and key terms. Print it or save it as a PDF.";
+const description = "Choose units, your started chapters or your weak spots, and what goes in: summaries, mix-ups to avoid, formulas and key terms. Print it or save it as a PDF.";
 
 export const metadata: Metadata = {
   title,
@@ -35,10 +36,11 @@ export default function PackPage() {
           <h2 id={`pk-${c.slug}`} className="pk-h"><span className="label red">Unit {c.unitN} · Chapter {c.n}</span><Link href={chapterPath(c.slug)} prefetch={false}>{c.title}</Link></h2>
           {lessons.length > 0 && (
             <div className="pk-sum rv-grid">
-              {lessons.map(l => (
+              {lessons.map(l => ({ l, card: summaryCard(l) })).map(({ l, card }) => (
                 <article key={l.blockId} className="rv-card">
                   <h3>{l.name}</h3>
-                  <ul>{l.summary.points.map(p => <li key={p}>{p}</li>)}</ul>
+                  {card.lead && <p className="rv-lead">{card.lead}</p>}
+                  <ul>{card.points.map(p => <li key={p}>{p}</li>)}</ul>
                   <p className="rv-mem"><b>Remember:</b> {l.summary.memory}</p>
                 </article>
               ))}
@@ -72,7 +74,7 @@ export default function PackPage() {
         <nav className="ch-crumbs" aria-label="Breadcrumb"><Link href={REVISION_PATH} prefetch={false}>Revision sheets</Link><span aria-hidden="true">/</span><span>Revision pack</span></nav>
         <h1><span>Your revision pack.</span><span className="red">Only what you need, on paper.</span></h1>
         <p className="lede">Choose the units, then all their chapters, only the ones you have started, or your weak spots from practice. Keep the parts you want, and print the pack or save it as a PDF.</p>
-        <p className="ci-fine">Everything on one page instead? <Link className="link" href={REVISION_PATH} prefetch={false}>All the revision sheets</Link>.</p>
+        <p className="ci-fine">Reading on screen instead? <Link className="link" href={REVISION_PATH} prefetch={false}>The revision sheets</Link>, one page per unit.</p>
       </header>
       <Pack units={UNITS.map(u => ({ id: u.id, n: u.n, short: u.short }))} chapters={chapters} />
     </PageShell>

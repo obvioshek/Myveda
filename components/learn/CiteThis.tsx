@@ -21,7 +21,8 @@ export function citations(title: string, url: string, updated: string) {
 export default function CiteThis({ title, url, updated }: { title: string; url: string; updated: string }) {
   const [copied, setCopied] = useState("");
   const copy = async (style: string, text: string) => {
-    try { await navigator.clipboard.writeText(text); setCopied(style); setTimeout(() => setCopied(""), 2000); } catch { setCopied(""); }
+    // a copy that fails says so, so the reader knows to select the text (principle 24: feedback)
+    try { await navigator.clipboard.writeText(text); setCopied(style); setTimeout(() => setCopied(""), 2000); } catch { setCopied(`x${style}`); }
   };
   return (
     <details className="cite no-print">
@@ -31,7 +32,7 @@ export default function CiteThis({ title, url, updated }: { title: string; url: 
           <li key={c.style}>
             <span className="label">{c.style}</span>
             <p>{c.text}</p>
-            <button type="button" className="btn btn-secondary cite-copy" onClick={() => copy(c.style, c.text)} aria-live="polite">{copied === c.style ? "Copied" : "Copy"}</button>
+            <button type="button" className="btn btn-secondary cite-copy" onClick={() => copy(c.style, c.text)} aria-live="polite">{copied === c.style ? "Copied" : copied === `x${c.style}` ? "Couldn’t copy; select the text" : "Copy"}</button>
           </li>
         ))}
       </ul>

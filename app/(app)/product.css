@@ -61,6 +61,7 @@ html[data-theme="dark"] {
   --accent-hover: #a51f0b;
   --accent-press: #7c1405;
   --scrim: rgb(0 0 0 / .62);
+  --sheet: 8px 8px 0 rgb(0 0 0 / .6);
   color-scheme: dark;
   -webkit-tap-highlight-color: rgb(238 235 233 / .14);
 }
@@ -92,7 +93,7 @@ summary, label:has(> input[type="checkbox"], > input[type="radio"]), input[type=
 a:hover .arw.out { transform: translate(2px, -2px); }
 .ext .arw { display: inline; margin-left: 3px; vertical-align: -2px; }
 ::selection { background: color-mix(in srgb, var(--color-accent) 30%, transparent); }
-[hidden] { display: none !important; }
+[hidden]:not([hidden="until-found"]) { display: none !important; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: 0; top: -64px; z-index: 60; background: var(--color-text); color: var(--color-bg); padding: 12px 18px; font-weight: 800; }
 .skip:focus { top: 0; color: var(--color-bg); }
@@ -110,10 +111,11 @@ html[data-text="larger"] main { zoom: 1.25; }
   cursor: pointer; text-decoration: none; white-space: nowrap; flex-shrink: 0;
   font: 800 14px/1.2 var(--font); color: var(--color-text); background: transparent;
   border: 2px solid transparent; border-radius: 0; padding: 0 16px; min-height: 40px;
-  transition: background-color .2s, border-color .2s, color .2s;
+  transition: background-color var(--t-hover), border-color var(--t-hover), color var(--t-hover);
 }
 .btn svg { display: block; flex: none; }
 .btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn[aria-busy="true"] { opacity: .7; cursor: progress; }
 .btn:active:not(:disabled) { transform: translateY(1px); }
 .btn-primary, .btn-primary:hover { color: var(--on-accent); }
 .btn-primary { background: var(--color-accent-fill); border-color: var(--color-accent-fill); }
@@ -138,7 +140,7 @@ html[data-text="larger"] main { zoom: 1.25; }
 }
 /* Its hint is fainter than typed text, so an empty field never looks filled
    in; it lightens under the pointer. */
-.input { transition: background-color .2s, border-color .2s; }
+.input { transition: background-color var(--t-hover), border-color var(--t-hover); }
 .input::placeholder { color: color-mix(in srgb, var(--color-text) 58%, transparent); opacity: 1; }
 .input:hover:not(:focus) { background: var(--color-neutral-100); }
 .input:focus-visible { border-color: var(--color-accent); outline-offset: 0; }
@@ -156,7 +158,7 @@ select.input { padding-inline: 10px; }
 /* Text size and theme, as on the learning pages. */
 .ts { display: inline-flex; align-items: center; }
 .ts-l { margin-right: 8px; color: var(--soft); font-size: var(--fs-sm); }
-.ts-b { display: grid; place-items: center; min-width: 32px; height: 32px; padding: 0 6px; border: 2px solid var(--color-divider); background: transparent; color: var(--color-text); font-family: var(--font); font-weight: 800; line-height: 1; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+.ts-b { display: grid; place-items: center; min-width: 32px; height: 32px; padding: 0 6px; border: 2px solid var(--color-divider); background: transparent; color: var(--color-text); font-family: var(--font); font-weight: 800; line-height: 1; cursor: pointer; transition: background-color var(--t-hover), border-color var(--t-hover), color var(--t-hover); }
 .ts-b + .ts-b { margin-left: -2px; }
 @media (hover: hover) { .ts-b:not([aria-pressed="true"]):hover { position: relative; border-color: var(--color-text); } }
 .ts-b[aria-pressed="true"] { position: relative; border-color: var(--color-text); background: var(--color-text); color: var(--color-bg); box-shadow: inset 0 -4px 0 var(--color-accent); }
@@ -182,7 +184,7 @@ select.input { padding-inline: 10px; }
 .chip.basis-btn {
   min-height: 40px; padding: 0 14px; gap: 8px; font-size: var(--fs-xs); cursor: pointer;
   background: var(--color-bg); color: var(--color-text); border: 2px solid var(--color-text);
-  transition: background-color .2s, color .2s;
+  transition: background-color var(--t-hover), color var(--t-hover);
 }
 @media (hover: hover) { .chip.basis-btn:hover { background: color-mix(in srgb, var(--color-text) 7%, transparent); } }
 .chip.basis-btn[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); box-shadow: inset 0 -4px 0 var(--color-accent); }
@@ -204,7 +206,7 @@ a.av:hover, button.av:hover { color: var(--color-text); background: color-mix(in
   display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px;
   border: 2px solid var(--color-divider); border-radius: 0; background: transparent; color: var(--body);
   font: 700 14px/1.2 var(--font); white-space: nowrap; cursor: pointer; text-decoration: none;
-  transition: background-color .2s, border-color .2s, color .2s;
+  transition: background-color var(--t-hover), border-color var(--t-hover), color var(--t-hover);
 }
 @media (hover: hover) { .pill:hover, a.pill:hover { border-color: var(--color-text); color: var(--color-text); } }
 .pill[aria-pressed="true"], .pill[aria-current="page"] { border-color: var(--color-text); background: var(--color-text); color: var(--color-bg); box-shadow: inset 0 -4px 0 var(--color-accent); }
@@ -216,13 +218,13 @@ a.av:hover, button.av:hover { color: var(--color-text); background: color-mix(in
   display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px;
   border: 2px solid var(--color-divider); background: transparent; color: var(--body);
   font: 700 14px/1.2 var(--font); white-space: nowrap; cursor: pointer; text-decoration: none;
-  transition: background-color .2s, border-color .2s, color .2s;
+  transition: background-color var(--t-hover), border-color var(--t-hover), color var(--t-hover);
 }
 @media (hover: hover) { .seg > button:hover, .seg > a:hover { border-color: var(--color-text); color: var(--color-text); } }
 .seg > [aria-selected="true"], .seg > [aria-current="page"], .seg > [aria-pressed="true"],
 .seg > [aria-selected="true"]:hover, .seg > [aria-current="page"]:hover, .seg > [aria-pressed="true"]:hover { border-color: var(--color-text); background: var(--color-text); color: var(--color-bg); box-shadow: inset 0 -4px 0 var(--color-accent); }
 
-.link { border: none; background: none; padding: 0; font: inherit; color: var(--color-accent-700); cursor: pointer; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); transition: text-decoration-color .2s, color .2s; }
+.link { border: none; background: none; padding: 0; font: inherit; color: var(--color-accent-700); cursor: pointer; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); transition: text-decoration-color var(--t-hover), color var(--t-hover); }
 .link:hover { text-decoration-color: currentColor; }
 .link-sm { border: none; background: none; padding: 0; font: 600 13px/1.4 var(--font); color: var(--soft); cursor: pointer; text-align: left; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--color-divider); text-underline-offset: 4px; }
 .link-sm:hover { color: var(--color-text); text-decoration-color: var(--color-accent); }
@@ -270,7 +272,7 @@ a.row:hover { color: var(--color-text); }
 .top-search {
   flex: 1; max-width: 520px; display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 14px;
   border: 2px solid var(--color-divider); background: var(--color-bg); color: var(--soft); font-size: var(--fs-ui);
-  cursor: text; text-align: left; text-decoration: none; transition: border-color .2s;
+  cursor: text; text-align: left; text-decoration: none; transition: border-color var(--t-hover);
 }
 .top-search:hover { color: var(--soft); border-color: var(--color-text); }
 /* The prompt names everything search finds; on a narrow bar it trails off
@@ -294,7 +296,7 @@ a.row:hover { color: var(--color-text); }
 .rail { display: flex; flex-direction: column; position: sticky; top: 92px; border-top: 2px solid var(--color-text); }
 .rail a {
   display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 12px; border-bottom: 2px solid var(--color-divider);
-  color: var(--color-text); font-size: var(--fs-body-sm); font-weight: 600; text-decoration: none; transition: background-color .2s, box-shadow .2s;
+  color: var(--color-text); font-size: var(--fs-body-sm); font-weight: 600; text-decoration: none; transition: background-color var(--t-hover), box-shadow var(--t-hover);
 }
 .rail a:hover { background: var(--color-surface); color: var(--color-text); }
 .rail a[aria-current="page"] { background: var(--color-surface); box-shadow: inset 4px 0 0 var(--color-accent); font-weight: 800; }
@@ -393,10 +395,10 @@ a.row:hover { color: var(--color-text); }
 .para.big { font-size: var(--fs-h5); }
 /* A paragraph to pick keeps the picked one's padding all along, so pointing
    at it tints it without moving the text. */
-.para.pickable { padding: 4px 12px; margin: 0 -12px; cursor: pointer; transition: background-color .2s, box-shadow .2s; }
+.para.pickable { padding: 4px 12px; margin: 0 -12px; cursor: pointer; transition: background-color var(--t-hover), box-shadow var(--t-hover); }
 @media (hover: hover) { .para.pickable:not([data-picked="true"]):hover { background: color-mix(in srgb, var(--color-text) 4%, transparent); box-shadow: inset 4px 0 0 var(--color-divider); } }
 .para[data-picked="true"] { background: var(--color-accent-100); box-shadow: inset 4px 0 0 var(--color-accent); padding: 4px 12px; margin: 0 -12px; }
-.srcbtn { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; border: 2px solid transparent; background: var(--color-accent-100); color: var(--color-accent-800); font-size: var(--fs-xs); font-weight: 800; padding: 0 10px; cursor: pointer; transition: border-color .2s, background-color .2s; }
+.srcbtn { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; border: 2px solid transparent; background: var(--color-accent-100); color: var(--color-accent-800); font-size: var(--fs-xs); font-weight: 800; padding: 0 10px; cursor: pointer; transition: border-color var(--t-hover), background-color var(--t-hover); }
 .srcbtn::after { content: "+"; font-size: var(--fs-body-sm); line-height: 1; }
 .srcbtn[aria-expanded="true"]::after { content: "\2212"; }
 .srcbtn:hover, .srcbtn[aria-expanded="true"] { border-color: var(--color-accent-800); }
@@ -443,14 +445,14 @@ a.row:hover { color: var(--color-text); }
 /* ── communities ────────────────────────────────────────────────────────── */
 /* The index: how each kind works, then the communities in a ruled grid. */
 .c-intro { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; border-bottom: 2px solid var(--color-text); }
-.c-intro p { max-width: 62ch; color: var(--body); font-size: var(--fs-body); line-height: 1.6; }
+.c-intro p { max-width: 26.5em; color: var(--body); font-size: var(--fs-body); line-height: 1.6; }
 .kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-top: 2px solid var(--color-divider); border-left: 2px solid var(--color-divider); }
 .kinds > div { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-right: 2px solid var(--color-divider); border-bottom: 2px solid var(--color-divider); }
 .kinds b { display: flex; align-items: center; gap: 8px; font-size: var(--fs-body-sm); font-weight: 800; }
 .kinds b .sq { width: 8px; height: 8px; }
 .kinds span { color: var(--body); font-size: var(--fs-ui); line-height: 1.45; }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); border-top: 2px solid var(--color-divider); border-left: 2px solid var(--color-divider); }
-.ccard { position: relative; display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 22px; border-right: 2px solid var(--color-divider); border-bottom: 2px solid var(--color-divider); transition: background-color .2s, box-shadow .2s; }
+.ccard { position: relative; display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 22px; border-right: 2px solid var(--color-divider); border-bottom: 2px solid var(--color-divider); transition: background-color var(--t-hover), box-shadow var(--t-hover); }
 .ccard:hover { background: var(--color-surface); box-shadow: inset 0 6px 0 var(--color-accent); }
 .ccard .top-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .ccard .name { font-size: var(--fs-h4); font-weight: 800; line-height: 1.2; letter-spacing: -.015em; color: var(--color-text); text-decoration: none; }
@@ -511,16 +513,16 @@ a.row:hover { color: var(--color-text); }
 .dots span { width: 10px; height: 10px; background: var(--color-divider); }
 .dots span.done { background: var(--color-text); }
 .dots span.now { width: 24px; background: var(--color-accent); }
-.choice { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; padding: 14px 16px; cursor: pointer; color: var(--color-text); background: var(--color-bg); border: 2px solid var(--color-divider); font: inherit; transition: border-color .2s, background-color .2s; }
+.choice { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; padding: 14px 16px; cursor: pointer; color: var(--color-text); background: var(--color-bg); border: 2px solid var(--color-divider); font: inherit; transition: border-color var(--t-hover), background-color var(--t-hover); }
 @media (hover: hover) { .choice:hover { border-color: var(--color-text); } }
 .choice[aria-pressed="true"] { border-color: var(--color-text); background: var(--color-surface); box-shadow: inset 4px 0 0 var(--color-accent); }
 .quote { margin: 0; padding: 20px 22px; background: var(--color-surface); border-left: 4px solid var(--color-accent); font-size: var(--fs-lead); line-height: 1.55; }
 
 /* ── dialogs and toast ──────────────────────────────────────────────────── */
-.backdrop { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; padding: 24px; background: var(--scrim); animation: scrim-in .2s ease; }
+.backdrop { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; padding: 24px; background: var(--scrim); animation: scrim-in var(--t-hover) ease; }
 .dialog { width: min(440px, 100%); display: flex; flex-direction: column; gap: 14px; padding: 20px; background: var(--color-bg); border: 2px solid var(--color-text); box-shadow: var(--sheet); max-height: 90vh; overflow-y: auto; animation: rise-in .22s var(--ease); }
 /* Closing a dialog looks as it does on the learning pages: a ruled square. */
-.dialog-x { display: grid; place-items: center; flex: none; width: 40px; height: 40px; padding: 0; border: 2px solid var(--color-text); background: transparent; color: var(--color-text); font: 400 var(--fs-h4)/1 var(--font); cursor: pointer; transition: background-color .2s; }
+.dialog-x { display: grid; place-items: center; flex: none; width: 40px; height: 40px; padding: 0; border: 2px solid var(--color-text); background: transparent; color: var(--color-text); font: 400 var(--fs-h4)/1 var(--font); cursor: pointer; transition: background-color var(--t-hover); }
 .dialog-x:hover { background: color-mix(in srgb, var(--color-text) 7%, transparent); }
 /* Layers come in the same few ways as on the learning pages: a menu drops from
    its button, a dialog or a sheet rises, and the scrim fades in. */
@@ -642,7 +644,7 @@ a.row:hover { color: var(--color-text); }
 /* A thin line along the top while the next screen loads (NavProgress). */
 .nav-progress { position: fixed; top: 0; left: 0; z-index: 100; width: 0; height: 3px; background: var(--color-accent); opacity: 0; pointer-events: none; }
 .nav-progress.on { width: 85%; opacity: 1; transition: width 8s cubic-bezier(.1, .7, .2, 1); }
-.nav-progress.on.end { width: 100%; opacity: 0; transition: width .2s ease, opacity .25s ease .2s; }
+.nav-progress.on.end { width: 100%; opacity: 0; transition: width var(--t-hover) ease, opacity .25s ease var(--t-hover); }
 /* Skeletons: the shape of a screen while it loads. */
 .sk { display: block; background: color-mix(in srgb, var(--color-text) 9%, transparent); animation: sk-pulse 1.4s ease-in-out infinite; }
 .sk-feed { display: flex; flex-direction: column; gap: 24px; max-width: 720px; }
@@ -712,7 +714,7 @@ a.av::after, button.av::after { content: ""; position: absolute; inset: calc(min
    never sits on the row's words or face, which keep their place on the
    column's edge. */
 a.row, .ib-row, .people button { position: relative; isolation: isolate; }
-:is(a.row, .ib-row, .people button)::before { content: ""; position: absolute; inset: 0 0 0 -12px; z-index: -1; transition: background-color .2s, box-shadow .2s; }
+:is(a.row, .ib-row, .people button)::before { content: ""; position: absolute; inset: 0 0 0 -12px; z-index: -1; transition: background-color var(--t-hover), box-shadow var(--t-hover); }
 :is(a.row:hover, .ib-row:has(.ib-go:hover), .people button:hover:not(:disabled))::before { background: var(--color-surface); box-shadow: inset 4px 0 0 var(--color-accent); }
 /* Every underlined link and link-like button draws its line the same way, a
    quarter of its own text size below the words (as landing.css). */

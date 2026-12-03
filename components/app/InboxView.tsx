@@ -9,6 +9,8 @@ import Arrow from "@/components/landing/Arrow";
 import { markAllRead, markRead, replyFromInbox, setDelivery } from "@/actions/app/inbox";
 import type { InboxData, InboxItem } from "@/lib/app/inbox";
 
+// The inbox: replies, answers and mentions, filtered by kind, with mark as read,
+// a reply from the row, and how often the digest is sent.
 export default function InboxView({ inbox, filter, filters }: { inbox: InboxData; filter: string; filters: readonly string[] }) {
   const { run, toast } = useApp();
   const [settings, setSettings] = useState(false);
@@ -107,6 +109,10 @@ function Row({ it }: { it: InboxItem }) {
             <button className="btn btn-primary" type="submit" disabled={!text.trim() || busy}>Send</button>
           </form>
         )}
+        {/* A quick reply is labelled from its wording; say so, and give the
+            way to choose the label (principle 23: a nudge stays visible and
+            cheap to decline). */}
+        {replying && <p className="muted" style={{ fontSize: 12, marginTop: 4 }}>A quick reply is labelled from its wording. To choose the label yourself, <Link className="link" href={it.href}>reply on the page</Link>.</p>}
       </div>
       <Arrow />
     </div>

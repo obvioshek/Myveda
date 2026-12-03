@@ -74,7 +74,7 @@ const lessons: Lesson[] = [
     lead: "Drivers: technological, political/government, economic/cost, market, competitive. India’s 1991 reforms are a policy driver. Globalisation can also slow or reverse.",
     check: [
       ask("Container shipping and the internet are examples of which driver?", "Technological", ["Government", "Market", "Competitive"], "They cut the cost of moving goods and information."),
-      ask("Regional trade agreements such as ASEAN are…", "Political (government) drivers", ["Cost drivers", "Competitive drivers", "Market drivers"], "They lower trade barriers by policy."),
+      ask("Regional trade agreements such as ASEAN are…", "Political (government) drivers", ["Cost (scale) drivers", "Competitive (rival) drivers", "Market (customer) drivers"], "They lower trade barriers by policy."),
       ask("Converging consumer tastes and global brands are…", "Market drivers", ["Cost drivers", "Government drivers", "Technological drivers"], "They create common demand across countries."),
     ],
     lens: [],

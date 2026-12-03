@@ -15,6 +15,8 @@ import type { LibraryData, Resolved } from "@/lib/app/library";
 const TABS = ["Saved", "Collections", "Drafts", "History"] as const;
 const FILTERS: ("all" | Basis)[] = ["all", "asking", "documented", "lived", "told", "view"];
 
+// The library: what the member saved, with private notes, collections, drafts
+// and reading history. Turning history off deletes what was recorded.
 export default function LibraryView({ lib, tab }: { lib: LibraryData; tab: (typeof TABS)[number] }) {
   const { run, toast, prompt, openCompose } = useApp();
   const [filter, setFilter] = useState<"all" | Basis>("all");
@@ -64,6 +66,7 @@ export default function LibraryView({ lib, tab }: { lib: LibraryData; tab: (type
               <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                 <b style={{ flex: 1 }}>{c.name}</b>
                 <button className="btn btn-ghost act" type="button" style={{ padding: "4px 8px", fontSize: 13 }} onClick={async () => {
+                  if (!window.confirm(`Delete the collection “${c.name}”? The saved items stay in Saved.`)) return;
                   if ((await run(deleteCollection(c.id))).ok) toast(`Deleted “${c.name}”. The saved items stay in Saved.`);
                 }}>Delete</button>
               </div>
@@ -104,7 +107,10 @@ export default function LibraryView({ lib, tab }: { lib: LibraryData; tab: (type
                 <div className="sub">Saved {d.when}</div>
               </div>
               <button className="btn btn-secondary" type="button" onClick={() => openCompose(d.draft)}>Continue</button>
-              <button className="btn btn-ghost act" type="button" onClick={() => run(deleteDraft(d.id))}>Delete</button>
+              <button className="btn btn-ghost act" type="button" onClick={async () => {
+                if (!window.confirm("Delete this draft? It can’t be brought back.")) return;
+                if ((await run(deleteDraft(d.id))).ok) toast("Draft deleted.");
+              }}>Delete</button>
             </div>
           ))}
           {lib.drafts.length === 0 && <p className="muted" style={{ fontSize: 15 }}>No drafts. Anything you start writing is kept here until you post it.</p>}
@@ -126,7 +132,7 @@ export default function LibraryView({ lib, tab }: { lib: LibraryData; tab: (type
               ? <Link key={h.key} className="row" href={h.href}>{h.title}<span className="sub">{h.when}</span></Link>
               : <div key={h.key} className="row static">{h.title}<span className="sub">{h.when}</span></div>
           )) : <p className="muted" style={{ fontSize: 15 }}>History is off. Nothing you read is recorded.</p>}
-          {keep && lib.history.length === 0 && <p className="muted">Nothing read yet.</p>}
+          {keep && lib.history.length === 0 && <p className="muted">Nothing read yet. Posts you open are listed here; <Link className="link" href="/discover">start on Discover</Link>.</p>}
         </>
       )}
     </div>

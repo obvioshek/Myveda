@@ -45,9 +45,9 @@ const lessons: Lesson[] = [
     },
     lead: "A standard cost is a predetermined cost for a set of working conditions: what it should be, unlike an estimate, which is what it will be. Standards can be ideal, basic, current, expected or normal, and suit repetitive, standard products.",
     check: [
-      ask("Which describes a ‘current’ standard?", "Set for a short period and reflecting present conditions", ["Assumes no waste at all", "Never changed from the base year", "An average of past years"], "Current standards are widely used for control. Ideal assumes no waste, basic is never revised, and normal averages the past."),
+      ask("Which describes a ‘current’ standard?", "Set for a short period under present conditions", ["Assumes no waste or idle time at all", "Never changed from the base year onward", "An average of the past few years’ costs"], "Current standards are widely used for control. Ideal assumes no waste, basic is never revised, and normal averages the past."),
       ask("Standard costing suits which firm best?", "A cement plant making the same product all year", ["A firm making one-off custom machines", "A consultant billing by the hour", "A start-up with no product yet"], "Repetitive, standardised products allow stable standards. Jobbing work makes a standard for each job too costly."),
-      ask("Management by exception means…", "Attention goes to the variances that are large or repeated", ["Every variance is investigated equally", "Only favourable variances are studied", "Variances are ignored"], "The variance flags results that depart from the standard, so effort goes where it is most needed."),
+      ask("Management by exception means…", "Attention goes to large or repeated variances", ["Every variance is investigated equally", "Only favourable variances are studied", "Variances are ignored"], "The variance flags results that depart from the standard, so effort goes where it is most needed."),
     ],
     lens: [],
     reflect: "If standards were set from above without asking the managers judged on them, what would you expect to happen?",

@@ -9,9 +9,11 @@ import { download } from "./ics";
 import { useDone } from "./progress";
 import MixupHint from "./MixupHint";
 import ReportProblem from "./ReportProblem";
-import { NewTab } from "@/components/landing/Arrow";
+import Arrow, { NewTab } from "@/components/landing/Arrow";
+import { trackTestDone } from "@/components/landing/track";
 import { useStats, weakChapters } from "./stats";
 import { clearReview, dayWord, dueIds, forget, recordAnswer, recordedLine, today, useReview, type Recorded } from "./review";
+import UnitChips from "./UnitChips";
 
 // The practice page: the reader's spaced review (questions they got wrong and
 // terms they didn't know, back when they are due) and mixed practice (a set of
@@ -52,6 +54,21 @@ const KIND_LABEL: Record<Kind, string> = { review: "Spaced review", mixed: "Mixe
 
 const REVIEW_SET = 20;
 const COUNTS = [10, 20, 40] as const;
+
+// The reader's usual choices (what to practise, which units, how many, the
+// pace of a timed test), kept on this device so a return visit starts where
+// the last one was set rather than asking again. The one-off filters (timed,
+// weak or started chapters only) are not kept, so a test is never timed by
+// surprise. A link that asks for a unit or a mode still wins.
+const CHOICES_KEY = "vv-practice";
+type Choices = { what?: What; units?: string[] | null; count?: number; pace?: number };
+// Only what the reader picks is kept, not what a link chose for them.
+function keep(patch: Choices) {
+  try { localStorage.setItem(CHOICES_KEY, JSON.stringify({ ...savedChoices(), ...patch })); } catch { /* works without storage */ }
+}
+function savedChoices(): Choices {
+  try { const c = JSON.parse(localStorage.getItem(CHOICES_KEY) ?? "{}"); return c && typeof c === "object" ? c as Choices : {}; } catch { return {}; }
+}
 
 function shuffle<T>(list: T[]): T[] {
   const a = [...list];
@@ -148,12 +165,21 @@ export default function Practice() {
           questions,
           cards: b.terms.map(t => ({ id: cardId(t.id), card: true, u: t.u, c: t.c, ct: t.ct, b: t.id, bn: t.t, q: t.t, o: [], a: 1, w: t.d })),
         });
+        const saved = savedChoices();
+        if (saved.what === "questions" || saved.what === "terms" || saved.what === "recall") setWhat(saved.what);
+        if (Array.isArray(saved.units)) { const ok = saved.units.filter(id => b.units.some(u => u.id === id)); if (ok.length && ok.length < b.units.length) setUnits(ok); }
+        if (typeof saved.count === "number") setCount(saved.count);
+        if (PACES.some(p => p.s === saved.pace)) setPace(saved.pace!);
         // A link from a unit ("Practice questions") chooses that unit, and one
         // from the glossary starts on terms.
         const params = new URLSearchParams(window.location.search);
         setResumable(savedSession());
         const want = params.get("unit");
-        if (want && b.units.some(u => u.id === want)) setUnits([want]);
+        if (want && b.units.some(u => u.id === want)) {
+          setUnits([want]);
+          // The reader came for this unit, so its practice is the first thing they see.
+          requestAnimationFrame(() => document.getElementById("pr-mixed-h")?.scrollIntoView({ block: "start" }));
+        }
         if (params.get("mode") === "terms") setWhat("terms");
         if (params.get("mode") === "recall") setWhat("recall");
         // "Test yourself on this chapter" starts straight away, once; the
@@ -250,11 +276,6 @@ export default function Practice() {
   };
   const startChapter = (slug: string) => begin("chapter", shuffle((bank?.questions ?? []).filter(q => q.c === slug)), slug);
 
-  const toggleUnit = (id: string) => {
-    const next = chosen.includes(id) ? chosen.filter(x => x !== id) : [...chosen, id];
-    setUnits(next);
-  };
-
   if (failed) {
     return <div className="wrap pr-box" ref={top}><p className="sub">The questions didn’t load. Check your connection and reload the page.</p></div>;
   }
@@ -274,10 +295,129 @@ export default function Practice() {
       <div className="wrap pr-box" ref={top}>
         {session.ended === null
           ? <Run session={session} setSession={setSession} />
-          : <Results session={session} dueLeft={due.length} onReview={startReview} onAgain={session.kind === "set" ? () => begin("set", session.items, undefined, session.exam && { limitMs: session.exam.limitMs }) : session.kind === "chapter" && session.chapter ? () => startChapter(session.chapter!) : startMixed} onBack={() => setSession(null)} />}
+          : <Results session={session} next={session.kind === "chapter" && session.chapter ? nextChapter(bank?.questions ?? [], session.chapter) : undefined} dueLeft={due.length} onReview={startReview} onAgain={session.kind === "set" ? () => begin("set", session.items, undefined, session.exam && { limitMs: session.exam.limitMs }) : session.kind === "chapter" && session.chapter ? () => startChapter(session.chapter!) : startMixed} onBack={() => setSession(null)} />}
       </div>
     );
   }
+
+  // What can be done now comes first: the review when something is due,
+  // otherwise the mixed questions (principle 13, attention).
+  const reviewPart = (
+    <section className="cell pr-mode" id="review" aria-labelledby="pr-review-h">
+      <span className="label red">Spaced review</span>
+      <h2 id="pr-review-h" className="h-sm">
+        {due.length ? `${due.length} to review today.` : listed.length ? "All caught up." : "Nothing to review yet."}
+      </h2>
+      <p className="pr-text">{listed.length ? "The questions and terms on your list come back here on the day they are due." : "Questions you get wrong, here or in a chapter, come back here the next day, and then less often until they stick. The last question of each concept you study comes back once more, 3 days on, even if you got it right."}</p>
+      <details className="pr-how" open={!listed.length}>
+        <summary>How the spacing works</summary>
+        <p className="pr-text">Each time you get one right it waits longer: 3 days, then 7, then 21. Right at 21 days, it leaves the list. Get it wrong again and it starts over.</p>
+        <ol className="pr-steps" aria-label="When a missed question comes back">
+          <li><b>Missed</b>today</li>
+          <li><b>1 day</b>later</li>
+          <li><b>3 days</b>after that</li>
+          <li><b>7 days</b>after that</li>
+          <li><b>21 days</b>then it’s learned</li>
+        </ol>
+      </details>
+      {due.length > 0 && (
+        <div className="btn-row">
+          <button type="button" className="btn btn-primary btn-lg" onClick={startReview}>
+            Review {Math.min(due.length, REVIEW_SET)} now
+          </button>
+        </div>
+      )}
+      {listed.length > 0 && (
+        <p className="ci-fine">
+          {listed.length} {listed.length === 1 ? "is" : "are"} on your list{nextDue !== null ? `; the next comes back ${dayWord(nextDue)}` : ""}.
+          {due.length > REVIEW_SET && ` Reviews come ${REVIEW_SET} at a time.`}
+          {" "}
+          <button type="button" className="pr-link" onClick={() => download("veda-verse-review-anki.txt", reviewForAnki(listed.map(id => byId.get(id)!)), "text/plain;charset=utf-8")}>Download it for Anki</button>
+          {" · "}
+          <button type="button" className="pr-link" onClick={() => { if (window.confirm("Clear your review list? This can’t be undone.")) clearReview(); }}>Clear the list</button>
+        </p>
+      )}
+    </section>
+  );
+  const mixedPart = (
+    <section className="cell pr-mode" aria-labelledby="pr-mixed-h">
+      <span className="label red">Mixed practice</span>
+      <h2 id="pr-mixed-h" className="h-sm">{what === "terms" ? "Terms from across the chapters." : what === "recall" ? "Recall a concept from a blank page." : "Questions from across the chapters."}</h2>
+      <p className="pr-text">
+        {what === "terms"
+          ? "Each card shows a glossary term. Say what it means to yourself, then turn it over and be honest: a term you didn’t know joins your review."
+          : what === "recall"
+            ? "You see only a concept’s name. Write down all you remember, then tick off the points of its one-page summary you covered. Recalling from nothing is harder than picking an answer, and it is what makes an idea stay."
+            : "Drawn evenly from every chapter you choose, in no order, the way real questions arrive. Jumping between topics feels harder, and it is why the ideas stay."}
+      </p>
+
+      <fieldset className="pr-set">
+        <legend className="label">What to practise</legend>
+        <div className="pr-chips">
+          <button type="button" className="pr-chip" aria-pressed={what === "questions"} onClick={() => { setWhat("questions"); keep({ what: "questions" }); }}><b>{bank.questions.length.toLocaleString("en-IN")}</b> questions</button>
+          <button type="button" className="pr-chip" aria-pressed={what === "terms"} onClick={() => { setWhat("terms"); keep({ what: "terms" }); }}><b>{bank.cards.length.toLocaleString("en-IN")}</b> glossary terms</button>
+          <button type="button" className="pr-chip" aria-pressed={what === "recall"} onClick={() => { setWhat("recall"); keep({ what: "recall" }); }}><b>Recall</b> from a blank page</button>
+        </div>
+      </fieldset>
+
+      <fieldset className="pr-set">
+        <legend className="label">Units</legend>
+        <UnitChips units={bank.units} chosen={chosen} onChange={ids => { const u = ids.length === bank.units.length ? null : ids; setUnits(u); keep({ units: u }); }} />
+      </fieldset>
+
+      <fieldset className="pr-set">
+        <legend className="label">How many</legend>
+        <div className="pr-chips">
+          {counts.map(n => (
+            <button key={n} type="button" className="pr-chip" aria-pressed={howMany === n} onClick={() => { setCount(n); keep({ count: n }); }}><b>{n}</b> {noun}</button>
+          ))}
+        </div>
+      </fieldset>
+
+      <details className="pr-more" open={(isExam || onlyWeak || onlyStarted) || undefined}>
+        <summary>{what === "questions" ? "Timed test and chapter filters" : "Chapter filters"}{isExam || onlyWeak || onlyStarted ? <span className="pr-more-on">: {[isExam && "timed test", onlyWeak && what === "questions" && "weak chapters", onlyStarted && "started chapters"].filter(Boolean).join(", ")}</span> : null}</summary>
+        {what === "questions" && (
+          <div className="pr-exam">
+            <label className="pr-check">
+              <input type="checkbox" checked={exam} onChange={e => setExam(e.target.checked)} />
+              <span>Timed test: no answers until you submit</span>
+            </label>
+            {exam && (
+              <div className="pr-chips" role="group" aria-label="Time limit">
+                {PACES.map(p => <button key={p.s} type="button" className="pr-chip" aria-pressed={pace === p.s} onClick={() => { setPace(p.s); keep({ pace: p.s }); }}>{p.label}</button>)}
+              </div>
+            )}
+          </div>
+        )}
+
+        {what === "questions" && (
+          <label className="pr-check">
+            <input type="checkbox" checked={onlyWeak} disabled={!weakInChosen && !onlyWeak} onChange={e => setOnlyWeak(e.target.checked)} />
+            <span>Only my weak chapters {weakInChosen ? `(${weakInChosen})` : "(none yet: they show once you’ve answered a few questions)"}</span>
+          </label>
+        )}
+
+        <label className="pr-check">
+          <input type="checkbox" checked={onlyStarted} disabled={!startedInChosen && !onlyStarted} onChange={e => setOnlyStarted(e.target.checked)} />
+          <span>Only chapters I’ve started {startedInChosen ? `(${startedInChosen})` : "(none yet: finish a concept first)"}</span>
+        </label>
+      </details>
+
+      <div className="btn-row">
+        <button type="button" className="btn btn-primary btn-lg" disabled={!pool.length} onClick={startMixed}>
+          {what === "recall" && recalls === null ? "Loading…" : !pool.length ? "Choose a unit" : isExam ? `Start a ${Math.min(howMany, pool.length)}-question timed test` : `Start ${Math.min(howMany, pool.length)} ${noun}`}
+        </button>
+      </div>
+      {/* The count in the time it takes (principle 24: a choice shown in the
+          terms the reader weighs it by). Untimed questions are reckoned at
+          half a minute each, as in the level check. */}
+      {what === "questions" && pool.length > 0 && (
+        <p className="ci-fine">{isExam && pace > 0
+          ? `Time allowed: ${Math.round(Math.min(howMany, pool.length) * pace / 60)} minutes.`
+          : `About ${Math.max(1, Math.round(Math.min(howMany, pool.length) * 0.5))} minutes.`}</p>
+      )}
+    </section>
+  );
 
   return (
     <div className="wrap pr-box" ref={top}>
@@ -291,117 +431,7 @@ export default function Practice() {
         </div>
       )}
       <div className="grid g2 pr-modes">
-        <section className="cell pr-mode" id="review" aria-labelledby="pr-review-h">
-          <span className="label red">Spaced review</span>
-          <h2 id="pr-review-h" className="h-sm">
-            {due.length ? `${due.length} to review today.` : listed.length ? "All caught up." : "Nothing to review yet."}
-          </h2>
-          <p className="pr-text">{listed.length ? "The questions and terms you missed come back here on the day they are due." : "Questions you get wrong, here or in a chapter, come back here the next day, and then less often until they stick."}</p>
-          <details className="pr-how" open={!listed.length}>
-            <summary>How the spacing works</summary>
-            <p className="pr-text">Each time you get one right it waits longer: 3 days, then 7, then 21. Right at 21 days, it leaves the list. Get it wrong again and it starts over.</p>
-            <ol className="pr-steps" aria-label="When a missed question comes back">
-              <li><b>Missed</b>today</li>
-              <li><b>1 day</b>later</li>
-              <li><b>3 days</b>after that</li>
-              <li><b>7 days</b>after that</li>
-              <li><b>21 days</b>then it’s learned</li>
-            </ol>
-          </details>
-          {due.length > 0 && (
-            <div className="btn-row">
-              <button type="button" className="btn btn-primary btn-lg" onClick={startReview}>
-                Review {Math.min(due.length, REVIEW_SET)} now
-              </button>
-            </div>
-          )}
-          {listed.length > 0 && (
-            <p className="ci-fine">
-              {listed.length} {listed.length === 1 ? "is" : "are"} on your list{nextDue !== null ? `; the next comes back ${dayWord(nextDue)}` : ""}.
-              {due.length > REVIEW_SET && ` Reviews come ${REVIEW_SET} at a time.`}
-              {" "}
-              <button type="button" className="pr-link" onClick={() => download("veda-verse-review-anki.txt", reviewForAnki(listed.map(id => byId.get(id)!)), "text/plain;charset=utf-8")}>Download it for Anki</button>
-              {" · "}
-              <button type="button" className="pr-link" onClick={() => { if (window.confirm("Clear your review list? This can’t be undone.")) clearReview(); }}>Clear the list</button>
-            </p>
-          )}
-        </section>
-
-        <section className="cell pr-mode" aria-labelledby="pr-mixed-h">
-          <span className="label red">Mixed practice</span>
-          <h2 id="pr-mixed-h" className="h-sm">{what === "terms" ? "Terms from across the chapters." : what === "recall" ? "Recall a concept from a blank page." : "Questions from across the chapters."}</h2>
-          <p className="pr-text">
-            {what === "terms"
-              ? "Each card shows a glossary term. Say what it means to yourself, then turn it over and be honest: a term you didn’t know joins your review."
-              : what === "recall"
-                ? "You see only a concept’s name. Write down all you remember, then tick off the points of its one-page summary you covered. Recalling from nothing is harder than picking an answer, and it is what makes an idea stay."
-                : "Drawn evenly from every chapter you choose, in no order, the way real questions arrive. Jumping between topics feels harder, and it is why the ideas stay."}
-          </p>
-
-          <fieldset className="pr-set">
-            <legend className="label">What to practise</legend>
-            <div className="pr-chips">
-              <button type="button" className="pr-chip" aria-pressed={what === "questions"} onClick={() => setWhat("questions")}><b>{bank.questions.length.toLocaleString("en-IN")}</b> questions</button>
-              <button type="button" className="pr-chip" aria-pressed={what === "terms"} onClick={() => setWhat("terms")}><b>{bank.cards.length.toLocaleString("en-IN")}</b> glossary terms</button>
-              <button type="button" className="pr-chip" aria-pressed={what === "recall"} onClick={() => setWhat("recall")}><b>Recall</b> from a blank page</button>
-            </div>
-          </fieldset>
-
-          <fieldset className="pr-set">
-            <legend className="label">Units</legend>
-            <div className="pr-chips">
-              {bank.units.map(u => (
-                <button key={u.id} type="button" className="pr-chip" aria-pressed={chosen.includes(u.id)} onClick={() => toggleUnit(u.id)}>
-                  <b>Unit {u.n}</b> {u.short}
-                </button>
-              ))}
-            </div>
-          </fieldset>
-
-          <fieldset className="pr-set">
-            <legend className="label">How many</legend>
-            <div className="pr-chips">
-              {counts.map(n => (
-                <button key={n} type="button" className="pr-chip" aria-pressed={howMany === n} onClick={() => setCount(n)}><b>{n}</b> {noun}</button>
-              ))}
-            </div>
-          </fieldset>
-
-          <details className="pr-more" open={(isExam || onlyWeak || onlyStarted) || undefined}>
-            <summary>More options{isExam || onlyWeak || onlyStarted ? <span className="pr-more-on">: {[isExam && "timed test", onlyWeak && what === "questions" && "weak chapters", onlyStarted && "started chapters"].filter(Boolean).join(", ")}</span> : null}</summary>
-            {what === "questions" && (
-              <div className="pr-exam">
-                <label className="pr-check">
-                  <input type="checkbox" checked={exam} onChange={e => setExam(e.target.checked)} />
-                  <span>Timed test: no answers until you submit</span>
-                </label>
-                {exam && (
-                  <div className="pr-chips" role="group" aria-label="Time limit">
-                    {PACES.map(p => <button key={p.s} type="button" className="pr-chip" aria-pressed={pace === p.s} onClick={() => setPace(p.s)}>{p.label}</button>)}
-                  </div>
-                )}
-              </div>
-            )}
-
-            {what === "questions" && (
-              <label className="pr-check">
-                <input type="checkbox" checked={onlyWeak} disabled={!weakInChosen && !onlyWeak} onChange={e => setOnlyWeak(e.target.checked)} />
-                <span>Only my weak chapters {weakInChosen ? `(${weakInChosen})` : "(none yet: they show once you’ve answered a few questions)"}</span>
-              </label>
-            )}
-
-            <label className="pr-check">
-              <input type="checkbox" checked={onlyStarted} disabled={!startedInChosen && !onlyStarted} onChange={e => setOnlyStarted(e.target.checked)} />
-              <span>Only chapters I’ve started {startedInChosen ? `(${startedInChosen})` : "(none yet: finish a concept first)"}</span>
-            </label>
-          </details>
-
-          <div className="btn-row">
-            <button type="button" className="btn btn-primary btn-lg" disabled={!pool.length} onClick={startMixed}>
-              {what === "recall" && recalls === null ? "Loading…" : !pool.length ? "Choose a unit" : isExam ? `Start a ${Math.min(howMany, pool.length)}-question timed test` : `Start ${Math.min(howMany, pool.length)} ${noun}`}
-            </button>
-          </div>
-        </section>
+        {due.length ? <>{reviewPart}{mixedPart}</> : <>{mixedPart}{reviewPart}</>}
       </div>
       <p className="ci-fine pr-foot">Your answers and review list are kept on this device only. Nobody else sees them, and clearing your browser’s site data removes them. <Link className="link" href="/learn/transfer" prefetch={false}>Back them up, or move them to another</Link>.</p>
     </div>
@@ -835,18 +865,27 @@ function quizSession(items: Q[], title: string, exam: Session["exam"], missing: 
 
 // A line a student can send their teacher: the quiz, the score and the date.
 function QuizResult({ title, right, of, answered }: { title: string; right: number; of: number; answered: number }) {
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<boolean | null>(null);
   const [when] = useState(() => new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }));
   const line = `${title || "Veda Verse quiz"}: ${right} of ${of} right${answered < of ? ` (${of - answered} not answered)` : ""}, ${when}.`;
   return (
     <div className="qz-res">
       <p><span className="label">To send your teacher</span>{line}</p>
-      <button type="button" className="btn btn-secondary" onClick={async () => { try { await navigator.clipboard.writeText(line); setCopied(true); } catch { setCopied(false); } }}>{copied ? "Copied" : "Copy"}</button>
+      <button type="button" className="btn btn-secondary" onClick={async () => { try { await navigator.clipboard.writeText(line); setCopied(true); } catch { setCopied(false); } }}>{copied ? "Copied" : copied === false ? "Couldn’t copy; select the line" : "Copy"}</button>
     </div>
   );
 }
 
-function Results({ session, dueLeft, onReview, onAgain, onBack }: { session: Session; dueLeft: number; onReview: () => void; onAgain: () => void; onBack: () => void }) {
+// The chapter after this one, in reading order: the bank lists questions
+// chapter by chapter in that order, so it is the next chapter to appear there.
+// After a chapter test it is the next step of the reading funnel.
+function nextChapter(questions: Q[], slug: string): { slug: string; title: string } | undefined {
+  const i = questions.findLastIndex(q => q.c === slug);
+  const q = i < 0 ? undefined : questions.slice(i + 1).find(x => x.c !== slug);
+  return q && { slug: q.c, title: q.ct };
+}
+
+function Results({ session, next, dueLeft, onReview, onAgain, onBack }: { session: Session; next?: { slug: string; title: string }; dueLeft: number; onReview: () => void; onAgain: () => void; onBack: () => void }) {
   const asked = session.items.map((q, i) => ({ q, a: session.answers[i] })).filter((x): x is { q: Q; a: Answer } => x.a !== null);
   const rightN = asked.filter(x => x.a.picked === x.q.a).length;
   const allCards = asked.length > 0 && asked.every(x => x.q.card);
@@ -855,6 +894,9 @@ function Results({ session, dueLeft, onReview, onAgain, onBack }: { session: Ses
   const lucky = asked.filter(x => x.a.guess && x.a.picked === x.q.a).length;
   const h = useRef<HTMLHeadingElement>(null);
   useEffect(() => { h.current?.focus({ preventScroll: true }); }, []);
+  // A test ended before any answer is not a test taken, so it is not counted.
+  const answered = asked.length > 0;
+  useEffect(() => { if (answered && session.kind === "chapter" && session.chapter && !session.exam) trackTestDone(session.chapter, session.started); }, [answered, session]);
 
   // Chapters with something to reread, the most missed first, each with the
   // concepts whose questions were missed.
@@ -926,10 +968,11 @@ function Results({ session, dueLeft, onReview, onAgain, onBack }: { session: Ses
       )}
 
       <div className="btn-row">
+        {next && <Link className="btn btn-primary btn-lg" href={`/learn/${next.slug}`} prefetch={false}>Next chapter: {next.title}<Arrow /></Link>}
         {session.kind === "review"
           ? dueLeft > 0 && <button type="button" className="btn btn-primary btn-lg" onClick={onReview}>Review the next {Math.min(dueLeft, REVIEW_SET)}</button>
-          : <button type="button" className="btn btn-primary btn-lg" onClick={onAgain}>{session.kind === "chapter" || session.kind === "set" ? "Take it again" : "Another set"}</button>}
-        <button type="button" className="btn btn-secondary btn-lg" onClick={onBack}>Back to practice</button>
+          : <button type="button" className={next ? "btn btn-secondary btn-lg" : "btn btn-primary btn-lg"} onClick={onAgain}>{session.kind === "chapter" || session.kind === "set" ? "Take it again" : "Another set"}</button>}
+        <button type="button" className={next ? "btn btn-ghost btn-lg" : "btn btn-secondary btn-lg"} onClick={onBack}>Back to practice</button>
       </div>
       <p className="ci-fine">Everything you have answered adds up on <Link className="link" href="/learn/progress" prefetch={false}>your progress</Link>, with your weak spots. Working to a date? <Link className="link" href="/learn/plan" prefetch={false}>Make a study plan</Link> to the date.</p>
     </div>

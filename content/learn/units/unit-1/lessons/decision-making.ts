@@ -74,7 +74,7 @@ const lessons: Lesson[] = [
     },
     lead: "Nine steps, from defining the problem to monitoring the result; short form: identify, inform, alternatives, evaluate, select, implement, review.",
     check: [
-      ask("Which step of the rational process comes first?", "Define the problem and its urgency", ["Develop alternatives", "Identify the criteria", "Gather information"], "Everything else depends on knowing what the problem is and how urgent it is. Gathering information comes second, once you know what to look for."),
+      ask("Which step of the rational process comes first?", "Define the problem and its urgency", ["Develop the alternatives", "Identify the decision criteria", "Gather the relevant information"], "Everything else depends on knowing what the problem is and how urgent it is. Gathering information comes second, once you know what to look for."),
       ask("A firm choosing a warehouse decides to judge sites on rent, distance to customers and labour available. These three are its…", "Criteria", ["Alternatives", "Results to monitor", "Implementation steps"], "Criteria are what you judge by. The alternatives are the sites themselves, the things you choose between."),
       ask("Weights: rent 0.40, distance 0.35, labour 0.25. A site scores 5 on rent, 9 on distance and 7 on labour. What is its weighted score?", "6.90", ["7.00", "6.45", "6.25"], "5 × 0.40 + 9 × 0.35 + 7 × 0.25 = 2.00 + 3.15 + 1.75 = 6.90. 7.00 is the plain average, which ignores the weights."),
     ],

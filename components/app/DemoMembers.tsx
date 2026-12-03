@@ -5,6 +5,8 @@ import { Avatar } from "@/components/app/bits";
 import { demoSignIn } from "@/actions/app/profile";
 import type { PersonRef } from "@/lib/app/types";
 
+// On the sign-in page, the sample members a visitor can sign in as, to try the
+// member area without an account. A failed sign-in is read out.
 export default function DemoMembers({ people }: { people: (PersonRef & { line: string })[] }) {
   const [error, setError] = useState("");
   const [busy, setBusy] = useState<string | null>(null);

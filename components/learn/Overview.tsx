@@ -131,7 +131,7 @@ export default function Overview({ units }: { units: OverviewUnit[] }) {
       <section className="ov-weak" aria-labelledby="ov-weak-h">
         <h2 id="ov-weak-h" className="h-xs">Where you’re weakest</h2>
         {weak.length === 0
-          ? <p className="pr-text">Once you’ve answered a few questions from a chapter, in the chapter or in practice, it shows here if most of your recent answers were wrong.</p>
+          ? <p className="pr-text">Once you’ve answered a few questions from a chapter, in the chapter or in <Link className="link" href="/learn/practice" prefetch={false}>practice</Link>, it shows here if most of your recent answers were wrong.</p>
           : (
             <ul>
               {weak.slice(0, 6).map(w => {

@@ -14,7 +14,7 @@ const lessons: Lesson[] = [
     },
     lead: "Classical: favourable ÷ total equally likely outcomes. Relative frequency: observed proportion over many trials. Subjective: degree of belief. Probabilities lie from 0 to 1.",
     check: [
-      ask("Probability based on observed results of repeated trials is…", "Relative frequency (empirical) probability", ["Classical probability", "Subjective probability", "Conditional probability"], "It is the proportion of trials in which the event occurred."),
+      ask("Probability based on observed results of repeated trials is…", "Relative frequency (empirical) probability", ["Classical (a priori) probability", "Subjective (personal) probability", "Conditional (dependent) probability"], "It is the proportion of trials in which the event occurred."),
       ask("A bag has 3 red and 5 blue balls. P(red) is…", "3/8", ["3/5", "5/8", "1/3"], "3 favourable out of 8 equally likely outcomes."),
       ask("P(A) = 0.2. The odds in favour of A are…", "1 : 4", ["1 : 5", "4 : 1", "2 : 10"], "0.2 : 0.8 = 1 : 4."),
     ],

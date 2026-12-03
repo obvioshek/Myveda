@@ -15,7 +15,7 @@ const lessons: Lesson[] = [
     lead: "SPC plots samples on control charts: CL ± 3σ. Variables: X̄ and R. Attributes: p (proportion defective), np (number defective), c (defects), u (defects per unit). Outside limits = special cause.",
     check: [
       ask("To monitor the number of defects per square metre of cloth (constant area), use a…", "c chart", ["p chart", "X̄ chart", "R chart"], "c charts count defects in a constant unit of output."),
-      ask("To monitor the average weight of cereal packets, use an…", "X̄ and R chart", ["np chart", "c chart", "u chart"], "Weight is a measured variable."),
+      ask("To monitor the average weight of cereal packets, use an…", "X̄ and R chart (for variables)", ["np chart (number defective)", "c chart (count of defects)", "u chart (defects per unit)"], "Weight is a measured variable."),
       ask("p̄ = 0.1 and n = 100. The UCL of a p chart is…", "0.19", ["0.13", "0.10", "0.30"], "σ = √(0.1 × 0.9 ÷ 100) = 0.03; UCL = 0.1 + 0.09 = 0.19."),
     ],
     lens: [],
@@ -45,7 +45,7 @@ const lessons: Lesson[] = [
     check: [
       ask("The PDSA cycle was popularised by…", "W. Edwards Deming", ["Frederick Taylor", "Philip Kotler", "Henri Fayol"], "Deming taught the plan-do-study-act cycle, building on Shewhart."),
       ask("Comparing your hospital’s admission process with a five-star hotel’s check-in is…", "Functional (generic) benchmarking", ["Internal benchmarking", "Competitive benchmarking", "Reverse engineering"], "It compares a function with the best in another industry."),
-      ask("In 5S, “Seiton” means…", "Set in order", ["Sort", "Shine", "Sustain"], "Seiri = sort, Seiton = set in order, Seiso = shine."),
+      ask("In 5S, “Seiton” means…", "Set in order", ["Sort and discard", "Shine and clean", "Standardise"], "Seiri = sort, Seiton = set in order, Seiso = shine."),
     ],
     lens: [
       { pairing: 0, adds: "Lasting improvement comes from long, unbroken and careful practice.", differs: "The texts speak of spiritual practice. TQM and kaizen involve every employee in improving processes, measured against customers' needs and benchmarks, so the link is a reading." },

@@ -9,7 +9,7 @@ import OpenOnHash from "@/components/learn/OpenOnHash";
 import { SaveOffline } from "@/components/learn/Offline";
 import { TEXTS, TEXTS_PATH, textPath } from "@/content/learn/texts";
 import { READING_GUIDE_PATH } from "@/content/learn/reading-guide";
-import { CHAPTERS, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, HOW, PLAN_PATH, PRACTICE_PATH, PROGRESS_PATH, START_WALK_PATH, TRANSFER_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
+import { CHAPTERS, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, HOW, PLAN_PATH, PRACTICE_PATH, PROGRESS_PATH, START_WALK_PATH, TRANSFER_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterPath, conceptIds, deva, pendingUnits, revisionPath } from "@/content/learn";
 import { CONTACT_EMAIL } from "@/content/landing";
 import { PROBLEMS, START_PATH } from "@/content/learn/paths";
 import { siteUrl } from "@/lib/site";
@@ -20,7 +20,7 @@ import { DEFAULT_OG_IMAGES } from "@/lib/meta";
 const WITH_FORMULAS = new Set(buildFormulaSheet().filter(u => u.formulas > 0).map(u => u.id));
 
 const title = "Management chapters, from economics to marketing · Veda Verse";
-const description = `${CHAPTERS.length} chapters on management, economics, OB, HRM, accounting, finance, strategy, marketing, statistics, operations, international business and entrepreneurship, in plain words, with India’s classical texts where they met the same problem.`;
+const description = `${CHAPTERS.length} chapters on management, from economics and HR to finance and marketing, in plain words, with India’s classical texts where they met the same problem.`;
 
 export const metadata: Metadata = {
   title,
@@ -154,11 +154,15 @@ export default function LearnIndex() {
                 <p className="ci-stats">{u.chapters.length} chapters · {u.concepts} concepts · {u.terms} glossary terms · {hours(minutes)}</p>
                 <Progress ids={ids} />
                 <div className="btn-row">
-                  <Link className="btn btn-secondary" href={`${REVISION_PATH}#${u.id}`}>Revision sheets</Link>
+                  <Link className="btn btn-secondary" href={revisionPath(u.id)}>Revision sheets</Link>
                   <Link className="btn btn-secondary" href={`${PRACTICE_PATH}?unit=${u.id}`} prefetch={false}>Practice questions</Link>
-                  {WITH_FORMULAS.has(u.id) && <Link className="btn btn-ghost" href={`${FORMULAS_PATH}#${u.id}`} prefetch={false}>Formula sheet</Link>}
-                  <Link className="btn btn-ghost" href={GLOSSARY_PATH}>Glossary</Link>
                 </div>
+                {/* Two kinds of action, two groups (principle 32): the buttons send
+                    the reader to work, the links below are references to look up. */}
+                <p className="ci-unit-refs">
+                  {WITH_FORMULAS.has(u.id) && <Link className="link" href={`${FORMULAS_PATH}#${u.id}`} prefetch={false}>Formula sheet</Link>}
+                  <Link className="link" href={GLOSSARY_PATH}>Glossary</Link>
+                </p>
               </div>
             </div>
 
@@ -196,7 +200,7 @@ export default function LearnIndex() {
         <h2 id="ci-more-h" className="h-xs">More ways to study <Link className="link" href="/learn/study" prefetch={false}>See all study tools</Link></h2>
         <div className="ci-more-groups">
           <div className="ci-more-g">
-            <span className="label red">To a date</span>
+            <h3 className="label red">To a date</h3>
             <div className="ci-more-grid">
               <Link href={PLAN_PATH} prefetch={false}><b>Study plan<Arrow /></b><span>Week by week to your target date</span></Link>
               <Link href={`${REVISION_PATH}/pack`} prefetch={false}><b>Revision pack<Arrow /></b><span>Your units, your weak spots, printed</span></Link>
@@ -204,7 +208,7 @@ export default function LearnIndex() {
             </div>
           </div>
           <div className="ci-more-g">
-            <span className="label red">Going further</span>
+            <h3 className="label red">Going further</h3>
             <div className="ci-more-grid">
               <Link href="/learn/apply" prefetch={false}><b>Workplace situations<Arrow /></b><span>Which idea helps here?</span></Link>
               <Link href={TEXTS_PATH} prefetch={false}><b>The classical texts<Arrow /></b><span>What each is, and how to say the names</span></Link>
@@ -218,9 +222,9 @@ export default function LearnIndex() {
 
       <section className="wrap ci-foot" id="offline" aria-label="Notes">
         <p className="ci-fine">{HOW.translations}</p>
-        <SaveOffline chapters={CHAPTERS.map(c => chapterPath(c.slug))} extra={["/learn", GLOSSARY_PATH, REVISION_PATH, FORMULAS_PATH, PRACTICE_PATH, PLAN_PATH, TRANSFER_PATH, TEXTS_PATH, ...TEXTS.map(t => textPath(t.id)), READING_GUIDE_PATH, `${REVISION_PATH}/pack`, "/learn/quiz", "/learn/apply", "/learn/check", "/learn/map", "/practice-bank.json", "/search-index.json"]} />
+        <SaveOffline chapters={CHAPTERS.map(c => chapterPath(c.slug))} extra={["/learn", GLOSSARY_PATH, REVISION_PATH, ...UNITS.map(u => revisionPath(u.id)), FORMULAS_PATH, PRACTICE_PATH, PLAN_PATH, TRANSFER_PATH, TEXTS_PATH, ...TEXTS.map(t => textPath(t.id)), READING_GUIDE_PATH, `${REVISION_PATH}/pack`, "/learn/quiz", "/learn/apply", "/learn/check", "/learn/map", "/practice-bank.json", "/search-index.json"]} />
         <p className="ci-fine">Your progress is kept on this device only. <Link className="link" href={TRANSFER_PATH} prefetch={false}>Back it up, or move it to another</Link>.</p>
-        <p className="ci-fine">{pending ? `${pending}. ` : ""}{GLOSSARY.length} terms so far are in the <Link className="link" href={GLOSSARY_PATH}>glossary</Link>. Found something wrong or missing? Write to <a className="link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+        <p className="ci-fine">{pending ? `${pending}. ` : ""}{GLOSSARY.length.toLocaleString("en-IN")} terms so far are in the <Link className="link" href={GLOSSARY_PATH}>glossary</Link>. Found something wrong or missing? Write to <a className="link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
       </section>
     </PageShell>
   );

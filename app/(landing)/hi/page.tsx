@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import PageShell from "@/components/landing/PageShell";
 import Arrow from "@/components/landing/Arrow";
-import HiNav, { HiTag } from "@/components/hi/HiNav";
+import HiNav from "@/components/hi/HiNav";
+import { Tag } from "@/components/learn/Evidence";
 import ReportProblem from "@/components/learn/ReportProblem";
 import { HI_GLOSSARY_PATH, HI_PATH, HI_START_PATH } from "@/content/hi";
 import { TEXTS_PATH, textPath } from "@/content/learn/text-refs";
@@ -43,8 +44,8 @@ export default function HindiHome() {
         <section className="wrap tx-sec" aria-labelledby="hi-marks">
           <h2 id="hi-marks" className="h-xs">अंश कैसे चिह्नित हैं</h2>
           <dl className="hi-marks">
-            <div><dt><HiTag kind="documented" /></dt><dd>अंश किसी नामित ग्रंथ में है, और आधुनिक अवधारणा उसकी उचित व्याख्या है।</dd></div>
-            <div><dt><HiTag kind="view" /></dt><dd>एक व्याख्यात्मक समानता। ग्रंथ आधुनिक अवधारणा की बात नहीं करता; यह संबंध चिंतन के लिए दी गई एक व्याख्या है, लेखकों के आशय का दावा नहीं।</dd></div>
+            <div><dt><Tag kind="documented" lang="hi" /></dt><dd>अंश किसी नामित ग्रंथ में है, और आधुनिक अवधारणा उसकी उचित व्याख्या है।</dd></div>
+            <div><dt><Tag kind="view" lang="hi" /></dt><dd>एक व्याख्यात्मक समानता। ग्रंथ आधुनिक अवधारणा की बात नहीं करता; यह संबंध चिंतन के लिए दी गई एक व्याख्या है, लेखकों के आशय का दावा नहीं।</dd></div>
           </dl>
           <p className="ci-fine">अनुवाद भावानुवाद हैं। किसी अंश को कहीं उद्धृत करने से पहले उसका संदर्भ अपने संस्करण से मिला लें।</p>
         </section>

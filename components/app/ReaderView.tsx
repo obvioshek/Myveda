@@ -10,7 +10,7 @@ import { Avatar, Chip, Chips, profileHref } from "@/components/app/bits";
 import { setFollow, toggleHelpful, toggleSave } from "@/actions/app/marks";
 import { checkSource, postResponse, suggestCorrection } from "@/actions/app/reader";
 import { deleteMine, editMine } from "@/actions/app/compose";
-import { LABELS, REPLY_RELATIONS, SOURCE_VERDICTS, firstName, suggestBasis, type ReplyRelation } from "@/lib/app/labels";
+import { BASIS_HELP, LABELS, REPLY_RELATIONS, SHARE_BASES, SOURCE_VERDICTS, firstName, namesASource, suggestBasis, type ReplyRelation, type ShareBasis } from "@/lib/app/labels";
 import type { ReaderData } from "@/lib/app/reader";
 
 const PLACEHOLDER: Record<ReplyRelation, string> = {
@@ -20,6 +20,9 @@ const PLACEHOLDER: Record<ReplyRelation, string> = {
   Asks: "What would you like to know?",
 };
 
+// A post opened to read: its label and source, the responses that say how they
+// relate to it, and ways to check the source, suggest a correction, save it,
+// follow its writer or mark it helpful. Writers can edit or delete their own.
 export default function ReaderView({ r }: { r: ReaderData }) {
   const { run, toast, prompt } = useApp();
   const router = useRouter();
@@ -39,8 +42,13 @@ export default function ReaderView({ r }: { r: ReaderData }) {
   const target = r.kind;
 
 
-  const replyBasis = rel === "Asks" ? "asking" : suggestBasis(draft);
-  const replyOff = busy || !draft.trim() || (rel === "Disagrees" && !reason.trim());
+  // The member's label for the reply; until they pick one, a suggestion from
+  // the text, which they can change with one tap (principle 23: a nudge stays
+  // cheap to decline).
+  const [basis, setBasis] = useState<ShareBasis | null>(null);
+  const effBasis = basis ?? suggestBasis(draft);
+  const needsSource = rel !== "Asks" && effBasis === "documented" && draft.trim().length > 0 && !namesASource(draft);
+  const replyOff = busy || !draft.trim() || (rel === "Disagrees" && !reason.trim()) || needsSource;
 
   const startReply = (text: string, relation: ReplyRelation) => {
     setAnchor(text.split(" ").slice(0, 9).join(" ") + "…");
@@ -50,8 +58,9 @@ export default function ReaderView({ r }: { r: ReaderData }) {
   };
 
   const share = async () => {
-    try { await navigator.clipboard.writeText(window.location.href); } catch { /* clipboard blocked */ }
-    toast("Link copied. The label travels with it.");
+    // say "copied" only when it was (principle 24: feedback that is true)
+    try { await navigator.clipboard.writeText(window.location.href); toast("Link copied. The label travels with it."); }
+    catch { toast("Couldn’t copy. Copy the address from your browser’s address bar."); }
   };
 
   const flipSave = async () => {
@@ -63,9 +72,9 @@ export default function ReaderView({ r }: { r: ReaderData }) {
   const sendReply = async () => {
     if (replyOff) return;
     setBusy(true);
-    const res = await run(postResponse({ target, targetId: r.id, relation: rel, body: draft, anchor, reason: rel === "Disagrees" ? reason : null }));
+    const res = await run(postResponse({ target, targetId: r.id, relation: rel, body: draft, anchor, reason: rel === "Disagrees" ? reason : null, basis: rel === "Asks" ? null : effBasis }));
     setBusy(false);
-    if (res.ok) { setDraft(""); setReason(""); setAnchor(null); toast("Reply posted."); }
+    if (res.ok) { setDraft(""); setReason(""); setAnchor(null); setBasis(null); toast("Reply posted."); }
   };
 
   const groups = REPLY_RELATIONS.map(g => ({ name: g, items: r.replies.filter(x => x.relation === g) })).filter(g => g.items.length);
@@ -238,8 +247,23 @@ export default function ReaderView({ r }: { r: ReaderData }) {
             </div>
             <textarea ref={replyRef} className="input" rows={3} aria-label="Your reply" placeholder={PLACEHOLDER[rel]} value={draft} onChange={e => setDraft(e.target.value)} style={{ minHeight: 80 }} />
             {rel === "Disagrees" && <input className="input" aria-label="Your reason" placeholder="Your reason (needed to disagree)" value={reason} onChange={e => setReason(e.target.value)} />}
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }}>
-              <span className="muted" style={{ fontSize: 13 }}>Basis: {LABELS[replyBasis].name} · suggested from your text</span>
+            {rel !== "Asks" && (
+              <>
+                <div className="wrap-chips" role="group" aria-label="What your reply rests on">
+                  {SHARE_BASES.map(k => (
+                    <button key={k} type="button" className={`chip basis-btn lb-${k}`} aria-pressed={effBasis === k} onClick={() => setBasis(k)}>
+                      <span aria-hidden="true">{LABELS[k].glyph}</span>{LABELS[k].name}
+                    </button>
+                  ))}
+                </div>
+                <p className="basis-help" aria-live="polite">
+                  {needsSource
+                    ? <>Say where this can be checked: the page, the link or the record. Or choose another label.</>
+                    : <><b>{LABELS[effBasis].name}{basis ? "" : ", suggested from your text"}.</b> {BASIS_HELP[effBasis]}</>}
+                </p>
+              </>
+            )}
+            <div style={{ display: "flex", justifyContent: "flex-end" }}>
               <button className="btn btn-primary" type="button" disabled={replyOff} onClick={sendReply}>Reply</button>
             </div>
           </div>

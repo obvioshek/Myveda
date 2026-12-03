@@ -42,11 +42,8 @@ export default function ClassicsAdd({ themes }: { themes: { label: string; pairs
             <div className="ca-quote" dangerouslySetInnerHTML={{ __html: p.quote }} />
             <dl className="ca-notes">
               <div><dt>What it adds</dt><dd>{p.adds}</dd></div>
+              <div><dt>Where they differ</dt><dd>{p.differs}</dd></div>
             </dl>
-            <details className="ca-more">
-              <summary>Where they differ</summary>
-              <p>{p.differs}</p>
-            </details>
             <div className="ca-foot">
               <Tag kind={p.kind} />
               <Link className="more" href={p.href} prefetch={false}>{p.concept}, in {p.chapter}<Arrow /></Link>

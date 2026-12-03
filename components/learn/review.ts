@@ -9,8 +9,12 @@ import { GAPS } from "@/content/learn/review-gaps";
 // wrongly, in a lesson or in practice, joins it and comes back the next day.
 // Each right answer when it is due sends it further away (3, then 7, then 21
 // days); a right answer at 21 days takes it off the list. A wrong answer at any
-// point starts it again from the next day. Questions answered rightly the first
-// time never join: the list is for what the reader hasn't got yet.
+// point starts it again from the next day. Most questions answered rightly the
+// first time never join. The exception is the last check of each lesson: right
+// the first time, it joins at the second step and comes back in 3 days, so
+// every concept learned is retrieved again after a gap. Dropping items once
+// they are recalled once cuts long-term recall sharply (Karpicke and Roediger,
+// 2008, Science 319, 966–968).
 export const REVIEW_KEY = "vv-review";
 
 /** Days to wait after a right answer, by how many times in a row it has been right. */
@@ -55,15 +59,15 @@ export function dueIds(list: ReviewList, day = today()): string[] {
   return Object.entries(list).filter(([, it]) => it.due <= day).sort((a, b) => a[1].due - b[1].due).map(([id]) => id);
 }
 
-export type Recorded = { kind: "added" | "moved" | "learned"; days: number };
+export type Recorded = { kind: "added" | "kept" | "moved" | "learned"; days: number };
 
 /**
  * Records an answer. A wrong one puts the question on the list for tomorrow. A
  * right one moves a due question to its next gap, or off the list after the
  * last; a right answer to a question that isn't due, or isn't listed, changes
- * nothing. Returns what happened, for the line shown under the answer.
+ * nothing, unless `keep` is set, which lists an unlisted one for 3 days on. Returns what happened, for the line shown under the answer.
  */
-export function recordAnswer(id: string, right: boolean): Recorded | null {
+export function recordAnswer(id: string, right: boolean, keep = false): Recorded | null {
   recordOutcome(id, right);
   const list = read();
   const day = today();
@@ -76,6 +80,9 @@ export function recordAnswer(id: string, right: boolean): Recorded | null {
     const box = it.box + 1;
     if (box >= GAPS.length) { delete list[id]; result = { kind: "learned", days: 0 }; }
     else { list[id] = { box, due: day + GAPS[box] }; result = { kind: "moved", days: GAPS[box] }; }
+  } else if (keep && !it) {
+    list[id] = { box: 1, due: day + GAPS[1] };
+    result = { kind: "kept", days: GAPS[1] };
   }
   if (result) writeDevice(REVIEW_KEY, JSON.stringify(list));
   return result;
@@ -85,6 +92,7 @@ export function recordAnswer(id: string, right: boolean): Recorded | null {
 export function recordedLine(r: Recorded | null): string | null {
   if (!r) return null;
   if (r.kind === "added") return `Added to your review: it comes back ${dayWord(r.days)}.`;
+  if (r.kind === "kept") return `Kept for review: it comes back ${dayWord(r.days)}, because recalling it after a gap makes it last.`;
   if (r.kind === "moved") return `Right again: next review ${dayWord(r.days)}.`;
   return "Right four times running: off your review list.";
 }
