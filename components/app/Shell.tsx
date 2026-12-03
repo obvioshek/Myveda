@@ -11,6 +11,7 @@ import AppProvider, { useApp } from "@/components/app/AppProvider";
 import { signOutMember } from "@/actions/app/profile";
 import type { ComposeAudience, PersonRef } from "@/lib/app/types";
 import { decoded } from "@/lib/app/params";
+import SubmitButton from "@/components/SubmitButton";
 
 interface ShellProps {
   me: PersonRef;
@@ -151,7 +152,7 @@ function Account({ me, meHref, path }: { me: PersonRef; meHref: string; path: st
           </div>
           <Link href="/welcome?replay=1">Change your subjects</Link>
           <Link href="/">About Veda Verse</Link>
-          <form action={signOutMember}><button type="submit">Sign out</button></form>
+          <form action={signOutMember}><SubmitButton pending="Signing out…">Sign out</SubmitButton></form>
         </div>
       )}
     </div>

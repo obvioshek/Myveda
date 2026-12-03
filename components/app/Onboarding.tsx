@@ -7,6 +7,7 @@ import { Avatar } from "@/components/app/bits";
 import { completeOnboarding, skipOnboarding } from "@/actions/app/profile";
 import { BRINGS } from "@/lib/app/labels";
 import type { PersonRef } from "@/lib/app/types";
+import SubmitButton from "@/components/SubmitButton";
 
 interface Props {
   replay: boolean;
@@ -172,7 +173,7 @@ export default function Onboarding({ replay, topics, initial, people, circles }:
             {last ? (busy ? "Saving…" : replay ? "Back to my Edition" : "See my first Edition") : "Continue"}
           </button>
           <form action={skipOnboarding} style={{ marginLeft: "auto" }}>
-            <button className="btn btn-ghost" type="submit" style={{ color: "var(--soft)" }}>Skip for now</button>
+            <SubmitButton className="btn btn-ghost" style={{ color: "var(--soft)" }} pending="Skipping…">Skip for now</SubmitButton>
           </form>
         </div>
       </div>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import PageShell from "@/components/landing/PageShell";
 import { confirmWeekly, unsubscribeWeekly } from "@/actions/weekly";
 import { WEEKLY_PATH } from "@/content/learn/weekly";
+import SubmitButton from "@/components/SubmitButton";
 
 export const metadata = { title: "Weekly email · Veda Verse", description: "Confirm or stop the One idea a week email.", robots: { index: false } };
 
@@ -36,7 +37,7 @@ export default async function WeeklyEmailPage({ searchParams }: { searchParams: 
       <p>{confirm ? "One press and you’re signed up: one idea and one passage, each Monday." : "This deletes your address from the list. Nothing else is kept."}</p>
       <form action={confirm ? confirmWeekly : unsubscribeWeekly} className="row">
         <input type="hidden" name="token" value={token} />
-        <button className={confirm ? "btn btn-primary btn-lg" : "btn btn-secondary btn-lg"} type="submit">{confirm ? "Confirm" : "Stop the emails"}</button>
+        <SubmitButton className={confirm ? "btn btn-primary btn-lg" : "btn btn-secondary btn-lg"} pending={confirm ? "Confirming…" : "Stopping…"}>{confirm ? "Confirm" : "Stop the emails"}</SubmitButton>
       </form>
     </PageShell>
   );

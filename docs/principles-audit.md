@@ -63,7 +63,7 @@ The crawl and test scripts are kept with the project files under
 | 24 | Choice architecture | Behavioural design | fixed |
 | 25 | Behavioural economics | Behavioural design | fixed |
 | 26 | Norman's three levels | Emotional design | fixed |
-| 27 | Microinteractions | Interaction design | todo |
+| 27 | Microinteractions | Interaction design | fixed |
 | 28 | Affordances | Interaction design | todo |
 | 29 | Signifiers | Interaction design | todo |
 | 30 | Taxonomy | Information architecture | todo |
@@ -1577,5 +1577,70 @@ reflective (what it means to the person over time, including self-image).
 - Axe on "/" at 1280 px light and dark and at 390 px: no violations.
 
 **Left.** None.
+
+**Status.** fixed.
+
+## 27. Microinteractions (Interaction design)
+
+**Definition.** Saffer, D., *Microinteractions: Designing with Details*
+(O'Reilly Media, May 2013, ISBN 9781449342760). Read: the publisher's
+landing page, not the book. A microinteraction is a contained moment built
+around one task, made of four parts: a trigger that starts it, rules that
+say what happens, feedback that shows the rules at work, and loops and modes
+that govern what happens over time and in special states.
+
+**Tests.**
+- Trigger: every button and summary on 26 pages has an accessible name; a
+  crawl recorded each control's name and toggle state.
+- Rules and feedback: the crawl clicked each control that does not submit a
+  form and recorded whether anything on the page changed; each control
+  flagged as silent got a follow-up probe.
+- Feedback on sending: every form that sends to the server was read for a
+  pending state (disabled while sending, a label saying what is happening,
+  aria-busy), so a second press cannot send twice.
+- Modes and loops: toggles that change saved state were read for optimistic
+  update, rollback on failure and an error message.
+
+**Sweep.** 26 pages: home, every static learning page, privacy, the Hindi
+pages, sign-in, one chapter and one text; every form in the code that posts
+to a server action.
+
+**Gaps.**
+1. Four server-action forms (confirm or stop the weekly email, confirm or
+   leave the early list, sign out, skip onboarding) showed nothing while
+   sending, and a second press could send the request twice.
+2. The community join and leave button had no pending state: a quick double
+   press could join and then leave again.
+
+**Fixes.**
+1. A shared submit button for server-action forms. While the form sends it
+   is disabled, its label says what is happening ("Confirming…",
+   "Stopping…", "Removing…", "Signing out…", "Skipping…"), and it carries
+   aria-busy, which the stylesheets show with a progress cursor and lower
+   opacity.
+2. The join and leave button is disabled while the request runs, reads
+   "Joining…" or "Leaving…", and carries aria-busy.
+
+**Passed.**
+- No control without an accessible name. The crawl's nameless flags (64 on
+  a chapter page, 9 on a text page, 7 on the home page) were controls inside
+  closed sections; each has a name in its text or aria-label.
+- Every control flagged as silent was a false alarm: "Back to top" scrolls to
+  the top and moves focus to the main content (no change to the page itself);
+  chips such as "All units" were already selected; "Report a problem" opens
+  its dialog; a scenario option on the apply page sets aria-pressed and opens
+  its answer.
+- The sign-in form and the weekly sign-up already disable their button and
+  say "Sending the link…" or "Signing up…" while they send.
+- Follow-a-topic and the helpful and saved toggles update at once, roll back
+  if the request fails, and say so in a toast.
+- The toast sits in a live region; focus rings show on keyboard focus;
+  transitions stop under prefers-reduced-motion.
+- Axe on "/", "/learn/weekly", "/signin", "/weekly-email" and "/early-list"
+  at 1280 px light and dark and at 390 px: no violations.
+
+**Left.** The sign-in page renders without its form in this build (no
+database here), so its pending state was checked in the code, not in a
+browser.
 
 **Status.** fixed.

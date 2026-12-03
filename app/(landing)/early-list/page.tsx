@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PageShell from "@/components/landing/PageShell";
 import { confirmEarlyList, removeEarlyList } from "@/actions/earlyList";
+import SubmitButton from "@/components/SubmitButton";
 
 export const metadata = { title: "Early list · Veda Verse", description: "Confirm or remove your place on the Veda Verse early list.", robots: { index: false } };
 
@@ -37,7 +38,7 @@ export default async function EarlyListPage({ searchParams }: { searchParams: Pr
         : "This deletes your email address from the early list. Nothing else is kept."}</p>
       <form action={confirm ? confirmEarlyList : removeEarlyList} className="row">
         <input type="hidden" name="token" value={token} />
-        <button className={confirm ? "btn btn-primary btn-lg" : "btn btn-secondary btn-lg"} type="submit">{confirm ? "Confirm my place" : "Remove my address"}</button>
+        <SubmitButton className={confirm ? "btn btn-primary btn-lg" : "btn btn-secondary btn-lg"} pending={confirm ? "Confirming…" : "Removing…"}>{confirm ? "Confirm my place" : "Remove my address"}</SubmitButton>
       </form>
     </PageShell>
   );

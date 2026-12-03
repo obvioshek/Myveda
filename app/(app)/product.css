@@ -114,6 +114,7 @@ html[data-text="larger"] main { zoom: 1.25; }
 }
 .btn svg { display: block; flex: none; }
 .btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn[aria-busy="true"] { opacity: .7; cursor: progress; }
 .btn:active:not(:disabled) { transform: translateY(1px); }
 .btn-primary, .btn-primary:hover { color: var(--on-accent); }
 .btn-primary { background: var(--color-accent-fill); border-color: var(--color-accent-fill); }
