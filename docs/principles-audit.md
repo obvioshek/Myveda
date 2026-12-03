@@ -61,7 +61,7 @@ The crawl and test scripts are kept with the project files under
 | 22 | Why it matters, as a reason to read | Structure | fixed |
 | 23 | Nudges | Behavioural design | fixed |
 | 24 | Choice architecture | Behavioural design | fixed |
-| 25 | Behavioural economics | Behavioural design | todo |
+| 25 | Behavioural economics | Behavioural design | fixed |
 | 26 | Norman's three levels | Emotional design | todo |
 | 27 | Microinteractions | Interaction design | todo |
 | 28 | Affordances | Interaction design | todo |
@@ -1484,3 +1484,52 @@ a filter, and the quiz maker filters by unit and chapter.
 **Left.** None.
 
 **Status.** fixed.
+
+### 25. Behavioural economics
+
+**Definition.** People do not weigh choices as a neutral calculator would:
+the same problem, framed in different ways, produces predictable shifts in
+preference (Tversky, A. and Kahneman, D., 1981, "The framing of decisions
+and the psychology of choice", *Science* 211(4481), 453–458,
+doi:10.1126/science.7455683). Only the abstract was read, on PubMed; the
+authors are taken from the paper's listings in search results, which the
+PubMed text fetched did not show. For this site the principle means using
+these tendencies in the reader's favour and never against them.
+
+**Tests.**
+1. Framing: scores and results lead with what the reader knows and what to
+   do next, not with loss.
+2. Social proof: no invented counts of readers, members or ratings; nothing
+   that ranks people by popularity.
+3. Loss aversion: no streaks or progress that is "lost" for a missed day.
+4. Present bias: every entry point offers a small first step.
+5. Planning fallacy and anchoring: time estimates are labelled as estimates,
+   and an over-full plan is called out.
+
+**Sweep.** The interface text of the learning site and the members' area
+for streak, loss, popularity and scarcity wording; the practice, level
+check and quiz results; the home page, the chapters page and Start here;
+the study plan.
+
+**Gaps.** None found.
+
+**Passed.**
+- Results state the score, the time taken, that missed questions and lucky
+  guesses come back tomorrow, and which concepts to reread. The level check
+  calls new ground "fine" and gives the first chapter to read, and says a
+  few questions can only point the way.
+- The site shows no reader counts, ratings or testimonials. In the members'
+  area, "Helpful" is private to the person thanked: "There is no count."
+- There are no streaks. Review is spaced by how often an answer was right,
+  and nothing is taken away for a missed day.
+- Small first steps: the home page's "try it" question, the five-step Start
+  here, one concept at a time, and Continue.
+- Reading times say they are estimates at about 200 words a minute; the
+  plan keeps the last days for revision and warns when a day would need
+  more than two hours.
+- "I don't know" in the level check and the guess flag in practice let the
+  reader say how sure they are, so a lucky answer is not counted as known.
+
+**Left.** None.
+
+**Status.** fixed (no change needed).
