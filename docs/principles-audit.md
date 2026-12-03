@@ -1417,8 +1417,9 @@ shaming phrases; the review, continue and next-step bands.
   kind.
 
 **Passed.** No urgency, scarcity or shaming wording in the interface; no
-pre-ticked consent. Review due, Continue and the next concept are shown on
-the chapters page, the home page and in the header. The "Before you read"
+pre-ticked consent. Questions due for review are shown on the chapters page
+and as a badge in the header, Continue on the home and chapters pages, and
+the next concept at the end of each one. The "Before you read"
 question can be passed by. Practice (20 questions, 60 seconds), the level
 check and the pack start from sensible defaults that are shown and can be
 changed.
