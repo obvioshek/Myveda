@@ -1785,7 +1785,8 @@ granularity of each tier so that deeper tiers are more specific; apply the
 terms consistently. The article gives no rule on mutually exclusive
 categories or on depth, and none is claimed for it.
 
-On this site the taxonomy is three things: the glossary (1,475 terms, the
+On this site the taxonomy is three things: the glossary (1,475 terms before
+this principle, 1,472 after the merge below, the
 controlled vocabulary of the subject), the hierarchy of unit, group and
 chapter, and the names given to recurring parts of the text and interface.
 
@@ -1875,9 +1876,12 @@ modules; every page's source for interface words.
 - Axe at 1280 px light and dark and at 390 px on the learn page, the
   glossary, a chapter and the home page: no violations.
 
-**Left.** 245 terms still appear in no chapter's text under any name the
-linker can see. Most are entries from the source glossary that the chapters
-cover in other words, or not at all; adding aliases for them needs each one
-read in context, and is listed for the content governance principle (36).
+**Left.** Besides the 89 terms taught under their own heading, 253 are
+still never linked. For 15 the chapter's shorter form is a common word
+("sign", "pull", "operational", "ranking"), left without an alias so that it
+does not link ordinary uses of the word. For 238 the text does not use the
+term's name: they are entries from the source glossary that the chapters
+cover in other words or not at all. Giving them aliases needs each read in
+context; it is listed for the content governance principle (36).
 
 **Status.** fixed.
