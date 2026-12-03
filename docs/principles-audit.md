@@ -69,7 +69,7 @@ The crawl and test scripts are kept with the project files under
 | 30 | Taxonomy | Information architecture | fixed |
 | 31 | Ontology | Information architecture | fixed |
 | 32 | Gestalt grouping | Visual psychology | fixed |
-| 33 | Figure and ground | Visual psychology | todo |
+| 33 | Figure and ground | Visual psychology | fixed |
 | 34 | Visual perception (contrast, size, legibility) | Visual psychology | todo |
 | 35 | Content modelling | Content strategy | todo |
 | 36 | Editorial governance | Content strategy | todo |
@@ -1945,6 +1945,36 @@ context; it is listed for the content governance principle (36).
 - All form labels on the site sit 6 to 8 pixels from their field and at least twice that from the next label (the calculator fields, the reflection notes, the forms on sign-in, the early list and the weekly email). The four flags on chapter pages were the probe's error: it compared labels in different lessons that share a position on the page.
 - Every other heading has more space above than below. The two flags on the revision sheets were the probe's error: those sections are drawn only when scrolled to, so their measured size was a placeholder; on screen each chapter heading has 37 pixels above and 19 below.
 - Common region: concept cards, revision cards, the term card and the footer each draw one boundary round one group, and none puts unrelated items in one box.
+
+**Left.** Nothing for this principle.
+
+**Status.** Fixed.
+
+## 33. Figure and ground (Visual psychology)
+
+**Definition.** Readers split what they see into the figure (what to attend to) and the ground (what lies behind it). For an interface the split should be stable: "Figure-ground is stable when objects are distinguishable from the background and the background holds no interest" (Jon Hensley, Smashing Magazine, 10 May 2016, citing *Universal Principles of Design*). Size and contrast decide which is which, and a faded or tinted area reads as ground (Hensley; Mads Soegaard, Interaction Design Foundation, 2020). Both articles were read through a summarising fetch, so the quotations may differ slightly from the printed wording. The site's own rule (README, "Figure and ground") applies the same idea to layers.
+
+**Tests.**
+1. Every layer (search, the Menu, the chapters panel, Contents, the term card) is opaque and has its own ink edge; a box that floats casts the sheet shadow; a panel or dialog dims the page with one scrim, the scrim darkens the page in both themes, and a press on it closes the layer.
+2. Every bar that docks while the page scrolls (the header, the Contents bar, the glossary's letter rail and letters, the practice dock, the quiz side panel) has a solid ground wherever text passes under it, and an edge on the side the text enters from.
+3. No text is set on an image or a gradient that could compete with it.
+4. All of this in the dark theme as well as the light.
+
+**Sweep.** 27 pages (every static page, a chapter and a text) at 1280 and 390 pixels wide, in both themes, scrolled to three positions each, with every docked element tested for text passing under it; each layer opened at both widths in both themes; axe on nine pages in both themes.
+
+**Gaps.**
+- In the dark theme the sheet shadow under a floating box (the term card, search, dialogs and cards in the community) was made of the ink, so it was a pale plate lighter than the page. A shadow lighter than the ground reads as ground coming forward, the reverse of what a shadow is for. The scrim had the same fault and was fixed earlier; the shadow was not.
+- The audit's own dark-theme checks did not switch the theme. The theme is a setting stored on the device (`vv-theme`), not the system preference, so the earlier "dark" runs of axe measured the light theme. The tools now set it, and every dark result in this entry is from the real dark theme.
+
+**Fixes.**
+- Dark theme: `--sheet` is now a hard offset in black at 60%, in both stylesheets (`landing.css` and `product.css`), so a floating box sits above the page in both themes. `design/tokens.json` is regenerated.
+- The audit tools set the stored theme before each dark run.
+
+**Passed.**
+- All five layers are opaque with a 2px ink edge; search and the term card cast the sheet; search, the Menu, the chapters panel and Contents dim the page behind with the scrim (darkening in both themes), and a press on it closes them. Where a panel is taller than the screen, its scrim is behind it and shows only below it, as intended.
+- No docked bar lets text show through it at any width, theme or scroll position.
+- The only text over a gradient is in wide tables, whose fading edges show that the table scrolls sideways; the fade takes the page colour in each theme, so the text stays on its own ground.
+- axe finds no contrast failures in the dark theme. One run on the revision sheets reported ten, all in a section the page had not drawn yet (`content-visibility`); with every section drawn there are none, as the README warns.
 
 **Left.** Nothing for this principle.
 

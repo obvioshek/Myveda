@@ -61,6 +61,7 @@ html[data-theme="dark"] {
   --accent-hover: #a51f0b;
   --accent-press: #7c1405;
   --scrim: rgb(0 0 0 / .62);
+  --sheet: 8px 8px 0 rgb(0 0 0 / .6);
   color-scheme: dark;
   -webkit-tap-highlight-color: rgb(238 235 233 / .14);
 }

@@ -781,6 +781,9 @@ html[data-theme="dark"] {
   --shadow-sm: 0 1px 2px rgb(0 0 0 / .5);
   /* A scrim made of the ink would lighten a dark page; this one darkens it. */
   --scrim: rgb(0 0 0 / .62);
+  /* The same for the sheet's shadow: made of the ink it was a pale plate, lighter than
+     the page, which reads as ground coming forward. A shadow falls darker. */
+  --sheet: 8px 8px 0 rgb(0 0 0 / .6);
   color-scheme: dark;
   -webkit-tap-highlight-color: rgb(238 235 233 / .14);
 }
