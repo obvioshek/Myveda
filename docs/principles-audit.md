@@ -1007,8 +1007,8 @@ blinking or looping motion is used as a cue.
 
 **Sweep.** A browser scan of 177 pages (every fixed page, 119 chapters,
 all text pages) with every collapsed lesson opened: heading outline,
-longest unmarked run of text. The lesson text of all ten units: 6,000-odd
-paragraphs, every run-in head and every bold run counted. The style sheets
+longest unmarked run of text. The lesson text of all ten units: every
+paragraph, every run-in head and every bold run counted. The style sheets
 for animation.
 
 **Gaps.**
