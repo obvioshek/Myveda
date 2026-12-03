@@ -56,7 +56,7 @@ The crawl and test scripts are kept with the project files under
 | 17 | Signalling | Attention and layout | fixed |
 | 18 | Redundancy | Attention and layout | fixed |
 | 19 | Coherence | Attention and layout | fixed |
-| 20 | Worked examples | Attention and layout | todo |
+| 20 | Worked examples | Attention and layout | fixed |
 | 21 | Six-part structure (hook, context, core, visual, summary, next step) | Structure | todo |
 | 22 | Why it matters, as a reason to read | Structure | todo |
 | 23 | Nudges | Behavioural design | todo |
@@ -1175,5 +1175,78 @@ full. Full-page screenshots of a chapter, read block by block.
 **Left.** The homepage's nine sections each present something the site
 offers and were kept. Per-passage actions (share, discuss, report) repeat
 on each passage by design, since each acts on its own passage.
+
+**Status.** fixed.
+
+### 20. Worked examples
+
+**Definition.** Learners who study a problem worked through step by step,
+with its answer, learn the procedure better than those who only read the
+rule. Barbieri, C.A., Miller-Cotto, D., Clerjuste, S.N. and Chawla, K.
+(2023), "A Meta-analysis of the Worked Examples Effect on Mathematics
+Performance", *Educational Psychology Review* 35, article 11,
+doi:10.1007/s10648-023-09745-1. Only the abstract was read; the full text
+is behind a paywall. The abstract reports that the search "yielded 43
+articles reporting on 55 studies and 181 effect sizes", that "the average
+effect size of worked examples on mathematics performance outcomes was
+medium with g = 0.48", that "worked examples studies that used correct
+examples alone yielded larger effect sizes", and that "the inclusion of
+self-explanation prompts significantly moderated the effect of examples
+yielding a negative effect", so "pairing examples with self-explanation
+prompts may not be a fruitful design modification". The design rule:
+every concept that states a procedure or formula works it through with
+figures to a stated answer; the working is correct; the reader then gets a
+problem of the same kind; and no prompt to explain the steps is bolted on.
+
+**Tests.** (a) Every concept that states a formula has a worked example in
+figures with its answer stated. (b) The arithmetic of every worked example
+is right, and so is every numerical claim made about it. (c) Examples are
+correct ones; a wrong method shown on purpose is labelled as wrong. (d) Each
+quantitative concept gives the reader a problem of the same kind after the
+example, as a check question or "A decision". (e) No self-explanation
+prompt ("explain each step in your own words") is attached to an example.
+
+**Sweep.** All 492 concept blocks in the ten units: every formula line,
+every table with a Formula column and every run-in example head
+(54 blocks state a formula; 80 state or work one). A checker that finds
+each "expression = value" and "expression ≈ value" in running text, table
+cells and formula lines, and each table row whose Working cell should equal
+its Result cell, and recomputes it: 381 calculations in the lessons and 268
+in the working shown under check questions. Every table of figures in the
+cost, variance, wage-plan, utility, BCG and SERVQUAL lessons recomputed by
+hand, including the reconciliation of the four cost variances to the total.
+A text search for numerical claims in words ("doubles", "twice", "four
+times as much") with each one recomputed. All 1,481 check questions scanned
+for numerical problems attached to the 80 quantitative concepts, and the
+whole lesson text for self-explanation prompts.
+
+**Gaps.**
+- (a) passed. The first scan flagged 35 formula blocks with no worked line;
+  read in full, 32 work the formula through in prose or a table (the chai
+  stall's elasticity, the Pune plant's operator gap, the Walter and Gordon
+  share values, the M/M/1 teller). The other three state a relation, not a
+  calculation (effective demand, Lewin's B = f(P, E), the parts of SHRM).
+- (b) one failure. The 649 calculations all agree; the only two the checker
+  could not settle were an equation solved for an unknown and a
+  multiplication split across a phrase, both right on recomputation. The
+  failure was a claim in words: the queuing lesson said that at 90%
+  utilisation "the wait doubles", but with the lesson's own teller
+  (10 an hour) the wait goes from 24 minutes to 54, more than double.
+- (c) passed. The wrong methods the lessons show (the arithmetic mean of
+  growth rates, 8 − 6 as the real return) are each labelled as wrong or as
+  an approximation in the same sentence.
+- (d) passed. Each of the 77 quantitative concepts that calculate has at
+  least one check question that asks for a calculation, or a decision to
+  work; the three without one are the non-quantitative relations above.
+- (e) passed. No self-explanation prompt is attached to any example.
+
+**Fixes.** The queuing lesson now gives the figure: if arrivals rise to 9 an
+hour the teller is busy 90% of the time and the average wait rises to 54
+minutes (0.9 ÷ (10 − 9) = 0.9 hour), more than double.
+
+**Left.** Worked examples carry several run-in heads ("Worked example.",
+"The example worked out.", "Walter at work.", "An illustration"). The
+abstract says nothing on labelling, so they were left for principle 30
+(taxonomy), where the names of recurring parts are audited.
 
 **Status.** fixed.
