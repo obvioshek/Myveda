@@ -67,7 +67,7 @@ The crawl and test scripts are kept with the project files under
 | 28 | Affordances | Interaction design | fixed |
 | 29 | Signifiers | Interaction design | fixed |
 | 30 | Taxonomy | Information architecture | fixed |
-| 31 | Ontology | Information architecture | todo |
+| 31 | Ontology | Information architecture | fixed |
 | 32 | Gestalt grouping | Visual psychology | todo |
 | 33 | Figure and ground | Visual psychology | todo |
 | 34 | Visual perception (contrast, size, legibility) | Visual psychology | todo |
@@ -1885,3 +1885,39 @@ cover in other words or not at all. Giving them aliases needs each read in
 context; it is listed for the content governance principle (36).
 
 **Status.** fixed.
+
+## 31. Ontology (Information architecture)
+
+**Definition.** Noy and McGuinness, "Ontology Development 101: A Guide to Creating Your First Ontology" (Stanford University), read on protege.stanford.edu; sections 1 to 4.2 were read in full, the rest only as a summary, so nothing below rests on the unread part. An ontology is "a formal explicit description of concepts in a domain of discourse": classes, their properties (slots) and the restrictions on those properties, with instances making a knowledge base. Rules used here: a subclass relation is transitive and must hold for every instance; synonyms are not separate classes; classes represent concepts, not the words for them; avoid cycles; siblings sit at the same level of generality; be consistent about singular or plural names; and a property belongs at the most general class that has it.
+
+**Tests.** The site's content model treated as an ontology: units contain groups, groups contain chapters, chapters contain concepts and passages, and terms belong to chapters. Relations: chapter "uses ideas from" and its inverse "ideas used in"; text-to-passage; lesson-to-concept and lesson-to-passage; cross-references in the text. Checked (probe `p31.ts`):
+1. Every relation shown one way is shown the other way on the other chapter's page.
+2. No cross-reference in chapter text points at a missing chapter or concept.
+3. Every quoted passage's reference names a known text, and every passage has a lesson.
+4. Every chapter has terms (a chapter with none has concepts the glossary never defines, and its structured data says it is about nothing).
+5. No term is defined twice; names are singular or plural consistently.
+6. The breadcrumb trail, visible and in structured data, is the same part-of chain on every page.
+
+**Sweep.** 119 chapters, 1,472 terms before the fixes, 299 passages, 202 chapter relations, every chapter and text page's structured data.
+
+**Gaps.**
+- 4 relations were shown on one chapter only. Each page showed its five strongest relations each way, so when a chapter was used by six or seven others, the weakest disappeared from its "ideas used in" while the other chapter still said it used it.
+- 7 chapters had no glossary terms at all: Decision making and Utility analysis (Unit 1), Interpersonal behaviour, Organisational culture and climate, Workforce diversity, and Emotions and stress (Unit 2), and Compensation management (Unit 3). Their concepts were defined in the text but nowhere in the glossary, nothing in them could link, and their pages' `about` list was empty.
+- Text pages' structured breadcrumb skipped "Chapters" (Veda Verse > The texts > text), while the texts index and the visible trail put the texts under Chapters. It also called the index "The texts" where the page says "The classical texts".
+- Three Katz skill terms were plural ("Conceptual Skills") while each definition describes one ability.
+
+**Fixes.**
+- `connections.ts`: a relation either chapter keeps is now shown on both, so "uses ideas from" and "ideas used in" are inverses. Lists now run to at most six and seven items.
+- 54 terms added to units 1 to 3, each condensed from the chapter's own formal definition or defining sentence, with aliases for the other names the text uses (for example "Gossen’s first law"). The 13 new Unit 1 terms also have Hindi entries for /hi/glossary, which the build requires; they are marked, like the rest of that file, as under review. The glossary now has 1,526 terms.
+- Text pages' structured breadcrumb is now Veda Verse > Chapters > The classical texts > text, the same chain as the visible one; the index uses the same name.
+- "Conceptual Skill", "Human Skill" and "Technical Skill" are singular. Ids are unchanged, and the linker still finds the plural.
+
+**Passed.** No broken cross-references; all 299 passages name a known text and have a lesson; lessons point only at real concepts and passages (the build already enforces this); no term defined twice (after P30); no cycles in "builds on", since an authored link always runs from the later chapter to the earlier; no circular definitions.
+
+**Left.**
+- 136 terms still have plural names. Most name a set or follow the discipline's own usage (Hawthorne Studies, Fayol’s 14 Principles, Operating Activities, Hygiene Factors); renaming them would mean rewriting their definitions, which is content work for P36.
+- "Affect" (Unit 2, chapter 8) has no term: the word is also a verb in that chapter, so it would link wrongly.
+- 12 of the new terms do not link, because each is named only in its own concept's heading, which the linker leaves alone. They still appear in the glossary and in the chapter's structured data.
+- Never-linked terms: 354 of 1,526, carried to P36.
+
+**Status.** Fixed.

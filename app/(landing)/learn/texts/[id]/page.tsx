@@ -58,8 +58,9 @@ export default async function TextPage({ params }: { params: Promise<{ id: strin
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Veda Verse", item: `${base}/` },
-      { "@type": "ListItem", position: 2, name: "The texts", item: `${base}${TEXTS_PATH}` },
-      { "@type": "ListItem", position: 3, name: t.name, item: `${base}${textPath(t.id)}` },
+      { "@type": "ListItem", position: 2, name: "Chapters", item: `${base}${LEARN_PATH}` },
+      { "@type": "ListItem", position: 3, name: "The classical texts", item: `${base}${TEXTS_PATH}` },
+      { "@type": "ListItem", position: 4, name: t.name, item: `${base}${textPath(t.id)}` },
     ],
   };
 

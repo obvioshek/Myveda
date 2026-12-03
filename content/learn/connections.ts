@@ -81,15 +81,15 @@ function authored() {
 const names = new Map(GLOSSARY.map(t => [t.id, t.term]));
 
 // Links named in the text first, then those with the most shared terms.
-function links(pairs: [string, Set<string>][], why: (slug: string) => string | undefined): Link[] {
+function rank(pairs: [string, Set<string>][], why: (slug: string) => string | undefined) {
   return pairs
     .filter(([slug, ids]) => ids.size >= MIN_TERMS || why(slug))
-    .sort((a, b) => Number(!!why(b[0])) - Number(!!why(a[0])) || b[1].size - a[1].size)
-    .slice(0, MAX_LINKS)
-    .map(([slug, ids]) => {
-      const c = chapterBySlug(slug)!;
-      return { slug, title: c.short ?? c.title, unitN: c.unitN, terms: [...ids].map(id => names.get(id) ?? id), why: why(slug) };
-    });
+    .sort((a, b) => Number(!!why(b[0])) - Number(!!why(a[0])) || b[1].size - a[1].size);
+}
+
+function toLink([slug, ids]: [string, Set<string>], why: string | undefined): Link {
+  const c = chapterBySlug(slug)!;
+  return { slug, title: c.short ?? c.title, unitN: c.unitN, terms: [...ids].map(id => names.get(id) ?? id), why };
 }
 
 // Every pair a chapter has: by shared terms, by a link in its text, or both.
@@ -99,19 +99,43 @@ function pairsFrom(slug: string): [string, Set<string>][] {
   return [...uses];
 }
 
-/** Chapters whose ideas this one uses, most used first. */
-export function usesIdeasFrom(slug: string): Link[] {
-  return links(pairsFrom(slug), to => authored().get(slug)?.get(to));
-}
-
-/** Chapters that use this one's ideas, most used first. */
-export function ideasUsedIn(slug: string): Link[] {
+function pairsInto(slug: string): [string, Set<string>][] {
   const pairs: [string, Set<string>][] = [];
   for (const c of CHAPTERS) {
     const hit = pairsFrom(c.slug).find(([to]) => to === slug);
     if (hit) pairs.push([c.slug, hit[1]]);
   }
-  return links(pairs, from => authored().get(from)?.get(slug));
+  return pairs;
+}
+
+let shown: Set<string> | null = null;
+
+// Which "from>to" relations the chapter pages show. Each page keeps its five
+// strongest each way, and a relation either page keeps is shown on both, so
+// that "uses ideas from" on one chapter always has its "ideas used in" on the
+// other: a relation and its inverse are one fact, and a reader who follows it
+// back should find it there.
+function shownPairs() {
+  if (shown) return shown;
+  const s = new Set<string>();
+  for (const c of CHAPTERS) {
+    for (const [to] of rank(pairsFrom(c.slug), to => authored().get(c.slug)?.get(to)).slice(0, MAX_LINKS)) s.add(`${c.slug}>${to}`);
+    for (const [from] of rank(pairsInto(c.slug), from => authored().get(from)?.get(c.slug)).slice(0, MAX_LINKS)) s.add(`${from}>${c.slug}`);
+  }
+  shown = s;
+  return s;
+}
+
+/** Chapters whose ideas this one uses, most used first. */
+export function usesIdeasFrom(slug: string): Link[] {
+  const why = (to: string) => authored().get(slug)?.get(to);
+  return rank(pairsFrom(slug), why).filter(([to]) => shownPairs().has(`${slug}>${to}`)).map(p => toLink(p, why(p[0])));
+}
+
+/** Chapters that use this one's ideas, most used first. */
+export function ideasUsedIn(slug: string): Link[] {
+  const why = (from: string) => authored().get(from)?.get(slug);
+  return rank(pairsInto(slug), why).filter(([from]) => shownPairs().has(`${from}>${slug}`)).map(p => toLink(p, why(p[0])));
 }
 
 /** Every link between chapters, with how many of the other chapter's terms it uses, for the map. */

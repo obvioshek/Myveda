@@ -222,7 +222,7 @@
   {
     "id": "human-skills",
     "letter": "H",
-    "term": "Human Skills",
+    "term": "Human Skill",
     "def": "The managerial ability, in Katz's classification, to work with and through people by leading, motivating, communicating and resolving conflict; important at every level of management.",
     "chapter": 1
   },
@@ -617,14 +617,14 @@
   {
     "id": "conceptual-skills",
     "letter": "C",
-    "term": "Conceptual Skills",
+    "term": "Conceptual Skill",
     "def": "The managerial ability, in Katz's classification, to see the organisation as a whole, understand how its parts depend on each other and connect strategy to them; most important for top managers.",
     "chapter": 1
   },
   {
     "id": "technical-skills",
     "letter": "T",
-    "term": "Technical Skills",
+    "term": "Technical Skill",
     "def": "The managerial ability, in Katz's classification, to use the methods, tools and procedures of a specialised field of work; most important for first-line managers.",
     "chapter": 1
   },
@@ -1029,5 +1029,113 @@
     "term": "Price Leadership",
     "def": "A form of tacit collusion in oligopoly in which firms follow the price set by one firm, the price leader, which may be the low-cost, dominant or barometric firm.",
     "chapter": 11
+  },
+  {
+    "id": "decision",
+    "letter": "D",
+    "term": "Decision",
+    "def": "The selection of one course of action from two or more alternatives, on the basis of some criteria, in order to solve a problem or achieve an objective.",
+    "chapter": 5
+  },
+  {
+    "id": "programmed-decision",
+    "letter": "P",
+    "term": "Programmed Decision",
+    "def": "A routine, repetitive decision made by reference to established rules, procedures or policies; Herbert Simon contrasted it with the non-programmed decision.",
+    "chapter": 5
+  },
+  {
+    "id": "non-programmed-decision",
+    "letter": "N",
+    "term": "Non-programmed Decision",
+    "def": "A novel, unstructured decision for which no ready rule exists, so that it calls for judgement and creativity.",
+    "chapter": 5
+  },
+  {
+    "id": "rational-decision-making",
+    "letter": "R",
+    "term": "Rational Decision-making",
+    "def": "A systematic, step-by-step process of defining a problem, weighing alternatives against stated criteria and choosing the one of greatest value, on the assumption of clear goals, adequate information and consistent preferences.",
+    "chapter": 5,
+    "aliases": [
+      "rational process"
+    ]
+  },
+  {
+    "id": "bounded-rationality",
+    "letter": "B",
+    "term": "Bounded Rationality",
+    "def": "Herbert Simon’s view that real decision makers have limited information, time and mental capacity, and so cannot weigh every alternative as the rational model assumes.",
+    "chapter": 5
+  },
+  {
+    "id": "satisficing",
+    "letter": "S",
+    "term": "Satisficing",
+    "def": "Choosing the first option that is good enough rather than searching for the best, as decision makers with bounded rationality do (Herbert Simon).",
+    "chapter": 5,
+    "aliases": [
+      "satisfice"
+    ]
+  },
+  {
+    "id": "cardinal-utility-approach",
+    "letter": "C",
+    "term": "Cardinal Utility Approach",
+    "def": "The older theory of consumer choice, which holds that utility can be measured in numbers (utils) or in money and that a rational consumer allocates a given income among goods so as to maximise total utility.",
+    "chapter": 9,
+    "aliases": [
+      "cardinal approach"
+    ]
+  },
+  {
+    "id": "total-utility-tu",
+    "letter": "T",
+    "term": "Total Utility (TU)",
+    "def": "The sum of the utility derived from all the units of a good consumed.",
+    "chapter": 9
+  },
+  {
+    "id": "marginal-utility-mu",
+    "letter": "M",
+    "term": "Marginal Utility (MU)",
+    "def": "The change in total utility from consuming one more unit of a good: the extra satisfaction from the last unit.",
+    "chapter": 9
+  },
+  {
+    "id": "law-of-diminishing-marginal-utility",
+    "letter": "L",
+    "term": "Law of Diminishing Marginal Utility",
+    "def": "The law that each additional unit of the same good, consumed in succession, adds less satisfaction than the one before, other things remaining constant; also called Gossen’s first law.",
+    "chapter": 9,
+    "aliases": [
+      "Gossen’s first law",
+      "diminishing marginal utility"
+    ]
+  },
+  {
+    "id": "law-of-equi-marginal-utility",
+    "letter": "L",
+    "term": "Law of Equi-marginal Utility",
+    "def": "The law that a consumer with a given income and given prices maximises total utility when the marginal utility of the last rupee spent on each good is equal and the whole income is spent; also called Gossen’s second law.",
+    "chapter": 9,
+    "aliases": [
+      "Gossen’s second law",
+      "equi-marginal principle"
+    ]
+  },
+  {
+    "id": "consumer-surplus",
+    "letter": "C",
+    "term": "Consumer Surplus",
+    "def": "The excess of the price a buyer would be willing to pay rather than go without a good over the price actually paid; Alfred Marshall’s measure of surplus satisfaction.",
+    "chapter": 9
+  },
+  {
+    "id": "paradox-of-value",
+    "letter": "P",
+    "term": "Paradox of Value",
+    "def": "Adam Smith’s puzzle that water, essential to life, is cheap while diamonds, which nobody needs, are dear; the gap between total and marginal utility explains it.",
+    "chapter": 9
   }
 ]

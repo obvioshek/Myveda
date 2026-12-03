@@ -1473,5 +1473,74 @@
     "term": "Triple Bottom Line",
     "def": "A framework that judges organisational performance on three dimensions, people, planet and profit, rather than on profit alone; used with the sustainability goals as a common language for reporting.",
     "chapter": 19
+  },
+  {
+    "id": "compensation-management",
+    "letter": "C",
+    "term": "Compensation Management",
+    "def": "The systematic process of determining and administering the rewards employees receive for their contribution: direct monetary rewards, indirect monetary rewards (benefits) and non-monetary rewards.",
+    "chapter": 6
+  },
+  {
+    "id": "pay-package",
+    "letter": "P",
+    "term": "Pay Package",
+    "def": "The total of the payments and benefits an employee receives for employment; in India it generally comprises basic pay, dearness and other allowances, incentives, and fringe benefits including perquisites.",
+    "chapter": 6
+  },
+  {
+    "id": "dearness-allowance-da",
+    "letter": "D",
+    "term": "Dearness Allowance (DA)",
+    "def": "A cost-of-living allowance that follows price rises, paid to protect real wages.",
+    "chapter": 6
+  },
+  {
+    "id": "fringe-benefit",
+    "letter": "F",
+    "term": "Fringe Benefit",
+    "def": "A supplementary, non-wage benefit, chiefly retirement, health, insurance or leave, that employees receive in addition to regular wages: an indirect monetary reward.",
+    "chapter": 6
+  },
+  {
+    "id": "perquisite",
+    "letter": "P",
+    "term": "Perquisite",
+    "def": "A special benefit, in cash or in kind, made available only to an organisation’s top executives.",
+    "chapter": 6
+  },
+  {
+    "id": "employees-compensation-act-1923",
+    "letter": "E",
+    "term": "Employees’ Compensation Act, 1923",
+    "def": "An Indian social security statute that makes the employer liable to compensate an employee, or the employee’s dependants, for injury or death from an accident arising out of and in the course of employment, and for specified occupational diseases; formerly the Workmen’s Compensation Act.",
+    "chapter": 6
+  },
+  {
+    "id": "incentive-plan",
+    "letter": "I",
+    "term": "Incentive Plan",
+    "def": "A scheme of variable pay that links an employee’s earnings to performance against a predetermined standard of output or time, so that higher efficiency yields higher earnings.",
+    "chapter": 6
+  },
+  {
+    "id": "halsey-premium-plan",
+    "letter": "H",
+    "term": "Halsey Premium Plan",
+    "def": "An incentive plan, devised by F. A. Halsey, that pays the time wage plus 50% of the wage for the time saved against the standard time.",
+    "chapter": 6,
+    "aliases": [
+      "Halsey"
+    ]
+  },
+  {
+    "id": "rowan-plan",
+    "letter": "R",
+    "term": "Rowan Plan",
+    "def": "James Rowan’s incentive plan, which pays the time wage plus a bonus equal to the time wage multiplied by the share of standard time saved, so that the bonus rises until half the standard time is saved.",
+    "chapter": 6,
+    "aliases": [
+      "Rowan"
+    ]
   }
 ]
