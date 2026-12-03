@@ -2135,7 +2135,7 @@ context; it is listed for the content governance principle (36).
 2. Typing: every field says what it takes (type, autocomplete, keyboard, Enter key), and no form asks for more than its task needs.
 3. Remembering: a choice the reader makes every visit is kept, not asked again.
 4. Steps: the main tasks (start reading, open a concept, test a chapter, join the weekly email) take no more steps than the choices they need.
-5. Errors: what a reader typed or chose survives a failure or a reload (checked in principle 26 and kept).
+5. Errors: what a reader typed or chose survives a failure or a reload (README, "Recovering from mistakes").
 
 **Sweep.** 21 pages measured for download size (gzipped and unpacked, split into page text, structured data and React's data) at 390 pixels; every field on 12 pages with forms; the practice page's settings; the steps from the home page to a first concept, to a chapter test and to the weekly email.
 
@@ -2150,7 +2150,7 @@ context; it is listed for the content governance principle (36).
 
 **Passed.**
 - Fields: the weekly email and sign-in ask for one field each, with `type="email"`, `autocomplete="email"`, an email keyboard and Enter labelled Send; the glossary's filter labels Enter as Search and turns off autocorrect and capitals; the calculators use a decimal keyboard. Spam traps are out of the tab order and hidden from screen readers.
-- Steps: the home page's closing button opens Chapter 1 directly; its first button opens the chapter list, where one recommended start leads (principle 21). A finished chapter offers its test, and a finished test now offers the next chapter (principle 37).
+- Steps: the home page's closing button opens Chapter 1 directly; its first button opens the chapter list, where one recommended start, the five-step walk, leads. A finished chapter offers its test, and a finished test now offers the next chapter (principle 37).
 - Waiting elsewhere: chapter pages are 41 to 58 KB to download; the JavaScript every page shares is about 200 KB, mostly React and Next.js.
 - Remembering elsewhere: the study plan and the quiz maker already keep their settings on the device; the last concept read is offered as "Continue".
 
