@@ -419,6 +419,7 @@ h4 { margin: 0; }
 .ls-points { display: flex; flex-direction: column; gap: 6px; padding-left: 18px; list-style: square; }
 .ls-points li { color: var(--body); font-size: var(--fs-body-sm); line-height: 23px; }
 .ls-points li::marker { color: var(--color-accent); }
+.ls-lead { margin: 0 0 4px; color: var(--color-text); font-size: var(--fs-body-sm); font-weight: 600; line-height: 23px; }
 .ls .btn-row .btn svg:first-child { margin-left: 0; }
 /* A closed concept opens from anywhere on its head, not just its button. */
 .ls-head { cursor: pointer; transition: background-color .2s; }
@@ -462,6 +463,7 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
 .rv-card ul { display: flex; flex-direction: column; gap: 4px; padding-left: 16px; list-style: square; }
 .rv-card li { color: var(--body); font-size: var(--fs-ui); line-height: 21px; }
 .rv-card li::marker { color: var(--color-accent); }
+.rv-lead { margin: 0; color: var(--color-text); font-size: var(--fs-ui); font-weight: 600; line-height: 21px; }
 .rv-mem { margin-top: auto; padding-top: 8px; border-top: 2px solid var(--color-divider); color: var(--color-text); font-size: var(--fs-ui); line-height: 21px; }
 @media (min-width: 640px) { .rv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1000px) { .rv-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

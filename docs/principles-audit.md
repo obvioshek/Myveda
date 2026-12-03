@@ -51,7 +51,7 @@ The crawl and test scripts are kept with the project files under
 | 12 | Processing fluency | Attention and layout | fixed |
 | 13 | Attention | Attention and layout | fixed |
 | 14 | Pre-attentive cues | Attention and layout | fixed |
-| 15 | Serial position | Attention and layout | todo |
+| 15 | Serial position | Attention and layout | fixed |
 | 16 | Isolation (Von Restorff) | Attention and layout | todo |
 | 17 | Signalling | Attention and layout | todo |
 | 18 | Redundancy | Attention and layout | todo |
@@ -854,5 +854,61 @@ list, where the red is the chapter links and passage counts of each row
 (each row is a link), and the Hindi start page, whose red is its "read the
 full chapter" links. Those are links, so the meaning holds. The glossary's
 chapter links (1,475 on one page) stay red for the same reason.
+
+**Status.** fixed.
+
+### 15. Serial position
+
+**Definition.** Of a list, people recall the first items and the last
+items best and the middle worst. Murdock, B. B. (1962), "The serial
+position effect of free recall", *Journal of Experimental Psychology* 64,
+482–488 (reference as given in Kahana, below), measured the curve for free
+recall of word lists. Kahana, M. J., "Associative retrieval processes in
+free recall" (author's copy, Brandeis University; journal details not
+checked here), summarises Murdock's data: "the serial position curve is
+characterized by a small primacy effect, a large recency effect and a
+generally flat middle region". The design rule that follows: put what
+must be remembered first and last, and the detail in the middle.
+
+**Tests.** (a) Every concept opens with its idea in one line and closes
+with a line to remember. (b) Every summary that is read on its own (the
+one-page summary, the revision sheets, the printed pack, the shared text)
+opens with the idea, not with a date or a list of names. (c) Every chapter
+and the home page end on the next step (the chapter test and what it
+connects to; the closing invitation). (d) In each menu group the page
+most readers want is first and the overview of the group is last.
+(e) In the check questions the right answer is spread evenly across the
+four positions, so position gives nothing away.
+
+**Sweep.** All 492 concepts and 1,481 check questions from the content
+files; the order of headings on the home page, the chapter list, every
+chapter template, a text page, the glossary, the study tools, the start
+page and the weekly page; and the three groups of the site's menu.
+
+**Gaps.**
+- (a) passed: every concept has its one-line idea at the top and its
+  "Remember" line at the end.
+- (b) failed for 153 concepts. Their summaries began with dates or names
+  ("1920s to 1930s. Key name: Elton Mayo.") and none of their points
+  stated the idea, so the revision sheets, the pack and the shared text put
+  the least memorable detail in the best-remembered place.
+- (c) passed: a chapter ends with its test, more for the chapter and how it
+  connects; the home page ends with "Start with one idea".
+- (d) failed in the Practise group: the overview, "All study tools", came
+  first, and "Practice and review", the page most readers want, second.
+- (e) passed: the right answers fall 351, 383, 373 and 374 times on
+  positions one to four.
+
+**Fixes.**
+- The one-page summary, each revision card, each card in the printed pack
+  and the shared summary text now open with the concept's one-line idea in
+  semi-bold, then the points, then "Remember". This covers all 492
+  concepts through the templates, without rewriting the points.
+- The Practise group now opens with "Practice and review" and ends with
+  "All study tools".
+
+**Left.** The order of the points inside each summary was not changed by
+script; where a summary still lists the date before the theory, the new
+first line carries the idea.
 
 **Status.** fixed.

@@ -48,6 +48,7 @@ export default function RevisionPage() {
                     {lessons.map(l => (
                       <article key={l.blockId} className="rv-card">
                         <h4><Link href={`${chapterPath(c.slug)}#${l.blockId}`} prefetch={false}>{l.name}</Link></h4>
+                        <p className="rv-lead">{l.lead}</p>
                         <ul>{l.summary.points.map(p => <li key={p}>{p}</li>)}</ul>
                         <p className="rv-mem"><b>Remember:</b> {l.summary.memory}</p>
                       </article>

@@ -201,7 +201,7 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
   };
 
   const copy = async () => {
-    const text = [`${lesson.name}`, "", ...lesson.summary.points.map(p => `• ${p}`), "", `Remember: ${lesson.summary.memory}`, "", "From Veda Verse, myvedaverse.in"].join("\n");
+    const text = [`${lesson.name}`, "", lesson.lead, "", ...lesson.summary.points.map(p => `• ${p}`), "", `Remember: ${lesson.summary.memory}`, "", "From Veda Verse, myvedaverse.in"].join("\n");
     try { await navigator.clipboard.writeText(text); showToast("Summary copied."); } catch { showToast("Couldn’t copy. Select the text and copy it instead."); }
   };
 
@@ -291,6 +291,9 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
                 <div className="pair-2">
                   <div className="cell">
                     <span className="story-h">{lesson.name}</span>
+                    {/* The idea first, the line to remember last: the two places a
+                        reader recalls best (principle 15). */}
+                    <p className="ls-lead">{lesson.lead}</p>
                     <ul className="ls-points">{lesson.summary.points.map(p => <li key={p}>{p}</li>)}</ul>
                   </div>
                   <div className="cell red">

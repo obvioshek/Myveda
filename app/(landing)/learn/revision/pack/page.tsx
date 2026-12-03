@@ -38,6 +38,7 @@ export default function PackPage() {
               {lessons.map(l => (
                 <article key={l.blockId} className="rv-card">
                   <h3>{l.name}</h3>
+                  <p className="rv-lead">{l.lead}</p>
                   <ul>{l.summary.points.map(p => <li key={p}>{p}</li>)}</ul>
                   <p className="rv-mem"><b>Remember:</b> {l.summary.memory}</p>
                 </article>
