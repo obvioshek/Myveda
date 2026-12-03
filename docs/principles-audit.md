@@ -52,7 +52,7 @@ The crawl and test scripts are kept with the project files under
 | 13 | Attention | Attention and layout | fixed |
 | 14 | Pre-attentive cues | Attention and layout | fixed |
 | 15 | Serial position | Attention and layout | fixed |
-| 16 | Isolation (Von Restorff) | Attention and layout | todo |
+| 16 | Isolation (Von Restorff) | Attention and layout | fixed |
 | 17 | Signalling | Attention and layout | todo |
 | 18 | Redundancy | Attention and layout | todo |
 | 19 | Coherence | Attention and layout | todo |
@@ -910,5 +910,70 @@ page and the weekly page; and the three groups of the site's menu.
 **Left.** The order of the points inside each summary was not changed by
 script; where a summary still lists the date before the theory, the new
 first line carries the idea.
+
+**Status.** fixed.
+
+### 16. Isolation (Von Restorff)
+
+**Definition.** An item that differs from the items around it is
+remembered and noticed better than the same item among others like it.
+Schmidt, S. R. (1991), "Can we have a distinctive theory of memory?",
+*Memory & Cognition* 19(6), 523–542, opens: "The unusual, bizarre, or
+distinctive event seems inherently more memorable than common, everyday
+occurrences. Psychologists often refer to this phenomenon as the von
+Restorff (1933) effect" (p. 523). The effect is relative: "Distinctiveness
+is defined relative to the immediately surrounding context" (p. 528), and
+Hunt and Elliot (1980), as Schmidt reports, found that the same unusual
+words were rated less distinctive when the list around them was unusual too
+(p. 525). The design rule: set apart one thing per screen, and never give
+every item of a set the treatment meant to set one apart.
+
+**Tests.** (a) On each screen, count the elements set apart from the page
+by an accent fill, an accent tint, a thick accent bar or a dark fill;
+more than two of them competing on one screen is a gap. (b) No treatment
+used to set something apart is applied to every member of a set, including
+"pressed" filter chips in their default state. (c) Where red marks one item
+of a sequence, the same red means the same thing elsewhere on the page.
+(d) In lesson text, bold inside a sentence marks one thing, not a run of
+terms (handed on to 17, signalling, where bold run-in heads are judged).
+
+**Sweep.** A browser scan of 162 pages at desktop and phone widths (all
+fixed pages, every chapter, six text pages): 324 page views, every
+set-apart element recorded with its position, and screens with three or
+more counted. Lesson text in all ten units for bold runs.
+
+**Gaps.**
+- (a) 288 of the 324 views have at most two set-apart elements on any
+  screen. The rest were the four filter pages and the text pages.
+- (b) Practice, the level check, the study planner and the printed pack
+  opened with all ten unit chips pressed: ten black blocks with red
+  underlines on the first screen, so the state that marks a choice marked
+  nothing, and a reader who wanted one unit had to unpress nine.
+- (b) On each classical text's page every passage carried the tinted quote
+  box, three or four to a screen, so the tint that marks the quote on a
+  chapter page stopped marking anything, and the "Read with care" note,
+  which uses the same tint, lost its distinction.
+- (c) passed: on the home page red marks the classical texts, in the
+  heading, the fourth of the six steps ("Ancient lens") and the comparison
+  cells, and the main action button.
+- (d) 459 paragraphs or lists carry more than one bold run; almost all are
+  term labels at the start of list items or table cells, which is
+  signalling, not isolation.
+
+**Fixes.**
+- A shared unit filter (components/learn/UnitChips.tsx) now leads with an
+  "All units" chip. While every unit is in, only that chip reads as
+  pressed; the first unit picked starts a new selection, and clearing the
+  last one returns to all. Practice, the level check, the planner and the
+  pack use it, so a chosen unit is the one dark chip among outlined ones.
+- On a text's own page the passages keep the accent bar but lose the tint,
+  leaving "Read with care" as the one tinted box on the page.
+
+**Left.** The text pages still show a small dark "Documented" label on
+most passages; it classifies the evidence on every item, like a column in
+a table, and the rarer "My view" is already set apart by its dashed box.
+The pack's "Include" chips are a set of ticks that are all on by default,
+which is the honest state. Sentences that bold several terms in a row go
+to 17.
 
 **Status.** fixed.

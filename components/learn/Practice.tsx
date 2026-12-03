@@ -12,6 +12,7 @@ import ReportProblem from "./ReportProblem";
 import { NewTab } from "@/components/landing/Arrow";
 import { useStats, weakChapters } from "./stats";
 import { clearReview, dayWord, dueIds, forget, recordAnswer, recordedLine, today, useReview, type Recorded } from "./review";
+import UnitChips from "./UnitChips";
 
 // The practice page: the reader's spaced review (questions they got wrong and
 // terms they didn't know, back when they are due) and mixed practice (a set of
@@ -254,11 +255,6 @@ export default function Practice() {
   };
   const startChapter = (slug: string) => begin("chapter", shuffle((bank?.questions ?? []).filter(q => q.c === slug)), slug);
 
-  const toggleUnit = (id: string) => {
-    const next = chosen.includes(id) ? chosen.filter(x => x !== id) : [...chosen, id];
-    setUnits(next);
-  };
-
   if (failed) {
     return <div className="wrap pr-box" ref={top}><p className="sub">The questions didn’t load. Check your connection and reload the page.</p></div>;
   }
@@ -345,13 +341,7 @@ export default function Practice() {
 
       <fieldset className="pr-set">
         <legend className="label">Units</legend>
-        <div className="pr-chips">
-          {bank.units.map(u => (
-            <button key={u.id} type="button" className="pr-chip" aria-pressed={chosen.includes(u.id)} onClick={() => toggleUnit(u.id)}>
-              <b>Unit {u.n}</b> {u.short}
-            </button>
-          ))}
-        </div>
+        <UnitChips units={bank.units} chosen={chosen} onChange={ids => setUnits(ids.length === bank.units.length ? null : ids)} />
       </fieldset>
 
       <fieldset className="pr-set">

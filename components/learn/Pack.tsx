@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import PrintButton from "./PrintButton";
 import { useDone } from "./progress";
 import { useStats, weakChapters } from "./stats";
+import UnitChips from "./UnitChips";
 
 // A revision pack: the reader chooses units, which chapters (all, the ones they
 // have started, or their weak spots) and what to include, and prints the
@@ -35,13 +36,7 @@ export default function Pack({ units, chapters }: { units: { id: string; n: numb
       <div className="wrap pk-ui no-print">
         <fieldset className="pr-set">
           <legend className="label">Units</legend>
-          <div className="pr-chips">
-            {units.map(u => (
-              <button key={u.id} type="button" className="pr-chip" aria-pressed={chosen.includes(u.id)} onClick={() => setChosen(chosen.includes(u.id) ? chosen.filter(x => x !== u.id) : [...chosen, u.id])}>
-                <b>Unit {u.n}</b> {u.short}
-              </button>
-            ))}
-          </div>
+          <UnitChips units={units} chosen={chosen} onChange={setChosen} />
         </fieldset>
         <fieldset className="pr-set">
           <legend className="label">Chapters</legend>

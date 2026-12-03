@@ -4,6 +4,7 @@ import Link from "next/link";
 import Arrow from "@/components/landing/Arrow";
 import { useRef, useState } from "react";
 import type { CheckQuestion } from "@/content/learn/placement";
+import UnitChips from "./UnitChips";
 
 // The level check ("Where should I start?"): a few questions from each unit, answered without
 // feedback (it is a check, not a test), then what to read first in each unit.
@@ -26,13 +27,7 @@ export default function PlacementCheck({ questions, units }: { questions: CheckQ
       <div className="wrap pr-box pc" ref={top}>
         <fieldset className="pr-set">
           <legend className="label">Units you are studying</legend>
-          <div className="pr-chips">
-            {units.map(u => (
-              <button key={u.id} type="button" className="pr-chip" aria-pressed={chosen.includes(u.id)} onClick={() => setChosen(chosen.includes(u.id) ? chosen.filter(x => x !== u.id) : [...chosen, u.id])}>
-                <b>Unit {u.n}</b> {u.short}
-              </button>
-            ))}
-          </div>
+          <UnitChips units={units} chosen={chosen} onChange={setChosen} />
         </fieldset>
         <p className="pr-text">{n} questions, about {Math.max(1, Math.round(n * 0.5))} minutes. No answers are shown until the end. If you don’t know, say so: a guess that happens to be right hides a gap.</p>
         <div className="btn-row"><button type="button" className="btn btn-primary btn-lg" disabled={!n} onClick={start}>Start the level check</button></div>

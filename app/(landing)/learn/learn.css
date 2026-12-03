@@ -289,6 +289,10 @@ h4 { margin: 0; }
 .lp.view .lp-q { border: 2px dashed var(--color-text); border-left: 6px solid var(--color-text); background: transparent; }
 .lp.view .lp-q .ref { color: var(--color-text); }
 .lp-q.ref-only { padding: 8px 14px; background: transparent; font-weight: 400; }
+/* On a text's own page every item is a passage, so a tint on each one marks
+   nothing: the bar alone carries the quote, and the tinted "Read with care"
+   note stays the one thing set apart (principle 16). */
+.tx-sec .lp-q { background: transparent; }
 .lp-q.ref-only .ref { margin-top: 0; }
 .lp-q.ref-only .ref::before { content: "Source: "; }
 @media (min-width: 720px) {
