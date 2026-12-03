@@ -74,7 +74,7 @@ The crawl and test scripts are kept with the project files under
 | 35 | Content modelling | Content strategy | fixed |
 | 36 | Editorial governance | Content strategy | fixed |
 | 37 | Funnels | Conversion | fixed |
-| 38 | Friction reduction | Conversion | todo |
+| 38 | Friction reduction | Conversion | fixed |
 | 39 | Design thinking (problem framing) | Human-centred design | todo |
 | 40 | Atomic design | Design systems | todo |
 | 41 | Design tokens | Design systems | todo |
@@ -2125,3 +2125,37 @@ context; it is listed for the content governance principle (36).
 **Left.** The funnel's numbers themselves. Whether a counting provider is set on the live deployment could not be checked from here; until one is set and has gathered some weeks of counts, no drop-off can be named. Marking a concept done, undoing it and marking it again counts `concept-done` twice; it is rare, and a funnel report that keeps the first pass ignores it.
 
 **Status.** Fixed.
+
+## 38. Friction reduction (Conversion)
+
+**Definition.** Friction is measured as interaction cost: "the sum of efforts — mental and physical — that users must deploy in interacting with a digital product in order to reach their goals" (Raluca Budiu, "What Is Interaction Cost?", Nielsen Norman Group, 31 August 2013, last reviewed 14 October 2024). The efforts it names are reading, scrolling, looking for information, understanding it, clicking or tapping without error, typing, "page loads and waiting times", attention switches and memory load. It warns that fewer actions is not always better: readers weigh the cost against the benefit they expect. The page was read through a summarising fetch, so a quotation may differ slightly from the page.
+
+**Tests.**
+1. Waiting: no page makes a reader download much more than it shows.
+2. Typing: every field says what it takes (type, autocomplete, keyboard, Enter key), and no form asks for more than its task needs.
+3. Remembering: a choice the reader makes every visit is kept, not asked again.
+4. Steps: the main tasks (start reading, open a concept, test a chapter, join the weekly email) take no more steps than the choices they need.
+5. Errors: what a reader typed or chose survives a failure or a reload (checked in principle 26 and kept).
+
+**Sweep.** 21 pages measured for download size (gzipped and unpacked, split into page text, structured data and React's data) at 390 pixels; every field on 12 pages with forms; the practice page's settings; the steps from the home page to a first concept, to a chapter test and to the weekly email.
+
+**Gaps.**
+- The glossary was 565 KB to download and 2.65 MB unpacked, five times a chapter page. Every definition went out three times: in the list, in the structured data (655 KB), and again in the data React sends with the page, which repeats both the list's data and the structured data. Each of the 1,526 terms also repeated its chapter's title, number and address (121 KB).
+- Practice forgot the reader's choices on every visit. A reader who practises one unit's glossary terms 40 at a time set all three again each time.
+
+**Fixes.**
+- The glossary's structured data now lists each term's name and address only. Each definition is in its chapter's structured data under the same address, so search engines still find every definition, joined to the same term. Each chapter is sent once with the list and each term points to it. The page is now 331 KB to download (41% less) and 1.5 MB unpacked, with the same 1,526 terms, chapter links, filter and highlighted #term; axe-core finds no violations at 1280 and 390 pixels, light and dark.
+- Practice keeps what to practise, which units, how many and the pace of a timed test on the device. A link that chooses a unit or a mode still wins, and the one-off filters (timed, weak chapters only, started chapters only) are not kept, so a test is never timed by surprise. Tested: choices survive a reload, and a link to unit 3 overrides a saved unit 2.
+- The README's bundles note now says that a page's content is sent twice, and how to keep large repeated text out of it.
+
+**Passed.**
+- Fields: the weekly email and sign-in ask for one field each, with `type="email"`, `autocomplete="email"`, an email keyboard and Enter labelled Send; the glossary's filter labels Enter as Search and turns off autocorrect and capitals; the calculators use a decimal keyboard. Spam traps are out of the tab order and hidden from screen readers.
+- Steps: the home page's closing button opens Chapter 1 directly; its first button opens the chapter list, where one recommended start leads (principle 21). A finished chapter offers its test, and a finished test now offers the next chapter (principle 37).
+- Waiting elsewhere: chapter pages are 41 to 58 KB to download; the JavaScript every page shares is about 200 KB, mostly React and Next.js.
+- Remembering elsewhere: the study plan and the quiz maker already keep their settings on the device; the last concept read is offered as "Continue".
+
+**Left.**
+- The revision page holds every chapter's summary on one page (266 KB to download, 1.3 MB unpacked), so a chapter's "revision sheet" link downloads all 119. Splitting it into one page per unit (about 27 KB each), with the print pack keeping the all-in-one version, would cut that wait by about nine tenths; it changes what the page is for and every chapter's link to it, so it is proposed here rather than made.
+- The revision pack (571 KB) is meant to be the whole set, for printing, and is left as it is.
+
+**Status.** Fixed, with the revision page's split proposed.

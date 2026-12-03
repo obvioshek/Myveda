@@ -55,6 +55,21 @@ const KIND_LABEL: Record<Kind, string> = { review: "Spaced review", mixed: "Mixe
 const REVIEW_SET = 20;
 const COUNTS = [10, 20, 40] as const;
 
+// The reader's usual choices (what to practise, which units, how many, the
+// pace of a timed test), kept on this device so a return visit starts where
+// the last one was set rather than asking again. The one-off filters (timed,
+// weak or started chapters only) are not kept, so a test is never timed by
+// surprise. A link that asks for a unit or a mode still wins.
+const CHOICES_KEY = "vv-practice";
+type Choices = { what?: What; units?: string[] | null; count?: number; pace?: number };
+// Only what the reader picks is kept, not what a link chose for them.
+function keep(patch: Choices) {
+  try { localStorage.setItem(CHOICES_KEY, JSON.stringify({ ...savedChoices(), ...patch })); } catch { /* works without storage */ }
+}
+function savedChoices(): Choices {
+  try { const c = JSON.parse(localStorage.getItem(CHOICES_KEY) ?? "{}"); return c && typeof c === "object" ? c as Choices : {}; } catch { return {}; }
+}
+
 function shuffle<T>(list: T[]): T[] {
   const a = [...list];
   for (let i = a.length - 1; i > 0; i--) {
@@ -150,6 +165,11 @@ export default function Practice() {
           questions,
           cards: b.terms.map(t => ({ id: cardId(t.id), card: true, u: t.u, c: t.c, ct: t.ct, b: t.id, bn: t.t, q: t.t, o: [], a: 1, w: t.d })),
         });
+        const saved = savedChoices();
+        if (saved.what === "questions" || saved.what === "terms" || saved.what === "recall") setWhat(saved.what);
+        if (Array.isArray(saved.units)) { const ok = saved.units.filter(id => b.units.some(u => u.id === id)); if (ok.length && ok.length < b.units.length) setUnits(ok); }
+        if (typeof saved.count === "number") setCount(saved.count);
+        if (PACES.some(p => p.s === saved.pace)) setPace(saved.pace!);
         // A link from a unit ("Practice questions") chooses that unit, and one
         // from the glossary starts on terms.
         const params = new URLSearchParams(window.location.search);
@@ -334,22 +354,22 @@ export default function Practice() {
       <fieldset className="pr-set">
         <legend className="label">What to practise</legend>
         <div className="pr-chips">
-          <button type="button" className="pr-chip" aria-pressed={what === "questions"} onClick={() => setWhat("questions")}><b>{bank.questions.length.toLocaleString("en-IN")}</b> questions</button>
-          <button type="button" className="pr-chip" aria-pressed={what === "terms"} onClick={() => setWhat("terms")}><b>{bank.cards.length.toLocaleString("en-IN")}</b> glossary terms</button>
-          <button type="button" className="pr-chip" aria-pressed={what === "recall"} onClick={() => setWhat("recall")}><b>Recall</b> from a blank page</button>
+          <button type="button" className="pr-chip" aria-pressed={what === "questions"} onClick={() => { setWhat("questions"); keep({ what: "questions" }); }}><b>{bank.questions.length.toLocaleString("en-IN")}</b> questions</button>
+          <button type="button" className="pr-chip" aria-pressed={what === "terms"} onClick={() => { setWhat("terms"); keep({ what: "terms" }); }}><b>{bank.cards.length.toLocaleString("en-IN")}</b> glossary terms</button>
+          <button type="button" className="pr-chip" aria-pressed={what === "recall"} onClick={() => { setWhat("recall"); keep({ what: "recall" }); }}><b>Recall</b> from a blank page</button>
         </div>
       </fieldset>
 
       <fieldset className="pr-set">
         <legend className="label">Units</legend>
-        <UnitChips units={bank.units} chosen={chosen} onChange={ids => setUnits(ids.length === bank.units.length ? null : ids)} />
+        <UnitChips units={bank.units} chosen={chosen} onChange={ids => { const u = ids.length === bank.units.length ? null : ids; setUnits(u); keep({ units: u }); }} />
       </fieldset>
 
       <fieldset className="pr-set">
         <legend className="label">How many</legend>
         <div className="pr-chips">
           {counts.map(n => (
-            <button key={n} type="button" className="pr-chip" aria-pressed={howMany === n} onClick={() => setCount(n)}><b>{n}</b> {noun}</button>
+            <button key={n} type="button" className="pr-chip" aria-pressed={howMany === n} onClick={() => { setCount(n); keep({ count: n }); }}><b>{n}</b> {noun}</button>
           ))}
         </div>
       </fieldset>
@@ -364,7 +384,7 @@ export default function Practice() {
             </label>
             {exam && (
               <div className="pr-chips" role="group" aria-label="Time limit">
-                {PACES.map(p => <button key={p.s} type="button" className="pr-chip" aria-pressed={pace === p.s} onClick={() => setPace(p.s)}>{p.label}</button>)}
+                {PACES.map(p => <button key={p.s} type="button" className="pr-chip" aria-pressed={pace === p.s} onClick={() => { setPace(p.s); keep({ pace: p.s }); }}>{p.label}</button>)}
               </div>
             )}
           </div>

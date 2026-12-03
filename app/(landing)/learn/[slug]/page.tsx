@@ -101,7 +101,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
         // DefinedTermSet uses), and the chapters it builds on.
         "@type": ["Article", "LearningResource"], "@id": `${url}#article`, headline: c.title, description: WHY[c.slug], url, inLanguage: "en-IN",
         learningResourceType: "Chapter", teaches: c.blocks.filter(b => b.title).map(b => b.title!),
-        about: terms.map(t => ({ "@type": "DefinedTerm", "@id": `${base}${GLOSSARY_PATH}#${t.id}`, name: t.term, inDefinedTermSet: { "@id": `${base}${GLOSSARY_PATH}#set` } })),
+        about: terms.map(t => ({ "@type": "DefinedTerm", "@id": `${base}${GLOSSARY_PATH}#${t.id}`, name: t.term, description: t.def, inDefinedTermSet: { "@id": `${base}${GLOSSARY_PATH}#set` } })),
         ...(uses.length ? { isBasedOn: uses.map(u => ({ "@id": `${base}${chapterPath(u.slug)}#article` })) } : {}),
         isPartOf: { "@id": `${base}/learn#page` }, publisher: { "@id": `${base}/#org` }, author: { "@id": `${base}/#org` },
         mainEntityOfPage: url, timeRequired: `PT${c.minutes}M`,

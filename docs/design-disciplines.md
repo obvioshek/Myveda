@@ -147,6 +147,13 @@ Provider notes, checked against each provider's documentation: Umami accepts nam
 
 Each step a reader must take to reach value is a place they can stop. Already removed: an account is not needed to read, practise or keep progress. Removed in this round: finding the sign-in email (section 3).
 
+Interaction cost is "the sum of efforts, mental and physical" that a reader spends to reach a goal: reading, scrolling, looking, typing, waiting for pages, switching attention and remembering (Raluca Budiu, Nielsen Norman Group, 2013, reviewed 2024). Two costs were removed in the principles audit (principle 38):
+
+- **Waiting.** The glossary was 565 KB to download (2.6 MB once unpacked), because every definition went out three times: in the list, in the page's structured data, and again in the data React sends with the page. Each term also repeated its chapter's title and address. The structured data now lists each term's name and address only (its definition is in its chapter's structured data, under the same address), and each chapter is sent once. The page is now 331 KB (1.5 MB unpacked), with the same 1,526 terms, chapter links and filter.
+- **Remembering.** Practice forgot the reader's choices on every visit, so someone who always practises one unit, 40 at a time, set it again each time. It now keeps what to practise, which units, how many and the pace of a timed test on the device. Links that choose a unit or mode still win, and the one-off filters (timed, weak or started chapters only) are not kept.
+
+Checked and kept: every form field says what it takes (`type="email"`, `autocomplete="email"`, a keyboard to match, and Enter labelled Send or Search); the weekly email asks for one field; the closing button on the home page opens Chapter 1 directly. The revision page carries every chapter's summary on one page (266 KB), so a chapter's "revision sheet" link downloads all of them; splitting it by unit is proposed in `docs/principles-audit.md` (38), since it changes the page's purpose.
+
 ### A/B testing plan
 
 Not run; it needs traffic. The first candidate is the progress framing in section 1 against a plain "Done" message, measured by `chapter-done` per reader who opens a chapter's first concept.
