@@ -43,7 +43,7 @@ The crawl and test scripts are kept with the project files under
 | 4 | Actionability | Content | fixed |
 | 5 | Chunking | Learning | fixed |
 | 6 | Dual coding | Learning | fixed |
-| 7 | Cognitive load | Learning | todo |
+| 7 | Cognitive load | Learning | fixed |
 | 8 | Concept mapping | Learning | todo |
 | 9 | Active recall | Learning | todo |
 | 10 | Spaced repetition | Learning | todo |
@@ -390,5 +390,60 @@ image on the 185 crawled pages.
 
 **Left.** None for this principle. Tables remain the visual for
 comparisons, which is what they show best.
+
+**Status.** fixed.
+
+### 7. Cognitive load
+
+**Definition.** Working memory holds only a few new items at once. Load
+that does not serve the idea being learned, such as an unexplained
+abbreviation, a long sentence or a reference the reader must hunt for,
+takes capacity away from the idea itself (Sweller, J., 1988, "Cognitive
+load during problem solving: Effects on learning", *Cognitive Science*
+12(2), 257–285).
+
+**Tests.** (a) Every abbreviation is spelled out at its first use in a
+chapter, unless the glossary defines it or it is in everyday use. (b) An
+"In plain words" sentence stays under about 35 words, and a narrative
+sentence under about 50. (c) Every symbol in an equation is explained in
+the equation's own concept. (d) A reference to another chapter or concept
+is a link, not an instruction to go and find it. Formal definitions are
+exempt from (b), because they are read as one unit beside their plain
+version (see principle 5).
+
+**Sweep.** All 492 concepts: every abbreviation against the glossary and
+the text before and after its first use, every sentence by length, 38
+equations against the symbols explained around them, and every phrase
+that points to another chapter or to "later in this chapter".
+
+**Gaps.**
+- Forty abbreviations used before or without their expansion, among them
+  ITIs, GST, OPEC, NNP and NDP, CPI and WPI, SEBI in four chapters, SHGs,
+  CRM, MRP, FIFO and LIFO, FEMA, and the symbols of the cost variances
+  (SQ, SP, AQ, AP, SH, SR, AH, AR, RSQ).
+- Fourteen sentences too long to hold at once: nine "In plain words"
+  sentences (geometric and harmonic mean, final accounts, year-end
+  adjustments, life-cycle costing, sources of finance, capital structure
+  theories, NPV, derivatives, options) and five narrative ones.
+- Three equations whose symbols were not stated in words: the standard
+  error of the mean, the proportionate method of elasticity, and the law
+  of equi-marginal utility.
+- Four cross-references written as plain text: two to Human Resource
+  Management, one to Compensation Management, one to "later in this
+  chapter" in International Financial Management.
+- Passed: the other 35 equations define their symbols in the formal
+  definition or the worked example beside them.
+
+**Fixes.**
+- Each abbreviation is spelled out at its first use; the variance strip
+  gains a sentence that says each formula in words.
+- Each long sentence is split into two or three, keeping every fact.
+- A one-line "Here…" note after each of the three equations names its
+  symbols.
+- The four references are now links, styled as plain underlined links so
+  they read differently from glossary terms (dotted underline). The
+  in-chapter link opens the concept it names.
+
+**Left.** None for this principle.
 
 **Status.** fixed.

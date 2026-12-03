@@ -573,6 +573,8 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
 /* ---------- Glossary terms in the text, and the card that opens in place ---------- */
 .prose a.gt { color: inherit; font-weight: inherit; text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, var(--color-accent) 70%, transparent); cursor: help; }
 .prose a.gt:hover { color: var(--color-accent-700); text-decoration-color: currentColor; }
+.prose a.xr { color: var(--color-accent-700); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+.prose a.xr:hover { color: var(--color-text); }
 .gt-card { position: absolute; z-index: 45; display: flex; flex-direction: column; gap: 8px; width: min(360px, calc(100vw - 24px)); padding: 14px 16px 16px; border: 2px solid var(--color-text); background: var(--color-bg); box-shadow: var(--sheet); animation: drop-in .16s var(--ease); }
 .gt-head { display: flex; align-items: center; justify-content: space-between; }
 .gt-x { display: grid; place-items: center; width: 32px; height: 32px; margin: -6px -8px -6px 0; border: 0; background: transparent; color: var(--color-text); cursor: pointer; }
