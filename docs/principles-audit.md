@@ -49,7 +49,7 @@ The crawl and test scripts are kept with the project files under
 | 10 | Spaced repetition | Learning | fixed |
 | 11 | Progressive disclosure | Attention and layout | fixed |
 | 12 | Processing fluency | Attention and layout | fixed |
-| 13 | Attention | Attention and layout | todo |
+| 13 | Attention | Attention and layout | fixed |
 | 14 | Pre-attentive cues | Attention and layout | todo |
 | 15 | Serial position | Attention and layout | todo |
 | 16 | Isolation (Von Restorff) | Attention and layout | todo |
@@ -730,5 +730,67 @@ laptop and 43 on a phone; no line of running text on a phone passes 80.
   they were left.
 - The revision pack keeps 14 to 15 pixel text because it is laid out for
   print; fine print and captions stay at 14 pixels.
+
+**Status.** fixed.
+
+### 13. Attention
+
+**Definition.** A reader's attention is the scarce resource a page spends.
+Simon, H. A. (1971), "Designing Organizations for an Information-Rich
+World", in M. Greenberger (ed.), *Computers, Communications, and the Public
+Interest*, Baltimore: The Johns Hopkins Press: "What information consumes
+is rather obvious: it consumes the attention of its recipients. Hence a
+wealth of information creates a poverty of attention and a need to
+allocate that attention efficiently" (pp. 40–41). On the web that
+attention falls mostly at the top of the page. Fessenden, T. (2018),
+"Scrolling and Attention", Nielsen Norman Group, 15 April 2018, found that
+"users spent about 57% of their page-viewing time above the fold" and that
+"74% of the viewing time was spent in the first two screenfuls", and
+advises: "Reserve the top of the page for high-priority content" and "Keep
+major CTAs above the fold."
+
+**Tests.** (a) The first screen (1280 by 800 on a laptop, 390 by 844 on a
+phone) shows what the page is: its heading and the start of its text.
+(b) The first screen holds at most one action in the page's strongest
+style, the red fill, and it is the page's main action. (c) Nothing pulls
+attention unasked: no autoplaying media, no animation that runs longer than
+five seconds, no pop-up or dialog on arrival, no attention counts.
+(d) Where a page offers several things to do, what can be done now comes
+first.
+
+**Sweep.** 178 pages at both sizes, measured in a browser after load: the
+position of the heading and first paragraph, every control filled in the
+red accent and where it sits, every running animation, autoplaying media,
+open dialogs, fixed and sticky elements, and badges or counts. The first
+screens of the home page, the chapter list, a chapter, a text, the
+glossary, practice, the study tools and sign-in were read by eye.
+
+**Gaps.**
+- (a) passed on every page at both sizes.
+- (b) failed on 124 pages on a laptop and 88 on a phone. The header's
+  "Sign in" was filled red on every page, so each first screen offered two
+  red actions ("Sign in" and "Start with the first concept" on every
+  chapter, "Sign in" and "Start reading, free" on the home page). On the
+  chapter list, the glossary and the texts, signing in was the only red
+  action, though reading needs no account.
+- (c) passed: no autoplay, no long or endless animation, no dialog on
+  arrival; the to-top button and the confirmation toast stay hidden until
+  they are needed; the only counts are the passage counts on the texts.
+- (d) failed on Practice. A new reader first met "Nothing to review yet."
+  and an open explanation of spacing; the mixed questions, the one thing
+  they could start, sat below it (off the first screen on a phone).
+
+**Fixes.**
+- The header's "Sign in" is now an ink button, still the last item in the
+  header, so the red fill marks only the page's own main action.
+- Practice puts the mixed questions first while nothing is due, and the
+  review first when something is (the order changes in the page itself, so
+  headings and keyboard order follow what is seen).
+
+**Left.** On a phone, 33 chapters whose "Why it matters" runs long place
+"Start with the first concept" just below the first screen; the list of
+concepts above it links to each one, and it was kept for principle 8.
+Each concept ends with a red "Mark as done"; they sit a screen or more
+apart, so no screen shows two.
 
 **Status.** fixed.

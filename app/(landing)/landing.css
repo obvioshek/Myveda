@@ -1058,8 +1058,10 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 ::view-transition-new(root) { animation: none; }
 @media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }
 
-/* Sign in, beside search and the Menu on every page of the learning site. */
-.top-join { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: var(--color-accent-fill); color: var(--on-accent); font-size: var(--fs-ui); font-weight: 800; white-space: nowrap; transition: background-color .2s; }
+/* Sign in, beside search and the Menu on every page of the learning site.
+   Ink, not red: the red fill is kept for the one main action of each page
+   (principle 13), and reading needs no account. */
+.top-join { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: var(--color-text); color: var(--color-bg); font-size: var(--fs-ui); font-weight: 800; white-space: nowrap; transition: background-color .2s; }
 .top-join:hover, .top-join:focus-visible { background: var(--color-accent-700); color: var(--on-accent); }
 /* Room for it on a phone: the Glossary link goes first, then the Chapters
    link (both are in the Menu), and the gaps tighten. */
