@@ -2035,7 +2035,7 @@ context; it is listed for the content governance principle (36).
 
 **Fixes.**
 - Each drawing now carries only its own size (`width`, its current width on the page), and one rule in `learn.css` places it and lets it shrink to fit a narrow column. Sizes on the page are unchanged at 1280 and 390 pixels.
-- The eight formula lines are split into one line per formula (12 lines from 8), and the non-breaking spacing is gone; the formula sheet now lists each formula apart.
+- The eight formula lines are split into one line per formula (17 lines from 8), and the non-breaking spacing is gone; the formula sheet now lists each formula apart.
 - `lensNote` is optional, and the 118 empty values are removed.
 - The build now fails on a style attribute or on spacing made of non-breaking spaces anywhere in chapters, lessons or the glossary, on a passage whose kind is not "documented" or "view", and on chapters numbered out of order. A test edit adding a style attribute stopped the build with the chapter named.
 
