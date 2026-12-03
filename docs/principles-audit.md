@@ -59,7 +59,7 @@ The crawl and test scripts are kept with the project files under
 | 20 | Worked examples | Attention and layout | fixed |
 | 21 | Six-part structure (hook, context, core, visual, summary, next step) | Structure | fixed |
 | 22 | Why it matters, as a reason to read | Structure | fixed |
-| 23 | Nudges | Behavioural design | todo |
+| 23 | Nudges | Behavioural design | fixed |
 | 24 | Choice architecture | Behavioural design | todo |
 | 25 | Behavioural economics | Behavioural design | todo |
 | 26 | Norman's three levels | Emotional design | todo |
@@ -1365,5 +1365,65 @@ Nothing beyond the abstract is claimed.
 
 **Left.** Utility pages (the email and early-list confirmations) state what
 they do rather than why; that is their purpose.
+
+**Status.** fixed.
+
+### 23. Nudges
+
+**Definition.** A nudge is "any aspect of the choice architecture" that
+"alters people's behavior in a predictable way without forbidding any
+options or significantly changing their economic incentives", and "to count
+as a mere nudge, the intervention must be easy and cheap to avoid"
+(Thaler, R. H. and Sunstein, C. R., 2008, *Nudge: Improving Decisions About
+Health, Wealth, and Happiness*, p. 6). The wording was read as quoted on the
+Wikipedia page "Nudge theory"; the book itself was not read.
+
+**Tests.**
+1. Every default, preselection or suggestion on the site is shown to the
+   person and can be changed in one step.
+2. A default points the way most people would choose, or is left empty where
+   a wrong guess would record something untrue.
+3. No pressure that is not a nudge: no countdowns, scarcity, "only N left",
+   pre-ticked consent or shaming opt-outs.
+4. The nudges that help learning are present where the reader needs them:
+   questions due for review, where to continue, the next concept.
+5. No learning step is gated: the prediction question before a concept can
+   be passed by.
+
+**Sweep.** Every `useState` default, `defaultChecked`, `defaultValue` and
+checkbox in the site's components (learning site and members' area); the
+server actions that store a label; the interface text for urgency and
+shaming phrases; the review, continue and next-step bands.
+
+**Gaps.**
+- A reply to a note or a house piece was labelled Documented, Lived, Told or
+  My view by a guess from its wording, and the member could not change it.
+  The label is a claim in the member's name, and the guess could be wrong.
+- A quick reply from the Inbox was labelled the same way without saying so.
+- "Report a problem" opened with "The answer or explanation is wrong"
+  already chosen when the report came from the page footer, so a report
+  could be filed under the wrong kind.
+
+**Fixes.**
+- Replies now show the four labels as buttons, with the guess marked
+  "suggested from your text" until the member picks one. The server takes
+  the member's choice, falls back to the guess only when none is sent, and,
+  as for notes, refuses a Documented reply that does not say where it can be
+  checked.
+- The Inbox quick reply says it is labelled from its wording and links to
+  the page to choose the label.
+- With no context, "Report a problem" starts with no kind chosen; the reader
+  picks one. From a question or a passage it still starts on the matching
+  kind.
+
+**Passed.** No urgency, scarcity or shaming wording in the interface; no
+pre-ticked consent. Review due, Continue and the next concept are shown on
+the chapters page, the home page and in the header. The "Before you read"
+question can be passed by. Practice (20 questions, 60 seconds), the level
+check and the pack start from sensible defaults that are shown and can be
+changed.
+
+**Left.** The homepage's example thread starts its "rests on" buttons at
+Lived. It is a labelled example, not a form, so it was left.
 
 **Status.** fixed.

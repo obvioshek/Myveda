@@ -107,6 +107,10 @@ function Row({ it }: { it: InboxItem }) {
             <button className="btn btn-primary" type="submit" disabled={!text.trim() || busy}>Send</button>
           </form>
         )}
+        {/* A quick reply is labelled from its wording; say so, and give the
+            way to choose the label (principle 23: a nudge stays visible and
+            cheap to decline). */}
+        {replying && <p className="muted" style={{ fontSize: 12, marginTop: 4 }}>A quick reply is labelled from its wording. To choose the label yourself, <Link className="link" href={it.href}>reply on the page</Link>.</p>}
       </div>
       <Arrow />
     </div>
