@@ -33,7 +33,8 @@ export type ChapterSource = {
   /** One of the unit's group keys. */
   group: string;
   blocks: Block[];
-  lensNote: string | null;
+  /** A note on how the classical passages relate to this chapter, when they relate only by theme. */
+  lensNote?: string;
   pairings: Pairing[];
 };
 

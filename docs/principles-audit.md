@@ -71,7 +71,7 @@ The crawl and test scripts are kept with the project files under
 | 32 | Gestalt grouping | Visual psychology | fixed |
 | 33 | Figure and ground | Visual psychology | fixed |
 | 34 | Visual perception (contrast, size, legibility) | Visual psychology | fixed |
-| 35 | Content modelling | Content strategy | todo |
+| 35 | Content modelling | Content strategy | fixed |
 | 36 | Editorial governance | Content strategy | todo |
 | 37 | Funnels | Conversion | todo |
 | 38 | Friction reduction | Conversion | todo |
@@ -2012,5 +2012,39 @@ context; it is listed for the content governance principle (36).
 - 13px fine print stays: it is the README's convention for notes, always below the text it qualifies, and passes contrast.
 
 **Left.** The reflection prompts in chapters (24 to 30px, bold, at most 28 characters wide) keep a leading of 1.35. They are display lines of one to three lines, not blocks of text, and display type at that size reads better tighter; raising them to 1.5 would loosen them into separate lines.
+
+**Status.** Fixed.
+
+## 35. Content modelling (Content strategy)
+
+**Definition.** "A content model documents all the different types of content you will have for a given project", with "detailed definitions of each content type's elements and their relationships to each other" (Rachel Lovinger, A List Apart, 24 April 2012). Its parts are the content types, the attributes that make up each type, and the relationships between types (Lovinger; GOV.UK Design Guide, glossary entry "Content model"). Two working rules follow from Lovinger: anything that is sorted, filtered or reused needs "a field by itself", and markup and styling should not be stored with the content. GOV.UK gives the purpose: modelling divides content into smaller pieces "to support content reuse, findability and consistency." Both pages were read through a summarising fetch, so a quotation may differ slightly from the page.
+
+**Tests.**
+1. Every content type has a written shape (`content/learn/types.ts`, `lesson-kit.ts`, `texts.ts`), and every instance of a type fills the same fields.
+2. Every relationship resolves: chapter to unit and group, term to chapter, lesson to block and passage, text reference to text. A broken one fails the build.
+3. What a page sorts, filters or reuses is a field of its own, not words inside the body.
+4. The content says what a thing is, not how it looks: no inline styles, no spacing made of characters, no layout carried in the text.
+
+**Sweep.** All 119 chapters, every glossary term and lesson, and the texts list: field coverage per type, every tag, class and attribute used in the chapters' HTML (about 35,000 elements), and the build's existing checks read against the four tests.
+
+**Gaps.**
+- 189 drawings carried an inline style (`max-width` and `display`) in the chapter text, so how a figure sits on the page was stored in the content, ten of them with a width different from their own drawing.
+- Eight formula lines held two or three formulas spaced apart with runs of non-breaking spaces. The formula sheet reuses each line as one formula, so on it "TR = P × Q · AR = TR ÷ Q = P · MR = …" was one entry, not three; the same in seven other chapters. Two further lines used non-breaking spaces only as spacing.
+- The chapter field `lensNote` was required but empty (null) in 118 of 119 chapters: a field that one chapter uses was modelled as one every chapter must fill.
+- The chapter data is read in with a type assertion, so its shape is not checked by the compiler; the build checked slugs, groups, blocks, lessons and terms, but not a passage's kind (documented or a view) or the numbering of chapters within a unit.
+
+**Fixes.**
+- Each drawing now carries only its own size (`width`, its current width on the page), and one rule in `learn.css` places it and lets it shrink to fit a narrow column. Sizes on the page are unchanged at 1280 and 390 pixels.
+- The eight formula lines are split into one line per formula (12 lines from 8), and the non-breaking spacing is gone; the formula sheet now lists each formula apart.
+- `lensNote` is optional, and the 118 empty values are removed.
+- The build now fails on a style attribute or on spacing made of non-breaking spaces anywhere in chapters, lessons or the glossary, on a passage whose kind is not "documented" or "view", and on chapters numbered out of order. A test edit adding a style attribute stopped the build with the chapter named.
+
+**Passed.**
+- Types and fields: units, chapters, blocks, passages, terms, lessons and texts each have a written shape; 96 chapters have a short title and 23 do not need one, which the type allows.
+- Relationships: every term, lesson, group and text reference resolves, and the build already failed on each of these when broken.
+- Fields for what is sorted and filtered: unit, group, chapter number, kind, term letter, and each text's date and timeline year are fields of their own. The verse, transliteration and reference inside a passage's quote share one string but each is marked by its role (`og`, `ref`), which is how the texts pages gather passages, and a reference that names no known text fails the build.
+- The classes used in the chapters name roles (definition, example, common mix-up, why it matters, reference), not looks.
+
+**Left.** Five line breaks remain inside one worked example (marketing return on ad spend), where each line is a step of a single calculation; they are kept as one example.
 
 **Status.** Fixed.

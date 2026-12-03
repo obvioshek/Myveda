@@ -262,6 +262,8 @@ h4 { margin: 0; }
 @media (min-width: 900px) { .prose .def { grid-template-columns: repeat(2, minmax(0, 1fr)); } .prose .def p + p { border-top: 0; border-left: 2px solid var(--color-divider); } }
 .prose figure { display: flex; flex-direction: column; gap: 10px; padding: 16px; border: 2px solid var(--color-text); background: var(--color-neutral-100); }
 .prose figure svg { height: auto; overflow: visible; }
+/* A drawing in the content carries only its own size (width, from its viewBox); how it sits on the page is here, not in the content (principle 35). It never grows past that size and shrinks to fit a narrow column. */
+figure svg[viewBox][width] { display: block; max-width: 100%; height: auto; }
 .prose .degs { display: flex; flex-wrap: wrap; gap: 14px 18px; }
 .prose .degs > div { display: flex; flex-direction: column; gap: 6px; width: 104px; }
 .prose .degs p { color: var(--soft); font-size: var(--fs-sm); line-height: 17px; }

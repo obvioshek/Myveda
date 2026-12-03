@@ -164,6 +164,13 @@ const UNSAFE = [
   [/\son[a-z]+\s*=/i, "an event-handler attribute"],
   [/(href|src|xlink:href|action)\s*=\s*["']?\s*(javascript|data|vbscript):/i, "a script or data URL"],
 ] as const;
+// The content holds what a thing is, not how it looks (principle 35): no inline
+// styles, and no runs of non-breaking spaces standing in for layout. Two formulas
+// are two lines, so the formula sheet can list them apart.
+const PRESENTATION = [
+  [/\sstyle\s*=/i, "a style attribute"],
+  [/&nbsp;|\u00a0{2,}/, "spacing made of non-breaking spaces"],
+] as const;
 function strings(v: unknown, out: string[] = []): string[] {
   if (typeof v === "string") out.push(v);
   else if (Array.isArray(v)) for (const x of v) strings(x, out);
@@ -173,6 +180,7 @@ function strings(v: unknown, out: string[] = []): string[] {
 function unsafe(where: string, value: unknown, out: string[]) {
   for (const text of strings(value)) {
     for (const [re, what] of UNSAFE) if (re.test(text)) out.push(`${where} contains ${what}: ${text.slice(0, 80)}`);
+    for (const [re, what] of PRESENTATION) if (re.test(text)) out.push(`${where} contains ${what}: ${text.slice(0, 80)}`);
   }
 }
 
@@ -189,7 +197,9 @@ function problems(): string[] {
   for (const c of CHAPTERS) if (RESERVED.has(c.slug)) out.push(`chapter slug "${c.slug}" is reserved`);
   for (const u of UNIT_SOURCES) {
     const keys = new Set(u.groups.map(g => g.key));
+    u.chapters.forEach((c, i) => { if (c.n !== i + 1) out.push(`${u.id}: chapter ${c.slug} is numbered ${c.n}, expected ${i + 1}`); });
     for (const c of u.chapters) {
+      for (const p of c.pairings) if (p.kind !== "documented" && p.kind !== "view") out.push(`${u.id}/${c.slug}: a passage has unknown kind "${p.kind}"`);
       if (!keys.has(c.group)) out.push(`${u.id}: chapter ${c.slug} is in unknown group "${c.group}"`);
       seen(`${u.id}: block id in ${c.slug}`, c.blocks.map(b => b.id));
       const lessons = u.lessons[c.slug];
