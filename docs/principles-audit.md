@@ -76,7 +76,7 @@ The crawl and test scripts are kept with the project files under
 | 37 | Funnels | Conversion | fixed |
 | 38 | Friction reduction | Conversion | fixed |
 | 39 | Design thinking (problem framing) | Human-centred design | fixed |
-| 40 | Atomic design | Design systems | todo |
+| 40 | Atomic design | Design systems | fixed |
 | 41 | Design tokens | Design systems | todo |
 | 42 | Component library | Design systems | todo |
 | – | Card sorting, A/B tests, user research, usability tests | Needs readers | n/a here |
@@ -2188,3 +2188,33 @@ context; it is listed for the content governance principle (36).
 - Three questions for the interviews first: whether these are the four readers who come and in what shares; whether anyone comes for the classical passages, which no statement names; and whether readers at work need an idea or someone to ask.
 
 **Status.** Fixed for what code and documents can settle; the research is left for readers.
+
+## 40. Atomic design (Design systems)
+
+**Definition.** Brad Frost's atomic design has five levels, worked on together rather than in order. Atoms cannot be broken down without ceasing to work. Molecules are small groups that do one job. Organisms are sections built from molecules, atoms or other organisms. Templates place components into a page's layout and fix its content structure. Pages fill templates with real content to test that the levels hold, including the extremes, such as one item against ten or a short headline against a long one (Frost, *Atomic Design*, chapter 2; the full chapter was read).
+
+**Tests.**
+1. Every component has a level, and only one.
+2. Each sits at the right level by Frost's definitions.
+3. No component renders a component above its own level.
+4. Something keeps 1 and 3 true as the site changes.
+5. Pages: the templates hold with the site's most extreme real content.
+
+**Sweep.** All 93 component files in `components/`, their imports and what each renders; the inventory in `docs/design-disciplines.md`; the longest and shortest chapter titles, the chapters with the most and fewest concepts, the longest concept title, and the glossary's longest term and longest unbroken words, at 320 and 390 pixels.
+
+**Gaps.**
+- The inventory named 28 of the 93 components. The other 65, the workplace situations, the level check, the calculators and most of the community among them, had no level.
+- Three were at the wrong level. `PassageQuote` was a molecule but renders three molecules (report, share, discuss), which makes it an organism. `FeedPost` was a molecule but does several jobs (marking helpful, saving, and a menu to follow, mute or hide). `ChapterStart` was an organism but is one button and its line, a molecule.
+- Nine components add behaviour rather than interface (hiding the header, counting steps, page transitions) and had no place in the model.
+- Nothing checked the inventory, so it could only drift.
+
+**Fixes.**
+- `design/components.json` sorts all 93 components: 9 atoms, 26 molecules, 46 organisms, 3 templates and 9 behaviour components, with the three corrected.
+- `npm run check:design`, run on every deploy, now fails when a component is missing from the file or listed twice, and when a component renders one above its own level; behaviour components may be rendered anywhere. Tested by moving `Arrow` up to a template and leaving `ReportProblem` out: the check named all 17 components that render `Arrow` and the missing file, and passed again once restored.
+- The doc's atomic design section gives the definitions, the counts and examples at each level, and the README says to list a new component when it is made.
+
+**Passed.** At 320 and 390 pixels no page scrolls sideways with the longest or shortest real content, and the longest glossary words fit. Wide tables in chapters scroll inside their own box, which is labelled and reachable by keyboard.
+
+**Left.** Nothing.
+
+**Status.** Fixed.

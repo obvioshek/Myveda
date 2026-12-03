@@ -1,5 +1,5 @@
 // Keeps the design system and the house vocabulary from drifting, and runs
-// before every deploy (package.json, "vercel-build"). Three checks:
+// before every deploy (package.json, "vercel-build"). Five checks:
 //
 // 1. Tokens agree. The learning site (app/(landing)/landing.css) and the
 //    community (app/(app)/product.css) each declare the system's tokens in
@@ -16,6 +16,12 @@
 //    shown on every chapter and in the sitemap, so it must not be older than
 //    the last commit that changed chapter text (content/learn/units). Skipped
 //    where git or its history is not available.
+// 5. Components keep their levels. design/components.json sorts every
+//    component in components/ by atomic design level (Brad Frost, Atomic
+//    Design, chapter 2). Every component must be listed once, and a component
+//    may render only components at its own level or below: an atom renders no
+//    molecule, a molecule no organism. Behaviour components may be rendered
+//    anywhere and render only each other.
 //
 // It reads files only (and git's log, for check 4), needs nothing installed,
 // and exits non-zero on a failure, naming each one.
@@ -135,8 +141,39 @@ for (const file of ["app", "components", "content/landing.ts", "content/nav.ts"]
   else if (/^\d{4}-\d{2}-\d{2}$/.test(last) && last > declared) failures.push(`Chapter text was last committed on ${last}, but CONTENT_UPDATED says ${declared}: set it to ${last} in content/learn/index.ts.`);
 }
 
+// ---- 5. Atomic levels ----
+{
+  const LEVELS = ["behaviour", "atom", "molecule", "organism", "template"];
+  const inv = JSON.parse(read("design/components.json"));
+  const level = new Map();
+  for (const l of LEVELS) for (const f of inv[l] ?? []) {
+    if (level.has(f)) failures.push(`design/components.json lists ${f} twice.`);
+    level.set(f, LEVELS.indexOf(l));
+  }
+  const files = walk("components").filter(f => f.endsWith(".tsx")).map(f => f.slice("components/".length));
+  for (const f of files) if (!level.has(f)) failures.push(`components/${f} has no level in design/components.json.`);
+  for (const f of level.keys()) if (!files.includes(f)) failures.push(`design/components.json lists ${f}, which is not in components/.`);
+  // A child is a component file this one imports and renders as <Name.
+  const resolve = (from, spec) => {
+    let p = spec.startsWith("@/components/") ? spec.slice("@/components/".length)
+      : spec.startsWith(".") ? join(from, "..", spec).replace(/\\/g, "/") : null;
+    return p && files.includes(`${p}.tsx`) ? `${p}.tsx` : null;
+  };
+  for (const f of files) {
+    if (!level.has(f)) continue;
+    const src = stripComments(read(`components/${f}`));
+    for (const m of src.matchAll(/import\s+(?!type\b)([^;]*?)\s+from\s+"([^"]+)"/g)) {
+      const child = resolve(f, m[2]);
+      if (!child || !level.has(child) || level.get(child) === 0) continue;
+      const names = m[1].replace(/[{}]/g, ",").split(",").map(x => x.trim().split(/\s+as\s+/).pop()).filter(x => /^[A-Z]/.test(x ?? ""));
+      if (!names.some(n => new RegExp(`<${n}[\\s/>.]`).test(src))) continue;
+      if (level.get(child) > level.get(f)) failures.push(`components/${f} (${LEVELS[level.get(f)]}) renders ${child} (${LEVELS[level.get(child)]}); move one of them in design/components.json, or split the component.`);
+    }
+  }
+}
+
 if (failures.length) {
   console.error(`Design check failed (${failures.length}):\n- ${failures.join("\n- ")}`);
   process.exit(1);
 }
-console.log(`Design check passed: ${Object.keys(found.learning.light).length + Object.keys(found.community.light).length} light and ${Object.keys(found.learning.dark).length + Object.keys(found.community.dark).length} dark token declarations agree, tokens.json is current, no retired words, and the content date is current.`);
+console.log(`Design check passed: ${Object.keys(found.learning.light).length + Object.keys(found.community.light).length} light and ${Object.keys(found.learning.dark).length + Object.keys(found.community.dark).length} dark token declarations agree, tokens.json is current, no retired words, the content date is current, and every component keeps its atomic level.`);

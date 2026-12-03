@@ -16,7 +16,7 @@ Two rules govern it. A claim about the site names the file that makes it true. A
 | Content strategy | House vocabulary written down, not enforced | Content model written; retired words checked on every build | Comprehension check |
 | Conversion optimisation | Visitor counts only | Named funnel steps, with placement | A/B tests, once traffic allows |
 | Human-centred design | Accessibility checks | Protocols below | All of it |
-| Design systems | Tokens in two stylesheets, unguarded | Drift check, DTCG token file, atomic inventory | None |
+| Design systems | Tokens in two stylesheets, unguarded | Drift check, DTCG token file, atomic inventory, checked on every deploy | None |
 
 ## 1. Behavioural design
 
@@ -231,15 +231,20 @@ The site names four kinds of reader (the four ways in on the home page, `ROUTES`
 - `scripts/check-design.mjs` runs on every deploy and fails if a token both sheets declare has a different value in either theme.
 - `design/tokens.json` holds the tokens in the W3C Design Tokens Community Group format (Format Module 2025.10, its first stable version). Run `npm run tokens` after changing the CSS; the deploy fails if the file is out of date.
 
-**Atomic design.** Frost's model has atoms, molecules, organisms, templates and pages. The site's components sort as follows.
+**Atomic design.** Frost's model has five levels, worked on together rather than in order: atoms, which cannot be broken down without ceasing to work; molecules, small groups of atoms that do one job; organisms, sections built from molecules, atoms or other organisms; templates, which place components into a page's layout and fix its content structure; and pages, the templates filled with real content, which test whether the levels below hold (Frost, chapter 2).
 
-| Level | Components |
+Every component is sorted in `design/components.json`, with a sixth kind for components that add behaviour to a page rather than a piece the reader reads (hiding the header, counting steps, page transitions). `npm run check:design` fails when a component is missing from the file, listed twice, or renders a component above its own level, so a molecule that grows into an organism has to be moved or split. The levels hold 9 atoms, 26 molecules, 46 organisms, 3 templates and 9 behaviour components. Examples:
+
+| Level | Examples |
 | --- | --- |
-| Atoms | Tokens, `Arrow`, `Brand`, `Icon`, `DueBadge`, `.pg` meter |
-| Molecules | `Progress`, `PassageQuote`, `CiteThis`, `SharePassage`, `Listen`, `TextSize`, `Theme`, `Toast`, `WeeklySignup`, `SignInForm`, `FeedPost` |
-| Organisms | `SiteHeader`, `ContinueBand`, `UnitTabs`, `LessonCard`, `ChapterStart`, `Pairings`, `Practice`, `Planner`, `SiteSearch`, `MapExplorer`, `Composer` |
-| Templates | `PageShell`, the landing layout, the community `Shell` |
+| Atoms | Tokens, `Arrow`, `Brand`, `Icon`, `DueBadge`, the `Tag` and `Meter` in `Evidence`, the community's `Chip` and `Avatar` |
+| Molecules | `Progress`, `ChapterStart`, `CiteThis`, `SharePassage`, `ReportProblem`, `Listen`, `TextSize`, `Theme`, `Toast`, `WeeklySignup`, `SignInForm` |
+| Organisms | `SiteHeader`, `ContinueBand`, `UnitTabs`, `LessonCard`, `PassageQuote`, `Pairings`, `Practice`, `Planner`, `SiteSearch`, `MapExplorer`, `Composer`, `FeedPost`, the calculators |
+| Templates | `PageShell`, the community `Shell` and its `AppProvider`, the landing layout |
 | Pages | `app/(landing)/…`, `app/(app)/…` |
+| Behaviour | `HeaderHide`, `HashLanding`, `PageTransition`, `NavProgress`, `TrackClicks`, `SiteAnalytics` |
+
+Pages were tested with the site's most extreme real content in the principles audit (principle 40): the longest and shortest chapter titles, the chapters with the most and fewest concepts, the longest concept title, and the glossary's longest term and longest unbroken words, at 320 and 390 pixels. No page scrolls sideways; wide tables scroll inside their own labelled box, which a keyboard can reach.
 
 **Component library.** The components live in `components/landing`, `components/learn` and `components/app`. They are not published separately; with one product, a separate package would add work without a second user.
 
