@@ -55,7 +55,7 @@ The crawl and test scripts are kept with the project files under
 | 16 | Isolation (Von Restorff) | Attention and layout | fixed |
 | 17 | Signalling | Attention and layout | fixed |
 | 18 | Redundancy | Attention and layout | fixed |
-| 19 | Coherence | Attention and layout | todo |
+| 19 | Coherence | Attention and layout | fixed |
 | 20 | Worked examples | Attention and layout | todo |
 | 21 | Six-part structure (hook, context, core, visual, summary, next step) | Structure | todo |
 | 22 | Why it matters, as a reason to read | Structure | todo |
@@ -1105,5 +1105,75 @@ itself a list keep all their points. On the Ṛgveda page the hymn of concord
 still appears twice, because the two chapters cite it with different
 references (one adds 10.191.4). The source line on each applied passage
 repeats the text's name by design, so each card stands alone.
+
+**Status.** fixed.
+
+### 19. Coherence
+
+**Definition.** Material that is interesting but not needed for the point
+competes with it; leaving it out helps. Sundararajan, N. and Adesope, O.
+(2020), "Keep it Coherent: A Meta-Analysis of the Seductive Details
+Effect", *Educational Psychology Review* 32(3), 707–734,
+doi:10.1007/s10648-020-09522-4. The paper itself was not read here; the
+publisher's page refused the fetch. As reported by Washington State
+University's press release (19 March 2020), it analysed "58 studies
+involving more than 7,500 students", found that those "who learned with
+seductive details performed lower", defined seductive details as
+"information that is interesting but irrelevant", and "supports the
+coherence principle in multimedia learning which recommends that all
+relevant information needs to be placed together and unnecessary
+information should be excluded" (the release's paraphrase). The design
+rule: every element on a page serves that page's subject; nothing is there
+for decoration, filler or completeness alone.
+
+**Tests.** (a) No decorative graphic larger than an icon that carries no
+meaning. (b) No looping motion, autoplay video or sound. (c) No filler
+words or marketing phrases in the site's text ("basically", "really",
+"journey", "unlock", "amazing" and the like), unless the word does work in
+its sentence. (d) No trivia or aside in a lesson that the concept does not
+need; each lesson's opening scene poses the concept's own question. (e) No
+block on a page that is empty, or that speaks to something the page does
+not contain.
+
+**Sweep.** A browser scan of 177 pages (every fixed page, 119 chapters,
+all text pages) with every lesson opened: graphics, motion, sound, 34
+filler words and phrases, and the order and size of every block in the
+main column. The lesson text of all ten units (313,000 words) for the same
+filler list and for trivia markers ("famously", "did you know", "fun
+fact", "by the way" and the like). The 492 lesson openers, ranked by how
+few of their words recur in the lesson, with the lowest twelve read in
+full. Full-page screenshots of a chapter, read block by block.
+
+**Gaps.**
+- (a), (b) passed: no unlabelled graphic over 48 pixels on any page, no
+  looping motion, no audio.
+- (c) passed on reading. The filler words that occur do work ("how the
+  day is actually spent" against how it is planned; "rather than"); the
+  one "journey" in a pairing is the Upaniṣadic image itself.
+- (d) passed. No trivia markers survive in lessons except where the word
+  is the point (a brand being famous). The twelve openers least like their
+  lessons in wording each set the concept's problem in a concrete case
+  (the student who wants a phone she cannot afford, for demand).
+- (e) failed in three places on chapter pages:
+  - the note on translations explained how the Arthaśāstra, Bhagavad Gītā
+    and Tirukkuṟaḷ are numbered on 100 of the 103 chapters that show it,
+    though most of those chapters quote none or only one of the three;
+  - the first chapter of each unit (10 pages) showed an empty box where
+    the link to the previous chapter would be;
+  - "More for this chapter" repeated the link to the revision sheet that
+    closes the chapter summary just above it.
+
+**Fixes.**
+- The note now names only the texts the chapter quotes; a chapter that
+  quotes none of the three gets the plain note (translationNote in
+  content/learn/index.ts). The full note stays on the page of all
+  chapters.
+- The first chapter of a unit now links back to the unit's list of
+  chapters in place of the empty box.
+- The revision sheet link is kept once, under the chapter summary.
+
+**Left.** The homepage's nine sections each present something the site
+offers and were kept. Per-passage actions (share, discuss, report) repeat
+on each passage by design, since each acts on its own passage.
 
 **Status.** fixed.

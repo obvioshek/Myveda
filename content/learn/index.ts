@@ -18,11 +18,33 @@ import { UNIT_SOURCES } from "./units";
 export type { Block, Chapter, GroupInfo, Kind, Pairing, Term, Unit } from "./types";
 export type { Check, Lesson, LensNote } from "./lesson-kit";
 
+// How references are numbered, for the texts whose numbering needs saying.
+const REF_STYLE: [string, string][] = [
+  ["arthashastra", "Arthaśāstra references follow Kangle’s critical edition"],
+  ["bhagavad-gita", "Bhagavad Gītā references are chapter.verse"],
+  ["tirukkural", "Tirukkuṟaḷ references are couplet numbers"],
+];
+
+/**
+ * The note on translations and references. Given the texts a chapter quotes,
+ * it explains the numbering of those texts only, so a chapter that quotes the
+ * Ṛgveda does not explain how the Arthaśāstra is cited (principle 19,
+ * coherence). With no list it covers every text, for pages about all of them.
+ */
+export function translationNote(ids?: string[]): string {
+  const styles = REF_STYLE.filter(([id]) => !ids || ids.includes(id)).map(([, s]) => s);
+  return [
+    "Translations are paraphrases.",
+    styles.length ? `${styles.join("; ")}.` : "",
+    "Check each reference against your own edition before quoting it in submitted work.",
+  ].filter(Boolean).join(" ");
+}
+
 // How passages are marked, shown on every chapter.
 export const HOW = {
   documented: "The passage exists in a named text, and the modern concept is a fair reading of what it says.",
   view: "An interpretive parallel. The text does not discuss the modern concept; the link is a reading offered for reflection, not a claim about what the authors meant.",
-  translations: "Translations are paraphrases. Arthaśāstra references follow Kangle’s critical edition; Bhagavad Gītā references are chapter.verse; Tirukkuṟaḷ references are couplet numbers. Check each reference against your own edition before quoting it in submitted work.",
+  translations: translationNote(),
 };
 
 // Edit when chapter text changes; the sitemap reports it as the last-modified date.

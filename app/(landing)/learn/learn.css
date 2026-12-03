@@ -313,8 +313,7 @@ h4 { margin: 0; }
 .ch-next .label, .tx-nav .label { display: flex; align-items: center; gap: 6px; }
 .ch-fwd { padding-right: 80px; }
 .ch-go { position: absolute; right: 22px; bottom: 20px; display: grid; place-items: center; width: 40px; height: 40px; border: 2px solid currentColor; }
-.ch-none { display: none; }
-@media (min-width: 760px) { .ch-next { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ch-none { display: flex; } }
+@media (min-width: 760px) { .ch-next { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .ch-texts { padding-top: 14px; border-top: 2px solid var(--color-divider); }
 .ch-texts summary { font-size: var(--fs-ui); font-weight: 800; cursor: pointer; }
 .ch-texts p { max-width: 31em; margin-top: 10px; color: var(--soft); font-size: var(--fs-ui); line-height: 22px; }

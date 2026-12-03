@@ -13,7 +13,7 @@ import ReadingBar from "@/components/learn/ReadingBar";
 import ChapterStart from "@/components/learn/ChapterStart";
 import GlossaryTips, { type TipTerm } from "@/components/learn/GlossaryTips";
 import { TOOLS } from "@/components/learn/tools";
-import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, PRACTICE_PATH, HOW, LEARN_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterPath, chapterTitle, deva, evidence, lessonsFor, neighbours, termsForChapter, unitById } from "@/content/learn";
+import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, PRACTICE_PATH, HOW, LEARN_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterPath, chapterTitle, deva, evidence, lessonsFor, neighbours, termsForChapter, translationNote, unitById } from "@/content/learn";
 import { linkTerms } from "@/content/learn/term-links";
 import { stackTables } from "@/content/learn/stack-tables";
 import { mixupHints } from "@/content/learn/mixups";
@@ -58,6 +58,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
   if (!c) notFound();
   const unit = unitById(c.unit)!;
   const texts = textsInChapter(c.slug);
+  const note = translationNote(texts.map(x => x.id));
   const fixes = correctionsFor(chapterPath(c.slug));
   const base = siteUrl();
   const url = `${base}${chapterPath(c.slug)}`;
@@ -219,7 +220,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
                 </div>
               );
             })}
-            {lessons && ev.total > 0 && <p className="ci-fine">{HOW.translations}</p>}
+            {lessons && ev.total > 0 && <p className="ci-fine">{note}</p>}
           </section>
 
           {showLens && (
@@ -231,7 +232,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
               </div>
               {c.lensNote && <p className="cue">{c.lensNote}</p>}
               <Pairings slug={c.slug} items={loose} />
-              <p className="ci-fine">{HOW.translations}</p>
+              <p className="ci-fine">{note}</p>
             </section>
           )}
 
@@ -261,7 +262,11 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
               <Link href={chapterPath(prev.slug)} className="cell" rel="prev">
                 <span className="label"><Arrow size={14} dir="back" />Previous · Chapter {prev.n}</span><b>{prev.title}</b>
               </Link>
-            ) : <span className="cell ch-none" aria-hidden="true" />}
+            ) : (
+              <Link href={`${LEARN_PATH}#${unit.id}`} className="cell" prefetch={false}>
+                <span className="label"><Arrow size={14} dir="back" />The first chapter of Unit {unit.n}</span><b>All chapters in this unit</b>
+              </Link>
+            )}
             {next ? (
               <Link href={chapterPath(next.slug)} className="cell ch-fwd" rel="next">
                 <span className="label">Next · Chapter {next.n}</span><b>{next.title}</b><span className="ch-go"><Arrow /></span>
@@ -278,7 +283,6 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
           <nav className="ci-more ch-also" aria-labelledby="ch-also-h">
             <h2 id="ch-also-h" className="h-xs">More for this chapter</h2>
             <div className="ci-more-grid">
-              {lessons && <Link href={`${REVISION_PATH}#rv-${c.slug}`} prefetch={false}><b>Revision sheet<Arrow /></b><span>Every concept on one page, to read or print</span></Link>}
               {formulas > 0 && <Link href={`${FORMULAS_PATH}#fx-${c.slug}`} prefetch={false}><b>Formulas<Arrow /></b><span>{formulas === 1 ? "The formula" : `All ${formulas} formulas`} on the formula sheet, with worked examples</span></Link>}
               {situations.length > 0 && <Link href={`${APPLY_PATH}#${situations[0].id}`} prefetch={false}><b>Workplace situations<Arrow /></b><span>{situations.length === 1 ? "A situation" : `${situations.length} situations`} where its ideas help</span></Link>}
               {(uses.length > 0 || usedIn.length > 0) && <Link href={`/learn/map#${c.slug}`} prefetch={false}><b>Map of the chapters<Arrow /></b><span>The chapters it builds on and leads to</span></Link>}
