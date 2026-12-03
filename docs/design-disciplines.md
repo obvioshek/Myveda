@@ -229,7 +229,8 @@ The site names four kinds of reader (the four ways in on the home page, `ROUTES`
 **Design tokens.** The site's colours, sizes, timings and type sizes are tokens in two stylesheets: `app/(landing)/landing.css` for learning and `app/(app)/product.css` for the community. Changed in this round:
 
 - `scripts/check-design.mjs` runs on every deploy and fails if a token both sheets declare has a different value in either theme.
-- `design/tokens.json` holds the tokens in the W3C Design Tokens Community Group format (Format Module 2025.10, its first stable version). Run `npm run tokens` after changing the CSS; the deploy fails if the file is out of date.
+- `design/tokens.json` holds the tokens in the W3C Design Tokens Community Group format (Format Module 2025.10, its first stable version, with its Color Module). Run `npm run tokens` after changing the CSS; the deploy fails if the file is out of date. Sizes, timings, curves and type families, the same in both themes, are in `base`; `light` and `dark` each hold every colour and shadow, so a tool can take one theme whole. Colours are sRGB objects with a hex fallback, a colour mixed with transparent is that colour with an alpha, shadows are objects with a colour and four lengths, and type families are lists. The format has no fluid size, so the page margin (`--pad`, a `clamp()`) is kept as the CSS says it under the file's `$extensions` rather than given a false single value.
+- Timings come from their tokens. The site answers every gesture at one set of paces (`--t-press`, `--t-hover`, `--t-move`, `--t-enter`); the deploy fails if a stylesheet writes out a duration one of them names.
 
 **Atomic design.** Frost's model has five levels, worked on together rather than in order: atoms, which cannot be broken down without ceasing to work; molecules, small groups of atoms that do one job; organisms, sections built from molecules, atoms or other organisms; templates, which place components into a page's layout and fix its content structure; and pages, the templates filled with real content, which test whether the levels below hold (Frost, chapter 2).
 
@@ -262,3 +263,4 @@ Pages were tested with the site's most extreme real content in the principles au
 - Umami documentation, "Tracker functions". docs.umami.is/docs/tracker-functions
 - Vercel documentation, "Custom events". vercel.com/docs/analytics/custom-events
 - W3C Design Tokens Community Group (2025). Design Tokens Format Module 2025.10. w3.org/community/reports/design-tokens/CG-FINAL-format-20251028/
+- W3C Design Tokens Community Group (2025). Design Tokens Color Module 2025.10. w3.org/community/reports/design-tokens/CG-FINAL-color-20251028/

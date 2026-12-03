@@ -1,5 +1,5 @@
 // Keeps the design system and the house vocabulary from drifting, and runs
-// before every deploy (package.json, "vercel-build"). Five checks:
+// before every deploy (package.json, "vercel-build"). Six checks:
 //
 // 1. Tokens agree. The learning site (app/(landing)/landing.css) and the
 //    community (app/(app)/product.css) each declare the system's tokens in
@@ -22,6 +22,10 @@
 //    may render only components at its own level or below: an atom renders no
 //    molecule, a molecule no organism. Behaviour components may be rendered
 //    anywhere and render only each other.
+// 6. Timings come from tokens. A transition or animation in any stylesheet
+//    must not write out a duration that a timing token (--t-press, --t-hover,
+//    --t-move, --t-enter) already names: it uses the token, so the site's one
+//    set of timings can change in one place.
 //
 // It reads files only (and git's log, for check 4), needs nothing installed,
 // and exits non-zero on a failure, naming each one.
@@ -57,9 +61,15 @@ for (const theme of Object.keys(THEMES)) {
 }
 
 // ---- 2. tokens.json, in the DTCG format ----
-// Every token goes in, grouped by what it is. Values that are references to
-// other tokens or colour mixes are kept as the CSS says them, as $value with
-// $extensions noting the CSS, since the format has no mixing function.
+// The tokens in the Design Tokens Format Module 2025.10 and its Color Module.
+// Sizes, timings, curves and type families are the same in both themes and go
+// in "base"; colours and shadows go in "light" and "dark", each complete, so a
+// tool can take one theme whole. Colours are srgb objects with a hex fallback.
+// A colour the CSS mixes with transparent is that colour with an alpha, and a
+// colour that is only another token is a reference to it. The format has no
+// fluid size, so a clamp() is kept, as the CSS says it, in the root
+// $extensions rather than given a false single value. $extensions on a token
+// keeps the CSS it came from wherever the value had to be translated.
 function typeOf(name, value) {
   if (name.startsWith("--fs-")) return "dimension";
   if (/^--(t|ease)(-|$)/.test(name)) return /^cubic-bezier/.test(value) ? "cubicBezier" : "duration";
@@ -69,6 +79,17 @@ function typeOf(name, value) {
   if (/^-?[\d.]+(px|rem|em)$|^clamp/.test(value)) return "dimension";
   return undefined;
 }
+const round = n => Math.round(n * 10000) / 10000;
+const hex2 = n => Math.round(n * 255).toString(16).padStart(2, "0");
+function srgb(r, g, b, alpha = 1) {
+  const c = [r, g, b].map(x => round(x / 255));
+  return { colorSpace: "srgb", components: c, ...(alpha < 1 ? { alpha: round(alpha) } : {}), hex: `#${c.map(hex2).join("")}` };
+}
+function px(v) {
+  const m = String(v).match(/^(-?[\d.]+)(px)?$/);
+  if (!m) throw new Error(`not a pixel length: ${v}`);
+  return { value: Number(m[1]), unit: "px" };
+}
 function dtcg() {
   const all = { light: {}, dark: {} };
   for (const theme of Object.keys(THEMES)) for (const site of Object.keys(SHEETS)) {
@@ -77,26 +98,76 @@ function dtcg() {
       all[theme][k].in.push(site);
     }
   }
-  const group = (theme) => {
-    const out = {};
-    for (const k of Object.keys(all[theme]).sort()) {
-      const { value, in: where } = all[theme][k];
-      const t = typeOf(k, value);
-      const plain = /^#[0-9a-f]{3,8}$/i.test(value) || /^[\d.]+(px|s|ms)$/.test(value);
-      const v = t === "dimension" && /^[\d.]+px$/.test(value) ? { value: Number(value.slice(0, -2)), unit: "px" }
-        : t === "duration" && /^[\d.]+s$/.test(value) ? { value: Number(value.slice(0, -1)) * 1000, unit: "ms" }
-        : t === "cubicBezier" ? value.match(/[-\d.]+/g).map(Number)
-        : value;
-      out[k.slice(2)] = {
-        ...(t ? { $type: t } : {}),
-        $value: v,
-        ...(plain && t !== "dimension" && t !== "duration" ? {} : { $extensions: { "in.myvedaverse.css": value } }),
-        ...(where.length < 2 ? { $description: `Declared in the ${where[0]} stylesheet only.` } : {}),
-      };
+  // A token's CSS in a theme: the dark sheet's if it declares one, else light's.
+  const css = (theme, k) => (all[theme][k] ?? all.light[k])?.value;
+  function color(theme, v, seen = []) {
+    v = v.trim();
+    let m;
+    if ((m = v.match(/^var\((--[\w-]+)\)$/))) {
+      if (seen.includes(m[1]) || !css(theme, m[1])) throw new Error(`cannot resolve ${v}`);
+      return color(theme, css(theme, m[1]), [...seen, m[1]]);
     }
-    return out;
+    if ((m = v.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i))) {
+      const h = m[1].length === 3 ? [...m[1]].map(x => x + x).join("") : m[1];
+      return srgb(...[0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)));
+    }
+    if ((m = v.match(/^rgba?\(\s*([\d.]+)[\s,]+([\d.]+)[\s,]+([\d.]+)\s*(?:[/,]\s*([\d.]+)(%?))?\s*\)$/))) {
+      const a = m[4] === undefined ? 1 : Number(m[4]) / (m[5] ? 100 : 1);
+      return srgb(Number(m[1]), Number(m[2]), Number(m[3]), a);
+    }
+    if ((m = v.match(/^color-mix\(in srgb,\s*(.+?)\s+([\d.]+)%,\s*transparent\)$/))) {
+      const base = color(theme, m[1], seen);
+      return srgb(...base.components.map(x => x * 255), (base.alpha ?? 1) * Number(m[2]) / 100);
+    }
+    if (v === "white") return srgb(255, 255, 255);
+    if (v === "black") return srgb(0, 0, 0);
+    throw new Error(`cannot translate colour ${v}`);
+  }
+  function shadow(theme, v) {
+    const m = v.match(/^(-?[\d.]+(?:px)?)\s+(-?[\d.]+(?:px)?)\s+([\d.]+(?:px)?)(?:\s+(-?[\d.]+(?:px)?))?\s+(.+)$/);
+    if (!m) throw new Error(`cannot translate shadow ${v}`);
+    return { color: color(theme, m[5]), offsetX: px(m[1]), offsetY: px(m[2]), blur: px(m[3]), spread: px(m[4] ?? "0") };
+  }
+  const unexpressed = {};
+  const token = (theme, k) => {
+    const value = css(theme, k);
+    const where = (all[theme][k] ?? all.light[k]).in;
+    const t = typeOf(k, value);
+    if (!t) throw new Error(`no type for ${k}`);
+    let v, translated = true, note;
+    const ref = value.match(/^var\(--([\w-]+)\)$/);
+    if (t === "color" && ref) v = `{${theme}.${ref[1]}}`;
+    else if (t === "color") {
+      v = color(theme, value);
+      translated = !/^#[0-9a-f]{6}$/i.test(value);
+      const mix = value.match(/^color-mix\(in srgb,\s*var\((--[\w-]+)\)\s+([\d.]+)%/);
+      if (mix) note = `${mix[1]} at ${mix[2]}% opacity.`;
+    }
+    else if (t === "shadow") v = shadow(theme, value);
+    else if (t === "dimension") v = px(value), translated = false;
+    else if (t === "duration") {
+      const d = value.match(/^([\d.]+)(m?s)$/);
+      v = { value: round(Number(d[1]) * (d[2] === "s" ? 1000 : 1)), unit: "ms" };
+      translated = false;
+    }
+    else if (t === "cubicBezier") v = value.match(/\(([^)]*)\)/)[1].split(",").map(Number);
+    else if (t === "fontFamily") v = value.split(",").map(x => x.trim().replace(/^"|"$/g, ""));
+    const desc = [note, where.length < 2 ? `Declared in the ${where[0]} stylesheet only.` : ""].filter(Boolean).join(" ");
+    return { $type: t, $value: v, ...(translated ? { $extensions: { "in.myvedaverse.css": value } } : {}), ...(desc ? { $description: desc } : {}) };
   };
-  return { $description: "Veda Verse design tokens, generated from the stylesheets by scripts/check-design.mjs. Edit the CSS, then run it with --write.", light: group("light"), dark: group("dark") };
+  const out = { base: {}, light: {}, dark: {} };
+  for (const k of Object.keys(all.light).sort()) {
+    const t = typeOf(k, all.light[k].value);
+    if (/^clamp\(/.test(all.light[k].value)) { unexpressed[k.slice(2)] = all.light[k].value; continue; }
+    if (t === "color" || t === "shadow") for (const theme of ["light", "dark"]) out[theme][k.slice(2)] = token(theme, k);
+    else out.base[k.slice(2)] = token("light", k);
+  }
+  for (const k of Object.keys(all.dark)) if (!(k in all.light)) throw new Error(`${k} is declared for the dark theme only`);
+  return {
+    $description: "Veda Verse design tokens in the Design Tokens Format Module 2025.10, generated from the stylesheets by scripts/check-design.mjs. Edit the CSS, then run it with --write. base holds what both themes share; light and dark each hold every colour and shadow.",
+    $extensions: { "in.myvedaverse.fluid": unexpressed },
+    ...out,
+  };
 }
 const json = JSON.stringify(dtcg(), null, 2) + "\n";
 const TOKENS = "design/tokens.json";
@@ -172,8 +243,30 @@ for (const file of ["app", "components", "content/landing.ts", "content/nav.ts"]
   }
 }
 
+// ---- 6. Timings ----
+{
+  const ms = v => { const m = String(v).match(/^(\d*\.?\d+)(m?s)$/); return m ? Number(m[1]) * (m[2] === "s" ? 1000 : 1) : null; };
+  const named = new Map(Object.entries(found.learning.light).filter(([k]) => /^--t-/.test(k)).map(([k, v]) => [ms(v), k]));
+  const cssFiles = (function list(dir, out = []) {
+    for (const name of readdirSync(join(ROOT, dir))) {
+      const p = join(dir, name);
+      if (statSync(join(ROOT, p)).isDirectory()) list(p, out); else if (p.endsWith(".css")) out.push(p);
+    }
+    return out;
+  })("app");
+  for (const file of cssFiles) {
+    const src = read(file).replace(/\/\*[\s\S]*?\*\//g, m => m.replace(/[^\n]/g, " "));
+    for (const m of src.matchAll(/(?<![\w-])(?:transition|animation)(?:-duration|-delay)?\s*:([^;{}]*);/g)) {
+      for (const d of m[1].matchAll(/(?<![\w.-])(\d*\.?\d+m?s)(?![\w])/g)) {
+        const k = named.get(ms(d[1]));
+        if (k) failures.push(`${file}:${src.slice(0, m.index).split("\n").length} writes ${d[1]}; use var(${k}).`);
+      }
+    }
+  }
+}
+
 if (failures.length) {
   console.error(`Design check failed (${failures.length}):\n- ${failures.join("\n- ")}`);
   process.exit(1);
 }
-console.log(`Design check passed: ${Object.keys(found.learning.light).length + Object.keys(found.community.light).length} light and ${Object.keys(found.learning.dark).length + Object.keys(found.community.dark).length} dark token declarations agree, tokens.json is current, no retired words, the content date is current, and every component keeps its atomic level.`);
+console.log(`Design check passed: ${Object.keys(found.learning.light).length + Object.keys(found.community.light).length} light and ${Object.keys(found.learning.dark).length + Object.keys(found.community.dark).length} dark token declarations agree, tokens.json is current, no retired words, the content date is current, every component keeps its atomic level, and timings use their tokens.`);

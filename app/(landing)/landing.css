@@ -149,7 +149,7 @@ h2 { max-width: 20ch; margin-left: -.04em; font-size: clamp(32px, 4vw, 52px); li
 .sub { max-width: 25em; color: var(--body); font-size: var(--fs-body-lg); line-height: 28px; }
 
 /* ---------- Controls ---------- */
-.btn { display: inline-flex; align-items: center; justify-content: flex-start; gap: 16px; min-height: 40px; padding: 0 16px; border: 2px solid transparent; border-radius: 0; background: transparent; color: var(--color-text); font: 800 14px/1.2 var(--font); white-space: nowrap; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
+.btn { display: inline-flex; align-items: center; justify-content: flex-start; gap: 16px; min-height: 40px; padding: 0 16px; border: 2px solid transparent; border-radius: 0; background: transparent; color: var(--color-text); font: 800 14px/1.2 var(--font); white-space: nowrap; cursor: pointer; transition: background-color var(--t-hover), color var(--t-hover), border-color var(--t-hover); }
 /* A button that can't be used yet stays still: no hover, no press. */
 .btn:disabled { opacity: .45; cursor: not-allowed; }
 .btn[aria-busy="true"] { opacity: .7; cursor: progress; }
@@ -182,7 +182,7 @@ h2 { max-width: 20ch; margin-left: -.04em; font-size: clamp(32px, 4vw, 52px); li
 /* A field looks like somewhere to write: a ruled box that lightens under the
    pointer and turns red with a ring while typing in it. Its hint is fainter
    than typed text, so an empty field never looks filled in. */
-.input { width: 100%; min-height: 48px; padding: 0 16px; border: 2px solid var(--color-text); border-radius: 0; background: var(--color-bg); color: var(--color-text); font-size: var(--fs-body); caret-color: var(--color-accent); transition: background-color .2s, border-color .2s; }
+.input { width: 100%; min-height: 48px; padding: 0 16px; border: 2px solid var(--color-text); border-radius: 0; background: var(--color-bg); color: var(--color-text); font-size: var(--fs-body); caret-color: var(--color-accent); transition: background-color var(--t-hover), border-color var(--t-hover); }
 .input:hover:not(:focus) { background: var(--color-neutral-100); }
 .input::placeholder { color: color-mix(in srgb, var(--color-text) 58%, transparent); opacity: 1; }
 .input:focus-visible { outline-offset: 0; border-color: var(--color-accent); }
@@ -203,7 +203,7 @@ textarea.input { min-height: 96px; padding: 14px 16px; line-height: 25px; resize
 .reveal.slow { transition-duration: .6s; }
 .reveal.open { grid-template-rows: 1fr; }
 .reveal-in { overflow: hidden; min-height: 0; }
-.reveal-in > * { opacity: 0; transition: opacity .36s ease .1s; }
+.reveal-in > * { opacity: 0; transition: opacity var(--t-move) ease .1s; }
 .reveal.open .reveal-in > * { opacity: 1; }
 
 /* ---------- Header ---------- */
@@ -318,7 +318,7 @@ html[data-text="larger"] .hero h1 { font-size: clamp(36px, 10cqi, 116px); }
 .tally + .tally { margin-top: -12px; font-weight: 400; }
 .chap { grid-template-columns: minmax(0, 1fr); }
 .chap-c { padding: 0; }
-.chap-c a { display: flex; align-items: center; gap: 16px; height: 100%; min-height: 84px; padding: 18px 24px; color: var(--color-text); transition: background .2s, box-shadow .2s; }
+.chap-c a { display: flex; align-items: center; gap: 16px; height: 100%; min-height: 84px; padding: 18px 24px; color: var(--color-text); transition: background var(--t-hover), box-shadow var(--t-hover); }
 .chap-c a:hover { background: var(--color-surface); box-shadow: inset 0 6px 0 var(--color-accent); color: var(--color-text); }
 .chap-n { flex: none; width: 36px; color: var(--color-accent); font: 32px/36px var(--font-deva); }
 .chap-t { font-size: var(--fs-body-lg); font-weight: 800; line-height: 22px; letter-spacing: -.005em; }
@@ -372,13 +372,13 @@ html[data-text="larger"] .hero h1 { font-size: clamp(36px, 10cqi, 116px); }
 .th-src { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--body); font-size: var(--fs-ui); }
 .th-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin-top: 2px; color: var(--soft); font-size: var(--fs-ui); font-weight: 700; }
 .th-acts > span:first-child { padding: 6px 0; }
-.th-acts button { min-height: 32px; padding: 0; border: 0; background: none; color: var(--color-text); font: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--color-divider); cursor: pointer; transition: text-decoration-color .2s, color .2s; }
+.th-acts button { min-height: 32px; padding: 0; border: 0; background: none; color: var(--color-text); font: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--color-divider); cursor: pointer; transition: text-decoration-color var(--t-hover), color var(--t-hover); }
 .th-acts button:hover { text-decoration-color: var(--color-accent); }
 .th-acts button[aria-pressed="true"] { color: var(--color-accent-700); text-decoration-color: currentColor; }
 .th-priv { flex-basis: 100%; color: var(--color-text); font-weight: 600; animation: th-in .32s var(--ease); }
 .th-compose { display: flex; flex-direction: column; gap: 10px; padding: 4px clamp(20px, 3vw, 32px) clamp(20px, 3vw, 28px); background: color-mix(in srgb, var(--color-surface) 55%, var(--color-bg)); }
 .th-bases { display: flex; flex-wrap: wrap; gap: 8px; }
-.th-bases button { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 2px solid var(--color-text); background: var(--color-bg); color: var(--color-text); font-size: var(--fs-xs); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transition: background-color .2s, color .2s; }
+.th-bases button { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 2px solid var(--color-text); background: var(--color-bg); color: var(--color-text); font-size: var(--fs-xs); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transition: background-color var(--t-hover), color var(--t-hover); }
 @media (hover: hover) { .th-bases button:hover { background: color-mix(in srgb, var(--color-text) 7%, transparent); } }
 .th-bases button[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); box-shadow: inset 0 -4px 0 var(--color-accent); }
 .th-help { min-height: 24px; color: var(--body); font-size: var(--fs-body-sm); line-height: 22px; }
@@ -453,10 +453,10 @@ a.foot-brand { color: var(--color-text); }
 /* A thin line along the top while the next page loads (NavProgress). */
 .nav-progress { position: fixed; top: 0; left: 0; z-index: 100; width: 0; height: 3px; background: var(--color-accent); opacity: 0; pointer-events: none; }
 .nav-progress.on { width: 85%; opacity: 1; transition: width 8s cubic-bezier(.1, .7, .2, 1); }
-.nav-progress.on.end { width: 100%; opacity: 0; transition: width .2s ease, opacity .25s ease .2s; }
+.nav-progress.on.end { width: 100%; opacity: 0; transition: width var(--t-hover) ease, opacity .25s ease var(--t-hover); }
 /* A tap shows at once on cards and rows that are links, as buttons already do. */
 a.cell:active, .ci-more a:active, .pmenu-col a:active, .foot-col a:active { background: var(--color-surface); }
-.to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(20px, calc(env(safe-area-inset-bottom) + 12px)); z-index: 24; display: grid; place-items: center; width: 48px; height: 48px; border: 2px solid var(--color-text); background: var(--color-bg); color: var(--color-text); box-shadow: var(--shadow-sm); cursor: pointer; opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .2s, transform .2s var(--ease), background-color .2s; }
+.to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(20px, calc(env(safe-area-inset-bottom) + 12px)); z-index: 24; display: grid; place-items: center; width: 48px; height: 48px; border: 2px solid var(--color-text); background: var(--color-bg); color: var(--color-text); box-shadow: var(--shadow-sm); cursor: pointer; opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity var(--t-hover), transform var(--t-hover) var(--ease), background-color var(--t-hover); }
 .to-top.on { opacity: 1; pointer-events: auto; transform: none; }
 .to-top:hover { background: var(--color-surface); }
 main:focus { outline: none; }
@@ -497,7 +497,7 @@ main:focus { outline: none; }
 .page ul { display: flex; flex-direction: column; gap: 8px; padding-left: 22px; list-style: square; }
 /* Links in running text are underlined, so they never rely on colour alone:
    lightly at rest, fully when pointed at. */
-.link { font-weight: 600; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); transition: text-decoration-color .2s, color .2s; }
+.link { font-weight: 600; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); transition: text-decoration-color var(--t-hover), color var(--t-hover); }
 .link:hover { text-decoration-color: currentColor; }
 .ext .arw { display: inline; margin-left: 3px; vertical-align: -2px; }
 .btn .arw.out { margin-left: -8px; }
@@ -520,7 +520,7 @@ main:focus { outline: none; }
 
 /* The Menu: every page, in the footer's three groups. */
 .pmenu { position: static; }
-.pmenu > summary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 44px; min-height: 44px; padding: 0 12px; border: 2px solid var(--color-text); color: var(--color-text); font-size: var(--fs-ui); font-weight: 800; list-style: none; cursor: pointer; transition: background-color .2s; }
+.pmenu > summary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 44px; min-height: 44px; padding: 0 12px; border: 2px solid var(--color-text); color: var(--color-text); font-size: var(--fs-ui); font-weight: 800; list-style: none; cursor: pointer; transition: background-color var(--t-hover); }
 .pmenu > summary::-webkit-details-marker { display: none; }
 .pmenu > summary:hover, .pmenu[open] > summary { background: color-mix(in srgb, var(--color-text) 7%, transparent); }
 .pmenu > summary .due-n { margin-left: 0; }
@@ -533,7 +533,7 @@ main:focus { outline: none; }
 /* The page under an open panel is dimmed (figure and ground), from the foot
    of the header down, so the bar the panel hangs from stays clear and in
    reach. A tap on the dimmed page closes the panel and does nothing else. */
-.pmenu-scrim, .cmx-scrim { position: absolute; top: 100%; left: 0; right: 0; z-index: 29; height: 100vh; background: var(--scrim); animation: scrim-in .2s ease; }
+.pmenu-scrim, .cmx-scrim { position: absolute; top: 100%; left: 0; right: 0; z-index: 29; height: 100vh; background: var(--scrim); animation: scrim-in var(--t-hover) ease; }
 .pmenu:not([open]) .pmenu-scrim { display: none; }
 @media (max-width: 899px) { .cmx-scrim { display: none; } }
 /* A panel taller than the screen shows a shadow at the edge that has more
@@ -585,7 +585,7 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 .cmx-in { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 0 48px; padding-top: 28px; padding-bottom: 32px; }
 .cmx-side { display: flex; flex-direction: column; gap: 18px; }
 .cmx-units { display: flex; flex-direction: column; border-top: 2px solid var(--color-text); }
-.cmx-unit { display: grid; gap: 2px; padding: 12px 14px; border: 0; border-bottom: 2px solid var(--color-divider); background: transparent; color: var(--color-text); font: inherit; text-align: left; cursor: pointer; transition: background-color .2s; }
+.cmx-unit { display: grid; gap: 2px; padding: 12px 14px; border: 0; border-bottom: 2px solid var(--color-divider); background: transparent; color: var(--color-text); font: inherit; text-align: left; cursor: pointer; transition: background-color var(--t-hover); }
 .cmx-unit:hover { background: var(--color-surface); }
 .cmx-unit[aria-selected="true"] { background: var(--color-text); color: var(--color-bg); box-shadow: inset 4px 0 0 var(--color-accent); }
 .cmx-un { color: var(--color-accent-700); font-size: var(--fs-xs); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -613,12 +613,12 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 
 /* The phone menu: a unit at a time, in its groups. */
 
-.srch-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border: 2px solid var(--color-text); background: transparent; color: var(--color-text); font-size: var(--fs-ui); font-weight: 800; cursor: pointer; transition: background-color .2s; }
+.srch-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border: 2px solid var(--color-text); background: transparent; color: var(--color-text); font-size: var(--fs-ui); font-weight: 800; cursor: pointer; transition: background-color var(--t-hover); }
 .srch-btn:hover, .srch-btn[aria-expanded="true"] { background: color-mix(in srgb, var(--color-text) 7%, transparent); }
 .srch-lbl { display: none; }
 @media (min-width: 1100px) { .srch-lbl { display: inline; } }
 .srch { position: fixed; inset: 0; z-index: 70; display: flex; align-items: flex-start; justify-content: center; padding: clamp(12px, 8vh, 96px) 16px 16px; }
-.srch-bd { position: absolute; inset: 0; background: var(--scrim); animation: scrim-in .2s ease; }
+.srch-bd { position: absolute; inset: 0; background: var(--scrim); animation: scrim-in var(--t-hover) ease; }
 .srch-panel { position: relative; display: flex; flex-direction: column; gap: 10px; width: min(680px, 100%); max-height: calc(100dvh - clamp(12px, 8vh, 96px) - 16px); padding: 16px; overflow: auto; border: 2px solid var(--color-text); background: var(--color-bg); box-shadow: var(--sheet); animation: drop-in .18s var(--ease); }
 .srch-row { display: flex; }
 .srch-row .input { min-height: 52px; }
@@ -649,7 +649,7 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 .try-top .tag { margin-left: auto; }
 .try-q { font-size: clamp(28px, 3.4vw, 44px); line-height: 1.08; letter-spacing: -.02em; font-weight: 800; }
 .try-choices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
-.try-c { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 12px 18px; border: 2px solid var(--color-text); background: transparent; color: var(--color-text); font: inherit; font-size: var(--fs-body-lg); font-weight: 700; line-height: 1.3; text-align: left; cursor: pointer; transition: background .2s, color .2s, box-shadow .2s; }
+.try-c { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 12px 18px; border: 2px solid var(--color-text); background: transparent; color: var(--color-text); font: inherit; font-size: var(--fs-body-lg); font-weight: 700; line-height: 1.3; text-align: left; cursor: pointer; transition: background var(--t-hover), color var(--t-hover), box-shadow var(--t-hover); }
 .try-c b { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border: 2px solid currentColor; font-size: var(--fs-body-sm); }
 .try-c.on { background: var(--color-text); color: var(--color-bg); box-shadow: inset 0 -4px 0 var(--color-accent); }
 .try.done .try-c:not(.on) { opacity: .62; }
@@ -683,14 +683,14 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 }
 
 /* ---------- Home: question cards ---------- */
-.q-open { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; border: 2px solid var(--color-text); background: transparent; color: var(--color-text); font: inherit; font-size: var(--fs-body-sm); font-weight: 800; cursor: pointer; transition: background .2s, color .2s; }
+.q-open { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; border: 2px solid var(--color-text); background: transparent; color: var(--color-text); font: inherit; font-size: var(--fs-body-sm); font-weight: 800; cursor: pointer; transition: background var(--t-hover), color var(--t-hover); }
 .q-open span { font-size: var(--fs-h4); line-height: 1; }
 .q-open:hover { background: var(--color-text); color: var(--color-bg); }
 
 /* ---------- Home: units as tabs ---------- */
 .ut { display: flex; flex-direction: column; gap: 20px; }
 .ut-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 2px solid var(--color-text); }
-.ut-tab { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; padding: 14px 16px 16px; overflow-wrap: break-word; border: 0; border-bottom: 2px solid var(--color-divider); background: transparent; color: var(--color-text); font: inherit; text-align: left; cursor: pointer; transition: background .2s, box-shadow .2s; }
+.ut-tab { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; padding: 14px 16px 16px; overflow-wrap: break-word; border: 0; border-bottom: 2px solid var(--color-divider); background: transparent; color: var(--color-text); font: inherit; text-align: left; cursor: pointer; transition: background var(--t-hover), box-shadow var(--t-hover); }
 @media (hover: hover) { .ut-tab:not([aria-selected="true"]):hover { background: var(--color-surface); box-shadow: inset 0 -4px 0 var(--color-divider); } }
 .ut-tab[aria-selected="true"] { background: var(--color-text); color: var(--color-bg); box-shadow: inset 0 -4px 0 var(--color-accent); }
 .ut-n { color: var(--color-accent-700); font-size: var(--fs-xs); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -709,11 +709,11 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 /* ---------- Home: what the classical texts add (theme tabs, then a modern idea beside a passage) ---------- */
 .ca { display: flex; flex-direction: column; gap: 16px; margin-top: 8px; }
 .ca-tabs { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 18px; border-top: 2px solid var(--color-text); }
-.ca-tab { min-height: 40px; padding: 8px 14px; border: 2px solid var(--color-divider); background: transparent; color: var(--body); font: 700 14px/1.2 var(--font); cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+.ca-tab { min-height: 40px; padding: 8px 14px; border: 2px solid var(--color-divider); background: transparent; color: var(--body); font: 700 14px/1.2 var(--font); cursor: pointer; transition: background-color var(--t-hover), border-color var(--t-hover), color var(--t-hover); }
 @media (hover: hover) { .ca-tab:hover { border-color: var(--color-text); color: var(--color-text); } }
 .ca-tab[aria-selected="true"] { border-color: var(--color-text); background: var(--color-text); color: var(--color-bg); box-shadow: inset 0 -4px 0 var(--color-accent); }
 .ca-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
-.ca-card { display: flex; flex-direction: column; gap: 14px; padding: 22px; border: 2px solid var(--color-text); animation: drop-in .2s var(--ease); }
+.ca-card { display: flex; flex-direction: column; gap: 14px; padding: 22px; border: 2px solid var(--color-text); animation: drop-in var(--t-hover) var(--ease); }
 .ca-pair { font-size: var(--fs-body-sm); line-height: 22px; color: var(--body); }
 .ca-pair b { color: var(--color-text); }
 .ca-quote { font-size: var(--fs-body-lg); line-height: 26px; font-weight: 600; }
@@ -753,7 +753,7 @@ html[data-text="larger"] main .rb { zoom: .8; }
    the site; the others are ruled boxes, so they read as buttons too. */
 .ts { display: inline-flex; align-items: center; }
 .ts-l { margin-right: 8px; color: var(--soft); font-size: var(--fs-sm); }
-.ts-b { display: grid; place-items: center; min-width: 32px; height: 32px; padding: 0 6px; border: 2px solid var(--color-divider); background: transparent; color: var(--color-text); font-family: var(--font); font-weight: 800; line-height: 1; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+.ts-b { display: grid; place-items: center; min-width: 32px; height: 32px; padding: 0 6px; border: 2px solid var(--color-divider); background: transparent; color: var(--color-text); font-family: var(--font); font-weight: 800; line-height: 1; cursor: pointer; transition: background-color var(--t-hover), border-color var(--t-hover), color var(--t-hover); }
 .ts-b + .ts-b { margin-left: -2px; }
 @media (hover: hover) { .ts-b:not([aria-pressed="true"]):hover { position: relative; border-color: var(--color-text); } }
 .ts-b[aria-pressed="true"] { position: relative; border-color: var(--color-text); background: var(--color-text); color: var(--color-bg); box-shadow: inset 0 -4px 0 var(--color-accent); }
@@ -806,7 +806,7 @@ html[data-theme="dark"] svg :is(rect, circle, path, polygon)[fill="#fff"] { fill
 .rp { width: min(560px, calc(100vw - 32px)); max-height: calc(100vh - 32px); padding: 0; border: 2px solid var(--color-text); background: var(--color-bg); color: var(--color-text); box-shadow: var(--sheet); }
 .rp[open] { animation: rise-in .22s var(--ease); }
 .rp::backdrop { background: var(--scrim); }
-.rp[open]::backdrop { animation: scrim-in .2s ease; }
+.rp[open]::backdrop { animation: scrim-in var(--t-hover) ease; }
 .rp-in { display: flex; flex-direction: column; gap: 14px; padding: 20px; }
 .rp-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 2px solid var(--color-divider); }
 .rp-x { display: grid; place-items: center; width: 40px; height: 40px; border: 2px solid var(--color-text); background: transparent; color: var(--color-text); font-size: var(--fs-h4); line-height: 1; cursor: pointer; }
@@ -1030,7 +1030,7 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
   @keyframes part-rise { from { opacity: 0; transform: translateY(14px); } }
   .hero h1 span { animation: line-rise var(--t-enter) var(--ease) backwards; }
   .hero h1 span + span { animation-delay: .09s; }
-  .hero .intro { animation: part-rise var(--t-enter) var(--ease) .2s backwards; }
+  .hero .intro { animation: part-rise var(--t-enter) var(--ease) var(--t-hover) backwards; }
   .hero .try { animation: part-rise var(--t-enter) var(--ease) .32s backwards; }
 }
 
@@ -1065,7 +1065,7 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 /* Sign in, beside search and the Menu on every page of the learning site.
    Ink, not red: the red fill is kept for the one main action of each page
    (principle 13), and reading needs no account. */
-.top-join { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: var(--color-text); color: var(--color-bg); font-size: var(--fs-ui); font-weight: 800; white-space: nowrap; transition: background-color .2s; }
+.top-join { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: var(--color-text); color: var(--color-bg); font-size: var(--fs-ui); font-weight: 800; white-space: nowrap; transition: background-color var(--t-hover); }
 .top-join:hover, .top-join:focus-visible { background: var(--color-accent-700); color: var(--on-accent); }
 /* Room for it on a phone: the Glossary link goes first, then the Chapters
    link (both are in the Menu), and the gaps tighten. */
@@ -1078,7 +1078,7 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 .offer-sec { padding-bottom: clamp(8px, 2vw, 24px); }
 .offer { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 2px solid var(--color-text); }
 .offer li { border-bottom: 2px solid var(--color-divider); }
-.offer a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 22px 4px 24px; color: var(--color-text); transition: background .2s, box-shadow .2s; }
+.offer a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 22px 4px 24px; color: var(--color-text); transition: background var(--t-hover), box-shadow var(--t-hover); }
 .offer a:hover { background: var(--color-surface); box-shadow: inset 0 6px 0 var(--color-accent); color: var(--color-text); }
 .offer-k { font-size: var(--fs-sm); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-700); }
 .offer-n { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: clamp(36px, 4vw, 48px); font-weight: 800; line-height: 1.05; letter-spacing: -.03em; }
@@ -1094,7 +1094,7 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 
 /* ---------- Practise: the study tools ---------- */
 .tools { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
-.tools a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 22px 24px 24px; border: 2px solid var(--color-text); background: var(--color-bg); color: var(--color-text); transition: background .2s, box-shadow .2s, transform .2s; }
+.tools a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 22px 24px 24px; border: 2px solid var(--color-text); background: var(--color-bg); color: var(--color-text); transition: background var(--t-hover), box-shadow var(--t-hover), transform var(--t-hover); }
 .tools a:hover { background: var(--color-surface); box-shadow: var(--sheet); color: var(--color-text); }
 .tool-m { font-size: var(--fs-xs); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent-700); }
 .tool-n { font-size: var(--fs-h5); font-weight: 800; line-height: 1.2; letter-spacing: -.01em; }

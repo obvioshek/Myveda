@@ -77,7 +77,7 @@ The crawl and test scripts are kept with the project files under
 | 38 | Friction reduction | Conversion | fixed |
 | 39 | Design thinking (problem framing) | Human-centred design | fixed |
 | 40 | Atomic design | Design systems | fixed |
-| 41 | Design tokens | Design systems | todo |
+| 41 | Design tokens | Design systems | fixed |
 | 42 | Component library | Design systems | todo |
 | – | Card sorting, A/B tests, user research, usability tests | Needs readers | n/a here |
 
@@ -2218,3 +2218,34 @@ context; it is listed for the content governance principle (36).
 **Left.** Nothing.
 
 **Status.** Fixed.
+
+## 41. Design tokens (Design systems)
+
+**Definition.** A design token is a named value, a name and a `$value`, with an optional `$type`, `$description`, `$extensions` and `$deprecated`; a token whose type cannot be determined is invalid. A colour's value is an object with a colour space, components and an optional alpha and hex fallback; a dimension is a number with px or rem; a duration is a number with ms or s; a token may refer to another in curly braces (W3C Design Tokens Community Group, Format Module 2025.10 and Color Module 2025.10; the format's sections 1 to 8 and the colour module's value definition were read in full; the shadow type was read only in a summary and in the format's own example, which uses a colour, two offsets, a blur and a spread). A token is only worth having if the interface uses it rather than repeating its value.
+
+**Tests.**
+1. `design/tokens.json` is valid against the format: every token has a type and a value in its type's shape.
+2. Each theme can be taken whole: the dark set holds every colour, not only those the dark sheet overrides.
+3. The stylesheets use the tokens: no colour, size or timing a token names is written out instead.
+4. Something keeps 1 and 3 true as the site changes.
+
+**Sweep.** The 40 light and 18 dark declarations in `landing.css` and `product.css` and the generated `design/tokens.json`; every colour, font size and duration in the three stylesheets (`landing.css`, `product.css`, `learn.css`) outside the token blocks.
+
+**Gaps.**
+- The token file was not valid. Both easing curves had five numbers, the first `null`, because the parser read the hyphen in `cubic-bezier` as a number. Colours were hex strings or CSS expressions (`color-mix(…)`, `rgb(… / .5)`), not colour objects. Shadows were CSS strings. The page margin, a `clamp()`, was typed as a dimension with a CSS string for its value.
+- The dark set held only the 18 tokens the dark sheet overrides, so a tool taking the dark theme had no `body`, `soft` or `faint` colour and the wrong text colours derived from the light theme.
+- The timings were tokens in name only. The "Finish" layer declares one set of paces, yet 99 transitions and animations wrote out `.2s` or `.36s` instead of `var(--t-hover)` or `var(--t-move)`, so a change to the pace would have missed almost all of them.
+- Colours passed: outside the token blocks the stylesheets write out only the hex values that the dark theme's SVG rules match on, and black and white for print.
+
+**Fixes.**
+- The generator in `scripts/check-design.mjs` now writes valid tokens: colours as sRGB objects with alpha and a hex fallback (a colour mixed with transparent becomes that colour with an alpha, resolved in its own theme), shadows as objects, easing as four numbers, type families as lists. Sizes, timings, curves and families are in `base`; `light` and `dark` each hold all 21 colours and shadows. Wherever a value was translated, `$extensions` keeps the CSS it came from. The margin is kept as CSS under the file's `$extensions`, since the format has no fluid size. Checked: every colour component is between 0 and 1, every hex fallback is six digits, and a fallback equals its source hex exactly (four decimal places cannot round to a different byte).
+- The 99 written-out durations now use their tokens. Computed timings are unchanged (`.btn` 0.2s, the concept reveal's text 0.36s with its 0.1s delay), and reduced motion still sets them to 0s.
+- `npm run check:design` fails when a stylesheet writes out a duration a timing token names. Tested by restoring one `.2s` in `learn.css`: the check named the file and line, and passed again once fixed.
+
+**Passed.** Colours, as above. Body and interface type sizes use the `--fs-` tokens.
+
+**Left.**
+- 37 durations at 16 other values (from 0.09s to 8s) are not in the token set. Most sit near one of the four paces (0.18s and 0.24s near `--t-hover`; 0.32s and 0.42s near `--t-move`); a few are deliberate (an 8-second progress line, a 1.4-second loading pulse). Folding the near ones into the four tokens would change how those elements move, so it is proposed rather than made.
+- Headings use 35 different fluid sizes, each its own `clamp()`. A fluid heading scale of four or five tokens would let them be tuned together; it changes the type's look, so it is proposed rather than made.
+
+**Status.** Fixed, with two consolidations proposed.
