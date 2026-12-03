@@ -137,7 +137,10 @@
     "letter": "C",
     "term": "Cent Kalyani Scheme",
     "def": "A Central Bank of India loan scheme that finances women entrepreneurs setting up or expanding micro and small manufacturing or service enterprises, subject to eligibility conditions.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "Cent Kalyani"
+    ]
   },
   {
     "id": "cgtmse",
@@ -1292,7 +1295,10 @@
     "letter": "T",
     "term": "TREAD Scheme",
     "def": "A government scheme (Trade Related Entrepreneurship Assistance and Development) giving women grants of up to 30% of project cost, with bank loans routed through NGOs.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "TREAD"
+    ]
   },
   {
     "id": "udyam-registration",

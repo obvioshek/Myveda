@@ -102,7 +102,10 @@
     "letter": "D",
     "term": "Demand-Pull Inflation",
     "def": "Inflation that arises when aggregate demand, the total spending in an economy, exceeds what the economy can supply at current prices.",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "demand-pull"
+    ]
   },
   {
     "id": "deontological-ethics",
@@ -403,7 +406,10 @@
     "letter": "D",
     "term": "Differential Piece-Rate System",
     "def": "A wage system, devised by Taylor, that pays a higher rate per piece to workers who reach the standard output and a lower rate to those who fall short of it.",
-    "chapter": 1
+    "chapter": 1,
+    "aliases": [
+      "differential piece-rate"
+    ]
   },
   {
     "id": "price-discrimination",
@@ -544,13 +550,6 @@
     "term": "Virtue Ethics",
     "def": "An ethical theory that judges actions by the moral character they express, such as honesty, courage and fairness, rather than by rules or consequences.",
     "chapter": 13
-  },
-  {
-    "id": "vision-statement",
-    "letter": "V",
-    "term": "Vision Statement",
-    "def": "A statement of the long-term aspirational direction an organisation seeks for its future, standing at the top of the hierarchy of a value-based organisation.",
-    "chapter": 14
   },
   {
     "id": "walking-inflation",
@@ -795,7 +794,10 @@
     "letter": "S",
     "term": "SMCR Model",
     "def": "A model of communication, set out by David Berlo in 1960, built on source, message, channel and receiver, each shaped by factors such as skills, attitudes, knowledge and culture.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "SMCR"
+    ]
   },
   {
     "id": "managerial-economics",

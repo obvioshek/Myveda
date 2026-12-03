@@ -14,8 +14,7 @@ const unit: UnitSource = {
   blurb: "The value of money over time, valuing bonds and shares, risk and return, investment and dividend decisions, working capital, derivatives, mergers and international finance.",
   groups: [
     { key: "value", label: "Value, risk and return", blurb: "Why money has a time value, how bonds and shares are priced, and how risk sets the return investors require." },
-    { key: "investment", label: "Investment and dividend decisions", blurb: "Choosing long-term projects, and deciding how much profit to pay out." },
-    { key: "operations", label: "Working capital", blurb: "Managing the cash, stock and credit that keep a business running day to day." },
+    { key: "investment", label: "Investment, dividend and working capital decisions", blurb: "Choosing long-term projects, deciding how much profit to pay out, and managing the cash, stock and credit that keep a business running day to day." },
     { key: "markets", label: "Derivatives, mergers and international finance", blurb: "Contracts that manage risk, companies combining, and finance across currencies." },
   ],
   textsUsed: data.textsUsed,

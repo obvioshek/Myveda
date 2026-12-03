@@ -66,7 +66,7 @@ The crawl and test scripts are kept with the project files under
 | 27 | Microinteractions | Interaction design | fixed |
 | 28 | Affordances | Interaction design | fixed |
 | 29 | Signifiers | Interaction design | fixed |
-| 30 | Taxonomy | Information architecture | todo |
+| 30 | Taxonomy | Information architecture | fixed |
 | 31 | Ontology | Information architecture | todo |
 | 32 | Gestalt grouping | Visual psychology | todo |
 | 33 | Figure and ground | Visual psychology | todo |
@@ -1769,5 +1769,115 @@ only field in its form.
   sign.
 
 **Left.** None for this principle.
+
+**Status.** fixed.
+
+## 30. Taxonomy (Information architecture)
+
+**Definition.** Laubheimer, "Taxonomy 101", Nielsen Norman Group, 3 July
+2022 (read in full): a taxonomy is "a closed list of acceptable terms that are
+arranged hierarchically and are used to describe and classify content." The
+article's guidance used here: each concept has one preferred term, with
+synonyms linked to it as non-preferred terms ("synonym control and
+consistency"); preferred terms should be the user-friendly ones; avoid
+"singularities", terms or categories that cover very little; set the
+granularity of each tier so that deeper tiers are more specific; apply the
+terms consistently. The article gives no rule on mutually exclusive
+categories or on depth, and none is claimed for it.
+
+On this site the taxonomy is three things: the glossary (1,475 terms, the
+controlled vocabulary of the subject), the hierarchy of unit, group and
+chapter, and the names given to recurring parts of the text and interface.
+
+**Tests.**
+1. Glossary: terms defined twice; terms whose chapter has no page; and, with
+   the site's own linker, terms never linked from any chapter's text, sorted
+   into those named in a concept's heading (taught there), those whose
+   chapter uses another name for them, and those whose name the text does
+   not use.
+2. Hierarchy: every chapter in a known group, chapters in number order, no
+   empty group, no group of one chapter, no tier that only repeats the tier
+   above it.
+3. Recurring parts: every run-in head that opens a paragraph in chapter text
+   (1,603 distinct heads over the 119 chapters), grouped to find one part
+   named several ways.
+4. Interface words: competing names for the same thing across the pages
+   (revision sheet, review list, practice questions, formula sheet, key
+   terms, the six parts of a concept), checked against the names the lesson
+   cards use.
+
+**Sweep.** All 119 chapters and 1,475 glossary terms through the content
+modules; every page's source for interface words.
+
+**Gaps.**
+1. Three concepts were defined twice under the same name, with different ids
+   and slightly different wording: Contingency Theory and Scientific
+   Management (Units 1 and 2) and Vision Statement (Units 1 and 6). The
+   glossary listed each twice, and chapters that used them were not
+   connected through them.
+2. 395 terms (27%) were never linked from the text. 89 are named in a
+   concept's heading, where they are taught, which is right. But 61 were
+   missed because the chapter uses a shorter name ("Big Five" for "Big Five
+   Model (OCEAN)", "asset turnover" for "Asset Turnover Ratio") and the
+   linker had no way to know the two were one term; a further set were
+   missed because the text uses the singular of a plural term ("conceptual
+   skill" for "Conceptual Skills").
+3. Worked examples and examples had 30 different heads: "Worked example",
+   "A worked example", "The example worked out", "A worked question",
+   "Payback, worked", "Impairment as a worked idea", "Swap example", "An
+   illustration", "A Diwali sale, as an illustration", "Example of LMX" and
+   others. One kind of part, named many ways, reads as many kinds.
+4. Unit 2 had one group, "Organisational behaviour", which repeated the
+   unit's name, so the tier said nothing. Units 5 and 8 each had a group of
+   one chapter ("Working capital", "Quality management").
+5. One "A decision" head lacked its full stop.
+6. The home page's figure on spaced review said "Joins your list" without
+   naming the list; everywhere else it is the review list.
+
+**Fixes.**
+1. Each twice-defined term is now one entry, kept in the chapter that
+   teaches it (Units 1, 1 and 6). The other chapters still link to it, and
+   its card offers "Read it in" the teaching chapter.
+2. A glossary term can now carry aliases, the other names its own chapter
+   uses for it. They link to the term in that chapter only, so a short name
+   cannot pick up another sense elsewhere. 49 terms have aliases, each
+   checked in context; two candidates were dropped ("Cournot", which in one
+   place names the economist in a quotation, and one alias the text never
+   uses). The linker now also matches the singular or plural of a term's
+   last word. Links from text rose from 2,035 to 2,105; terms never linked
+   fell from 395 to 342. One link was displaced by the 12-per-concept limit.
+3. Examples now have two preferred heads: "Worked example" for a
+   calculation carried to its answer, and "An example" for a case told in
+   words, each with a colon and a name where one helps ("Worked example:
+   payback.", "An example: a Diwali sale."). Plurals ("Worked examples",
+   "Examples") follow the same names. Notes that figures are illustrative
+   stay beside the head. 67 heads were renamed; the formula sheet's "Worked
+   example" tag already used the same term.
+4. Unit 2 is grouped by the usual levels of the subject: Foundations and the
+   individual (3 chapters), Groups and relationships (2), and Culture,
+   diversity, stress and fairness (4). Unit 5's working capital chapter joins
+   Investment, dividend and working capital decisions, and Unit 8's quality
+   chapter joins Operations and quality management. No group now has one
+   chapter, and no group repeats its unit's name.
+5. The full stop is added.
+6. The figure now says "goes on your review list".
+
+**Passed.**
+- No glossary term points at a chapter with no page; every chapter is in a
+  known group and in number order.
+- The recurring heads of each concept are each named one way throughout:
+  "Key points" (442), "Where it breaks" (487), "A decision" (263), "In
+  practice" (125), "Links" (80).
+- The six parts of a concept are named the same on the home page and in the
+  lesson cards. "Revision sheets", "review list", "practice questions",
+  "formula sheet" and "key terms" each have one name. "Topic" appears only
+  in the community, where it means a subject of discussion.
+- Axe at 1280 px light and dark and at 390 px on the learn page, the
+  glossary, a chapter and the home page: no violations.
+
+**Left.** 245 terms still appear in no chapter's text under any name the
+linker can see. Most are entries from the source glossary that the chapters
+cover in other words, or not at all; adding aliases for them needs each one
+read in context, and is listed for the content governance principle (36).
 
 **Status.** fixed.

@@ -25,21 +25,30 @@
     "letter": "A",
     "term": "Autocratic Leadership",
     "def": "A leadership style in which the leader takes decisions alone and directs members closely, allowing them little or no participation; it suits emergencies but tends to lower morale and initiative.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "autocratic"
+    ]
   },
   {
     "id": "behaviourist-theory-personality",
     "letter": "B",
     "term": "Behaviourist Theory (Personality)",
     "def": "A theory holding that personality is a set of learned behaviour patterns acquired through conditioning and reinforcement from the environment, rather than the product of internal drives or traits.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "behaviourist"
+    ]
   },
   {
     "id": "big-five-model-ocean",
     "letter": "B",
     "term": "Big Five Model (OCEAN)",
     "def": "A trait model of personality that describes individual differences along five broad dimensions: openness to experience, conscientiousness, extraversion, agreeableness and neuroticism (low emotional stability).",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "Big Five"
+    ]
   },
   {
     "id": "bureaucratic-management",
@@ -61,13 +70,6 @@
     "term": "Cognitive Learning",
     "def": "A theory of learning, associated with Tolman and Piaget, that explains learning as the result of mental processes such as perception, reasoning, insight and problem-solving rather than of conditioning alone.",
     "chapter": 3
-  },
-  {
-    "id": "contingency-theory-unit-2",
-    "letter": "C",
-    "term": "Contingency Theory",
-    "def": "A management theory holding that there is no single best way to organise or manage, because the appropriate structure and style depend on situational factors such as environment, technology, size and task.",
-    "chapter": 1
   },
   {
     "id": "contrast-effect",
@@ -158,7 +160,10 @@
     "letter": "H",
     "term": "Humanistic Theory (Personality)",
     "def": "A theory of personality, associated with Rogers and Maslow, that emphasises free will, the person's inherent capacity for growth and the drive towards self-actualisation, rather than unconscious forces or conditioning.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "humanistic"
+    ]
   },
   {
     "id": "hygiene-factors",
@@ -319,14 +324,10 @@
     "letter": "P",
     "term": "Psychoanalytic Theory",
     "def": "A theory of personality, developed by Freud, holding that behaviour is driven largely by unconscious forces arising from the interaction of the id, ego and superego and shaped by early childhood experiences.",
-    "chapter": 2
-  },
-  {
-    "id": "scientific-management-unit-2",
-    "letter": "S",
-    "term": "Scientific Management",
-    "def": "An approach to management, developed by F. W. Taylor, that uses systematic observation and measurement of work to find and standardise the most efficient method of performing each task.",
-    "chapter": 1
+    "chapter": 2,
+    "aliases": [
+      "psychoanalytic"
+    ]
   },
   {
     "id": "selective-perception",
@@ -340,7 +341,10 @@
     "letter": "S",
     "term": "Social Learning Theory",
     "def": "A theory of learning, developed by Bandura, holding that people learn by observing others' behaviour and its consequences, through the processes of attention, retention, reproduction and motivation.",
-    "chapter": 3
+    "chapter": 3,
+    "aliases": [
+      "social learning"
+    ]
   },
   {
     "id": "stereotyping",

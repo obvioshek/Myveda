@@ -228,7 +228,10 @@
     "letter": "H",
     "term": "Harvest Strategy",
     "def": "A strategy of deliberately reducing investment and costs in a business unit in order to maximise its short-term cash flow, usually in preparation for eventual exit.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "harvest"
+    ]
   },
   {
     "id": "horizontal-integration",
@@ -326,7 +329,10 @@
     "letter": "M",
     "term": "Multi-Domestic Strategy",
     "def": "An international strategy in which a firm adapts its products, marketing and operations to each national market, with decentralised decision-making, to achieve high local responsiveness.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "multi-domestic"
+    ]
   },
   {
     "id": "objectives-strategic",
@@ -466,14 +472,20 @@
     "letter": "T",
     "term": "Transnational Strategy",
     "def": "An international strategy that seeks high global efficiency and high local responsiveness at the same time, sharing knowledge and capabilities across an integrated worldwide network of units.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "transnational"
+    ]
   },
   {
     "id": "turnaround-strategy",
     "letter": "T",
     "term": "Turnaround Strategy",
     "def": "A retrenchment strategy that restructures an underperforming business, through measures such as cost cutting, asset reduction and changes in management, to reverse its decline and restore profitability.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "turnaround"
+    ]
   },
   {
     "id": "unrelated-diversification",
@@ -490,7 +502,7 @@
     "chapter": 5
   },
   {
-    "id": "vision-statement-unit-6",
+    "id": "vision-statement",
     "letter": "V",
     "term": "Vision Statement",
     "def": "A statement of the future state an organisation aspires to reach, giving its members a shared sense of long-term direction that guides decisions and planning.",

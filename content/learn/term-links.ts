@@ -8,7 +8,9 @@
 //   exactly. "CSR (Corporate Social Responsibility)" works the other way round.
 // - A bracket that isn't an abbreviation of the phrase is a qualifier and is
 //   ignored: "Bureaucracy (Weber)" matches "bureaucracy".
-// - A phrase may end in s or es, and a hyphen matches a space.
+// - The last word may be singular or plural, and a hyphen or an en dash
+//   matches a space.
+// - A term's aliases (other names its chapter uses) link in that chapter only.
 // - A term of one ordinary word ("Attitude") links only inside its own chapter,
 //   so common words aren't linked everywhere. So does a term whose bracket names
 //   a sense ("Fixed Rate (Exchange Rate)"), so other senses aren't linked to it.
@@ -31,10 +33,22 @@ const isAbbr = (s: string) => /^[A-Za-z]{2,6}$/.test(s) && (s.match(/[A-Z]/g)?.l
 // An abbreviation stands for the phrase when it starts with the phrase's first initial.
 const abbrOf = (abbr: string, phrase: string) => initials(phrase).startsWith(abbr[0].toUpperCase());
 
-function phrasePattern(p: string) {
-  const body = p.trim().split(/[\s-]+/).map(w => esc(w).replace(/&/g, "(?:&amp;|&)")).join("[\\s-]+");
-  return `(?<![\\w-])${body}(?:s|es)?(?![\\w-])`;
+// The last word may be singular or plural either way round: "Conceptual
+// Skills" finds "conceptual skill", "Ancillary Industries" finds "ancillary
+// industry", and "Attitude" finds "attitudes".
+function lastWord(w: string) {
+  if (/[^aeiou]ies$/i.test(w)) return `${esc(w.slice(0, -3))}(?:y|ies)`;
+  if (/[^su]s$/i.test(w) && w.length > 3) return `${esc(w.slice(0, -1))}(?:s|es)?`;
+  return `${esc(w)}(?:s|es)?`;
 }
+function phrasePattern(p: string) {
+  const words = p.trim().split(/[\s\-\u2013]+/);
+  const body = [...words.slice(0, -1).map(w => esc(w).replace(/&/g, "(?:&amp;|&)")), lastWord(words[words.length - 1])].join("[\\s\\-\\u2013]+");
+  return `(?<![\\w-])${body}(?![\\w-])`;
+}
+// The word a text must contain for a phrase to be worth trying: its longest
+// word, without a plural ending.
+const probeOf = (p: string) => p.trim().split(/[\s\-\u2013]+/).sort((a, b) => b.length - a.length)[0].replace(/&/g, "").toLowerCase().replace(/(ies|es|s)$/, "");
 const abbrPattern = (a: string) => `(?<![\\w-])${esc(a)}s?(?![\\w-])`;
 
 // Every way a term can be found, longest first so "Price Elasticity of Demand"
@@ -59,9 +73,13 @@ function matchers(terms: Term[]): Matcher[] {
       }
     }
     const single = sense || !/[\s-]/.test(phrase.trim());
-    const probe = phrase.trim().split(/[\s-]+/).sort((a, b) => b.length - a.length)[0].replace(/&/g, "").toLowerCase();
-    if (phrase.length >= 3) out.push({ id: t.id, re: new RegExp(phrasePattern(phrase), "gi"), len: phrase.length, own: single, key: phrase.toLowerCase(), probe, exact: false });
+    if (phrase.length >= 3) out.push({ id: t.id, re: new RegExp(phrasePattern(phrase), "gi"), len: phrase.length, own: single, key: phrase.toLowerCase(), probe: probeOf(phrase), exact: false });
     if (abbr) out.push({ id: t.id, re: new RegExp(abbrPattern(abbr), "g"), len: abbr.length, own: false, key: abbr.toLowerCase(), probe: abbr, exact: true });
+    // Other names the text uses link inside the term's own chapter only.
+    for (const a of t.aliases ?? []) {
+      if (isAbbr(a)) out.push({ id: t.id, re: new RegExp(abbrPattern(a), "g"), len: a.length, own: true, key: a.toLowerCase(), probe: a, exact: true });
+      else out.push({ id: t.id, re: new RegExp(phrasePattern(a), "gi"), len: a.length, own: true, key: a.toLowerCase(), probe: probeOf(a), exact: false });
+    }
   }
   return out.sort((a, b) => b.len - a.len);
 }

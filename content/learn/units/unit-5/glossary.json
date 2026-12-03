@@ -53,7 +53,10 @@
     "letter": "B",
     "term": "Bird-in-the-Hand Theory",
     "def": "A dividend relevance theory, associated with Myron Gordon and John Lintner, holding that risk-averse investors value certain current dividends above uncertain future capital gains, so a higher payout raises share value.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "bird-in-the-hand"
+    ]
   },
   {
     "id": "black-scholes-pricing-model",

@@ -25,7 +25,10 @@
     "letter": "A",
     "term": "AIO Model",
     "def": "A psychographic technique that profiles consumers' lifestyles by measuring their activities, interests and opinions, so that markets can be segmented and targeted by way of life.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "AIO"
+    ]
   },
   {
     "id": "attitude-consumer",
@@ -95,7 +98,10 @@
     "letter": "B",
     "term": "Buyclass Framework",
     "def": "A classification of organisational buying situations, proposed by Robinson, Faris and Wind, into straight rebuy, modified rebuy and new task, according to the novelty and complexity of the purchase.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "buyclass"
+    ]
   },
   {
     "id": "buyer-persona",
@@ -109,7 +115,10 @@
     "letter": "B",
     "term": "Buygrid Model",
     "def": "An analytical framework, proposed by Robinson, Faris and Wind, that crosses the three buyclasses with the eight stages (buyphases) of the industrial buying process.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "buygrid"
+    ]
   },
   {
     "id": "buying-centre",
@@ -172,7 +181,10 @@
     "letter": "C",
     "term": "Conjunctive Rule",
     "def": "A non-compensatory decision rule in which the buyer sets a minimum acceptable level for every attribute and chooses the first brand that meets all of these minimums.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "conjunctive"
+    ]
   },
   {
     "id": "core-product",
@@ -221,7 +233,10 @@
     "letter": "D",
     "term": "Disjunctive Rule",
     "def": "A non-compensatory decision rule in which the buyer sets a high standard on one or a few key attributes and accepts a brand that meets any one of them.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "disjunctive"
+    ]
   },
   {
     "id": "distribution-channel",
@@ -424,7 +439,10 @@
     "letter": "L",
     "term": "Lexicographic Rule",
     "def": "A non-compensatory decision rule in which the buyer ranks attributes by importance and chooses the brand that is best on the most important one, using the next only to break ties.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "lexicographic"
+    ]
   },
   {
     "id": "licensing",
@@ -515,7 +533,10 @@
     "letter": "M",
     "term": "Multibrand Strategy",
     "def": "A branding strategy in which a firm introduces additional brands in the same product category to serve different segments or buying motives.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "multibrand"
+    ]
   },
   {
     "id": "native-advertising",
@@ -914,14 +935,20 @@
     "letter": "W",
     "term": "Waterfall Approach",
     "def": "A market-expansion strategy in which a firm enters foreign markets one at a time, in sequence, allowing controlled expansion and learning from each market before the next.",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "waterfall"
+    ]
   },
   {
     "id": "webster-and-wind-model",
     "letter": "W",
     "term": "Webster and Wind Model",
     "def": "A model of organisational buying, proposed by Webster and Wind, in which environmental, organisational, interpersonal and individual factors shape the decisions of the buying centre.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "Webster and Wind"
+    ]
   },
   {
     "id": "wholesaler",

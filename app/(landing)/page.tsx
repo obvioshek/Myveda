@@ -228,7 +228,7 @@ export default function LandingPage() {
             </div>
           </div>
           <figure className="spaced">
-            <figcaption>A question you miss comes back the next day. Each right answer sends it further away, until it leaves your list.</figcaption>
+            <figcaption>A question you miss goes on your review list and comes back the next day. Each right answer sends it further away, until it leaves the list.</figcaption>
             <ol>
               <li><b>Missed</b><span>Joins your list</span></li>
               {GAPS.map((d, i) => <li key={d}><b>{d === 1 ? "1 day" : `${d} days`}</b><span>{i === 0 ? "Comes back" : "If right last time"}</span></li>)}

@@ -676,7 +676,10 @@
     "letter": "H",
     "term": "Heckscher–Ohlin Model",
     "def": "A factor endowment theory holding that a country exports goods that use its relatively abundant factors of production intensively and imports goods that use its relatively scarce factors intensively.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "Heckscher–Ohlin"
+    ]
   },
   {
     "id": "hofstedes-dimensions",
@@ -802,7 +805,10 @@
     "letter": "I",
     "term": "Internalisation Theory",
     "def": "A theory holding that firms invest abroad when the costs and risks of exploiting their knowledge through external market transactions exceed those of keeping the activity within the firm.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "internalisation"
+    ]
   },
   {
     "id": "international-business",
@@ -1299,7 +1305,10 @@
     "letter": "T",
     "term": "Transaction Cost Approach",
     "def": "A theory of internationalisation holding that firms choose the entry mode that minimises search, contracting and enforcement costs, internalising activities when market transactions are costly or risky.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "transaction cost"
+    ]
   },
   {
     "id": "transaction-processing-system-tps",
