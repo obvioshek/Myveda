@@ -70,7 +70,7 @@ The crawl and test scripts are kept with the project files under
 | 31 | Ontology | Information architecture | fixed |
 | 32 | Gestalt grouping | Visual psychology | fixed |
 | 33 | Figure and ground | Visual psychology | fixed |
-| 34 | Visual perception (contrast, size, legibility) | Visual psychology | todo |
+| 34 | Visual perception (contrast, size, legibility) | Visual psychology | fixed |
 | 35 | Content modelling | Content strategy | todo |
 | 36 | Editorial governance | Content strategy | todo |
 | 37 | Funnels | Conversion | todo |
@@ -1977,5 +1977,40 @@ context; it is listed for the content governance principle (36).
 - axe finds no contrast failures in the dark theme. One run on the revision sheets reported ten, all in a section the page had not drawn yet (`content-visibility`); with every section drawn there are none, as the README warns.
 
 **Left.** Nothing for this principle.
+
+**Status.** Fixed.
+
+## 34. Visual perception: contrast, size, legibility (Visual psychology)
+
+**Definition.** Text is perceived when it stands clear of its ground, is large enough, and is set so the eye can track it. WCAG 2.2 gives the measurable floor: text contrast of at least 4.5:1, or 3:1 for large text (SC 1.4.3); at least 3:1 for the parts of controls and graphics needed to use them, focus indicators included (SC 1.4.11); content that reflows into one column at 320 CSS pixels without sideways scrolling (SC 1.4.10); no loss of content when a reader sets line height to 1.5, paragraph spacing to twice the size, letter spacing to 0.12em and word spacing to 0.16em (SC 1.4.12); and, at the stricter level, blocks of text no wider than 80 characters, not justified, with line spacing of at least 1.5 within paragraphs (SC 1.4.8). These criteria were read through a summarising fetch of the W3C pages; the definition of "large scale" text in the glossary was not read. WCAG sets no minimum type size.
+
+**Tests.**
+1. Contrast of all text and of control edges, in both themes (axe, plus a probe of control borders against their ground).
+2. Size: every piece of text under 14px, with what it is and whether it is running text.
+3. Measure and setting: line length of every paragraph in characters, justified text, and leading below 1.5 in multi-line paragraphs.
+4. A visible focus indicator on each control reached by Tab, at 1280 and 390 pixels.
+5. Reflow at 320 pixels and the text-spacing override of SC 1.4.12, with any clipped or overlapping text.
+
+**Sweep.** All 166 pages (26 static pages, 119 chapters, 21 texts) at 1280 and 390 pixels, reflow at 320, the text-spacing override on every page, 14 Tab stops per page; axe on all 166 pages in the real dark theme with every section drawn.
+
+**Gaps.**
+- Reflow: on the revision sheets at 320 pixels the button "Make a pack: your units, your weak spots" ran 19 pixels past the screen, because buttons never wrap.
+- Leading: the citation lines at the foot of 40 chapters were set 15px on 22px, a ratio of 1.47; the unit cards' summaries on narrow screens were 14px on 20px (1.43).
+- Size: badges and keys ("Documented", "My view", "Next") are 11px. They pass every test, but nothing said where 11px may be used, so it could drift into running text.
+- Dark theme: the full rerun of axe in the real dark theme (see entry 33 on why earlier dark runs were light) found one fault on 31 tables in five units: an empty header cell in the table's corner, which a screen reader announces as a blank column heading.
+
+**Fixes.**
+- Under 360 pixels a button wraps and grows instead of running off the screen (`landing.css`, last rule, so the size variants keep their side padding).
+- Citation lines are set at 1.5, and unit-card summaries on narrow screens at 21px on 14px (1.5).
+- The README now limits `--fs-2xs` to one- or two-word labels set bold, uppercase and letter-spaced, never running text.
+- The 31 empty corner cells are plain cells (`<td>`), not headers.
+
+**Passed.**
+- No text or control edge fails contrast in either theme on any page.
+- No paragraph runs past 80 characters, none is justified, and nothing is clipped or overlaps under the text-spacing override.
+- Every control shows focus. The probe flagged the plan form's fields and the linked rows of the texts and weekly pages as having no outline; screenshots show the indicator is drawn on the field's box or the whole row, by design.
+- 13px fine print stays: it is the README's convention for notes, always below the text it qualifies, and passes contrast.
+
+**Left.** The reflection prompts in chapters (24 to 30px, bold, at most 28 characters wide) keep a leading of 1.35. They are display lines of one to three lines, not blocks of text, and display type at that size reads better tighter; raising them to 1.5 would loosen them into separate lines.
 
 **Status.** Fixed.

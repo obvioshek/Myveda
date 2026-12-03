@@ -1172,3 +1172,6 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 html:not([data-deva]) .deva-later [lang="sa"] { font-family: "Noto Serif Devanagari", "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", serif; }
 .try .reveal:not(.open) > .reveal-in { content-visibility: hidden; }
 @media print { .try .reveal > .reveal-in { content-visibility: visible !important; } }
+
+/* Reflow (principle 34, WCAG 1.4.10): at 320px a long button label would push the page sideways, so under 360px a button wraps and grows instead. Last in the file so size variants keep their own side padding. */
+@media (max-width: 359px) { .btn { white-space: normal; padding-top: 8px; padding-bottom: 8px; } }

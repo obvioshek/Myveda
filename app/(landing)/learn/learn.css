@@ -97,7 +97,7 @@ h4 { margin: 0; }
   .ci-top { display: contents; }
   .ci-n { grid-column: 1; grid-row: 1 / span 3; font-size: 28px; line-height: 30px; }
   .ci-t { grid-column: 2; grid-row: 1; font-size: var(--fs-body-lg); }
-  .ci-s { grid-column: 2; grid-row: 2; -webkit-line-clamp: 2; line-clamp: 2; font-size: var(--fs-ui); line-height: 20px; }
+  .ci-s { grid-column: 2; grid-row: 2; -webkit-line-clamp: 2; line-clamp: 2; font-size: var(--fs-ui); line-height: 21px; }
   .ci-f { grid-column: 2; grid-row: 3; padding-top: 8px; }
   .ci .pg { grid-column: 2; grid-row: 4; justify-self: start; }
   .ci .pg:empty { display: none; }
@@ -911,7 +911,7 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
 .cite ul { margin: 0; padding: 0 0 8px; list-style: none; }
 .cite li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 10px 0; border-top: 2px solid var(--color-divider); }
 .cite li .label { grid-column: 1 / -1; }
-.cite li p { color: var(--color-text); font-size: var(--fs-body-sm); line-height: 22px; overflow-wrap: anywhere; }
+.cite li p { color: var(--color-text); font-size: var(--fs-body-sm); line-height: 1.5; overflow-wrap: anywhere; }
 .cite-copy { min-height: 36px; }
 .cite > .ci-fine { padding-bottom: 12px; }
 .ch-texts-l { color: var(--soft); font-size: var(--fs-ui); line-height: 22px; }
