@@ -48,7 +48,7 @@ The crawl and test scripts are kept with the project files under
 | 9 | Active recall | Learning | fixed |
 | 10 | Spaced repetition | Learning | fixed |
 | 11 | Progressive disclosure | Attention and layout | fixed |
-| 12 | Processing fluency | Attention and layout | todo |
+| 12 | Processing fluency | Attention and layout | fixed |
 | 13 | Attention | Attention and layout | todo |
 | 14 | Pre-attentive cues | Attention and layout | todo |
 | 15 | Serial position | Attention and layout | todo |
@@ -665,5 +665,70 @@ would take it out of find-in-page, so it stays open. On phones the chapter
 opening (why it matters, the list of concepts, the reading time) puts the
 "Start with the first concept" button just below the first screen; it was
 kept because that list is the chapter's advance organiser (principle 8).
+
+**Status.** fixed.
+
+### 12. Processing fluency
+
+**Definition.** Text that is easy to perceive is read with less effort and
+judged more favourably. Reber, R., Schwarz, N. and Winkielman, P. (2004),
+"Processing Fluency and Aesthetic Pleasure: Is Beauty in the Perceiver's
+Processing Experience?", *Personality and Social Psychology Review* 8(4),
+364–382, describe "a common experience of processing ease or 'fluency'"
+(p. 366) and report that "high fluency is subjectively experienced as
+positive". For running text the measurable conditions come from WCAG 2.2,
+Success Criterion 1.4.8 Visual Presentation (AAA): "Width is no more than
+80 characters or glyphs", "Text is not justified", and "Line spacing
+(leading) is at least space-and-a-half within paragraphs".
+
+**Tests.** (a) Lines of running text hold at most 80 characters, with about
+75 as the target. (b) Line spacing is at least 1.5 for any block of three
+lines or more. (c) Reading text is at least 16 pixels. (d) No justified
+text, no runs of capitals over 40 characters, and no italic passages over
+120 characters.
+
+**Sweep.** Every text block on 178 pages (every chapter with all concepts
+opened, the glossary, the texts, practice, the study tools, the Hindi
+pages, the legal pages), measured in a browser at 1280 and at 390 pixels
+wide: about 21,770 blocks at each width. Line length was measured from the
+rendered width of each line and the font's average character width, not
+from the CSS value.
+
+**Gaps.**
+- (a) failed widely on laptops. The reading width was set in `ch` units,
+  but one `ch` in this typeface is about 0.57 em, while the average
+  character is about 0.43 em. A width of "68ch" therefore held about 90
+  characters. 5,871 blocks ran past 80 characters; the median line was 81
+  characters.
+- (a) also failed in rows that let the text column stretch: the chapter
+  summary, the timeline of texts, the practice questions, the weekly
+  archive and the tips.
+- (b) failed once: the home page's reflection question was set at 1.25.
+- (c) and (d) passed for reading text. Text under 16 pixels is limited to
+  the revision pack, fine print, figure captions and table cells.
+
+**Fixes.**
+- Every reading width of 56 `ch` or more was converted to `em` (41 rules),
+  with running text capped at 32 em, about 72 characters.
+- The stretching columns in the chapter summary, the timeline, the practice
+  questions, the weekly archive, the tips and the answer panels are capped
+  at the same 32 em.
+- Long answers, glossary rows and lesson notes were moved to the body size
+  with a line height of 26 pixels.
+- The reflection question's leading is now 1.35, as display text.
+
+After the fixes the median line is 66 characters (90th percentile 74) on a
+laptop and 43 on a phone; no line of running text on a phone passes 80.
+
+**Left.**
+- The remaining blocks the scan flags on a laptop are rows whose text sits
+  in a capped child next to a heading or button (the scan measures the
+  whole row), or Hindi text, where the count is of code points rather than
+  glyphs.
+- Table cells in the reading guide (about 93 characters) and a few lesson
+  tables run past 80; tables are scanned in columns, not read as lines, so
+  they were left.
+- The revision pack keeps 14 to 15 pixel text because it is laid out for
+  print; fine print and captions stay at 14 pixels.
 
 **Status.** fixed.
