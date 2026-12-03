@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const title = `${t.name}: what it is, and the passages we quote · Veda Verse`.length <= 65
     ? `${t.name}: what it is, and the passages we quote · Veda Verse`
     : `${t.name} · Veda Verse`;
-  const full = `${t.kind}. ${t.form}. ${n} ${n === 1 ? "passage" : "passages"} from it in the chapters, each linked to its concept.`;
-  const description = full.length <= 160 ? full : `${t.kind}. ${n} ${n === 1 ? "passage" : "passages"} from it in the chapters, each linked to its concept.`;
+  const full = `${t.kind}. ${t.form}. ${n === 1 ? "One passage from it in the chapters, linked to its concept." : `${n} passages from it in the chapters, each linked to its concept.`}`;
+  const description = full.length <= 160 ? full : `${t.kind}. ${n === 1 ? "One passage from it in the chapters, linked to its concept." : `${n} passages from it in the chapters, each linked to its concept.`}`;
   const url = textPath(t.id);
   return {
     title, description,
@@ -70,7 +70,7 @@ export default async function TextPage({ params }: { params: Promise<{ id: strin
         <nav className="ch-crumbs" aria-label="Breadcrumb"><Link href={LEARN_PATH} prefetch={false}>Chapters</Link><span aria-hidden="true">/</span><Link href={TEXTS_PATH} prefetch={false}>The classical texts</Link></nav>
         <span className="eyebrow"><i className="sq" aria-hidden="true" />{t.language} · {t.when}</span>
         <h1><span>{t.name}</span>{t.original && <span className="red tx-h-og" lang={t.original.lang}>{t.original.text}</span>}</h1>
-        <p className="lede">{t.kind}. {passages.length} {passages.length === 1 ? "passage" : "passages"} in the chapters come from it.</p>
+        <p className="lede">{t.kind}. {passages.length === 1 ? "The chapters quote it once; here is that passage, with the concept it sits beside." : `The chapters quote it ${passages.length} times; here are those passages together, each with the concept it sits beside.`}</p>
       </header>
 
       <div className="wrap tx-body">

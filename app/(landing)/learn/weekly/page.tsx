@@ -32,6 +32,7 @@ export default function WeeklyPage() {
       <header className="wrap ci-hero">
         <span className="eyebrow"><i className="sq" aria-hidden="true" />One idea a week · {weekDates(week).label}</span>
         <h1><span>{it.modern}</span>{it.classic && <span className="red">{it.classic}</span>}</h1>
+        <p className="lede">This week’s management idea beside a classical passage that met the same problem, with what the passage adds and where the two differ.</p>
       </header>
       <div className="wrap wk-week">
         <div className="wk-pair">

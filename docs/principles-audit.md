@@ -58,7 +58,7 @@ The crawl and test scripts are kept with the project files under
 | 19 | Coherence | Attention and layout | fixed |
 | 20 | Worked examples | Attention and layout | fixed |
 | 21 | Six-part structure (hook, context, core, visual, summary, next step) | Structure | fixed |
-| 22 | Why it matters, as a reason to read | Structure | todo |
+| 22 | Why it matters, as a reason to read | Structure | fixed |
 | 23 | Nudges | Behavioural design | todo |
 | 24 | Choice architecture | Behavioural design | todo |
 | 25 | Behavioural economics | Behavioural design | todo |
@@ -1307,5 +1307,63 @@ to its first passage.
 sheets, practice) carry no diagram; a picture there would be decoration,
 which principle 19 rules out, so the visual part is applied to teaching
 pages only.
+
+**Status.** fixed.
+
+### 22. Why it matters, as a reason to read
+
+**Definition.** Each page and each chapter opens by telling the reader what
+they gain, in terms of their own work or life, so that they choose to read
+on. The owner's brief: "you should be able to persuade readers to read".
+
+**Source.** Hulleman, C. S. and Harackiewicz, J. M. (2009), "Promoting
+interest and performance in high school science classes", *Science*
+326(5958), 1410–1412, doi:10.1126/science.1177067. Only the abstract was
+read, through the OpenEvo literature page; Science's own page was not read.
+The abstract reports a randomized field experiment in which a relevance
+intervention, asking students to connect the course to their own lives,
+raised interest and grades for students with low expectations of success.
+Nothing beyond the abstract is claimed.
+
+**Tests.**
+1. Every chapter's "Why it matters" line names a concrete gain or a concrete
+   situation, not a generic phrase ("is important", "plays a key role").
+2. It does not repeat the chapter's scope line.
+3. It fits the 160 characters that search results and link previews show
+   (the build already fails over 160).
+4. Every concept opens with a scene or question (`p.why`), not a transition
+   or a definition.
+5. Every page's lede says what the reader gets from the page.
+
+**Sweep.** 119 chapter lines, 492 concept openers and the ledes of 49 pages.
+
+**Gaps.**
+- Eight chapter lines stated the topic but gave no reason to care:
+  correlation and regression, international trade theories, MSMEs, the
+  entrepreneur, theories of entrepreneurship, the WTO, the IMF, World Bank
+  and UNCTAD, and the balance of payments.
+- One concept opener (cash flow statement, direct and indirect method) was a
+  transition ("The investing and financing sections are simple lists…").
+- Openers flagged as definition-like (33) were all scenes on reading; no
+  change.
+- The weekly page had no lede under its title.
+- Text pages said only how many passages came from the text, with a number
+  error for one ("1 passage … come from it"), and the same in their meta
+  description.
+
+**Fixes.**
+- The eight chapter lines rewritten, each opening with a situation the
+  chapter itself uses (₹25 lakh of advertising, Portugal's wine and cloth,
+  India's 1991 borrowing, a trade deficit beside rising reserves) and then
+  saying what the reader will be able to do.
+- The cash flow opener now asks the question the block answers: Narmada
+  Plastics made ₹2,00,000 profit, so how much cash did operations bring in?
+- The weekly page gains a lede saying what each week sets side by side.
+- Text page ledes now say what the page gives: the passages together, each
+  with the concept it sits beside; one-passage texts are worded in the
+  singular, here and in the meta description.
+
+**Left.** Utility pages (the email and early-list confirmations) state what
+they do rather than why; that is their purpose.
 
 **Status.** fixed.
