@@ -14,7 +14,7 @@ const lessons: Lesson[] = [
     },
     lead: "Intrapreneur: an employee who innovates within the firm, using its resources and approvals. Popularised by Gifford and Elizabeth Pinchot. Benefits to employees (autonomy, growth) and the firm (innovation, revenue, engagement).",
     check: [
-      ask("The term intrapreneurship was popularised by…", "Gifford Pinchot III and Elizabeth Pinchot", ["Joseph Schumpeter", "Peter Drucker alone", "David McClelland"], "The Pinchots coined and spread the idea."),
+      ask("The term intrapreneurship was popularised by…", "Gifford Pinchot III and Elizabeth Pinchot", ["Joseph Schumpeter, writing on innovation", "Peter Drucker alone, in his management books", "David McClelland, writing on achievement"], "The Pinchots coined and spread the idea."),
       ask("Which describes an intrapreneur?", "Innovates within an existing company using its resources", ["Starts an independent firm with own capital", "Resists all change", "Works only as an investor"], "The defining feature is innovating inside the organisation."),
       ask("Google’s policy of letting engineers spend part of their time on own projects is known as…", "20% time", ["Kaizen", "Zero Defect Zero Effect", "Six Sigma"], "It is a classic example of encouraging intrapreneurship."),
     ],
@@ -45,7 +45,7 @@ const lessons: Lesson[] = [
     check: [
       ask("The intrapreneur who ensures projects are completed and delivered is the…", "Implementer", ["Creator", "Doer", "Drone"], "Implementers are execution experts."),
       ask("Securing funding, team members and management buy-in is the step called…", "Resource mobilisation", ["Problem identification", "Evaluation and scaling", "Idea generation"], "It comes after project development."),
-      ask("A creator’s typical weakness is…", "Struggling with routine and detailed tasks", ["Resisting all new ideas", "Lack of imagination", "Refusing to communicate"], "Creators prefer generating ideas to managing detail."),
+      ask("A creator’s typical weakness is…", "Struggling with routine and detailed tasks", ["Resisting all new ideas from others", "Lack of imagination in new ventures", "Refusing to communicate with the team"], "Creators prefer generating ideas to managing detail."),
     ],
     lens: [],
     reflect: "Are you more of a creator, doer or implementer? Who would complete your team?",
@@ -71,7 +71,7 @@ const lessons: Lesson[] = [
     },
     lead: "Two variables: ownership (focused vs diffused) and resources (dedicated vs ad hoc). Models: opportunist (diffused, ad hoc), enabler (diffused, dedicated), advocate (focused, ad hoc), producer (focused, dedicated).",
     check: [
-      ask("The two variables in Wolcott and Lippitz’s framework are…", "Organisational ownership and resource authority", ["Size and age of the firm", "Market share and profit", "Technology and culture"], "Who owns innovation, and how it is funded."),
+      ask("The two variables in Wolcott and Lippitz’s framework are…", "Organisational ownership and resource authority", ["Organisational size and the age of the firm", "Market share and profit margin of the unit", "Technology choice and organisational culture"], "Who owns innovation, and how it is funded."),
       ask("A model with no designated owner or budget, relying on individual champions, is the…", "Opportunist", ["Producer", "Enabler", "Advocate"], "Diffused ownership with ad hoc resources."),
       ask("A dedicated central group with its own budget that builds new businesses is the…", "Producer", ["Opportunist", "Enabler", "Advocate"], "Focused ownership with dedicated resources."),
     ],

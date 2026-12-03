@@ -15,7 +15,7 @@ const lessons: Lesson[] = [
     lead: "TPS records routine transactions. MIS (hardware, software, data, people, procedures, models) turns them into regular reports for planning and control. Data ≠ information.",
     check: [
       ask("Point-of-sale billing and payroll processing are examples of a…", "Transaction processing system", ["Decision support system", "Executive information system", "Expert system"], "They record routine, high-volume transactions."),
-      ask("Which is NOT a component of an MIS?", "Competitors’ shareholders", ["Hardware", "People", "Procedures"], "An MIS is built from hardware, software, data, people and procedures."),
+      ask("Which is NOT a component of an MIS?", "Competitors’ shareholders", ["Hardware and software", "People who use it", "Procedures and data"], "An MIS is built from hardware, software, data, people and procedures."),
       ask("An MIS report that highlights only branches 20% below target applies…", "Management by exception", ["Line balancing", "Benchmarking", "Data warehousing"], "It draws attention to departures from plan."),
     ],
     lens: [

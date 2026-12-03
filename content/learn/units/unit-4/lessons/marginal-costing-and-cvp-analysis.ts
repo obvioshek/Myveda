@@ -103,7 +103,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Profit is ₹40,000 and the P/V ratio is 40%. The margin of safety is…", "₹1,00,000", ["₹16,000", "₹40,000", "₹1,60,000"], "₹40,000 ÷ 0.40 = ₹1,00,000. Contribution on the margin of safety is all profit."),
       ask("At the break-even point, contribution equals…", "Fixed cost", ["Profit", "Sales", "Variable cost"], "At break-even there is no profit, so contribution only covers fixed cost."),
-      ask("A wide angle of incidence on a break-even chart means…", "Profit grows fast once break-even is passed", ["Profit grows slowly", "There is no break-even", "Fixed costs are zero"], "A wide angle means the sales line is much steeper than the cost line, so profit builds quickly."),
+      ask("A wide angle of incidence on a break-even chart means…", "Profit grows fast once break-even is passed", ["Profit grows slowly once break-even is passed", "There is no break-even point on the chart", "Fixed costs are zero at every output"], "A wide angle means the sales line is much steeper than the cost line, so profit builds quickly."),
     ],
     lens: [],
     reflect: "If a firm shifts its sales to a product with a higher P/V ratio, what happens to break-even sales?",
@@ -132,7 +132,7 @@ const lessons: Lesson[] = [
     check: [
       ask("An export order of 1,000 units at ₹40 uses spare capacity. Variable cost is ₹30. The extra profit is…", "₹10,000", ["₹40,000", "₹30,000", "Nil"], "(₹40 − ₹30) × 1,000 = ₹10,000, with no extra fixed cost."),
       ask("Full cost of a part is ₹42 (variable ₹30, fixed ₹12, which continues). A supplier offers it at ₹38. The firm should…", "Make it, since buying adds ₹8 a unit", ["Buy it, since ₹38 is less than ₹42", "Buy it, since it saves ₹4", "Be indifferent"], "Making adds ₹30 of extra cost. Buying adds ₹38. The fixed ₹12 stays whichever way it decides."),
-      ask("A special order should be refused, even with spare capacity, if…", "It would lead regular customers to demand the same low price", ["The price is above the variable cost", "It brings in contribution", "The firm has idle machines"], "Contribution alone is not the test. Spill-over to the regular market can cost more than the order earns."),
+      ask("A special order should be refused, even with spare capacity, if…", "Regular customers would then demand the same low price", ["The price is above the variable cost per unit", "It brings in a positive contribution", "The firm has idle machines and spare labour"], "Contribution alone is not the test. Spill-over to the regular market can cost more than the order earns."),
     ],
     lens: [],
     reflect: "A hotel has empty rooms in the monsoon. What would make a half-price offer a good idea, and what would make it a mistake?",

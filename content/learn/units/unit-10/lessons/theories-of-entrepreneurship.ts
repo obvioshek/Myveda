@@ -16,7 +16,7 @@ const lessons: Lesson[] = [
     check: [
       ask("The innovation theory of entrepreneurship was given by…", "Joseph Schumpeter", ["David McClelland", "Everett Hagen", "Max Weber"], "Schumpeter saw entrepreneurs as innovators."),
       ask("Opening a new export market is which of Schumpeter’s new combinations?", "A new market", ["A new product", "A new method of production", "A new source of supply"], "Reaching new customers is a new market."),
-      ask("Frank Knight linked entrepreneurial profit to…", "Bearing non-insurable uncertainty", ["Owning land", "Paying wages", "Government subsidies"], "Insurable risks are costs; uncertainty earns profit."),
+      ask("Frank Knight linked entrepreneurial profit to…", "Bearing non-insurable uncertainty", ["Owning land and natural resources", "Paying wages to workers", "Receiving government subsidies"], "Insurable risks are costs; uncertainty earns profit."),
     ],
     lens: [],
     reflect: "Think of an Indian start-up. Which of Schumpeter’s new combinations did it carry out?",
@@ -43,7 +43,7 @@ const lessons: Lesson[] = [
     lead: "McClelland: need for achievement. Hagen: withdrawal of status respect → frustration → innovation. Weber: Protestant ethic. Cochran: cultural values.",
     check: [
       ask("The need for achievement (n-Ach) theory was given by…", "David McClelland", ["Everett Hagen", "Max Weber", "Joseph Schumpeter"], "McClelland linked achievement motivation to entrepreneurship."),
-      ask("Weber linked entrepreneurship to…", "Religious beliefs such as the Protestant ethic", ["Need for achievement", "Withdrawal of status", "Government subsidies"], "His work connected religious values with capitalism."),
+      ask("Weber linked entrepreneurship to…", "Religious beliefs such as the Protestant ethic", ["The need for achievement, as McClelland said", "Withdrawal of status respect, as Hagen said", "Government subsidies to new industries"], "His work connected religious values with capitalism."),
       ask("Which is one of Hagen’s forms of status withdrawal?", "Denigration of a group’s valued symbols", ["A rise in the group’s income", "Government recognition of the group", "Higher literacy"], "Status withdrawal involves loss of respect, not gains."),
     ],
     lens: [],

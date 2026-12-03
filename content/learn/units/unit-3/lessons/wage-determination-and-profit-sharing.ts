@@ -46,7 +46,7 @@ const lessons: Lesson[] = [
     },
     lead: "Subsistence, wage fund, surplus value, residual claimant, marginal productivity, bargaining and behavioural theories each explain part of wages, and none explains all of it.",
     check: [
-      ask("Who is usually credited with the wage fund theory?", "J. S. Mill, building on Adam Smith and earlier writers", ["David Ricardo", "Karl Marx", "Francis A. Walker"], "Mill set out the wage fund doctrine in 1848. Ricardo is the name tied to the subsistence idea, so he is the tempting wrong answer."),
+      ask("Who is usually credited with the wage fund theory?", "J. S. Mill, building on Adam Smith", ["David Ricardo, in his subsistence theory", "Karl Marx, in his theory of surplus value", "Francis A. Walker, in his residual claimant theory"], "Mill set out the wage fund doctrine in 1848. Ricardo is the name tied to the subsistence idea, so he is the tempting wrong answer."),
       ask("The going wage is ₹600 a day. A fifth tailor would add ₹500 of output a day. What does marginal productivity theory advise?", "Do not hire: the fifth tailor adds less than the wage", ["Hire: any extra output raises total sales", "Hire, because the first tailor added more than ₹600", "Raise the wage to ₹500 and then hire"], "The firm hires while the last worker adds at least the wage, and ₹500 is below ₹600. The first tailor's higher output does not matter; only the last worker counts."),
       ask("A fixed fund of ₹60 lakh a month pays 300 workers. 100 more workers join and the fund stays the same. What average wage does the wage fund theory give?", "₹15,000", ["₹20,000", "₹60,000", "₹16,000"], "The fund divided by 400 workers is 60 lakh ÷ 400 = ₹15,000. ₹20,000 was the average before the new workers joined."),
     ],

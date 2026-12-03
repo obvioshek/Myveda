@@ -44,7 +44,7 @@ const lessons: Lesson[] = [
     check: [
       ask("At the midpoint of a straight-line demand curve, elasticity is…", "1", ["0", "Infinite", "The same as at every other point"], "Point elasticity = lower segment ÷ upper segment, equal at the midpoint. It is not the same everywhere: the slope is constant, elasticity is not."),
       ask("A kirana store cuts the price of biscuits from ₹20 to ₹18, and daily sales rise from 100 to 130 packets. By the total outlay method, demand is…", "Elastic: spending rose from ₹2,000 to ₹2,340", ["Inelastic: the price fell", "Unitary: both changed", "Inelastic: quantity rose only 30"], "When price falls and total spending rises, quantity rose proportionately more than price fell."),
-      ask("Price rises from ₹10 to ₹12 and quantity falls from 200 to 150. What is the arc elasticity?", "About −1.57", ["−1.25", "−2", "−0.5"], "Arc: (−50 ÷ 175) ÷ (2 ÷ 11) = −1.57. −1.25 and −2 are the proportionate method measured from each end; the arc method exists to avoid that disagreement."),
+      ask("Price rises from ₹10 to ₹12 and quantity falls from 200 to 150. What is the arc elasticity?", "−1.57", ["−1.25", "−2", "−0.5"], "Arc: (−50 ÷ 175) ÷ (2 ÷ 11) = −1.57. −1.25 and −2 are the proportionate method measured from each end; the arc method exists to avoid that disagreement."),
     ],
     lens: [],
     reflect: "Think of something whose price went up recently. Did you spend more or less on it in total, and what does that say about your elasticity?",
@@ -101,7 +101,7 @@ const lessons: Lesson[] = [
     check: [
       ask("More close substitutes mean demand is…", "More elastic", ["Less elastic", "Unaffected", "Perfectly inelastic"], "Buyers can switch easily, so they react more to a price change."),
       ask("Which is more elastic: demand for one brand of tea, or for tea as a whole?", "One brand of tea", ["Tea as a whole", "Both the same", "Neither: tea is a necessity"], "A single brand has many close substitutes in other brands. Tea as a whole has few, so its demand is much less elastic."),
-      ask("Petrol prices rise sharply. Why does demand fall more after three years than after three weeks?", "Over time people find alternatives, such as CNG, electric vehicles or the metro", ["Petrol becomes a luxury", "Incomes always fall", "The demand curve becomes vertical"], "Time lets buyers adjust. In the short run most people still have to commute the same way."),
+      ask("Petrol prices rise sharply. Why does demand fall more after three years than after three weeks?", "Over time people find substitutes, such as CNG or the metro", ["Petrol becomes a luxury good after three years", "Incomes always fall when petrol prices rise", "The demand curve becomes vertical in the long run"], "Time lets buyers adjust. In the short run most people still have to commute the same way."),
     ],
     lens: [
       { pairing: 0, adds: "Food named as the base of life: do not disparage it, and make it abundant.", differs: "The classical texts have no measure of responsiveness, so the link is thematic: food as a necessity whose demand barely moves with price." },

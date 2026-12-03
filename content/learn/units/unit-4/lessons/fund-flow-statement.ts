@@ -16,7 +16,7 @@ const lessons: Lesson[] = [
     check: [
       ask("In a fund flow statement, the word ‘funds’ means…", "Working capital", ["Cash in hand", "Share capital", "Total assets"], "Cash is only one part of working capital. Funds here is current assets less current liabilities."),
       ask("Which transaction is a flow of funds?", "Equity shares issued for cash", ["Goods bought on credit", "Creditors paid in cash", "A machine bought by issuing shares"], "Cash is current and share capital is non-current. In the other three, both accounts are current (first two) or both non-current (the machine)."),
-      ask("A firm buys a plot by issuing shares of the same value to the seller. In a fund flow statement this is…", "Not shown, because both accounts are non-current", ["A source of funds", "An application of funds", "A fall in working capital"], "Land and share capital are both non-current, so working capital is untouched."),
+      ask("A firm buys a plot by issuing shares of the same value to the seller. In a fund flow statement this is…", "Not shown, because both accounts are non-current", ["A source of funds, from the share issue", "An application of funds, for the plot", "A fall in working capital for the year"], "Land and share capital are both non-current, so working capital is untouched."),
     ],
     lens: [],
     reflect: "Pick a transaction from your own household, such as paying a loan instalment from your salary. Which accounts does it touch, and would it count as a flow of funds?",

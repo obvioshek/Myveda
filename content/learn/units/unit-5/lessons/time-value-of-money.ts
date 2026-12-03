@@ -14,7 +14,7 @@ const lessons: Lesson[] = [
     },
     lead: "People prefer money now because it can be invested, inflation erodes future money, the future is uncertain, and they want to consume now.",
     check: [
-      ask("Which is NOT a reason for time preference for money?", "Future money is taxed at a higher rate", ["Investment opportunity", "Inflation", "Uncertainty of the future"], "Tax is not one of the four reasons. The four are investment opportunity, inflation, uncertainty and present consumption."),
+      ask("Which is NOT a reason for time preference for money?", "Future money is taxed at a higher rate", ["Investment opportunities for money now", "Inflation eroding purchasing power", "Uncertainty about the future"], "Tax is not one of the four reasons. The four are investment opportunity, inflation, uncertainty and present consumption."),
       ask("A firm worries that a customer may fail before paying next year. Which reason for time preference is this?", "Uncertainty of the future", ["Inflation", "Present consumption", "Investment opportunity"], "The risk that a promised payment never arrives is uncertainty, not a loss of buying power."),
       ask("Prices are rising 6% a year. ₹1,06,000 received in a year buys roughly what amount buys today?", "₹1,00,000", ["₹1,06,000", "₹94,000", "₹1,12,360"], "₹1,06,000 ÷ 1.06 = ₹1,00,000. Inflation cuts what future money can buy."),
     ],

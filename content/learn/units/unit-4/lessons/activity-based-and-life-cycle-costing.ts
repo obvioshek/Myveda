@@ -16,7 +16,7 @@ const lessons: Lesson[] = [
     check: [
       ask("A set-up pool costs ₹2,40,000 and there are 40 set-ups. The cost driver rate is…", "₹6,000 a set-up", ["₹2,40,000", "₹40", "₹9,60,00,000"], "₹2,40,000 ÷ 40 = ₹6,000. The pool is the money; the driver units are the 40 set-ups."),
       ask("Counting the number of inspections performed uses which kind of driver?", "A transaction driver", ["A duration driver", "An intensity driver", "A volume driver"], "A transaction driver counts how many times an activity is done. A duration driver counts the time it takes."),
-      ask("ABC is most useful when…", "There are many products and overhead is a large share of cost", ["There is one product and little overhead", "All costs are direct", "Costs are all fixed"], "With one product and little overhead, the way overhead is shared barely matters."),
+      ask("ABC is most useful when…", "There are many products and heavy overheads", ["There is one product and little overhead", "All costs are direct to the products", "Costs are all fixed in the short run"], "With one product and little overhead, the way overhead is shared barely matters."),
     ],
     lens: [],
     reflect: "Think of a restaurant with a few dishes that need much more preparation than others. What would an activity-based view say about the price of those dishes?",
@@ -73,7 +73,7 @@ const lessons: Lesson[] = [
     lead: "Life-cycle costing adds every cost from first idea to disposal, usually discounted. Product life-cycle costing covers a product in the market; project (whole-life) costing covers a physical asset.",
     check: [
       ask("Machine X: price ₹10,00,000, running ₹1,50,000 a year for 5 years, sale ₹1,00,000. Undiscounted life-cycle cost is…", "₹16,50,000", ["₹10,00,000", "₹17,50,000", "₹7,50,000"], "₹10,00,000 + ₹7,50,000 − ₹1,00,000 = ₹16,50,000. The sale at the end reduces the cost."),
-      ask("Project life-cycle costing is about…", "Acquiring, using, maintaining and disposing of a physical asset", ["Only the purchase price", "The sales of a product in the market", "Only research and design"], "It covers all the costs of an asset from purchase to disposal."),
+      ask("Project life-cycle costing is about…", "An asset’s whole cost, from purchase to disposal", ["Only the purchase price of the asset", "The sales of a product over its market life", "Only the research and design costs"], "It covers all the costs of an asset from purchase to disposal."),
       ask("Most of a product’s lifetime cost is committed at which stage?", "Design", ["Disposal", "Selling", "Distribution"], "Design and specification fix most of the later costs, even though they are spent later."),
     ],
     lens: [],

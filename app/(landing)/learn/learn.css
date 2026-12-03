@@ -386,6 +386,12 @@ h4 { margin: 0; }
 .ck .reveal { margin-top: -10px; }
 .ck-a { max-width: 62ch; padding-top: 10px; color: var(--body); font-size: var(--fs-body-sm); line-height: 24px; }
 .ck-a b { color: var(--color-text); }
+.ck-mode { grid-column: 1 / -1; }
+.ck-cover { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 12px 14px; border: 2px dashed var(--color-divider); }
+.ck-cover p { color: var(--body); font-size: var(--fs-body-sm); line-height: 22px; }
+.ck-show { min-height: 42px; }
+.ck-opts.is-covered { display: none; }
+@media print { .ck-opts.is-covered { display: grid !important; } }
 @container (min-width: 700px) { .ck-opts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* On a wide card, the questions sit side by side and the reflection beside its
    answer box, so the extra width shortens the page instead of stretching lines. */
@@ -465,7 +471,7 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
   @page { margin: 14mm; }
   body { background: #fff; font-size: 11pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .top, .skip, .foot, .rb, .rb-scrim, .ch-actions, .ch-next, .ls-open, .ls-before .choices, .ls-before .reveal,
-  .ck .reveal, .note, .ls-sum .btn-row, .no-print, .toast, .srch, .band-continue, .gl-rail, .gl-search, .ch-texts { display: none !important; }
+  .ck .reveal, .ck-mode, .ck-cover, .note, .ls-sum .btn-row, .no-print, .toast, .srch, .band-continue, .gl-rail, .gl-search, .ch-texts { display: none !important; }
   /* Questions print with their options and without answers, for self-testing. */
   .ck-opt { min-height: 0; padding: 4px 8px; border-width: 1px; background: none !important; color: inherit !important; }
   .reveal { grid-template-rows: 1fr !important; }

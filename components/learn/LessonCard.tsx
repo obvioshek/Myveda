@@ -25,8 +25,17 @@ const Tick = () => (
 
 // The first answer to a question counts for the review list: a wrong one puts
 // it there for tomorrow. Trying again after seeing the answer changes nothing.
+// "Answer from memory first": when on, each question hides its choices until
+// the reader asks for them, so the answer is recalled before it is recognised.
+// Recall from memory strengthens retention more than picking from a list
+// (Roediger and Karpicke, 2006). The setting stays on this device.
+const RECALL_KEY = "learn-recall-first";
+
 function Question({ check, n, rid, mixups, onAnswer }: { check: Check; n: number; rid: string; mixups: string[]; onAnswer: (right: boolean) => void }) {
   const [picked, setPicked] = useState<number | null>(null);
+  const recallFirst = useDevice(RECALL_KEY) === "1";
+  const [shown, setShown] = useState(false);
+  const covered = recallFirst && !shown && picked === null;
   const [line, setLine] = useState<string | null>(null);
   const first = useRef(true);
   const id = useId();
@@ -42,7 +51,13 @@ function Question({ check, n, rid, mixups, onAnswer }: { check: Check; n: number
   return (
     <div className="ck">
       <p className="ck-q" id={id}>{n}. {check.q}</p>
-      <div className="ck-opts" role="group" aria-labelledby={id}>
+      {covered && (
+        <div className="ck-cover">
+          <p>Say your answer to yourself first.</p>
+          <button type="button" className="btn btn-secondary ck-show" onClick={() => setShown(true)}>Show the choices</button>
+        </div>
+      )}
+      <div className={covered ? "ck-opts is-covered" : "ck-opts"} role="group" aria-labelledby={id} hidden={covered}>
         {check.options.map((o, i) => {
           const state = picked === i ? (right ? " right" : " wrong") : "";
           return (
@@ -59,6 +74,16 @@ function Question({ check, n, rid, mixups, onAnswer }: { check: Check; n: number
         </div>
       </div>
     </div>
+  );
+}
+
+function RecallFirst() {
+  const on = useDevice(RECALL_KEY) === "1";
+  return (
+    <label className="pr-check ck-mode">
+      <input type="checkbox" checked={on} onChange={e => writeDevice(RECALL_KEY, e.target.checked ? "1" : "")} />
+      <span>Answer from memory first: hide the choices until I ask for them</span>
+    </label>
   );
 }
 
@@ -206,6 +231,7 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
             <div className="part-row">
               <Part>Check yourself</Part>
               <div className="ls-checks">
+                <RecallFirst />
                 {lesson.check.map((c, i) => <Question key={c.q} check={c} n={i + 1} rid={questionId(slug, lesson.blockId, c.k ?? c.q)} mixups={mixups} onAnswer={ok => answered(i, ok)} />)}
               </div>
             </div>

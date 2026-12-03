@@ -16,7 +16,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Which risk is special to international financial management?", "Foreign exchange risk", ["Business risk", "Liquidity risk", "Inflation in the home country"], "Changes in exchange rates affect only firms with cross-currency dealings or competitors."),
       ask("Raising money by issuing shares abroad through depositary receipts is an example of…", "International financing", ["Working capital management", "Domestic dividend policy", "Inventory control"], "ADRs and GDRs let Indian firms raise equity in foreign markets."),
-      ask("The main objective of IFM is…", "Maximising shareholders’ wealth after currency and country risks", ["Maximising foreign sales", "Avoiding all foreign currency", "Minimising taxes at any cost"], "The goal is the same as domestic finance, adjusted for extra risks."),
+      ask("The main objective of IFM is…", "Maximising shareholder wealth, given foreign risks", ["Maximising foreign sales, whatever the risks", "Avoiding all foreign currency exposure", "Minimising taxes at any cost to the firm"], "The goal is the same as domestic finance, adjusted for extra risks."),
     ],
     lens: [],
     reflect: "Which Indian companies do you think are most exposed to the rupee–dollar rate, and in which direction?",

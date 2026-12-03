@@ -16,7 +16,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Innovation is best described as…", "The practical application of ideas to create value", ["The creation of something entirely new only", "Copying a rival exactly", "Filing a patent"], "Value through application is the core of innovation."),
       ask("The stage where ideas are piloted with prototypes or small tests is…", "Testing and discovery", ["Idea generation", "Delivery and integration", "Development"], "Ideas are validated before full-scale investment."),
-      ask("Which is a limitation of innovation?", "Large investment without guaranteed returns", ["New revenue streams", "Larger market share", "Brand leadership"], "The others are advantages."),
+      ask("Which is a limitation of innovation?", "Large investment without guaranteed returns", ["New revenue streams from new products", "Larger market share over rivals", "Brand leadership in the market"], "The others are advantages."),
     ],
     lens: [
       { pairing: 0, adds: "What is hardly visible at first may grow into something vast.", differs: "Uddālaka teaches about the unseen essence of things. Innovation turns an invention or idea into a product, process or business that people adopt, so the link is a reading." },
@@ -72,8 +72,8 @@ const lessons: Lesson[] = [
     },
     lead: "Opportunities: observe trends, solve problems, track resources, use feedback, collaborate. Techniques: brainstorming, reverse brainstorming, storyboarding, mind mapping, group sketching, word banks, six thinking hats. Screening: market, product, feasibility, fit, finance, success.",
     check: [
-      ask("Listing ways an idea could fail, to identify risks, is…", "Reverse brainstorming", ["Mind mapping", "Storyboarding", "Word banks"], "It turns the usual question around."),
-      ask("The main purpose of idea screening is to…", "Filter out weak ideas early, saving time and resources", ["Generate as many ideas as possible", "Launch every idea", "Patent all ideas"], "Screening comes after generation."),
+      ask("Listing ways an idea could fail, to identify risks, is…", "Reverse brainstorming", ["Mind mapping ideas", "Storyboarding the idea", "Building word banks"], "It turns the usual question around."),
+      ask("The main purpose of idea screening is to…", "Drop weak ideas early to save time and money", ["Generate as many new ideas as possible", "Launch every idea on the market", "Patent all the ideas the firm has"], "Screening comes after generation."),
       ask("Six thinking hats is a technique developed by…", "Edward de Bono", ["Philip Kotler", "Michael Porter", "Peter Drucker"], "It looks at a problem from six perspectives."),
     ],
     lens: [],

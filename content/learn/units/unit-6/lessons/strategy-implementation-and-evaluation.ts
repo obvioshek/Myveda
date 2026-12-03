@@ -46,7 +46,7 @@ const lessons: Lesson[] = [
     lead: "Execution fails in predictable ways, each with a remedy, and it runs through three forms: structural, behavioural and functional.",
     check: [
       ask("OKRs and SMART goals are remedies for…", "Poor goal-setting", ["Lack of resources", "Lack of follow-through", "Ineffective training"], "One goal-setting method across the organisation gives clarity on priorities. Follow-through is fixed by regular formal reviews, not by a goal method."),
-      ask("A supermarket's store managers gain nothing when online orders rise, so they treat them as a chore. Which challenge is this?", "People not connected to the strategy", ["Weak strategy", "Lack of resources", "Lack of communication"], "The managers know the goal, so it is not communication. Their own interests are not linked to it; the remedy is to put online orders in their targets."),
+      ask("A supermarket's store managers gain nothing when online orders rise, so they treat them as a chore. Which challenge is this?", "People not connected to the strategy", ["A weak strategy for online growth", "Lack of resources for online orders", "Lack of communication from the top"], "The managers know the goal, so it is not communication. Their own interests are not linked to it; the remedy is to put online orders in their targets."),
       ask("Which is a leading indicator for the supermarket's online-orders goal?", "The weekly share of orders placed online", ["Last year's total sales", "Annual profit reported to shareholders", "The number of stores opened last year"], "A leading indicator moves before the result and warns early. Annual sales and profit show the problem only after a year is lost."),
     ],
     lens: [],
@@ -104,9 +104,9 @@ const lessons: Lesson[] = [
     },
     lead: "Use the 7-S questions to find where the organisation no longer fits its strategy, then design, plan, make and keep reviewing the changes.",
     check: [
-      ask("The first step in using the 7-S model is to…", "Identify the areas that are not aligned", ["Make the changes", "Hire outside consultants", "Review continuously"], "The steps are identify, design, plan, change, review. Making changes before finding the misfits risks fixing the wrong element."),
+      ask("The first step in using the 7-S model is to…", "Identify the areas that are not aligned", ["Make the needed changes at once", "Hire outside consultants to lead", "Review the model continuously"], "The steps are identify, design, plan, change, review. Making changes before finding the misfits risks fixing the wrong element."),
       ask("At an appliance maker, designers answer to three bosses and decisions stall. Which element is misaligned?", "Structure", ["Shared values", "Skills", "Style"], "Structure covers how the organisation is divided, the hierarchy and coordination. Style is how leaders behave, not who reports to whom."),
-      ask("Compared with the hard elements, the soft elements are…", "Harder to manage but more likely to give sustained advantage", ["Easier to manage and less important", "Unimportant during a merger", "The same as systems"], "Hard elements are easier to see and change, so plans often stop at them. The soft elements are the foundation and decide whether people use the new structure or system."),
+      ask("Compared with the hard elements, the soft elements are…", "Harder to manage, but a surer source of advantage", ["Easier to manage and less important overall", "Unimportant when two firms merge", "The same thing as the firm’s systems"], "Hard elements are easier to see and change, so plans often stop at them. The soft elements are the foundation and decide whether people use the new structure or system."),
     ],
     lens: [],
     reflect: "Choose one element of the 7-S model in an organisation you know. If its strategy changed tomorrow, what would have to change in that element?",

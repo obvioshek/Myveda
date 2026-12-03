@@ -45,7 +45,7 @@ const lessons: Lesson[] = [
     },
     lead: "Speed up collections, slow payments fairly, cut float, forecast, invest surplus. Baumol: C* = √(2TF ÷ i); at C*, holding cost = transaction cost.",
     check: [
-      ask("Baumol’s model balances the cost of holding cash against…", "The cost of converting securities into cash", ["The cost of bad debts", "The cost of stock-outs", "The cost of equity"], "Holding cash loses interest; each conversion has a fixed transaction cost."),
+      ask("Baumol’s model balances the cost of holding cash against…", "The cost of converting securities into cash", ["The cost of bad debts on credit sales", "The cost of stock-outs in inventory", "The cost of equity raised from owners"], "Holding cash loses interest; each conversion has a fixed transaction cost."),
       ask("T = ₹8,00,000, F = ₹100, i = 10%. The optimal cash balance is…", "₹40,000", ["₹4,000", "₹1,60,000", "₹80,000"], "√(2 × 8,00,000 × 100 ÷ 0.10) = √1,60,00,00,000 = ₹40,000."),
       ask("If the interest rate on securities rises, the optimal cash balance…", "Falls", ["Rises", "Stays the same", "Becomes zero"], "Idle cash costs more, so the firm holds less (i is in the denominator)."),
     ],

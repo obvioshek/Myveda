@@ -47,7 +47,7 @@ const lessons: Lesson[] = [
     check: [
       ask("In which step does the sender turn an idea into words, gestures or visuals?", "Encoding", ["Decoding", "Feedback", "Channel"], "Encoding is the sender's step. Decoding is the tempting answer, but it is the receiver's matching step: making sense of the message."),
       ask("A supervisor shouts \"forty\" across a loud shop floor and the worker hears \"fourteen\". What kind of noise is this?", "Physical noise", ["Semantic noise", "Psychological noise", "Feedback noise"], "The sound of the machines changed the word in the channel, so the noise is physical. Semantic noise would mean the worker heard \"forty\" but took it in a different sense."),
-      ask("Which change would best stop that error happening again?", "Write the setting on the job card and ask the worker to repeat it back", ["Shout louder next time", "Send the instruction by a longer email", "Skip feedback to save time"], "Writing removes the physical noise, and the read-back adds the missing feedback. Shouting louder still leaves no check that the message was understood."),
+      ask("Which change would best stop that error happening again?", "Write it on the job card and have the worker repeat it", ["Shout louder next time so the worker hears", "Send the instruction by a longer email", "Skip feedback to save time on the line"], "Writing removes the physical noise, and the read-back adds the missing feedback. Shouting louder still leaves no check that the message was understood."),
     ],
     lens: [
       { pairing: 0, adds: "Speech shaped deliberately by the mind, like grain sifted through a sieve.", differs: "The hymn describes the wise shaping speech. Bhartṛhari's later stages map only loosely onto idea, encoding and transmission." },
@@ -80,7 +80,7 @@ const lessons: Lesson[] = [
     check: [
       ask("SMCR in Berlo's model stands for…", "Source, message, channel, receiver", ["Sender, medium, code, response", "Signal, meaning, context, reply", "Source, medium, channel, response"], "Berlo's four elements are source, message, channel and receiver. \"Medium\" and \"response\" are tempting, but neither is one of his letters."),
       ask("A dabbawala reads a tiffin's code at a glance; an outsider sees only letters and colours. Which idea explains this best?", "Schramm's field of experience", ["Shannon and Weaver's noise", "Berlo's channel", "Davis's grapevine"], "The message and channel are the same for both; what differs is what each person already knows. That is Schramm's field of experience. Noise would mean the code itself was distorted on the way."),
-      ask("A trainee keeps misreading a team's emails. Which step, drawn from Schramm, would help most?", "Widen the shared field of experience, for example by explaining the team's terms", ["Send the emails by a faster channel", "Reduce physical noise in the office", "Send the same email twice"], "The trainee's problem is meaning, not delivery. Explaining terms widens the overlap. A faster channel or less physical noise fixes transmission, which was not the problem."),
+      ask("A trainee keeps misreading a team's emails. Which step, drawn from Schramm, would help most?", "Explain the team's terms, widening the shared field of experience", ["Send the emails through a faster channel such as chat", "Reduce the physical noise in the trainee's office", "Send the same email twice to make sure it arrives"], "The trainee's problem is meaning, not delivery. Explaining terms widens the overlap. A faster channel or less physical noise fixes transmission, which was not the problem."),
     ],
     lens: [],
     reflect: "Think of a misunderstanding you had. Which model best explains what went wrong?",
@@ -139,7 +139,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Grievances and suggestions travel…", "Upward", ["Downward", "Horizontally", "Diagonally"], "They go from subordinates to superiors. Horizontal is tempting when a grievance is shared among peers, but raising it with a superior sends it up."),
       ask("A quality inspector phones the purchase manager about a faulty batch. They are in different departments and at different levels. Which direction is this?", "Diagonal", ["Horizontal", "Upward", "Downward"], "Different levels and different departments make it diagonal. Horizontal would need them to be at the same level."),
-      ask("A plant head hears of supplier delays weeks after the store-keeper spotted them. What would help most?", "Make upward communication safe and quick, for example through open-door hours", ["Send more downward circulars", "Ban diagonal communication", "Add another level of supervisors"], "The failure is upward: news did not rise. More circulars push information the wrong way, and an extra level adds another filter."),
+      ask("A plant head hears of supplier delays weeks after the store-keeper spotted them. What would help most?", "Open-door hours, so problems travel upward safely and fast", ["Send more downward circulars to the staff", "Ban diagonal communication between departments", "Add another level of supervisors to the plant"], "The failure is upward: news did not rise. More circulars push information the wrong way, and an extra level adds another filter."),
     ],
     lens: [],
     reflect: "In an organisation you know, which direction of communication is weakest, and what does it cost?",
@@ -168,7 +168,7 @@ const lessons: Lesson[] = [
     check: [
       ask("According to Keith Davis, the most common grapevine pattern is…", "Cluster", ["Single strand", "Gossip", "Probability"], "In a cluster each person tells a few trusted people, who pass it on selectively. Gossip, one person telling everyone, is the tempting answer but is not the most common."),
       ask("A fest convenor phones each volunteer separately; volunteers never talk to each other. Which network is this?", "Wheel", ["Chain", "Circle", "All-channel"], "One central person linked to every member is a wheel. A chain would pass the message from person to person in a line."),
-      ask("A six-person team must redesign a product, a complex problem. Which network should its leader encourage?", "All-channel", ["Wheel", "Chain", "Circle"], "All-channel suits complex problems: everyone hears everyone and ideas surface. The wheel is fastest for simple tasks, but its centre gets overloaded on complex ones."),
+      ask("A six-person team must redesign a product, a complex problem. Which network should its leader encourage?", "All-channel (everyone talks to everyone)", ["Wheel (all talk through the leader)", "Chain (messages pass in a line)", "Circle (each talks to two neighbours)"], "All-channel suits complex problems: everyone hears everyone and ideas surface. The wheel is fastest for simple tasks, but its centre gets overloaded on complex ones."),
     ],
     lens: [],
     reflect: "How did you hear the last big piece of news at work or college: a formal channel or the grapevine?",
@@ -197,7 +197,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Oral and written communication are both forms of…", "Verbal communication", ["Non-verbal communication", "Visual communication", "Diagonal communication"], "Both use words, so both are verbal. Non-verbal is the tempting answer for writing, but non-verbal means no words at all: gesture, expression, tone."),
       ask("A branch manager approves a ₹500 fee waiver by phone. Months later an auditor asks for proof. What was the weakness?", "Oral communication leaves no record", ["Oral communication is too slow", "Written communication is too costly", "Non-verbal cues were missing"], "Speech was quick, but it left no proof of the approval. Speed was never the problem here; the lack of a record was."),
-      ask("A convenor must agree a menu with a caterer and avoid a dispute over the bill. What is the best approach?", "Bargain by phone, then confirm the agreed price and date in writing", ["Do everything by phone to save time", "Send only a formal letter and avoid talking", "Agree by phone and trust memory"], "Speech is best for quick bargaining; writing fixes what was agreed. Using only one loses either the speed or the record."),
+      ask("A convenor must agree a menu with a caterer and avoid a dispute over the bill. What is the best approach?", "Bargain by phone, then confirm price and date in writing", ["Do everything by phone to save time and paper", "Send only a formal letter and avoid talking", "Agree by phone and trust both parties’ memory"], "Speech is best for quick bargaining; writing fixes what was agreed. Using only one loses either the speed or the record."),
     ],
     lens: [],
     reflect: "What did you last put in writing that you should have said in person, or the other way round?",
@@ -226,7 +226,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Stress, fear and bias are which kind of barrier?", "Psychological", ["Physical", "Cultural", "Attitudinal"], "They are states of mind, so the barrier is psychological. Attitudinal is tempting, but it covers behaviour towards others: dominance, lack of respect."),
       ask("Head office asks branches to \"cut costs\". Sales reads it as fewer trips; finance reads it as fewer staff. Which barrier is at work?", "Perceptual", ["Psychological", "Language", "Cultural"], "Each department interprets the same plain words through its own experience, which is a perceptual barrier. Language is tempting, but the words were simple and well known; the readings differed."),
-      ask("A circular says \"ensure full compliance by EOD\", and new staff do not understand it. What is the best fix?", "Rewrite it in plain words with a clear time and a contact for questions", ["Send the same circular again", "Make it longer and more formal", "Send it to fewer people"], "The barrier is semantic: jargon and unstated assumptions. Plain words remove it, and a contact adds feedback. Resending the same words repeats the problem."),
+      ask("A circular says \"ensure full compliance by EOD\", and new staff do not understand it. What is the best fix?", "Rewrite it plainly, with a set time and a contact", ["Send the same circular again to all staff", "Make it longer and more formal in tone", "Send it only to the senior staff instead"], "The barrier is semantic: jargon and unstated assumptions. Plain words remove it, and a contact adds feedback. Resending the same words repeats the problem."),
     ],
     lens: [
       { pairing: 3, adds: "A short chain from anger to confusion, from confusion to loss of memory, and from that to loss of judgement.", differs: "The Gītā verse traces how strong emotion clouds a person's mind in general. It is not a list of barriers to communication." },

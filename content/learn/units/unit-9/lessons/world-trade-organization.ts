@@ -16,7 +16,7 @@ const lessons: Lesson[] = [
     check: [
       ask("The WTO was established by the…", "Marrakesh Agreement of 1994", ["Havana Charter of 1948", "Bretton Woods Agreement of 1944", "Doha Declaration of 2001"], "Marrakesh concluded the Uruguay Round and created the WTO from 1995."),
       ask("Treating imported goods no worse than domestic goods once they have entered is…", "National treatment", ["Most-favoured-nation treatment", "Anti-dumping", "Tariff binding"], "MFN is about equal treatment among foreign partners; national treatment about foreign versus local."),
-      ask("Which is TRUE of the WTO?", "Its dispute settlement is faster and more automatic than GATT’s", ["It covers only trade in goods", "Its agreements are mostly plurilateral", "It is a provisional agreement"], "The WTO strengthened dispute settlement and covers services and IP; its agreements bind all members."),
+      ask("Which is TRUE of the WTO?", "Its dispute settlement is faster and more automatic", ["It covers only trade in goods, as GATT did", "Its agreements are mostly plurilateral ones", "It is a provisional agreement, not a body"], "The WTO strengthened dispute settlement and covers services and IP; its agreements bind all members."),
     ],
     lens: [],
     reflect: "Why do you think new WTO negotiating rounds have become so hard to conclude?",

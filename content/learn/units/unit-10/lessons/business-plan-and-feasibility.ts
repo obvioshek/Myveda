@@ -44,8 +44,8 @@ const lessons: Lesson[] = [
     },
     lead: "Feasibility: objective test of viability before investing. Technical: location, layout, machinery, technology, infrastructure, manpower, EIA. Market: outlook, segments, size, demand–supply, share, pricing, competitors, barriers.",
     check: [
-      ask("What is the primary objective of a feasibility study?", "To assess the potential success of a project before major investment", ["To persuade investors to fund a project", "To record the history of a business", "To outline the technical development process"], "It tests viability objectively."),
-      ask("Assessing labour availability, training needs and costs is part of…", "Technical feasibility (manpower planning)", ["Market feasibility", "The executive summary", "The funding request"], "Manpower is a technical feasibility parameter."),
+      ask("What is the primary objective of a feasibility study?", "To judge a project’s chances before major investment", ["To persuade investors to fund a project", "To record the history of a business", "To outline the technical development process"], "It tests viability objectively."),
+      ask("Assessing labour availability, training needs and costs is part of…", "Technical feasibility (manpower planning)", ["Market feasibility (demand analysis)", "The executive summary of the plan", "The funding request to investors"], "Manpower is a technical feasibility parameter."),
       ask("The broad area chosen for a plant, as distinct from the exact plot, is the…", "Location", ["Site", "Layout", "Segment"], "Location is the region; site is the plot."),
     ],
     lens: [],

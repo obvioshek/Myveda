@@ -16,7 +16,7 @@ const lessons: Lesson[] = [
     check: [
       ask("The market price is ₹3,000 and the desired profit is 20% of price. The target cost is…", "₹2,400", ["₹2,500", "₹3,600", "₹600"], "20% of ₹3,000 is ₹600, and ₹3,000 − ₹600 = ₹2,400."),
       ask("The first design costs ₹2,650 against a target of ₹2,400. The cost gap to close is…", "₹250", ["₹600", "₹2,400", "₹550"], "₹2,650 − ₹2,400 = ₹250 per unit."),
-      ask("How does target costing differ from cost-plus pricing?", "It starts from the market price and works back to a cost", ["It adds a profit margin to cost", "It ignores the market price", "It prices after production"], "Cost-plus starts from cost; target costing starts from price."),
+      ask("How does target costing differ from cost-plus pricing?", "It works back from the market price to a cost", ["It adds a profit margin to the full cost", "It ignores the market price altogether", "It sets the price after production ends"], "Cost-plus starts from cost; target costing starts from price."),
     ],
     lens: [],
     reflect: "Think of a product you buy often. Which feature could its maker remove without you noticing, and what would that save?",
@@ -74,7 +74,7 @@ const lessons: Lesson[] = [
     check: [
       ask("JIT cuts average stock from ₹12,00,000 to ₹3,00,000 at 20% carrying cost. The yearly saving is…", "₹1,80,000", ["₹2,40,000", "₹60,000", "₹9,00,000"], "Carrying cost falls from ₹2,40,000 to ₹60,000, a saving of ₹1,80,000. The ₹9,00,000 is the stock released."),
       ask("The slogan of JIT is…", "Inventory is waste", ["Stock protects you", "Make more than you need", "Buy in bulk"], "JIT treats stock as a waste that hides problems."),
-      ask("A main risk of JIT is…", "A supply failure stops production at once", ["Stock builds up", "Costs rise with stock", "Too many suppliers"], "With no buffer stock, one late delivery halts the line."),
+      ask("A main risk of JIT is…", "A supply failure stops production at once", ["Stock builds up in the warehouse", "Costs rise as more stock is held", "Too many suppliers to manage"], "With no buffer stock, one late delivery halts the line."),
     ],
     lens: [],
     reflect: "What would you need to be sure of before cutting stock to almost nothing in a factory that depends on a distant supplier?",

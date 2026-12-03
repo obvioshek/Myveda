@@ -14,7 +14,7 @@ const lessons: Lesson[] = [
     },
     lead: "Strategic intent is a long-term ambition to win a position beyond today's reach, carried down from vision through mission and goals to measurable objectives.",
     check: [
-      ask("Who made the term strategic intent famous, and when?", "Gary Hamel and C. K. Prahalad, in 1989", ["Michael Porter, in 1980", "Henry Mintzberg, in 1987", "Fred R. David, in 1981"], "Hamel and Prahalad's 1989 Harvard Business Review article made the term famous. Porter's 1980 book is about competitive strategy, not intent."),
+      ask("Who made the term strategic intent famous, and when?", "Hamel and Prahalad, in 1989", ["Michael Porter, in 1980", "Henry Mintzberg, in 1987", "Fred R. David, in 1981"], "Hamel and Prahalad's 1989 Harvard Business Review article made the term famous. Porter's 1980 book is about competitive strategy, not intent."),
       ask("A Pune auto-parts maker aims to win export orders worth ₹50 crore a year by March 2029. At which level of the hierarchy is this?", "Objective", ["Goal", "Mission", "Vision"], "It says exactly what, how much and by when. ‘Grow export sales’, with no number or date, would be the goal above it."),
       ask("A board sets an intent its staff see as plainly impossible, and never breaks it into goals. What is the likely result?", "It demoralises people and stays a slogan", ["It motivates people more, the higher it is", "It turns into objectives on its own", "It makes a plan unnecessary"], "A stretch motivates only while people believe it can be reached, and only goals and objectives make it actionable. Higher is not always better."),
     ],

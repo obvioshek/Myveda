@@ -44,7 +44,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Grouping customers with similar buying behaviour is…", "Customer segmentation", ["Sentiment analysis", "ETL", "Line balancing"], "Clustering customers into segments is a core mining task."),
       ask("Judging whether online reviews are positive or negative is…", "Sentiment analysis", ["Credit scoring", "Data warehousing", "Bill of entry"], "It mines text for opinion."),
-      ask("Which step comes immediately before mining in the data-mining process?", "Preparing (cleaning and formatting) the data", ["Presenting results", "Collecting data", "Refreshing the warehouse"], "Data are prepared, then algorithms are applied."),
+      ask("Which step comes immediately before mining in the data-mining process?", "Preparing (cleaning) the data", ["Presenting the results to users", "Collecting data from sources", "Refreshing the data warehouse"], "Data are prepared, then algorithms are applied."),
     ],
     lens: [],
     reflect: "What pattern would you most like to find in your organisation’s data, and how would you test it is real?",
@@ -71,7 +71,7 @@ const lessons: Lesson[] = [
     lead: "KM: discover, capture, organise, share and apply. Tacit (personal, hard to codify) vs explicit (documented). Nonaka–Takeuchi SECI cycle.",
     check: [
       ask("Knowledge documented in manuals and procedures is…", "Explicit knowledge", ["Tacit knowledge", "Implicit bias", "Sentiment"], "It can be written down and shared easily."),
-      ask("Which comes first in the KM process?", "Discovering (identifying) knowledge", ["Sharing and applying", "Organising", "Capturing"], "Discover → capture → organise → share and apply."),
+      ask("Which comes first in the KM process?", "Discovering (identifying) knowledge", ["Sharing and applying knowledge", "Organising (storing) knowledge", "Capturing (recording) knowledge"], "Discover → capture → organise → share and apply."),
       ask("Converting tacit knowledge into a written guide is, in SECI terms,…", "Externalisation", ["Socialisation", "Combination", "Internalisation"], "Tacit to explicit is externalisation."),
     ],
     lens: [
@@ -101,7 +101,7 @@ const lessons: Lesson[] = [
     lead: "Stages: invention, innovation, diffusion. Eight steps: gaps, select, involve, promote acceptance, incentives, training, pilot, manage expectations. MVP to learn early; manage resistance.",
     check: [
       ask("The stage in which a technology spreads and is widely adopted is…", "Diffusion", ["Invention", "Innovation", "Obsolescence"], "Diffusion is the spread of adoption."),
-      ask("A basic version of a product released early to learn from users is an…", "MVP (minimum viable product)", ["ETL", "SDR", "EIS"], "It tests ideas cheaply before full investment."),
+      ask("A basic version of a product released early to learn from users is an…", "MVP (minimum viable product)", ["ETL (extract, transform, load)", "SDR (special drawing right)", "EIS (executive information system)"], "It tests ideas cheaply before full investment."),
       ask("Which step should come before full roll-out of a new system?", "Pilot testing", ["Continuous improvement", "Abandoning training", "Removing user involvement"], "A pilot catches problems on a small scale."),
     ],
     lens: [

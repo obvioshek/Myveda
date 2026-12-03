@@ -47,7 +47,7 @@ const lessons: Lesson[] = [
     check: [
       ask("An option that can be exercised at any time up to expiry is…", "An American option", ["A European option", "A forward", "A swap"], "European options can be exercised only on the expiry date."),
       ask("Call strike ₹200, premium ₹8, share at expiry ₹230. The buyer’s profit is…", "₹22", ["₹30", "₹38", "−₹8"], "(230 − 200) − 8 = ₹22."),
-      ask("The potential gain of a put buyer is…", "Limited to the strike price minus the premium", ["Unlimited", "Equal to the premium", "Always zero"], "The price cannot fall below zero, so the most a put can be worth is K."),
+      ask("The potential gain of a put buyer is…", "Limited to the strike price minus the premium", ["Unlimited, since the share can rise without limit", "Equal to the premium paid to the writer", "Always zero, as the option is only a hedge"], "The price cannot fall below zero, so the most a put can be worth is K."),
     ],
     lens: [],
     reflect: "Why might a company that owns a lot of a commodity buy put options on it rather than sell futures?",
@@ -75,7 +75,7 @@ const lessons: Lesson[] = [
     lead: "Swaps exchange payment streams: fixed for floating (interest-rate) or one currency for another (currency). Black–Scholes prices European options from S₀, K, r, t and σ.",
     check: [
       ask("Exchanging fixed-rate interest payments for floating-rate payments is…", "An interest-rate swap", ["A currency swap", "A call option", "A futures contract"], "An interest-rate swap trades fixed for floating payments on a notional sum."),
-      ask("Which is NOT an input to the Black–Scholes model?", "The company’s dividend payout ratio", ["Volatility", "Strike price", "Time to expiry"], "The inputs are S₀, K, r, t and σ."),
+      ask("Which is NOT an input to the Black–Scholes model?", "The dividend payout ratio", ["The share’s volatility", "The option’s strike price", "The time to expiry"], "The inputs are S₀, K, r, t and σ."),
       ask("If volatility rises, the value of a call option…", "Rises", ["Falls", "Is unchanged", "Becomes zero"], "Bigger swings raise the chance of a large gain while the loss stays capped at the premium."),
     ],
     lens: [],

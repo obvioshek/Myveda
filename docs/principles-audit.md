@@ -45,7 +45,7 @@ The crawl and test scripts are kept with the project files under
 | 6 | Dual coding | Learning | fixed |
 | 7 | Cognitive load | Learning | fixed |
 | 8 | Concept mapping | Learning | fixed |
-| 9 | Active recall | Learning | todo |
+| 9 | Active recall | Learning | fixed |
 | 10 | Spaced repetition | Learning | todo |
 | 11 | Progressive disclosure | Attention and layout | todo |
 | 12 | Processing fluency | Attention and layout | todo |
@@ -496,5 +496,65 @@ place (the right unit, the right chapter). (d) The map, the chapter's own
 
 **Left.** Twenty chapters have a single link. Each is real, and more
 would be invented rather than found in the text.
+
+**Status.** fixed.
+
+### 9. Active recall
+
+**Definition.** Retrieving an answer from memory strengthens it more than
+reading it again, and the gain grows with the delay before the final test
+(Roediger, H. L. and Karpicke, J. D., 2006, "Test-enhanced learning:
+Taking memory tests improves long-term retention", *Psychological
+Science* 17(3), 249–255). A test helps only if the answer has to be
+retrieved: if the right choice can be spotted by its form, the reader
+recognises rather than recalls. Item writers therefore keep the choices
+about equal in length (Haladyna, T. M., Downing, S. M. and Rodriguez,
+M. C., 2002, "A review of multiple-choice item-writing guidelines for
+classroom assessment", *Applied Measurement in Education* 15(3),
+309–333).
+
+**Tests.** (a) Every concept asks the reader to retrieve, not only read.
+(b) Feedback follows each answer and says why. (c) No choice gives itself
+away by its form: length, a hedge such as "About", or an "all of the
+above". (d) The right answer sits in each position about equally often.
+(e) The site offers free recall, not only recognition.
+
+**Sweep.** All 492 concepts and their 1,481 questions; the Practice page's
+term cards and blank-page recall; the lesson's "Before you read" question
+and reflection note.
+
+**Gaps.**
+- Every concept has three or four questions with feedback and a reason,
+  wrong answers feed the review list, positions are balanced (351, 383,
+  373, 374), and there is no "all/none of the above". These pass.
+- The right answer was the uniquely longest choice in 613 of 1,481
+  questions (41%, against about 25% by chance). In 169 it was more than
+  1.5 times the longest wrong choice, in 46 more than twice, and in seven
+  more than three times ("MVP (minimum viable product)" against "ETL",
+  "SDR" and "EIS"). Some numeric answers alone carried "About".
+- The checks inside a lesson were recognition only: the choices showed
+  with the question, so the answer was never retrieved before it was seen.
+
+**Fixes.**
+- 166 questions rewritten so the choices are comparable: wrong choices
+  given the same detail as the right one (for example, each network in
+  "All-channel (everyone talks to everyone)" now carries its own gloss),
+  over-long right answers tightened, "About" dropped from numeric answers.
+  The question wording, and so each question's saved progress, is
+  unchanged, and every explanation still matches its choices.
+- Result: more than 1.5 times longer, 169 to 6; more than twice, 46 to 0;
+  uniquely longest, 41% to 39%. The six left are short labels (BCG cells,
+  intrapreneur roles, staffing steps) where any gloss would give the
+  answer away.
+- A setting under "Check yourself", "Answer from memory first", hides the
+  choices behind "Show the choices" until the reader has an answer in
+  mind. It is off by default, stays on the device, and printed pages
+  still show every choice.
+
+**Left.** The right answer is still the uniquely longest in 39% of
+questions, mostly by a few characters; that margin is a weak cue, and
+fixing it would mean rewriting most of the bank. Questions remain
+multiple choice: typed answers would need marking the site cannot do
+reliably.
 
 **Status.** fixed.

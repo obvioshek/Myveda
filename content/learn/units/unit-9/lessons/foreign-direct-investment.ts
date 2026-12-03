@@ -14,7 +14,7 @@ const lessons: Lesson[] = [
     },
     lead: "FDI: lasting interest and control, ≥ 10% of voting power (OECD). FPI: financial assets, no control, more liquid and volatile. Kinds: horizontal, vertical, conglomerate; greenfield, brownfield; inward, outward.",
     check: [
-      ask("Under the OECD benchmark, FDI begins at ownership of…", "10% of voting power", ["5%", "26%", "51%"], "At 10% or more the investor is assumed to have a lasting interest."),
+      ask("Under the OECD benchmark, FDI begins at ownership of…", "10% of voting power", ["5% of voting power", "26% of voting power", "51% of voting power"], "At 10% or more the investor is assumed to have a lasting interest."),
       ask("A carmaker buying its tyre supplier abroad is…", "Vertical FDI", ["Horizontal FDI", "Conglomerate FDI", "Portfolio investment"], "It moves into another stage of its own supply chain."),
       ask("Which is a feature of FPI rather than FDI?", "High liquidity and volatility", ["Management control", "Technology transfer", "Long-term commitment"], "Portfolio holdings can be sold quickly."),
     ],
@@ -75,7 +75,7 @@ const lessons: Lesson[] = [
     check: [
       ask("The eclectic paradigm of FDI was proposed by…", "John Dunning", ["Raymond Vernon", "Michael Porter", "Paul Krugman"], "Dunning combined ownership, location and internalisation advantages."),
       ask("The Uppsala model says firms internationalise…", "Gradually, starting with psychically close markets", ["Immediately through greenfield plants everywhere", "Only through licensing", "Only to the largest markets first"], "It stresses learning from experience and low psychic distance."),
-      ask("In OLI, the ‘I’ explains why a firm…", "Keeps operations in-house instead of licensing", ["Chooses a particular country", "Has a strong brand", "Raises capital abroad"], "Internalisation: controlling activities within the firm."),
+      ask("In OLI, the ‘I’ explains why a firm…", "Keeps operations in-house instead of licensing", ["Chooses a particular country to produce in", "Has a strong brand or technology edge", "Raises its capital in foreign markets"], "Internalisation: controlling activities within the firm."),
     ],
     lens: [],
     reflect: "Trace the international expansion of one Indian firm. Does it fit the Uppsala stages?",

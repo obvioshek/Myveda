@@ -77,7 +77,7 @@ const lessons: Lesson[] = [
     check: [
       ask("In which stage do shared norms and trust grow?", "Norming", ["Forming", "Storming", "Performing"], "Norming comes after storming and before performing."),
       ask("Three weeks into planning a college fest, the committee is arguing about the budget and challenging its convenor. Which stage is this?", "Storming", ["Forming", "Norming", "Adjourning"], "Open conflict and a challenged leader mark storming. It is a normal stage, not a sign the team is failing."),
-      ask("What should the convenor do at that point?", "Bring the disagreement into the open and agree how the committee will decide", ["Ignore it until it passes", "Replace the members who disagree", "Delegate everything at once"], "Storming passes when conflict is worked through and ground rules agreed. Delegating fully suits a team that is already performing."),
+      ask("What should the convenor do at that point?", "Air the disagreement and agree how the committee will decide", ["Ignore it until the tension passes on its own", "Replace the members who disagree with the chair", "Delegate every task at once to end the debate"], "Storming passes when conflict is worked through and ground rules agreed. Delegating fully suits a team that is already performing."),
     ],
     lens: [
       { pairing: 1, adds: "The habit of sharing rather than hoarding, as the crow calls its kin to the food.", differs: "The couplet is about a ruler who shares with his kin. Team building is a deliberate process that also covers conflict and goals." },
@@ -107,7 +107,7 @@ const lessons: Lesson[] = [
     check: [
       ask("Which role did Belbin add after his original eight?", "Specialist", ["Plant", "Shaper", "Teamworker"], "The original eight did not include a role for deep expert knowledge. The Specialist was added later."),
       ask("A team has many creative ideas but nothing gets finished on time, and errors slip through. Which roles does it most need?", "Implementer and Completer Finisher", ["Plant and Shaper", "Teamworker and Co-ordinator", "Resource Investigator and Specialist"], "Implementers turn ideas into action and Completer Finishers catch errors. Adding more Plants would give more ideas but no more output."),
-      ask("Which is the best use of Belbin's roles in a new project team?", "List the roles the task needs and ask who can cover each", ["Label each person with one fixed role", "Pick the nine most senior people", "Avoid anyone with a weakness"], "Roles are tendencies, not fixed types, and each strength brings an allowable weakness. The aim is balance."),
+      ask("Which is the best use of Belbin's roles in a new project team?", "List the roles the task needs and ask who covers each", ["Label each person with one fixed role", "Pick the nine most senior people in the firm", "Avoid anyone who has a known weakness"], "Roles are tendencies, not fixed types, and each strength brings an allowable weakness. The aim is balance."),
     ],
     lens: [
       { pairing: 5, adds: "Contribute through what is natural to you, instead of imitating another member.", differs: "The verse speaks of duty by one's own nature. Belbin describes nine roles and asks the team to cover all of them, with a person often able to play more than one." },
@@ -136,7 +136,7 @@ const lessons: Lesson[] = [
     },
     lead: "Leadership is influencing people toward a goal. Theories moved from who leaders are, to what they do, to which style fits which situation, to how they change what followers want.",
     check: [
-      ask("Which theory asks which leadership style suits which situation?", "Contingency theories, such as Fiedler's and Hersey and Blanchard's", ["Trait theory", "Lewin's three styles", "Scientific management"], "Trait theory asks who leads well; Lewin's styles describe behaviour. Contingency theories match style to situation."),
+      ask("Which theory asks which leadership style suits which situation?", "Contingency theories, such as Fiedler's", ["Trait theories of great leaders", "Lewin's three leadership styles", "Taylor's scientific management"], "Trait theory asks who leads well; Lewin's styles describe behaviour. Contingency theories match style to situation."),
       ask("A new sales trainee is keen but does not yet know the products. In Hersey and Blanchard's model, the manager should mainly…", "Sell: give clear direction and plenty of encouragement", ["Delegate: let the trainee find their way", "Tell, with no encouragement", "Participate: share decisions as equals"], "Willing but not yet able is R2, which calls for S2, selling. Delegating suits someone both able and willing."),
       ask("Verghese Kurien built Amul around a cooperative that farmers owned and believed in. Which kind of leadership is that?", "Transformational", ["Transactional", "Laissez-faire", "Autocratic"], "Transactional leadership trades reward for effort. Changing what followers want, around a shared idea, is transformational."),
     ],
@@ -170,8 +170,8 @@ const lessons: Lesson[] = [
     lead: "Trait theory looks for what leaders are like; later views look at relationships, vision and values.",
     check: [
       ask("The \"great man\" idea behind trait theory is linked to…", "Thomas Carlyle", ["Frederick Taylor", "Kurt Lewin", "Robert Blake"], "Carlyle wrote of born heroes shaping history. Lewin is known for leadership styles, not the great man idea."),
-      ask("A manager gives two trusted deputies the best projects and treats the other staff formally. Which theory describes this?", "Leader-member exchange (in-group and out-group)", ["Trait theory", "Servant leadership", "Path-goal theory"], "LMX says a leader forms a different relationship with each follower. Servant leadership would instead focus on helping all followers grow."),
-      ask("What is the main weakness of trait theory?", "Traits predict who emerges as a leader better than who is effective", ["It shows leaders can be trained easily", "It ignores personality altogether", "It says only the situation matters"], "Trait theory does look at personality and assumes traits are largely fixed. Its weakness is predicting effectiveness."),
+      ask("A manager gives two trusted deputies the best projects and treats the other staff formally. Which theory describes this?", "Leader-member exchange (in-group and out-group)", ["Trait theory (inborn leader qualities)", "Servant leadership (leader serves the team)", "Path-goal theory (leader clears the path)"], "LMX says a leader forms a different relationship with each follower. Servant leadership would instead focus on helping all followers grow."),
+      ask("What is the main weakness of trait theory?", "Traits predict emergence better than effectiveness", ["It shows that leaders can be trained easily", "It ignores personality altogether in leaders", "It says that only the situation matters"], "Trait theory does look at personality and assumes traits are largely fixed. Its weakness is predicting effectiveness."),
     ],
     lens: [
       { pairing: 6, adds: "An old example of describing a leader by a short list of personal qualities.", differs: "The couplet stops at the traits. Later theories ask what leaders do and in what situation, because the traits alone predict poorly." },
@@ -200,9 +200,9 @@ const lessons: Lesson[] = [
     },
     lead: "The forces inside a group shape how well it decides and performs.",
     check: [
-      ask("Groupthink is when…", "The wish for harmony overrides critical evaluation", ["A group splits into factions", "Members put in less effort", "A leader makes decisions alone"], "Less effort is social loafing. Groupthink is a close group agreeing too easily."),
-      ask("A close-knit board approves an acquisition in one meeting. Nobody raises the doubts several of them had. Which sign of groupthink is this?", "Self-censorship and an illusion that everyone agrees", ["Social loafing", "Storming", "Too much diversity"], "Members kept their doubts to themselves, so the silence looked like agreement."),
-      ask("Which step would best protect that board's next big decision?", "Ask one member to argue against it, and have the chair speak last", ["Make the board even more cohesive", "Decide faster", "Leave out dissenting members"], "Groupthink feeds on unchallenged agreement. Building in disagreement and keeping the most senior view until last counters it."),
+      ask("Groupthink is when…", "The wish for harmony overrides critical thought", ["A group splits into rival factions", "Members put in less effort in a group", "A leader makes every decision alone"], "Less effort is social loafing. Groupthink is a close group agreeing too easily."),
+      ask("A close-knit board approves an acquisition in one meeting. Nobody raises the doubts several of them had. Which sign of groupthink is this?", "Self-censorship and an illusion of unanimity", ["Social loafing by members who coast", "Storming between rival members", "Too much diversity of views on the board"], "Members kept their doubts to themselves, so the silence looked like agreement."),
+      ask("Which step would best protect that board's next big decision?", "Name a devil's advocate and let the chair speak last", ["Make the board even more cohesive than before", "Decide faster to keep the momentum going", "Leave out the members who usually dissent"], "Groupthink feeds on unchallenged agreement. Building in disagreement and keeping the most senior view until last counters it."),
     ],
     lens: [
       { pairing: 3, adds: "Advisers willing to rebuke the leader: the check that groupthink removes.", differs: "The Kuṟaḷ describes a ruler's counsellors. Groupthink research explains why such voices fall silent inside cohesive groups." },

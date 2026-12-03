@@ -15,7 +15,7 @@ const lessons: Lesson[] = [
     lead: "Balanced: supply = demand (else add a dummy). Initial solutions: NWC (position), LCM (cheapest cell), VAM (penalties). A basic solution has m + n − 1 occupied cells; fewer is degeneracy.",
     check: [
       ask("A transportation problem with 4 sources and 5 destinations needs how many occupied cells in a basic solution?", "8", ["9", "20", "5"], "m + n − 1 = 4 + 5 − 1 = 8."),
-      ask("Which method uses penalties to make its allocations?", "Vogel’s Approximation Method", ["North-West Corner", "Least Cost Method", "Hungarian method"], "VAM’s penalty is the difference between the two lowest costs in a row or column."),
+      ask("Which method uses penalties to make its allocations?", "Vogel’s Approximation Method", ["North-West Corner Method", "Least Cost (Matrix Minima) Method", "Hungarian assignment method"], "VAM’s penalty is the difference between the two lowest costs in a row or column."),
       ask("Total supply is 500 and total demand 450. To balance the problem you…", "Add a dummy destination needing 50", ["Add a dummy source of 50", "Cut each supply by 10%", "Ignore the extra"], "A dummy destination with zero cost absorbs the extra supply."),
     ],
     lens: [

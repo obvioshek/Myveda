@@ -43,7 +43,7 @@ const lessons: Lesson[] = [
     },
     lead: "MD = Σ|x − A| ÷ n. Variance = Σ(x − x̄)² ÷ n; SD = √variance. QD : MD : SD ≈ 10 : 12 : 15. SD is unaffected by change of origin, affected by change of scale.",
     check: [
-      ask("For the values 1, 3, 5 (mean 3), the variance is…", "8/3 ≈ 2.67", ["2", "1.63", "8"], "(4 + 0 + 4) ÷ 3 = 8/3. 1.63 is the SD; 8 is the sum of squares."),
+      ask("For the values 1, 3, 5 (mean 3), the variance is…", "8/3 ≈ 2.67", ["8/4 = 2", "√(8/3) ≈ 1.63", "8 (the sum of squares)"], "(4 + 0 + 4) ÷ 3 = 8/3. 1.63 is the SD; 8 is the sum of squares."),
       ask("If every value is multiplied by 3, the standard deviation is…", "Multiplied by 3", ["Unchanged", "Multiplied by 9", "Increased by 3"], "SD changes with scale. Variance would be multiplied by 9."),
       ask("For a normal distribution with SD 15, the quartile deviation is about…", "10", ["12", "15", "22.5"], "QD ≈ ⅔ × SD = 10. 12 is the mean deviation."),
     ],
