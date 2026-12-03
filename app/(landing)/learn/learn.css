@@ -457,8 +457,20 @@ figure svg[viewBox][width] { display: block; max-width: 100%; height: auto; }
 
 /* ---------- Revision sheets ---------- */
 .rv-hero .btn-row { margin-top: 4px; }
+.rv-hero h1 { overflow-wrap: break-word; hyphens: auto; }
 .rv-unit { display: flex; flex-direction: column; gap: 8px; padding-top: 24px; padding-bottom: clamp(40px, 5vw, 72px); scroll-margin-top: 80px; }
 .rv-unit-h { display: flex; flex-direction: column; gap: 6px; margin: 0; padding-top: 16px; border-top: 2px solid var(--color-text); }
+.rv-units { display: grid; grid-template-columns: minmax(0, 1fr); padding-top: 24px; padding-bottom: clamp(40px, 5vw, 72px); list-style: none; }
+.rv-u { display: flex; flex-direction: column; gap: 8px; padding: 20px 0 24px; border-top: 2px solid var(--color-text); scroll-margin-top: 80px; }
+.rv-u-h { display: flex; flex-direction: column; gap: 6px; margin: 0; font-size: var(--fs-h5); letter-spacing: -.01em; }
+.rv-u-h a { color: var(--color-text); }
+.rv-u-h a:hover { color: var(--color-accent-700); }
+.rv-u-ch { display: flex; flex-direction: column; gap: 4px; padding-left: 20px; }
+.rv-u-ch li { color: var(--body); font-size: var(--fs-ui); line-height: 21px; }
+.rv-u-ch a { color: var(--body); }
+.rv-u-ch a:hover { color: var(--color-accent-700); }
+@media (min-width: 900px) { .rv-units { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; } }
+.rv-after { display: flex; flex-direction: column; gap: 20px; padding-bottom: 8px; }
 .rv-ch { display: flex; flex-direction: column; gap: 12px; padding-top: 20px; content-visibility: auto; contain-intrinsic-size: auto 700px; }
 /* Opened at a #part (data-landing, set before the first paint): draw every
    section at its real height, so the jump lands where the address says. */

@@ -13,6 +13,9 @@ import type { NoteItem } from "@/lib/app/types";
 
 const TABS = ["Now", "Threads", "Archive", "About"] as const;
 
+// One community's page, by tab: its board, notes, archive and rules. Members
+// post notes that say what they rest on, hosts decide applications, and a
+// spoiler wall opens on request. Visitors see what joining or applying gives them.
 export default function CommunityView({ c, tab }: { c: CommunityData; tab: (typeof TABS)[number] }) {
   const { run, toast, openReport } = useApp();
   const [status, setStatus] = useServerState(c.status);

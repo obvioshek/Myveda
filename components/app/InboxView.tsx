@@ -9,6 +9,8 @@ import Arrow from "@/components/landing/Arrow";
 import { markAllRead, markRead, replyFromInbox, setDelivery } from "@/actions/app/inbox";
 import type { InboxData, InboxItem } from "@/lib/app/inbox";
 
+// The inbox: replies, answers and mentions, filtered by kind, with mark as read,
+// a reply from the row, and how often the digest is sent.
 export default function InboxView({ inbox, filter, filters }: { inbox: InboxData; filter: string; filters: readonly string[] }) {
   const { run, toast } = useApp();
   const [settings, setSettings] = useState(false);

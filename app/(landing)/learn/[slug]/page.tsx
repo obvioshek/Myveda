@@ -13,7 +13,7 @@ import ReadingBar from "@/components/learn/ReadingBar";
 import ChapterStart from "@/components/learn/ChapterStart";
 import GlossaryTips, { type TipTerm } from "@/components/learn/GlossaryTips";
 import { TOOLS } from "@/components/learn/tools";
-import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, PRACTICE_PATH, HOW, LEARN_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterPath, chapterTitle, deva, evidence, lessonsFor, neighbours, termsForChapter, translationNote, unitById } from "@/content/learn";
+import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, PRACTICE_PATH, HOW, LEARN_PATH, UNITS, chapterBySlug, chapterPath, chapterTitle, deva, evidence, lessonsFor, neighbours, revisionPath, termsForChapter, translationNote, unitById } from "@/content/learn";
 import { linkTerms } from "@/content/learn/term-links";
 import { stackTables } from "@/content/learn/stack-tables";
 import { mixupHints } from "@/content/learn/mixups";
@@ -242,7 +242,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
               <ol className="ch-sum-list">
                 {lessons.map(l => <li key={l.blockId}><a href={`#${l.blockId}`}>{l.name}</a><span>{l.summary.memory}</span></li>)}
               </ol>
-              <p className="ci-fine"><Link className="link" href={`${REVISION_PATH}#rv-${c.slug}`} prefetch={false}>The revision sheet</Link> has every point from this chapter on one page, to read or print.</p>
+              <p className="ci-fine"><Link className="link" href={`${revisionPath(c.unit)}#rv-${c.slug}`} prefetch={false}>The revision sheet</Link> has every point from this chapter on one page, to read or print.</p>
             </section>
           )}
 

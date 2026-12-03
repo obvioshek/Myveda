@@ -5,6 +5,8 @@ import { useApp } from "@/components/app/AppProvider";
 import { setOpenTo } from "@/actions/app/profile";
 import { OPEN_TO } from "@/lib/app/labels";
 
+// The "Open to" choice in settings: which questions are sent to the member. It is
+// saved at once and put back if saving fails. It is not shown on the profile.
 export default function OpenTo({ value }: { value: string }) {
   const { run } = useApp();
   const [v, setV] = useState(value);

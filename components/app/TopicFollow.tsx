@@ -4,6 +4,8 @@ import { useState } from "react";
 import { useApp } from "@/components/app/AppProvider";
 import { setTopicFollow } from "@/actions/app/marks";
 
+// The Follow topic button on a topic page. It changes at once and changes back
+// if the server refuses.
 export default function TopicFollow({ name, following }: { name: string; following: boolean }) {
   const { run } = useApp();
   const [on, setOn] = useState(following);

@@ -9,7 +9,7 @@ import OpenOnHash from "@/components/learn/OpenOnHash";
 import { SaveOffline } from "@/components/learn/Offline";
 import { TEXTS, TEXTS_PATH, textPath } from "@/content/learn/texts";
 import { READING_GUIDE_PATH } from "@/content/learn/reading-guide";
-import { CHAPTERS, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, HOW, PLAN_PATH, PRACTICE_PATH, PROGRESS_PATH, START_WALK_PATH, TRANSFER_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterPath, conceptIds, deva, pendingUnits } from "@/content/learn";
+import { CHAPTERS, FORMULAS_PATH, GLOSSARY, GLOSSARY_PATH, HOW, PLAN_PATH, PRACTICE_PATH, PROGRESS_PATH, START_WALK_PATH, TRANSFER_PATH, REVISION_PATH, UNITS, chapterBySlug, chapterPath, conceptIds, deva, pendingUnits, revisionPath } from "@/content/learn";
 import { CONTACT_EMAIL } from "@/content/landing";
 import { PROBLEMS, START_PATH } from "@/content/learn/paths";
 import { siteUrl } from "@/lib/site";
@@ -154,7 +154,7 @@ export default function LearnIndex() {
                 <p className="ci-stats">{u.chapters.length} chapters · {u.concepts} concepts · {u.terms} glossary terms · {hours(minutes)}</p>
                 <Progress ids={ids} />
                 <div className="btn-row">
-                  <Link className="btn btn-secondary" href={`${REVISION_PATH}#${u.id}`}>Revision sheets</Link>
+                  <Link className="btn btn-secondary" href={revisionPath(u.id)}>Revision sheets</Link>
                   <Link className="btn btn-secondary" href={`${PRACTICE_PATH}?unit=${u.id}`} prefetch={false}>Practice questions</Link>
                 </div>
                 {/* Two kinds of action, two groups (principle 32): the buttons send
@@ -222,7 +222,7 @@ export default function LearnIndex() {
 
       <section className="wrap ci-foot" id="offline" aria-label="Notes">
         <p className="ci-fine">{HOW.translations}</p>
-        <SaveOffline chapters={CHAPTERS.map(c => chapterPath(c.slug))} extra={["/learn", GLOSSARY_PATH, REVISION_PATH, FORMULAS_PATH, PRACTICE_PATH, PLAN_PATH, TRANSFER_PATH, TEXTS_PATH, ...TEXTS.map(t => textPath(t.id)), READING_GUIDE_PATH, `${REVISION_PATH}/pack`, "/learn/quiz", "/learn/apply", "/learn/check", "/learn/map", "/practice-bank.json", "/search-index.json"]} />
+        <SaveOffline chapters={CHAPTERS.map(c => chapterPath(c.slug))} extra={["/learn", GLOSSARY_PATH, REVISION_PATH, ...UNITS.map(u => revisionPath(u.id)), FORMULAS_PATH, PRACTICE_PATH, PLAN_PATH, TRANSFER_PATH, TEXTS_PATH, ...TEXTS.map(t => textPath(t.id)), READING_GUIDE_PATH, `${REVISION_PATH}/pack`, "/learn/quiz", "/learn/apply", "/learn/check", "/learn/map", "/practice-bank.json", "/search-index.json"]} />
         <p className="ci-fine">Your progress is kept on this device only. <Link className="link" href={TRANSFER_PATH} prefetch={false}>Back it up, or move it to another</Link>.</p>
         <p className="ci-fine">{pending ? `${pending}. ` : ""}{GLOSSARY.length.toLocaleString("en-IN")} terms so far are in the <Link className="link" href={GLOSSARY_PATH}>glossary</Link>. Found something wrong or missing? Write to <a className="link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
       </section>

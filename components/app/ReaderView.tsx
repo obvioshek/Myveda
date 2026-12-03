@@ -20,6 +20,9 @@ const PLACEHOLDER: Record<ReplyRelation, string> = {
   Asks: "What would you like to know?",
 };
 
+// A post opened to read: its label and source, the responses that say how they
+// relate to it, and ways to check the source, suggest a correction, save it,
+// follow its writer or mark it helpful. Writers can edit or delete their own.
 export default function ReaderView({ r }: { r: ReaderData }) {
   const { run, toast, prompt } = useApp();
   const router = useRouter();

@@ -1,5 +1,5 @@
 // Keeps the design system and the house vocabulary from drifting, and runs
-// before every deploy (package.json, "vercel-build"). Six checks:
+// before every deploy (package.json, "vercel-build"). Seven checks:
 //
 // 1. Tokens agree. The learning site (app/(landing)/landing.css) and the
 //    community (app/(app)/product.css) each declare the system's tokens in
@@ -26,6 +26,11 @@
 //    must not write out a duration that a timing token (--t-press, --t-hover,
 //    --t-move, --t-enter) already names: it uses the token, so the site's one
 //    set of timings can change in one place.
+// 7. The component catalogue is current. design/components.md lists every
+//    component by level, with what it is (from the comment above it), what it
+//    takes and where it is used, so a designer or developer can find a piece
+//    before building it again. Every component needs that comment. `--write`
+//    regenerates the catalogue along with tokens.json.
 //
 // It reads files only (and git's log, for check 4), needs nothing installed,
 // and exits non-zero on a failure, naming each one.
@@ -144,7 +149,7 @@ function dtcg() {
       if (mix) note = `${mix[1]} at ${mix[2]}% opacity.`;
     }
     else if (t === "shadow") v = shadow(theme, value);
-    else if (t === "dimension") v = px(value), translated = false;
+    else if (t === "dimension") { v = px(value); translated = false; }
     else if (t === "duration") {
       const d = value.match(/^([\d.]+)(m?s)$/);
       v = { value: round(Number(d[1]) * (d[2] === "s" ? 1000 : 1)), unit: "ms" };
@@ -265,8 +270,79 @@ for (const file of ["app", "components", "content/landing.ts", "content/nav.ts"]
   }
 }
 
+// ---- 7. Component catalogue ----
+{
+  const LEVELS = ["atom", "molecule", "organism", "template", "behaviour"];
+  const inv = JSON.parse(read("design/components.json"));
+  const srcFiles = ["app", "components"].flatMap(d => walk(d));
+  // Who imports each component: routes in app/, other components in components/.
+  const users = new Map();
+  for (const f of srcFiles) {
+    for (const m of read(f).matchAll(/from\s+"([^"]+)"/g)) {
+      const spec = m[1];
+      const target = spec.startsWith("@/components/") ? spec.slice("@/components/".length)
+        : spec.startsWith(".") && f.startsWith("components/") ? join(f.slice("components/".length), "..", spec).replace(/\\/g, "/") : null;
+      if (!target) continue;
+      const key = `${target}.tsx`;
+      if (!users.has(key)) users.set(key, new Set());
+      users.get(key).add(f);
+    }
+  }
+  // What it is: the first comment block at the top level of the file, before its
+  // main export (the default export, or else the first exported component).
+  const describe = (file, src) => {
+    const lines = src.split("\n");
+    let at = lines.findIndex(l => /^export default /.test(l));
+    if (at < 0) at = lines.findIndex(l => /^export (async )?function [A-Z]/.test(l));
+    const start = lines.findIndex((l, i) => i < at && /^(\/\/|\/\*)/.test(l));
+    const block = [];
+    for (let i = start; start >= 0 && i < at && /^(\/\/|\/\*|\s*\*)/.test(lines[i]); i++) block.push(lines[i]);
+    const text = block.join(" ").replace(/\/\*\*?|\*\/|^\s*\*|\/\/|\s\*\s/g, " ").replace(/\s+/g, " ").trim();
+    if (!text) { failures.push(`components/${file} has no comment saying what it is; add one above its export (design/components.md is built from it).`); return ""; }
+    const first = text.match(/^.*?\.(?=\s+[A-Z("“]|$)/)?.[0] ?? text;
+    return first.replace(/\|/g, "\\|");
+  };
+  const takes = src => {
+    const d = src.match(/export default (?:async )?function \w*\s*\(\s*\{([^}]*)\}/);
+    if (d) return d[1].split(",").map(x => x.trim().split(/[\s:=]/)[0]).filter(Boolean).map(x => `\`${x}\``).join(", ") || "nothing";
+    if (/export default (?:async )?function \w*\s*\(\s*\)/.test(src)) return "nothing";
+    if (/export default (?:async )?function \w*\s*\(\s*\w+/.test(src)) return "its props";
+    const named = [...src.matchAll(/^export (?:async )?function ([A-Z]\w*)/gm)].map(m => m[1]);
+    return named.length ? `exports ${named.map(n => `\`${n}\``).join(", ")}` : "";
+  };
+  const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+  const rows = LEVELS.map(l => {
+    const list = (inv[l] ?? []).slice().sort((a, b) => a.split("/").pop().localeCompare(b.split("/").pop()));
+    const body = list.map(f => {
+      const src = read(`components/${f}`);
+      const by = [...(users.get(f) ?? [])].filter(u => u !== `components/${f}`);
+      const routes = by.filter(u => u.startsWith("app/")).length;
+      const comps = by.filter(u => u.startsWith("components/")).map(u => u.slice("components/".length, -4).split("/").pop()).sort();
+      const usedBy = [routes ? plural(routes, "route") : "", comps.length ? comps.join(", ") : ""].filter(Boolean).join("; ") || "not imported";
+      return `| \`${f.slice(0, -4)}\` | ${describe(f, src)} | ${takes(src)} | ${usedBy} |`;
+    });
+    return [`## ${l[0].toUpperCase() + l.slice(1)}s (${list.length})`, "", "| Component | What it is | Takes | Used by |", "|---|---|---|---|", ...body, ""].join("\n");
+  });
+  const md = [
+    "# Component catalogue",
+    "",
+    "Generated by scripts/check-design.mjs from design/components.json and the comment above each component. Do not edit by hand: edit the comment, then run `node scripts/check-design.mjs --write`.",
+    "",
+    "Levels follow Brad Frost's atomic design (Atomic Design, chapter 2): atoms cannot be broken down further, molecules do one job, organisms are sections, templates place them on a page. Behaviour components add behaviour, not something to read. Paths are under components/. \"Takes\" is what the main component is given; \"Used by\" counts the routes in app/ and names the components that import it.",
+    "",
+    ...rows,
+  ].join("\n");
+  const CAT = "design/components.md";
+  if (process.argv.includes("--write")) writeFileSync(join(ROOT, CAT), md);
+  else {
+    let current = "";
+    try { current = read(CAT); } catch { /* missing counts as stale */ }
+    if (current !== md) failures.push(`${CAT} is out of date with the components. Run: node scripts/check-design.mjs --write`);
+  }
+}
+
 if (failures.length) {
   console.error(`Design check failed (${failures.length}):\n- ${failures.join("\n- ")}`);
   process.exit(1);
 }
-console.log(`Design check passed: ${Object.keys(found.learning.light).length + Object.keys(found.community.light).length} light and ${Object.keys(found.learning.dark).length + Object.keys(found.community.dark).length} dark token declarations agree, tokens.json is current, no retired words, the content date is current, every component keeps its atomic level, and timings use their tokens.`);
+console.log(`Design check passed: ${Object.keys(found.learning.light).length + Object.keys(found.community.light).length} light and ${Object.keys(found.learning.dark).length + Object.keys(found.community.dark).length} dark token declarations agree, tokens.json is current, no retired words, the content date is current, every component keeps its atomic level, timings use their tokens, and the component catalogue is current.`);

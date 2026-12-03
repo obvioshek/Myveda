@@ -247,10 +247,11 @@ Every component is sorted in `design/components.json`, with a sixth kind for com
 
 Pages were tested with the site's most extreme real content in the principles audit (principle 40): the longest and shortest chapter titles, the chapters with the most and fewest concepts, the longest concept title, and the glossary's longest term and longest unbroken words, at 320 and 390 pixels. No page scrolls sideways; wide tables scroll inside their own labelled box, which a keyboard can reach.
 
-**Component library.** The components live in `components/landing`, `components/learn` and `components/app`. They are not published separately; with one product, a separate package would add work without a second user.
+**Component library.** A component library is a set of predetermined, reusable interface elements, kept in one place for designers and developers, each documented with a unique name, a description of what it is and how it is used, the attributes that can be adjusted, its states and its code (Therese Fessenden, "Design Systems 101", Nielsen Norman Group, 2021). The components live in `components/landing`, `components/learn` and `components/app`. `design/components.md` is their catalogue: every component by level, with what it is, what it takes and where it is used. `npm run check:design` builds it from `design/components.json` and the comment at the top of each component, and fails when a component has no such comment or the catalogue is out of date, so the catalogue cannot fall behind the code. States are shown in the interface itself (pressed, busy, disabled, current) and described in the comments rather than in the catalogue. The library is not published as a separate package; with one product, a package would add work without a second user.
 
 ## Sources
 
+- Fessenden, T. (2021, reviewed 2026). Design systems 101. Nielsen Norman Group. nngroup.com/articles/design-systems-101/
 - Frost, B. *Atomic Design*, chapter 2, "Atomic design methodology". atomicdesign.bradfrost.com
 - Gibbons, S. (2019, reviewed 2026). User need statements. Nielsen Norman Group. nngroup.com/articles/user-need-statements/
 - Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. *American Psychologist*.

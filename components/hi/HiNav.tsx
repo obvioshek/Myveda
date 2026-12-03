@@ -12,8 +12,3 @@ export default function HiNav({ here, en }: { here: string; en: string }) {
     </nav>
   );
 }
-
-/** A passage tag in Hindi, styled as the English ones are. */
-export function HiTag({ kind }: { kind: "documented" | "view" }) {
-  return <span className={kind === "documented" ? "lp-tag documented" : "lp-tag view"}>{kind === "documented" ? "प्रलेखित" : "व्याख्या"}</span>;
-}

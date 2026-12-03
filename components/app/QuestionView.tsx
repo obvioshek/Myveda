@@ -14,6 +14,10 @@ import { ANSWER_RELATIONS, LABELS, SHARE_BASES, SOURCE_TYPES, firstName, suggest
 import type { AnswerItem } from "@/lib/app/types";
 import type { QuestionData } from "@/lib/app/question";
 
+// A question and its answers. Each answer says how it relates to the others and
+// what it rests on, and answers that disagree are not ranked. The asker marks the
+// one that answered it; anyone can follow the question, save it, or mark an
+// answer helpful (only its writer sees that).
 export default function QuestionView({ q }: { q: QuestionData }) {
   const { run, toast, prompt } = useApp();
   const router = useRouter();

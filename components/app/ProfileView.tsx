@@ -15,6 +15,8 @@ import type { ProfileData } from "@/lib/app/profile";
 
 const TABS = ["Posts", "Answers", "Questions"] as const;
 
+// A member's profile and what they have written. On one's own profile, a dialog
+// edits it; on another's, there are follow, mute, block and report.
 export default function ProfileView({ pr, tab, topics }: { pr: ProfileData; tab: (typeof TABS)[number]; topics: string[] }) {
   const { run, toast, openReport, openCompose } = useApp();
   const router = useRouter();

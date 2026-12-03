@@ -74,7 +74,7 @@ export default function PackPage() {
         <nav className="ch-crumbs" aria-label="Breadcrumb"><Link href={REVISION_PATH} prefetch={false}>Revision sheets</Link><span aria-hidden="true">/</span><span>Revision pack</span></nav>
         <h1><span>Your revision pack.</span><span className="red">Only what you need, on paper.</span></h1>
         <p className="lede">Choose the units, then all their chapters, only the ones you have started, or your weak spots from practice. Keep the parts you want, and print the pack or save it as a PDF.</p>
-        <p className="ci-fine">Everything on one page instead? <Link className="link" href={REVISION_PATH} prefetch={false}>All the revision sheets</Link>.</p>
+        <p className="ci-fine">Reading on screen instead? <Link className="link" href={REVISION_PATH} prefetch={false}>The revision sheets</Link>, one page per unit.</p>
       </header>
       <Pack units={UNITS.map(u => ({ id: u.id, n: u.n, short: u.short }))} chapters={chapters} />
     </PageShell>

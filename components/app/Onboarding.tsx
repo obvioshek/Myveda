@@ -20,6 +20,9 @@ interface Props {
 const toggle = (arr: string[], v: string, max?: number) =>
   arr.includes(v) ? arr.filter(x => x !== v) : max && arr.length >= max ? arr : [...arr, v];
 
+// The steps after a first sign-in: about you, the subjects of interest, a few
+// people and one community to follow, and a last word before starting. It can
+// be skipped, and replayed later from settings.
 export default function Onboarding({ replay, topics, initial, people, circles }: Props) {
   const router = useRouter();
   const [step, setStep] = useState(1);

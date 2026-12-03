@@ -57,6 +57,8 @@ export const CONTENT_UPDATED = "2026-12-03";
 export const LEARN_PATH = "/learn";
 export const GLOSSARY_PATH = "/learn/glossary";
 export const REVISION_PATH = "/learn/revision";
+// One revision page per unit; a chapter's sheet is the #rv-<slug> section on it.
+export const revisionPath = (unitId: string) => `${REVISION_PATH}/${unitId}`;
 export const PRACTICE_PATH = "/learn/practice";
 export const FORMULAS_PATH = "/learn/formulas";
 export const PLAN_PATH = "/learn/plan";

@@ -7,6 +7,10 @@ import { useApp } from "@/components/app/AppProvider";
 import { setMembership } from "@/actions/app/community";
 import type { CommunityCard } from "@/lib/app/community";
 
+// The community directory's cards. Each shows a community's format, what it
+// keeps, this week's focus and its hosts, with one button to join, to apply (a
+// cohort, whose hosts decide) or to leave. The button waits for the server, then
+// says what happened.
 export default function CommunityCards({ items }: { items: CommunityCard[] }) {
   return <div className="cards">{items.map(c => <Card key={c.id} c={c} />)}</div>;
 }

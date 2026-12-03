@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, START_WALK_PATH, GLOSSARY_PATH, PLAN_PATH, PRACTICE_PATH, REVISION_PATH, chapterPath } from "@/content/learn";
+import { CHAPTERS, CONTENT_UPDATED, FORMULAS_PATH, START_WALK_PATH, GLOSSARY_PATH, PLAN_PATH, PRACTICE_PATH, REVISION_PATH, UNITS, chapterPath, revisionPath } from "@/content/learn";
 import { TEXTS, TEXTS_PATH, TEXTS_UPDATED, textPath } from "@/content/learn/texts";
 import { READING_GUIDE_PATH } from "@/content/learn/reading-guide";
 import { CORRECTIONS_PATH } from "@/content/learn/corrections";
@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...CHAPTERS.map(c => ({ url: `${base}${chapterPath(c.slug)}`, lastModified: updated, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${base}${GLOSSARY_PATH}`, lastModified: updated, changeFrequency: "monthly", priority: 0.7, alternates: { languages: { "en-IN": `${base}${GLOSSARY_PATH}`, "hi-IN": `${base}${HI_GLOSSARY_PATH}` } } },
     { url: `${base}${REVISION_PATH}`, lastModified: updated, changeFrequency: "monthly", priority: 0.6 },
+    ...UNITS.map(u => ({ url: `${base}${revisionPath(u.id)}`, lastModified: updated, changeFrequency: "monthly" as const, priority: 0.6 })),
     { url: `${base}${START_WALK_PATH}`, lastModified: updated, changeFrequency: "monthly", priority: 0.8, alternates: { languages: { "en-IN": `${base}${START_WALK_PATH}`, "hi-IN": `${base}${HI_START_PATH}` } } },
     { url: `${base}${TEXTS_PATH}`, lastModified: new Date(TEXTS_UPDATED), changeFrequency: "monthly", priority: 0.8 },
     ...TEXTS.map(t => ({ url: `${base}${textPath(t.id)}`, lastModified: new Date(TEXTS_UPDATED), changeFrequency: "monthly" as const, priority: 0.7 })),

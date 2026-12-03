@@ -78,7 +78,7 @@ The crawl and test scripts are kept with the project files under
 | 39 | Design thinking (problem framing) | Human-centred design | fixed |
 | 40 | Atomic design | Design systems | fixed |
 | 41 | Design tokens | Design systems | fixed |
-| 42 | Component library | Design systems | todo |
+| 42 | Component library | Design systems | fixed |
 | – | Card sorting, A/B tests, user research, usability tests | Needs readers | n/a here |
 
 ## Ledger
@@ -2160,6 +2160,8 @@ context; it is listed for the content governance principle (36).
 
 **Status.** Fixed, with the revision page's split proposed.
 
+**Follow-up (3 December).** A chose to split it. `/learn/revision` now lists the ten units and their chapters, and each unit has its own page (`/learn/revision/unit-1` to `unit-10`) with that unit's sheets. A chapter's "revision sheet" link, the chapter list's unit buttons and the index all open the chapter's own section on its unit's page; all 119 chapter links and all 119 index links land on a section that exists. A unit page is 19 to 67 KB to download (38 KB on average), against 266 KB before, a cut of about three quarters for the largest unit and nine tenths for the smallest. Each unit page has its own title, description, canonical address and sitemap entry, a print button for that unit, a link to practise that unit, and links to the units before and after. Saving for offline reading now saves the ten unit pages. The pack still holds every chapter for printing. No unit page scrolls sideways at 320 pixels (the long word in "Entrepreneurship Development" now hyphenates), and axe finds no violations on the index or the unit pages in either theme.
+
 ## 39. Design thinking: problem framing (Human-centred design)
 
 **Definition.** Design thinking runs understand, define, make, test. This entry covers the define stage only, since understanding and testing need readers. A user need statement frames a problem in three parts, "[A user] needs [need] in order to accomplish [goal]": the user is a researched kind of reader, the need is theirs and is written as what they must do rather than as a feature, the goal is what meeting it gets them, and each statement has a measure. Statements should come from qualitative research (Sarah Gibbons, Nielsen Norman Group, "User need statements", 2019, reviewed 2026; the full page was read).
@@ -2233,7 +2235,7 @@ context; it is listed for the content governance principle (36).
 
 **Gaps.**
 - The token file was not valid. Both easing curves had five numbers, the first `null`, because the parser read the hyphen in `cubic-bezier` as a number. Colours were hex strings or CSS expressions (`color-mix(…)`, `rgb(… / .5)`), not colour objects. Shadows were CSS strings. The page margin, a `clamp()`, was typed as a dimension with a CSS string for its value.
-- The dark set held only the 18 tokens the dark sheet overrides, so a tool taking the dark theme had no `body`, `soft` or `faint` colour and the wrong text colours derived from the light theme.
+- The dark set held only the 18 tokens the dark sheet overrides, so a tool taking the dark theme had no `body`, `soft` or `faint` colour, and the light ones it might fall back on are dark text meant for a light page.
 - The timings were tokens in name only. The "Finish" layer declares one set of paces, yet 99 transitions and animations wrote out `.2s` or `.36s` instead of `var(--t-hover)` or `var(--t-move)`, so a change to the pace would have missed almost all of them.
 - Colours passed: outside the token blocks the stylesheets write out only the hex values that the dark theme's SVG rules match on, and black and white for print.
 
@@ -2249,3 +2251,39 @@ context; it is listed for the content governance principle (36).
 - Headings use 35 different fluid sizes, each its own `clamp()`. A fluid heading scale of four or five tokens would let them be tuned together; it changes the type's look, so it is proposed rather than made.
 
 **Status.** Fixed, with two consolidations proposed.
+
+## 42. Component library (Design systems)
+
+**Definition.** A component library is "predetermined, reusable UI elements", "a one-stop shop for designers and developers". Each component is documented with a unique name, a description of what it is and how it is used, the attributes that can be adjusted, its states, code, and the framework it is built in (Therese Fessenden, "Design Systems 101", Nielsen Norman Group, 2021, last reviewed 27 August 2026; read in full).
+
+**Tests.**
+1. Every component has a unique name.
+2. Every component says what it is and how it is used.
+3. There is one place to find every component, with what it takes and where it is used, and it cannot fall behind the code.
+4. No two components do the same job.
+5. A class shared by both halves of the site gives the same result in both.
+
+**Sweep.** All 93 component files in `components/`; the exports of each; the comment at the top of each; every import of a component from `app/` and `components/`; the button and field classes in `landing.css` and `product.css`, compared rule by rule and, on the learning site's pages, by computed style.
+
+**Gaps.**
+- 13 of the 93 components, all in the member area, had no comment saying what they are (`CommunityCards`, `CommunityView`, `DemoMembers`, `InboxView`, `LibraryView`, `Onboarding`, `OpenTo`, `ProfileView`, `QuestionView`, `ReaderView`, `Shell`, `TopicFollow`, `WelcomeToast`), and `AppProvider`'s comment described a constant, not the component.
+- There was no catalogue. A designer or developer had to search the code to learn whether a piece already existed.
+- Two components did one job: `HiTag` (the Hindi pages) copied `Tag` (`learn/Evidence`) with the same classes and only the words changed.
+- Two files share the name `bits.tsx` (`app/bits` and `learn/tools/bits`). Their paths tell them apart, and each exports differently named parts, so this was kept.
+
+**Fixes.**
+- The 14 components now open with a comment saying what each is and does.
+- `Tag` takes `lang="hi"` for the Hindi words, and `HiTag` is gone; the Hindi pages use `Tag`.
+- `design/components.md` is the catalogue: every component by level, with what it is (the first sentence of its comment), what it takes (its props, or what the file exports) and where it is used (how many routes, and which components). `npm run check:design` builds it and fails when a component has no comment or the catalogue is out of date; `npm run tokens` rewrites it. Tested by deleting one component's comment: the check named the file and the stale catalogue, and passed again once it was restored.
+- `docs/design-disciplines.md` now defines the component library, with its source, and the README describes the new check.
+
+**Passed.**
+- Names: every component name is unique within its folder, and the catalogue names each by its path.
+- Buttons on the learning site: `.btn-secondary` computes the same on the pack, the quiz maker and the home page, apart from the home page's deliberate large size (`.btn-lg`).
+- States: pressed, busy and disabled states are written once per stylesheet and shared by every button.
+
+**Left.**
+- The field class differs between the halves: `.input` is 48 pixels tall with 16-pixel text on the learning site and 44 pixels with 15-pixel text in the member area, and the base button's gap is 16 pixels against 8. The community could not be signed in to here (its database was not running), so this rests on the stylesheets, not on measurement. Making them one size changes the member area's density, so it is proposed rather than made.
+- States are described in each component's comment, not in the catalogue.
+
+**Status.** Fixed, with one alignment proposed. All 42 principles are now audited.

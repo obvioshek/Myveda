@@ -15,6 +15,8 @@ import type { LibraryData, Resolved } from "@/lib/app/library";
 const TABS = ["Saved", "Collections", "Drafts", "History"] as const;
 const FILTERS: ("all" | Basis)[] = ["all", "asking", "documented", "lived", "told", "view"];
 
+// The library: what the member saved, with private notes, collections, drafts
+// and reading history. Turning history off deletes what was recorded.
 export default function LibraryView({ lib, tab }: { lib: LibraryData; tab: (typeof TABS)[number] }) {
   const { run, toast, prompt, openCompose } = useApp();
   const [filter, setFilter] = useState<"all" | Basis>("all");
