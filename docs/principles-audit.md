@@ -57,7 +57,7 @@ The crawl and test scripts are kept with the project files under
 | 18 | Redundancy | Attention and layout | fixed |
 | 19 | Coherence | Attention and layout | fixed |
 | 20 | Worked examples | Attention and layout | fixed |
-| 21 | Six-part structure (hook, context, core, visual, summary, next step) | Structure | todo |
+| 21 | Six-part structure (hook, context, core, visual, summary, next step) | Structure | fixed |
 | 22 | Why it matters, as a reason to read | Structure | todo |
 | 23 | Nudges | Behavioural design | todo |
 | 24 | Choice architecture | Behavioural design | todo |
@@ -1248,5 +1248,64 @@ minutes (0.9 ÷ (10 − 9) = 0.9 hour), more than double.
 "The example worked out.", "Walter at work.", "An illustration"). The
 abstract says nothing on labelling, so they were left for principle 30
 (taxonomy), where the names of recurring parts are audited.
+
+**Status.** fixed.
+
+### 21. Six-part structure
+
+**Definition.** Every unit of teaching moves through six parts in order: a
+hook that poses a question or a concrete problem, context that says what
+the idea is and where it sits, the core explanation, a visual that carries
+part of the meaning, a summary, and a next step. Source: the owner's brief,
+which names the six parts. No external study is claimed for this
+principle; the research on the parts that have one (worked examples,
+retrieval, signalling) is cited under those principles.
+
+**Tests.** (a) Each of the 492 concepts, as the lesson card shows it, has
+all six: "Before you read" and the opening scene (hook); the line under
+the title and the plain-words definition, or a sentence that frames what
+follows (context); the core idea and body (core); a table, diagram or
+formula line (visual); the one-page summary (summary); check questions,
+then the next concept or the chapter test (next step). (b) Each chapter
+page has the six at chapter scale, in order. (c) Every page has a title,
+a lede under it, a place in the site above the title (breadcrumb, eyebrow
+or back link), and a next step in its last block. (d) A page over 2,500
+words opens its long core with a summary of it.
+
+**Sweep.** All 492 concepts read from the lesson data and the block HTML,
+part by part. The chapter template read in order. A browser crawl of 177
+pages recording, for each, the h1, the lede, what sits above the title,
+the word count, the visuals, any summary, and the links in the last block.
+The 26 concepts with no plain-words definition read from the opening
+scene to the first table.
+
+**Gaps.**
+- (a) passed. All 492 have a hook, core, visual, summary and next step.
+  The 26 without a plain-words definition are processes and lists that
+  build on an earlier concept (the HRP process, Tuckman's stages, the
+  five degrees of elasticity); each frames what follows in its opening
+  scene or the sentence after it ("talent management works in five
+  phases, and each phase sets up the next").
+- (b) passed. Breadcrumb and scope (context), "Why it matters" (hook),
+  the concepts (core, with their visuals), the chapter summary, then the
+  chapter test and the next chapter (next step).
+- (c) passed with three accepted exceptions: the home page, which is the
+  root and needs no place above it; the privacy notice, whose lede says
+  what it covers; and sign-in, whose form is the next step.
+- (d) failed on the two longest text pages, the Tirukkuṟaḷ (96 passages,
+  about 5,400 words) and the Bhagavad Gītā (69 passages), and the same
+  shape held on the Arthaśāstra, Upaniṣads, Ṛgveda and Manusmṛti: a
+  flat list ran from the first passage to the last with nothing saying
+  where the passages fall or how many are documented.
+
+**Fixes.** Every text page with ten or more passages now opens its list
+with a summary: the documented-and-view meter, the count of each, and the
+units the passages come from with the number from each, each unit a link
+to its first passage.
+
+**Left.** Index and tool pages (the chapter list, glossary, revision
+sheets, practice) carry no diagram; a picture there would be decoration,
+which principle 19 rules out, so the visual part is applied to teaching
+pages only.
 
 **Status.** fixed.

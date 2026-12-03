@@ -3,10 +3,10 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import PageShell from "@/components/landing/PageShell";
 import Arrow from "@/components/landing/Arrow";
-import { Tag } from "@/components/learn/Evidence";
+import { Meter, Tag } from "@/components/learn/Evidence";
 import PassageQuote from "@/components/learn/PassageQuote";
 import CiteThis from "@/components/learn/CiteThis";
-import { LEARN_PATH } from "@/content/learn";
+import { LEARN_PATH, UNITS } from "@/content/learn";
 import { TEXTS, TEXTS_PATH, TEXTS_UPDATED, passageGroups, passagesFrom, textById, textPath } from "@/content/learn/texts";
 import { READING_GUIDE_PATH } from "@/content/learn/reading-guide";
 import { siteUrl } from "@/lib/site";
@@ -42,6 +42,13 @@ export default async function TextPage({ params }: { params: Promise<{ id: strin
   if (!t) notFound();
   const passages = passagesFrom(t.id);
   const groups = passageGroups(t.id);
+  // A long list opens with where its passages fall, unit by unit, each a link
+  // to the unit's first passage, and how many are documented (principle 21:
+  // a summary before a long core).
+  const firstOfUnit = new Set<string>();
+  const byUnit = UNITS.map(u => ({ n: u.n, short: u.short, count: passages.filter(p => p.unitN === u.n).length })).filter(u => u.count > 0);
+  for (const u of byUnit) { const g = groups.find(x => x[0].unitN === u.n); if (g) firstOfUnit.add(`${g[0].slug}-${g[0].pairing}`); }
+  const documented = passages.filter(p => p.kind === "documented").length;
   const order = [...TEXTS].sort((a, b) => a.year - b.year);
   const at = order.findIndex(x => x.id === t.id);
   const prev = order[at - 1] ?? null, next = order[at + 1] ?? null;
@@ -99,9 +106,16 @@ export default async function TextPage({ params }: { params: Promise<{ id: strin
 
       <section className="wrap tx-sec" aria-labelledby="tx-p-h">
         <h2 id="tx-p-h" className="h-sm">The {passages.length === 1 ? "passage" : `${passages.length} passages`} the chapters quote</h2>
+        {groups.length >= 10 && (
+          <nav className="tx-by" aria-label="Passages by unit">
+            <Meter documented={documented} view={passages.length - documented} />
+            <p className="ci-fine">{documented} of the {passages.length} are marked <Tag kind="documented" /> and {passages.length - documented} <Tag kind="view" />. By unit:</p>
+            <ul>{byUnit.map(u => <li key={u.n}><a className="link" href={`#u${u.n}`}>Unit {u.n} · {u.short}</a> <span className="ci-fine">({u.count})</span></li>)}</ul>
+          </nav>
+        )}
         <ol className="lp-list">
           {groups.map(g => (
-            <li key={`${g[0].slug}-${g[0].pairing}`} className={`lp ${g.every(p => p.kind === g[0].kind) ? g[0].kind : "mixed"} has-q`}>
+            <li key={`${g[0].slug}-${g[0].pairing}`} id={groups.length >= 10 && firstOfUnit.has(`${g[0].slug}-${g[0].pairing}`) ? `u${g[0].unitN}` : undefined} className={`lp ${g.every(p => p.kind === g[0].kind) ? g[0].kind : "mixed"} has-q`}>
               <div className="lp-set">
                 {g.map(p => (
                   <div key={`${p.slug}-${p.pairing}`} className="lp-main">

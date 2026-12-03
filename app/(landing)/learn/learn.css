@@ -833,6 +833,9 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
 .lp-about a { color: var(--color-accent-700); text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--color-divider); text-underline-offset: 3px; }
 .lp-about a:hover { text-decoration-color: currentColor; }
 .tx-sec { display: flex; flex-direction: column; gap: 14px; padding-bottom: clamp(32px, 5vw, 56px); }
+.tx-by { display: flex; flex-direction: column; gap: 8px; }
+.tx-by ul { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; margin: 0; padding: 0; }
+.lp-list > li[id] { scroll-margin-top: 96px; }
 .tx-top .tx-card { gap: 8px; color: var(--color-text); transition: background .2s, box-shadow .2s; }
 .tx-top .tx-card:hover { background: var(--color-surface); box-shadow: inset 0 6px 0 var(--color-accent); color: var(--color-text); }
 .tx-name { font-size: clamp(24px, 2.4vw, 30px); line-height: 1.1; letter-spacing: -.02em; font-weight: 800; }
