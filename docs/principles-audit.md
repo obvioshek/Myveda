@@ -53,7 +53,7 @@ The crawl and test scripts are kept with the project files under
 | 14 | Pre-attentive cues | Attention and layout | fixed |
 | 15 | Serial position | Attention and layout | fixed |
 | 16 | Isolation (Von Restorff) | Attention and layout | fixed |
-| 17 | Signalling | Attention and layout | todo |
+| 17 | Signalling | Attention and layout | fixed |
 | 18 | Redundancy | Attention and layout | todo |
 | 19 | Coherence | Attention and layout | todo |
 | 20 | Worked examples | Attention and layout | todo |
@@ -975,5 +975,69 @@ a table, and the rarer "My view" is already set apart by its dashed box.
 The pack's "Include" chips are a set of ticks that are all on by default,
 which is the honest state. Sentences that bold several terms in a row go
 to 17.
+
+**Status.** fixed.
+
+### 17. Signalling
+
+**Definition.** Cues that add no content but point the reader to the
+structure and to what matters (headings, run-in heads, bold for a key term
+or result, labels on figures) improve learning. Schneider, S., Beege, M.,
+Nebel, S. and Rey, G. D. (2018), "A meta-analysis of how signaling affects
+learning with media", *Educational Research Review* 23, 1–24,
+doi:10.1016/j.edurev.2017.11.001, pooled 103 studies with 12,201
+participants. As summarised by the TUM Clearing House (Kurzreview 22, 2018;
+the paper itself was not read here), signalling helped retention
+(g = 0.53) and transfer (g = 0.33); cues in the text such as headings and
+bold words did best (retention g = 0.71); and "Manche Hervorhebungen lenken
+Lernende eher ab" (some highlights rather distract), blinking cues being
+the example of no or harmful effect. The design rule: give every page a
+clean outline, use the same cue for the same kind of block every time, and
+keep bold for terms and results, never for decoration or motion.
+
+**Tests.** (a) Every page has one h1 and no skipped heading levels, no
+empty headings and no heading repeated in a row. (b) No stretch of running
+prose longer than about 200 words goes without a heading, run-in head,
+label or figure. (c) Every chapter page has its contents ("In this
+chapter"), a heading per concept and a closing summary. (d) Each kind of
+block in a lesson carries one run-in head, worded the same everywhere.
+(e) Bold inside a sentence marks a term where it is defined, or a result;
+it is not used on long phrases. (f) Every figure has a caption. (g) No
+blinking or looping motion is used as a cue.
+
+**Sweep.** A browser scan of 177 pages (every fixed page, 119 chapters,
+all text pages) with every collapsed lesson opened: heading outline,
+longest unmarked run of text. The lesson text of all ten units: 6,000-odd
+paragraphs, every run-in head and every bold run counted. The style sheets
+for animation.
+
+**Gaps.**
+- (a) passed on all 177 pages: one h1 each, no skips, no empty or
+  repeated headings.
+- (b) passed in prose. The two pages over 200 words (the timeline of
+  texts and the quiz maker's question list) are lists of rows, each row
+  marked by its date or number.
+- (c) passed: all 119 chapters have "In this chapter", a heading per
+  concept and "Chapter summary".
+- (d) failed for examples. The four standard heads are used consistently
+  ("Where it breaks." 487 times, "Key points." 442, "A decision." 262, "In
+  practice." 125), but the same kind of block was headed "An example." in
+  23 places and "Example." in 10; "Worked example." in 15 and "A worked
+  example." in 3; and two worked calculations were headed "Work it out.",
+  which reads as an exercise for the reader.
+- (e) passed: almost all multi-bold paragraphs bold defined terms in turn;
+  only four bold runs of seven words or more exist, and each is a result
+  or identity (an optimal job sequence, P = AR = MR = MC).
+- (f) passed: 195 figures, 195 captions.
+- (g) passed: the one looping animation is the loading placeholder.
+
+**Fixes.** The example heads now read "An example." (10 changed) and
+"Worked example." (3 changed); the two "Work it out." heads now read
+"Worked example (an illustration).", keeping the note that the figures are
+illustrative.
+
+**Left.** A few one-off run-in heads end with a colon outside the bold
+("Objectives:") rather than a full stop; they introduce lists, which is a
+different job from a run-in head, and were left.
 
 **Status.** fixed.
