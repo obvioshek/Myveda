@@ -50,7 +50,7 @@ The crawl and test scripts are kept with the project files under
 | 11 | Progressive disclosure | Attention and layout | fixed |
 | 12 | Processing fluency | Attention and layout | fixed |
 | 13 | Attention | Attention and layout | fixed |
-| 14 | Pre-attentive cues | Attention and layout | todo |
+| 14 | Pre-attentive cues | Attention and layout | fixed |
 | 15 | Serial position | Attention and layout | todo |
 | 16 | Isolation (Von Restorff) | Attention and layout | todo |
 | 17 | Signalling | Attention and layout | todo |
@@ -792,5 +792,67 @@ glossary, practice, the study tools and sign-in were read by eye.
 concepts above it links to each one, and it was kept for principle 8.
 Each concept ends with a red "Mark as done"; they sit a screen or more
 apart, so no screen shows two.
+
+**Status.** fixed.
+
+### 14. Pre-attentive cues
+
+**Definition.** Some visual properties, such as a distinct hue, are seen
+before attention is directed. Healey, C. G. and Enns, J. T. (2012),
+"Attention and Visual Memory in Visualization and Computer Graphics", *IEEE
+Transactions on Visualization and Computer Graphics* 18(7), from p. 1170
+(doi:10.1109/TVCG.2011.127): "A target defined by a unique visual
+property—a red hue in Figs. 1a and 1b, or a curved form in Figs. 1c and
+1d—allows it to 'pop out' of a display", so that "it can be easily
+detected, regardless of the number of distractors" (p. 1170). The effect
+weakens when the target is like what surrounds it: "as T-N similarity
+increases, search efficiency decreases and search time increases"
+(p. 1173), and "when a target is defined by the joint presence of two or
+more visual properties, it often cannot be found preattentively"
+(p. 1170).
+
+**Tests.** (a) Each strong cue keeps one meaning across the site. Red text
+means "this can be pressed", with two kinds of exception that differ in
+shape as well as hue: small capital labels, and the second line of a page
+title. (b) Red plain text (not a link or button) stays a small share of
+any page: under 5 per cent at the median and under 10 per cent at the
+worst. (c) A link inside running text is marked by more than colour
+(an underline), and a standalone link carries an arrow. (d) A state the
+reader must notice (a wrong answer, a warning) is marked by more than one
+property.
+
+**Sweep.** Every visible run of text on 178 pages at 1280 pixels: its
+colour, weight and the element that holds it; every element with a red
+background; and every link inside a paragraph, list item, definition, table
+cell or caption, checked for an underline, border or weight change.
+
+**Gaps.**
+- (a) and (b) failed on the classical-text pages and the revision sheets.
+  The original-language lines of each passage (Tamil, Sanskrit, Pali and
+  their transliteration), the classical side of each pairing in its
+  heading, the original-script names in the timeline and the reading guide,
+  and the "Remember" line on every revision card were set in red, though
+  none can be pressed. Red plain text reached 26 per cent of the Tirukkuṟaḷ
+  page (35 per cent counting links) and 16 to 18 per cent of the other
+  text pages, so the red "Read it in its chapter" link on each passage no
+  longer stood out from the red around it.
+- (c) passed. The 732 links the script flagged were, on inspection, whole
+  rows or cards (the row is the link) and standalone "go" links that carry
+  an arrow; links inside sentences are underlined.
+- (d) passed: a wrong answer has a red border, a tinted fill and its
+  message; warnings have a thick left rule, a fill and a label.
+
+**Fixes.** The original-language lines, the classical side of each
+pairing, the original-script names and the revision cards' "Remember"
+lines are now ink (the transliteration is in the body grey). They remain
+distinct by script, size and weight. Red plain text now has a median of
+1.9 per cent of a page and a 90th percentile of 3.2 per cent (was 2.0 and
+6.6), with a worst case of 12 per cent.
+
+**Left.** The worst remaining pages are the Hindi glossary and the texts
+list, where the red is the chapter links and passage counts of each row
+(each row is a link), and the Hindi start page, whose red is its "read the
+full chapter" links. Those are links, so the meaning holds. The glossary's
+chapter links (1,475 on one page) stay red for the same reason.
 
 **Status.** fixed.
