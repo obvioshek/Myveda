@@ -5,6 +5,7 @@ import Arrow from "@/components/landing/Arrow";
 import { useRef, useState } from "react";
 import type { CheckQuestion } from "@/content/learn/placement";
 import UnitChips from "./UnitChips";
+import { trackRouteDone } from "@/components/landing/track";
 
 // The level check ("Where should I start?"): a few questions from each unit, answered without
 // feedback (it is a check, not a test), then what to read first in each unit.
@@ -19,7 +20,10 @@ export default function PlacementCheck({ questions, units }: { questions: CheckQ
   const top = useRef<HTMLDivElement>(null);
 
   const start = () => { setRun(questions.filter(q => chosen.includes(q.u))); setAnswers([]); top.current?.scrollIntoView({ block: "start" }); };
-  const answer = (i: number) => setAnswers(a => [...a, i]);
+  const answer = (i: number) => {
+    if (run && answers.length + 1 === run.length) trackRouteDone("check");
+    setAnswers(a => [...a, i]);
+  };
 
   if (!run) {
     const n = questions.filter(q => chosen.includes(q.u)).length;

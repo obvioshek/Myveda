@@ -56,7 +56,7 @@ export default function StartWalkPage() {
               </dl>
               <div className="ca-foot">
                 <Tag kind={s.pair.kind} />
-                <Link className="more" href={s.pair.href} prefetch={false}>{s.pair.concept}, in {s.pair.chapter}<Arrow /></Link>
+                <Link className="more" href={s.pair.href} prefetch={false} data-track="route-done" data-track-at="start">{s.pair.concept}, in {s.pair.chapter}<Arrow /></Link>
               </div>
             </div>
           </li>
@@ -66,11 +66,11 @@ export default function StartWalkPage() {
       <section className="wrap wk-next" aria-labelledby="wk-next-h">
         <h2 id="wk-next-h" className="h-xs">Where to go next</h2>
         <ul>
-          <li><Link className="link" href={LEARN_PATH} prefetch={false}>All chapters</Link>: every concept, with a passage beside it wherever one meets the idea.</li>
+          <li><Link className="link" href={LEARN_PATH} prefetch={false} data-track="route-done" data-track-at="start">All chapters</Link>: every concept, with a passage beside it wherever one meets the idea.</li>
           <li><Link className="link" href="/#texts" prefetch={false}>Read two ways</Link>: more pairs, by theme, on the home page.</li>
           <li><Link className="link" href="/learn/practice" prefetch={false}>Practice and review</Link>: questions from every chapter; the ones you miss come back until they stick.</li>
           <li><Link className="link" href="/learn/weekly" prefetch={false}>One idea a week</Link>: a new pair like this one each Monday, by email or feed.</li>
-          <li><Link className="link" href="/#community" prefetch={false}>Community</Link>: ask about a reading, or offer your own, and say what it rests on.</li>
+          <li><Link className="link" href="/#community" prefetch={false} data-track="community-join" data-track-at="walk">Community</Link>: ask about a reading, or offer your own, and say what it rests on.</li>
         </ul>
         <p className="ci-fine wk-key"><Tag kind="documented" /> {HOW.documented} <Tag kind="view" /> {HOW.view}</p>
       </section>

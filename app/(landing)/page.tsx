@@ -300,7 +300,7 @@ export default function LandingPage() {
                 <span className="route-who">{r.who}</span>
                 <h3 className="route-t">{r.title}</h3>
                 <p className="route-l">{r.line}</p>
-                <Link href={r.href} prefetch={false} className="btn btn-secondary">{r.cta}<Arrow /></Link>
+                <Link href={r.href} prefetch={false} className="btn btn-secondary" data-track="route-start" data-track-at={r.href.split("/").pop()}>{r.cta}<Arrow /></Link>
               </li>
             ))}
           </ul>

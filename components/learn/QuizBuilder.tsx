@@ -6,6 +6,7 @@ import { NewTab } from "@/components/landing/Arrow";
 import { questionId } from "@/content/learn/question-id";
 import { MAX_QUIZ, PACES, quizHref, type Quiz } from "@/content/learn/quiz-link";
 import type { PracticeBank, PracticeQuestion } from "@/content/learn/practice";
+import { trackRouteDone } from "@/components/landing/track";
 
 // Making a quiz for a class: pick questions from any chapter, set a title and
 // whether it runs as practice or as a mock test, then share the link or print
@@ -160,7 +161,7 @@ export default function QuizBuilder() {
             <>
               <div className="tl-in qz-link"><input id="qz-link" type="text" readOnly value={link} aria-label="Link to the quiz" onFocus={e => e.currentTarget.select()} /></div>
               <div className="btn-row">
-                <button type="button" className="btn btn-primary" onClick={async () => { try { await navigator.clipboard.writeText(link); setCopied(true); } catch { setCopied(false); (document.getElementById("qz-link") as HTMLInputElement | null)?.select(); } }}>{copied ? "Link copied" : copied === false ? "Couldn’t copy; copy it from the box" : "Copy the link"}</button>
+                <button type="button" className="btn btn-primary" onClick={async () => { trackRouteDone("quiz"); try { await navigator.clipboard.writeText(link); setCopied(true); } catch { setCopied(false); (document.getElementById("qz-link") as HTMLInputElement | null)?.select(); } }}>{copied ? "Link copied" : copied === false ? "Couldn’t copy; copy it from the box" : "Copy the link"}</button>
                 <a className="btn btn-secondary" href={href} target="_blank" rel="noopener">Preview<NewTab /></a>
                 <button type="button" className="btn btn-secondary" onClick={() => window.print()}>Print with answer key</button>
               </div>

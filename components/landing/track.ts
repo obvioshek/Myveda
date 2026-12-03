@@ -18,11 +18,21 @@
 //                        on the home page, "Ask the community" under a concept,
 //                        "Discuss" under a passage, and the header's "Sign in"
 //                        (`at` says which)
+// and the four ways in from the home page's "What brought you here?" (the
+// route funnels), each with `at` naming the route: start (the five-step
+// walk), check (the level check), apply (workplace situations), quiz (the
+// quiz maker):
+//   route-start          a route's button on the home page
+//   route-done           the route's own end, once per route per visit: a
+//                        link from the walk into a lesson or the chapters,
+//                        the level check's results, a situation answered,
+//                        a quiz's link copied
 // A new step goes in this list and in docs/design-disciplines.md, so the
 // funnels there still add up.
 export type Step =
   | "home-start-reading" | "concept-open" | "concept-done" | "chapter-done"
-  | "chapter-test" | "chapter-test-done" | "weekly-signup" | "community-join";
+  | "chapter-test" | "chapter-test-done" | "weekly-signup" | "community-join"
+  | "route-start" | "route-done";
 
 type Data = Record<string, string | number>;
 type W = { umami?: { track?: (n: string, d?: Data) => void }; va?: (k: "event", e: { name: string; data?: Data }) => void };
@@ -54,4 +64,9 @@ export function trackOpen(chapter: string, id: string) {
 // A chapter test's results, counted once per test (its start time is the key).
 export function trackTestDone(chapter: string, started: number) {
   if (once(`test:${chapter}:${started}`)) track("chapter-test-done", { chapter });
+}
+// A route reached its end (see the list above), counted once per route per visit.
+export type Route = "start" | "check" | "apply" | "quiz";
+export function trackRouteDone(at: Route) {
+  if (once(`route:${at}`)) track("route-done", { at });
 }

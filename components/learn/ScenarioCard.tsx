@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { trackRouteDone } from "@/components/landing/track";
 
 // One workplace situation: the reader picks the idea that helps most, then
 // sees why, with the lesson for each option and, where one fits, a passage.
@@ -23,7 +24,7 @@ export default function ScenarioCard({ n, sid, title, situation, ask, options, a
         {options.map((o, i) => {
           const state = picked === null ? "" : i === answer ? " right" : picked === i ? " wrong" : "";
           return (
-            <button key={o.href} type="button" className={`btn btn-secondary ck-opt${state}`} aria-pressed={picked === i} onClick={() => setPicked(i)}>
+            <button key={o.href} type="button" className={`btn btn-secondary ck-opt${state}`} aria-pressed={picked === i} onClick={() => { setPicked(i); trackRouteDone("apply"); }}>
               <span className="ap-opt"><b>{o.name}</b><span>Unit {o.unitN} · {o.chapter}</span></span>
             </button>
           );

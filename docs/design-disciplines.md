@@ -135,11 +135,13 @@ Changed in this round. With a visitor-count provider set (`lib/analytics.ts`), t
 | `chapter-test` | A chapter test is started from its chapter |
 | `chapter-test-done` | That test's results are shown after at least one answer, once per test (`chapter`) |
 | `weekly-signup` | The weekly email sign-up succeeds |
-| `community-join` | Any link into the community (`at`: hero, ask or closing on the home page; concept for "Ask the community" under a concept, with its `chapter`; passage for "Discuss" under a passage; header for "Sign in") |
+| `community-join` | Any link into the community (`at`: hero, ask or closing on the home page; concept for "Ask the community" under a concept, with its `chapter`; passage for "Discuss" under a passage; header for "Sign in"; walk for the five-step walk's last list) |
+| `route-start` | A way in pressed under "What brought you here?" on the home page (`at`: start, check, apply or quiz) |
+| `route-done` | That route's own end, once per route per visit (`at` as above): a link from the walk into a lesson or the chapters; the level check's results; a workplace situation answered; a quiz's link copied |
 
 The reading funnel is home-start-reading → concept-open → concept-done → chapter-done → chapter-test → chapter-test-done, and each test's results lead on to the next chapter ("Next chapter", the results' first button), so the funnel repeats chapter by chapter. The placement field lets the hero and closing buttons, and the home page's and the chapters' ways into the community, be compared without a test.
 
-**How to read it.** A funnel maps an ordered series of steps towards a goal and shows where readers drop off between them; a reader counts at a step only after the steps before it, in order, and only their first pass is counted (Google Analytics Help, "Funnel exploration"). Read the reading funnel as closed, starting at `home-start-reading`, to see what the home page sends on, and as open, starting at `concept-open`, for readers who arrive at a chapter from search or a shared link, who are most of a reference site's readers. Compare steps by chapter, since every step from `concept-open` on carries it. Steps that a page can show again (a concept reopened, a test's results restored after a reload) are counted once per visit (`components/landing/track.ts`), so a repeat does not make a step look busier than the one before it. Pages viewed are counted by the provider itself, so a funnel can also start from a page (the chapter list, or the five-step walk) rather than a step.
+**How to read it.** A funnel maps an ordered series of steps towards a goal and shows where readers drop off between them; a reader counts at a step only after the steps before it, in order, and only their first pass is counted (Google Analytics Help, "Funnel exploration"). Read the reading funnel as closed, starting at `home-start-reading`, to see what the home page sends on, and as open, starting at `concept-open`, for readers who arrive at a chapter from search or a shared link, who are most of a reference site's readers. Compare steps by chapter, since every step from `concept-open` on carries it. Steps that a page can show again (a concept reopened, a test's results restored after a reload) are counted once per visit (`components/landing/track.ts`), so a repeat does not make a step look busier than the one before it. The four route funnels are `route-start` → `route-done` for each `at`; read them open too, since most readers reach the level check, the situations and the quiz maker from the menu, not the home page. They measure the four need statements in section 8. Pages viewed are counted by the provider itself, so a funnel can also start from a page (the chapter list, or the five-step walk) rather than a step.
 
 Provider notes, checked against each provider's documentation: Umami accepts named events with data on every plan; Vercel's custom events need a Pro or Enterprise plan.
 
@@ -170,7 +172,7 @@ Rules, following Kohavi, Tang and Xu (2020): fix the sample size before starting
 
 ## 8. Human-centred design
 
-Nothing in this section has been done. Each needs real readers, and none can be claimed from code.
+No study in this section has been run; each needs real readers, and none can be claimed from code. The need statements under "Design thinking" are written, as hypotheses for the interviews to test.
 
 ### Usability test (five readers)
 
@@ -195,7 +197,32 @@ Nielsen and Landauer (1993) modelled how many usability problems each extra test
 
 ### Design thinking
 
-The order is: understand (interviews and the usability test), define (the problems, ranked), make (the smallest change), test (again with five readers). This round covered only the making; the rest needs readers.
+The order is: understand (interviews and the usability test), define (the problems, ranked), make (the smallest change), test (again with five readers).
+
+**Defining the problem.** A user need statement has three parts: "[A user] needs [need] in order to accomplish [goal]." The user is a researched kind of reader; the need is the reader's, written as what they must do rather than as a feature or a screen; the goal is what meeting the need gets them; and each statement has a measure that says whether the goal is met. A project usually has several, with smaller statements for single releases under them (Sarah Gibbons, Nielsen Norman Group, "User need statements", 2019, reviewed 2026).
+
+The site names four kinds of reader (the four ways in on the home page, `ROUTES` in `content/landing.ts`, and the FAQ's "Who is it for?"). Each has a statement below. **These are hypotheses.** Gibbons says statements should be built from qualitative research; these are built from the site's own account of whom it serves, and no reader has been interviewed. They say what the interviews should test, and they are to be rewritten, and ranked, from what readers say.
+
+| Reader | Needs | In order to | The site's answer | Measure |
+| --- | --- | --- | --- | --- |
+| New to management | to judge quickly whether the subject, taught this way, suits them | decide whether to give it more time | The five-step walk (`/learn/start`) | `route-done` per `route-start` (`at`: start); then `concept-done` |
+| Studying a course | to know which parts they already understand, and to pace the rest to a fixed date | cover the course without rereading what they know | Level check, study plan, practice and review | `route-done` (`at`: check); `chapter-test-done` per chapter |
+| New to managing at work | to connect a problem in front of them to an idea that explains it | act on the problem with more than instinct | Workplace situations, the index by problem on `/learn`, the community | `route-done` (`at`: apply); `community-join` |
+| Teaching a class | to check what a class has understood of a topic, with little time to prepare | decide what to teach next | Quiz maker, revision sheets | `route-done` (`at`: quiz) |
+
+**Pages against needs.** Each of the 23 entries in the site map (`content/nav.ts`) serves at least one of the four, and each of the four is served by at least one page:
+
+- New to management: Start here, the classical texts, the reading guide, one idea a week.
+- Studying a course: practice and review, revision sheets, formula sheet, level check, study plan, your progress, map of the chapters, backup and transfer, all study tools, glossary.
+- New to managing at work: workplace situations, community.
+- Teaching a class: quiz maker, revision sheets.
+- All four: the home page, the chapters, the Hindi edition, corrections, privacy, the feed.
+
+**What the interviews should test first.**
+
+1. Whether these are the four readers who come, and in what shares. The site's counts can say which way in is pressed; only interviews can say who pressed it and why.
+2. Whether any reader comes for the classical passages, which are the site's premise, or comes for the subject and meets the passages there. No statement names the passages, because none of the four readers is known to have asked for them; the answer decides how prominent they should be.
+3. Whether the readers at work need an idea, as the statement assumes, or someone to ask, which the community answers instead.
 
 ## 9. Design systems
 
@@ -219,6 +246,7 @@ The order is: understand (interviews and the usability test), define (the proble
 ## Sources
 
 - Frost, B. *Atomic Design*, chapter 2, "Atomic design methodology". atomicdesign.bradfrost.com
+- Gibbons, S. (2019, reviewed 2026). User need statements. Nielsen Norman Group. nngroup.com/articles/user-need-statements/
 - Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. *American Psychologist*.
 - Johnson, E. J., and Goldstein, D. (2003). Do defaults save lives? *Science*.
 - Kivetz, R., Urminsky, O., and Zheng, Y. (2006). The goal-gradient hypothesis resurrected. *Journal of Marketing Research*.

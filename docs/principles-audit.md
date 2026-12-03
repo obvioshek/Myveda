@@ -75,7 +75,7 @@ The crawl and test scripts are kept with the project files under
 | 36 | Editorial governance | Content strategy | fixed |
 | 37 | Funnels | Conversion | fixed |
 | 38 | Friction reduction | Conversion | fixed |
-| 39 | Design thinking (problem framing) | Human-centred design | todo |
+| 39 | Design thinking (problem framing) | Human-centred design | fixed |
 | 40 | Atomic design | Design systems | todo |
 | 41 | Design tokens | Design systems | todo |
 | 42 | Component library | Design systems | todo |
@@ -2159,3 +2159,32 @@ context; it is listed for the content governance principle (36).
 - The revision pack (571 KB) is meant to be the whole set, for printing, and is left as it is.
 
 **Status.** Fixed, with the revision page's split proposed.
+
+## 39. Design thinking: problem framing (Human-centred design)
+
+**Definition.** Design thinking runs understand, define, make, test. This entry covers the define stage only, since understanding and testing need readers. A user need statement frames a problem in three parts, "[A user] needs [need] in order to accomplish [goal]": the user is a researched kind of reader, the need is theirs and is written as what they must do rather than as a feature, the goal is what meeting it gets them, and each statement has a measure. Statements should come from qualitative research (Sarah Gibbons, Nielsen Norman Group, "User need statements", 2019, reviewed 2026; the full page was read).
+
+**Tests.**
+1. Every kind of reader the site says it serves has a statement in the three-part form, with no feature named in the need.
+2. Each statement says where it comes from: research, or the site's own account.
+3. Each statement has a measure the site can read.
+4. Every page in the site map serves at least one statement, and every statement is served by at least one page.
+
+**Sweep.** The four ways in on the home page (`ROUTES`) and the FAQ's "Who is it for?" in `content/landing.ts`; the 23 entries of the site map (`content/nav.ts`); the steps the site counts (`components/landing/track.ts` and every `data-track`); section 8 of `docs/design-disciplines.md`.
+
+**Gaps.**
+- No statement existed. The design-thinking note was one sentence naming the four stages.
+- Three of the four readers could not be measured. The counted steps followed reading and testing (the reading funnel) and links into the community; nothing counted the home page's four ways in, nor the level check's results, a workplace situation answered or a quiz shared. The walk's link to the community was not counted either, though every other way into the community was.
+
+**Fixes.**
+- Four need statements, one per reader the site names (new to management; studying a course; new to managing at work; teaching a class), each with its goal, the site's answer and its measure, marked plainly as hypotheses written from the site's own account, for interviews to test and rewrite (`docs/design-disciplines.md`, "Design thinking").
+- Two new counted steps, `route-start` and `route-done`, each with `at` naming the route (start, check, apply, quiz). `route-done` is each route's own end: a link from the walk into a lesson or the chapters, the level check's results, a situation answered, a quiz's link copied. It counts once per route per visit, so ten situations answered are one finished route. The walk's community link now counts as `community-join` with `at` walk. Tested with a stubbed provider: the level check's results and two situations sent one `route-done` each; copying a quiz's link twice sent one. The home page's four buttons and the walk's seven links carry their marks. axe-core finds no violations on the five pages changed, at 1280 and 390 pixels, light and dark.
+- The funnel table and its notes name the new steps and how to read the route funnels.
+
+**Passed.** Each of the 23 site-map entries serves at least one statement, and each statement has at least one page. The privacy page's account of counting (named steps, with nothing about the reader) still covers the new steps.
+
+**Left.**
+- The interviews and the usability test, then rewriting and ranking the statements from what readers say.
+- Three questions for the interviews first: whether these are the four readers who come and in what shares; whether anyone comes for the classical passages, which no statement names; and whether readers at work need an idea or someone to ask.
+
+**Status.** Fixed for what code and documents can settle; the research is left for readers.
