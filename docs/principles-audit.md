@@ -62,7 +62,7 @@ The crawl and test scripts are kept with the project files under
 | 23 | Nudges | Behavioural design | fixed |
 | 24 | Choice architecture | Behavioural design | fixed |
 | 25 | Behavioural economics | Behavioural design | fixed |
-| 26 | Norman's three levels | Emotional design | todo |
+| 26 | Norman's three levels | Emotional design | fixed |
 | 27 | Microinteractions | Interaction design | todo |
 | 28 | Affordances | Interaction design | todo |
 | 29 | Signifiers | Interaction design | todo |
@@ -1533,3 +1533,49 @@ the study plan.
 **Left.** None.
 
 **Status.** fixed (no change needed).
+
+## 26. Norman's three levels (Emotional design)
+
+**Definition.** Norman, D. A., *Emotional Design: Why We Love (or Hate)
+Everyday Things* (Basic Books; 2004 per the Nielsen Norman Group page, 2003
+per Wikipedia's infobox). Read: the Wikipedia article on the book and the
+NN/g summary, not the book itself. Three levels of response: visceral (the
+immediate reaction to look and feel), behavioural (how it works in use) and
+reflective (what it means to the person over time, including self-image).
+
+**Tests.**
+- Visceral: phone-width (390 px) screenshots of the home page, a chapter and
+  a text page, read for a formal, uncluttered first look.
+- Behavioural: a crawl of all 177 pages at 390 px for horizontal scroll,
+  elements wider than the screen, broken images, and tap targets under
+  24 px that are not inline links in running text (WCAG 2.2, 2.5.8), with a
+  follow-up probe for each flag.
+- Reflective: whether the site says what it is for, lets a reader cite it,
+  and keeps its claims checkable.
+
+**Sweep.** 177 pages: every chapter, every text, and the static pages.
+
+**Gaps.**
+1. The home page's list of chapters (Cost Sheet and its neighbours) had
+   links 23 px tall, one pixel under the 24 px target, set 8 px apart.
+
+**Fixes.**
+1. Each link in that list is now a block with 6 px of padding above and
+   below, so the tap area is 35 px tall; the gap between rows went from
+   8 px to 2 px, so the list grows by only a few pixels.
+
+**Passed.**
+- No page scrolls sideways at 390 px; no element overflows; no image fails.
+- The 118 pages first flagged for an 18 px checkbox were false alarms: each
+  box sits inside a label of 290 x 44 px or more (practice) or 318 x 66 px
+  (chapter checks), and the label is the tap target.
+- The screenshots show one type family, one accent, wide margins and no
+  decoration for its own sake.
+- Reflective: the footer on every page states the site's purpose; every
+  chapter offers "Cite this page" in APA, MLA and Chicago; the corrections
+  page and "Report a problem" make the site answerable for its claims.
+- Axe on "/" at 1280 px light and dark and at 390 px: no violations.
+
+**Left.** None.
+
+**Status.** fixed.

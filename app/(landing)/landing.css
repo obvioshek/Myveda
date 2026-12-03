@@ -1136,9 +1136,9 @@ a, button, summary, label, input, select, textarea { touch-action: manipulation;
 /* The chapters most others build on: a small bar chart beside the Read button. */
 .hubs { display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 2px solid var(--color-divider); }
 .hubs-h { color: var(--soft); font-size: var(--fs-sm); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
-.hubs ol { display: flex; flex-direction: column; gap: 8px; }
+.hubs ol { display: flex; flex-direction: column; gap: 2px; }
 .hubs li { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 2.5ch; align-items: center; gap: 12px; font-size: var(--fs-body-sm); font-weight: 700; }
-.hubs li a { color: var(--color-text); text-decoration: underline; text-decoration-color: var(--color-divider); text-underline-offset: 3px; }
+.hubs li a { color: var(--color-text); text-decoration: underline; text-decoration-color: var(--color-divider); text-underline-offset: 3px; display: block; padding-block: 6px; }
 .hubs li a:hover { text-decoration-color: currentColor; }
 .hub-bar { display: block; height: 8px; background: var(--color-surface); }
 .hub-bar i { display: block; height: 100%; background: var(--color-text); }
