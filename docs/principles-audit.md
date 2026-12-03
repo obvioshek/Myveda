@@ -73,7 +73,7 @@ The crawl and test scripts are kept with the project files under
 | 34 | Visual perception (contrast, size, legibility) | Visual psychology | fixed |
 | 35 | Content modelling | Content strategy | fixed |
 | 36 | Editorial governance | Content strategy | fixed |
-| 37 | Funnels | Conversion | todo |
+| 37 | Funnels | Conversion | fixed |
 | 38 | Friction reduction | Conversion | todo |
 | 39 | Design thinking (problem framing) | Human-centred design | todo |
 | 40 | Atomic design | Design systems | todo |
@@ -2089,3 +2089,39 @@ context; it is listed for the content governance principle (36).
 - A review date, shown on each chapter, waits for a real subject review (already proposed in `docs/design-disciplines.md`).
 
 **Status.** Fixed, with the review queue left open and tracked by the build.
+
+## 37. Funnels (Conversion)
+
+**Definition.** "Funnel analysis involves mapping and analyzing a series of events that lead towards a defined goal", and shows "the point in which users are dropping off" (Wikipedia, "Funnel analysis"; a community-edited article, used here only for the definition). Google's documentation for funnel reports sets the counting rules: "Users are only counted in the steps they complete in the specified sequence"; "only the first sequence of steps will be reported" for a user who repeats it; a closed funnel is entered only at its first step, an open one at any step (Google Analytics Help, "[GA4] Funnel exploration"). The GOV.UK Data Community's guide to the same reports reads completion and abandonment at each step, broken down by device or source (last reviewed 25 August 2026). All three pages were read through a summarising fetch, so a quotation may differ slightly from the page.
+
+**Tests.**
+1. The funnel runs from an entry to a defined goal, and every step on the way is a named, counted event.
+2. Each step can be reached from the one before it: the page at each step offers the next.
+3. A step is counted once per pass, so a step that the page can show again does not look busier than the step before it.
+4. Every way into the same goal is counted as the same step, with where it was taken, so placements can be compared.
+5. The steps carry what a breakdown needs (here the chapter) and nothing about the reader.
+
+**Sweep.** Every step in `components/landing/track.ts` and every place that sends one (`data-track` links, direct calls), the pages at each step (home, chapter list, chapter, concept, chapter test, results, weekly email), every link into the community, and the funnel table in `docs/design-disciplines.md`.
+
+**Gaps.**
+- The reading funnel stopped at "chapter test started". Finishing the test, the goal the chapter works towards, was not counted, so the last drop-off could not be seen.
+- A chapter test's results led nowhere onward: they offered "Take it again" and "Back to practice", but not the next chapter, so the funnel ended at each chapter rather than leading into the next.
+- The community step was counted only from the home page's three buttons. "Ask the community about this" under every concept, "Discuss" under every passage and the header's "Sign in" all lead into the community but were not counted, so the chapters' share of that step was invisible.
+- The table in the design document did not say how to read the funnel (open or closed, first pass only), so two people could read the same counts two ways.
+
+**Fixes.**
+- A new step, `chapter-test-done`, is counted when a chapter test's results show after at least one answer, once per test: a reload that restores the results does not count it again, and a test ended before any answer is not counted. Tested with a stand-in counter: one count after a finished test, none after a reload, none for a test ended unanswered.
+- A chapter test's results now lead with "Next chapter: <title>", the chapter after it in reading order (the same chapter the page's own "next" link names), with "Take it again" and "Back to practice" after it. The last chapter, which has none, keeps the old buttons. Checked at 390 and 1280 pixels, light and dark, with no axe-core violations.
+- "Ask the community about this" (with its chapter), "Discuss" and the header's "Sign in" now count as `community-join`, each with its placement (`concept`, `passage`, `header`).
+- `once()` in `track.ts` now dedupes any step by key for the visit; concept openings and finished tests both use it.
+- The design document's table lists the new step and placements, and says how to read the funnel: closed from the home page's "Start reading", open from a concept opening for readers who arrive from search or a shared link, by chapter, first pass only.
+
+**Passed.**
+- Every step carries at most the chapter and its placement, nothing about the reader, and the privacy page describes the steps ("such as opening a concept, marking one done or starting a chapter test").
+- With no counting provider set, nothing loads and no step is sent.
+- Each step of the reading funnel offers the next: "Start reading" leads to the chapters; a chapter's first button opens the first concept or continues; marking a concept done says how many are left; the last concept and a finished chapter lead to the chapter test.
+- Pages viewed are counted by the provider, so a funnel can start from a page (the chapter list, the five-step walk) without a new step.
+
+**Left.** The funnel's numbers themselves: no counting provider is set on the live site, so there are no counts to read yet, and no drop-off can be named until one is. Marking a concept done, undoing it and marking it again counts `concept-done` twice; it is rare, and a funnel report that keeps the first pass ignores it.
+
+**Status.** Fixed.

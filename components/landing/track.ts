@@ -11,14 +11,18 @@
 //   concept-done         a concept marked done
 //   chapter-done         the last concept of a chapter marked done
 //   chapter-test         a chapter test started from its chapter
+//   chapter-test-done    that test finished with at least one answer (once per test)
 //   weekly-signup        the weekly email sign-up sent
 // and the step out to the community:
-//   community-join       any "Join the community" link
+//   community-join       any link into the community: "Join the community"
+//                        on the home page, "Ask the community" under a concept,
+//                        "Discuss" under a passage, and the header's "Sign in"
+//                        (`at` says which)
 // A new step goes in this list and in docs/design-disciplines.md, so the
 // funnels there still add up.
 export type Step =
   | "home-start-reading" | "concept-open" | "concept-done" | "chapter-done"
-  | "chapter-test" | "weekly-signup" | "community-join";
+  | "chapter-test" | "chapter-test-done" | "weekly-signup" | "community-join";
 
 type Data = Record<string, string | number>;
 type W = { umami?: { track?: (n: string, d?: Data) => void }; va?: (k: "event", e: { name: string; data?: Data }) => void };
@@ -31,14 +35,23 @@ export function track(step: Step, data?: Data) {
   } catch { /* counting never gets in the reader's way */ }
 }
 
-// Concepts already counted as opened in this visit, so reopening one, or the
-// page restoring it from the address, counts once.
-const OPENED = "vv-opened";
-export function trackOpen(chapter: string, id: string) {
+// Steps already counted in this visit, by key, so a step that the page can
+// show again (a concept reopened or restored from the address, a test's
+// results restored after a reload) counts once. A funnel counts each step
+// once per pass; a repeat would make the step look busier than the one before.
+const COUNTED = "vv-opened";
+function once(key: string): boolean {
   try {
-    const seen: string[] = JSON.parse(sessionStorage.getItem(OPENED) ?? "[]");
-    if (seen.includes(id)) return;
-    sessionStorage.setItem(OPENED, JSON.stringify([...seen, id].slice(-200)));
-  } catch { /* without storage, count each opening */ }
-  track("concept-open", { chapter });
+    const seen: string[] = JSON.parse(sessionStorage.getItem(COUNTED) ?? "[]");
+    if (seen.includes(key)) return false;
+    sessionStorage.setItem(COUNTED, JSON.stringify([...seen, key].slice(-200)));
+  } catch { /* without storage, count each time */ }
+  return true;
+}
+export function trackOpen(chapter: string, id: string) {
+  if (once(id)) track("concept-open", { chapter });
+}
+// A chapter test's results, counted once per test (its start time is the key).
+export function trackTestDone(chapter: string, started: number) {
+  if (once(`test:${chapter}:${started}`)) track("chapter-test-done", { chapter });
 }

@@ -133,10 +133,13 @@ Changed in this round. With a visitor-count provider set (`lib/analytics.ts`), t
 | `concept-done` | A concept is marked done |
 | `chapter-done` | The last concept of a chapter is marked done |
 | `chapter-test` | A chapter test is started from its chapter |
+| `chapter-test-done` | That test's results are shown after at least one answer, once per test (`chapter`) |
 | `weekly-signup` | The weekly email sign-up succeeds |
-| `community-join` | Any "Join the community" link (`at`: hero, ask or closing) |
+| `community-join` | Any link into the community (`at`: hero, ask or closing on the home page; concept for "Ask the community" under a concept, with its `chapter`; passage for "Discuss" under a passage; header for "Sign in") |
 
-The reading funnel is home-start-reading → concept-open → concept-done → chapter-done → chapter-test. The placement field lets the hero and closing buttons be compared without a test.
+The reading funnel is home-start-reading → concept-open → concept-done → chapter-done → chapter-test → chapter-test-done, and each test's results lead on to the next chapter ("Next chapter", the results' first button), so the funnel repeats chapter by chapter. The placement field lets the hero and closing buttons, and the home page's and the chapters' ways into the community, be compared without a test.
+
+**How to read it.** A funnel maps an ordered series of steps towards a goal and shows where readers drop off between them; a reader counts at a step only after the steps before it, in order, and only their first pass is counted (Google Analytics Help, "Funnel exploration"). Read the reading funnel as closed, starting at `home-start-reading`, to see what the home page sends on, and as open, starting at `concept-open`, for readers who arrive at a chapter from search or a shared link, who are most of a reference site's readers. Compare steps by chapter, since every step from `concept-open` on carries it. Steps that a page can show again (a concept reopened, a test's results restored after a reload) are counted once per visit (`components/landing/track.ts`), so a repeat does not make a step look busier than the one before it. Pages viewed are counted by the provider itself, so a funnel can also start from a page (the chapter list, or the five-step walk) rather than a step.
 
 Provider notes, checked against each provider's documentation: Umami accepts named events with data on every plan; Vercel's custom events need a Pro or Enterprise plan.
 

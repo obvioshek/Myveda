@@ -9,7 +9,8 @@ import { download } from "./ics";
 import { useDone } from "./progress";
 import MixupHint from "./MixupHint";
 import ReportProblem from "./ReportProblem";
-import { NewTab } from "@/components/landing/Arrow";
+import Arrow, { NewTab } from "@/components/landing/Arrow";
+import { trackTestDone } from "@/components/landing/track";
 import { useStats, weakChapters } from "./stats";
 import { clearReview, dayWord, dueIds, forget, recordAnswer, recordedLine, today, useReview, type Recorded } from "./review";
 import UnitChips from "./UnitChips";
@@ -274,7 +275,7 @@ export default function Practice() {
       <div className="wrap pr-box" ref={top}>
         {session.ended === null
           ? <Run session={session} setSession={setSession} />
-          : <Results session={session} dueLeft={due.length} onReview={startReview} onAgain={session.kind === "set" ? () => begin("set", session.items, undefined, session.exam && { limitMs: session.exam.limitMs }) : session.kind === "chapter" && session.chapter ? () => startChapter(session.chapter!) : startMixed} onBack={() => setSession(null)} />}
+          : <Results session={session} next={session.kind === "chapter" && session.chapter ? nextChapter(bank?.questions ?? [], session.chapter) : undefined} dueLeft={due.length} onReview={startReview} onAgain={session.kind === "set" ? () => begin("set", session.items, undefined, session.exam && { limitMs: session.exam.limitMs }) : session.kind === "chapter" && session.chapter ? () => startChapter(session.chapter!) : startMixed} onBack={() => setSession(null)} />}
       </div>
     );
   }
@@ -855,7 +856,16 @@ function QuizResult({ title, right, of, answered }: { title: string; right: numb
   );
 }
 
-function Results({ session, dueLeft, onReview, onAgain, onBack }: { session: Session; dueLeft: number; onReview: () => void; onAgain: () => void; onBack: () => void }) {
+// The chapter after this one, in reading order: the bank lists questions
+// chapter by chapter in that order, so it is the next chapter to appear there.
+// After a chapter test it is the next step of the reading funnel.
+function nextChapter(questions: Q[], slug: string): { slug: string; title: string } | undefined {
+  const i = questions.findLastIndex(q => q.c === slug);
+  const q = i < 0 ? undefined : questions.slice(i + 1).find(x => x.c !== slug);
+  return q && { slug: q.c, title: q.ct };
+}
+
+function Results({ session, next, dueLeft, onReview, onAgain, onBack }: { session: Session; next?: { slug: string; title: string }; dueLeft: number; onReview: () => void; onAgain: () => void; onBack: () => void }) {
   const asked = session.items.map((q, i) => ({ q, a: session.answers[i] })).filter((x): x is { q: Q; a: Answer } => x.a !== null);
   const rightN = asked.filter(x => x.a.picked === x.q.a).length;
   const allCards = asked.length > 0 && asked.every(x => x.q.card);
@@ -864,6 +874,9 @@ function Results({ session, dueLeft, onReview, onAgain, onBack }: { session: Ses
   const lucky = asked.filter(x => x.a.guess && x.a.picked === x.q.a).length;
   const h = useRef<HTMLHeadingElement>(null);
   useEffect(() => { h.current?.focus({ preventScroll: true }); }, []);
+  // A test ended before any answer is not a test taken, so it is not counted.
+  const answered = asked.length > 0;
+  useEffect(() => { if (answered && session.kind === "chapter" && session.chapter && !session.exam) trackTestDone(session.chapter, session.started); }, [answered, session]);
 
   // Chapters with something to reread, the most missed first, each with the
   // concepts whose questions were missed.
@@ -935,10 +948,11 @@ function Results({ session, dueLeft, onReview, onAgain, onBack }: { session: Ses
       )}
 
       <div className="btn-row">
+        {next && <Link className="btn btn-primary btn-lg" href={`/learn/${next.slug}`} prefetch={false}>Next chapter: {next.title}<Arrow /></Link>}
         {session.kind === "review"
           ? dueLeft > 0 && <button type="button" className="btn btn-primary btn-lg" onClick={onReview}>Review the next {Math.min(dueLeft, REVIEW_SET)}</button>
-          : <button type="button" className="btn btn-primary btn-lg" onClick={onAgain}>{session.kind === "chapter" || session.kind === "set" ? "Take it again" : "Another set"}</button>}
-        <button type="button" className="btn btn-secondary btn-lg" onClick={onBack}>Back to practice</button>
+          : <button type="button" className={next ? "btn btn-secondary btn-lg" : "btn btn-primary btn-lg"} onClick={onAgain}>{session.kind === "chapter" || session.kind === "set" ? "Take it again" : "Another set"}</button>}
+        <button type="button" className={next ? "btn btn-ghost btn-lg" : "btn btn-secondary btn-lg"} onClick={onBack}>Back to practice</button>
       </div>
       <p className="ci-fine">Everything you have answered adds up on <Link className="link" href="/learn/progress" prefetch={false}>your progress</Link>, with your weak spots. Working to a date? <Link className="link" href="/learn/plan" prefetch={false}>Make a study plan</Link> to the date.</p>
     </div>

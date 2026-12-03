@@ -281,7 +281,7 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
                 </div>
                 <p className="ls-ask">
                   Still unsure, or see it differently?{" "}
-                  <Link className="link" href="/home" prefetch={false} onClick={() => saveAsk(lesson.name, chapter)}>Ask the community about this</Link>
+                  <Link className="link" href="/home" prefetch={false} onClick={() => saveAsk(lesson.name, chapter)} data-track="community-join" data-track-at="concept" data-track-chapter={slug}>Ask the community about this</Link>
                   <span className="ls-ask-note">You’ll sign in first if you haven’t. Your note above stays private.</span>
                 </p>
               </div>
