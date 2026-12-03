@@ -25,7 +25,10 @@
     "letter": "A",
     "term": "Agro and Food-based Industries",
     "def": "A KVIC category of rural industry that processes farm produce into goods such as jaggery, pickles and dairy products.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "agro and food-based"
+    ]
   },
   {
     "id": "analyst",
@@ -39,7 +42,10 @@
     "letter": "A",
     "term": "Ancillary Industries",
     "def": "Small industrial units that make parts, components or sub-assemblies for larger parent firms, traditionally supplying at least half of their output to one or more such firms.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "ancillary"
+    ]
   },
   {
     "id": "artiste",
@@ -88,7 +94,10 @@
     "letter": "B",
     "term": "Breakthrough Innovation",
     "def": "An innovation that represents a major technological or conceptual advance and opens up entirely new markets or applications that did not previously exist.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "breakthrough"
+    ]
   },
   {
     "id": "brokerage-firms",
@@ -154,7 +163,10 @@
     "letter": "C",
     "term": "Chemical-based Industries",
     "def": "A KVIC category of rural industry that uses chemical processing to make goods such as aloe vera gel and incense sticks.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "chemical-based"
+    ]
   },
   {
     "id": "clcss",
@@ -175,7 +187,10 @@
     "letter": "C",
     "term": "Closure / Liquidation",
     "def": "The final remedy for industrial sickness, in which a non-viable unit ceases operation and its assets are sold to settle its liabilities when recovery is not possible.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "closure or liquidation"
+    ]
   },
   {
     "id": "cognitive-entrepreneur",
@@ -343,7 +358,10 @@
     "letter": "E",
     "term": "Engineering and Energy-based Industries",
     "def": "A KVIC category of rural industry covering light engineering and energy-related activities, such as the manufacture of farm equipment.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "engineering and energy-based"
+    ]
   },
   {
     "id": "entrepreneur",
@@ -406,7 +424,10 @@
     "letter": "F",
     "term": "Fabian Entrepreneur",
     "def": "A type of entrepreneur, in Danhof's classification, who is cautious and sceptical and adopts change only when circumstances force it to protect the business.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "Fabian"
+    ]
   },
   {
     "id": "feasibility-analysis",
@@ -448,7 +469,10 @@
     "letter": "F",
     "term": "Forest-based Industries",
     "def": "A KVIC category of rural industry that processes forest produce into goods such as bamboo crafts and honey.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "forest-based"
+    ]
   },
   {
     "id": "funding-request",
@@ -581,7 +605,10 @@
     "letter": "I",
     "term": "Incremental Innovation",
     "def": "Innovation consisting of small, continuous improvements to an existing product, service or process, without changing its basic design or market.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "incremental"
+    ]
   },
   {
     "id": "incubation-scheme",
@@ -735,7 +762,10 @@
     "letter": "M",
     "term": "Manpower Planning",
     "def": "A technical feasibility parameter assessing the availability of skilled labour, training needs, labour costs and the timeline for recruitment.",
-    "chapter": 7
+    "chapter": 7,
+    "aliases": [
+      "manpower"
+    ]
   },
   {
     "id": "manufacturing-industries",
@@ -812,7 +842,10 @@
     "letter": "M",
     "term": "Mineral-based Industries",
     "def": "A KVIC category of rural industry that processes minerals and stone into products, such as stone crushing and the making of cement products.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "mineral-based"
+    ]
   },
   {
     "id": "msmed-act-2006",
@@ -931,7 +964,10 @@
     "letter": "P",
     "term": "Personal and Educational Constraints",
     "def": "Obstacles to women's entrepreneurship arising from the burden of family responsibilities and limited access to business education and knowledge.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "personal and educational"
+    ]
   },
   {
     "id": "personal-risk",
@@ -1043,7 +1079,10 @@
     "letter": "R",
     "term": "Radical Innovation",
     "def": "Innovation that introduces fundamentally new technology or concepts, departing sharply from existing practice and transforming markets or industries.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "radical"
+    ]
   },
   {
     "id": "rational-entrepreneur",
@@ -1267,7 +1306,10 @@
     "letter": "T",
     "term": "Target Market and Segmentation",
     "def": "A market feasibility step that divides the market into segments and identifies the specific customer groups the business will serve.",
-    "chapter": 7
+    "chapter": 7,
+    "aliases": [
+      "target market and segments"
+    ]
   },
   {
     "id": "technical-feasibility",
@@ -1288,7 +1330,10 @@
     "letter": "T",
     "term": "Textiles and Services Industries",
     "def": "A KVIC category of rural industry covering textile activities, such as spinning and weaving, and rural services, such as tractor and pump repair.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "textiles and services"
+    ]
   },
   {
     "id": "tread-scheme",

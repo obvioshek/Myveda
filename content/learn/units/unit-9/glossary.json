@@ -165,7 +165,10 @@
     "letter": "C",
     "term": "Communication-driven DSS",
     "def": "A type of decision support system that uses communication and collaboration technologies to help a group of users share information and reach decisions jointly.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "communication-driven"
+    ]
   },
   {
     "id": "comparative-advantage",
@@ -186,7 +189,10 @@
     "letter": "C",
     "term": "Conglomerate FDI",
     "def": "Foreign direct investment in a business unrelated to the investor's existing activities at home, usually undertaken to diversify risk or enter new industries.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "conglomerate"
+    ]
   },
   {
     "id": "consular-invoice",
@@ -277,7 +283,10 @@
     "letter": "D",
     "term": "Data-driven DSS",
     "def": "A type of decision support system that gives managers access to and analysis of large databases, typically through query, reporting and business intelligence tools.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "data-driven"
+    ]
   },
   {
     "id": "decision-support-system-dss",
@@ -340,7 +349,10 @@
     "letter": "D",
     "term": "Document-driven DSS",
     "def": "A type of decision support system that retrieves and analyses unstructured information, such as documents, emails, web pages and reports, to support decisions.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "document-driven"
+    ]
   },
   {
     "id": "documents-against-acceptance-d-a",
@@ -417,7 +429,10 @@
     "letter": "E",
     "term": "Efficiency-seeking FDI",
     "def": "Foreign direct investment undertaken to rationalise production across locations so as to cut costs and gain economies of scale and scope, for example by moving production to lower-cost countries.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "efficiency-seeking"
+    ]
   },
   {
     "id": "enterprise-resource-planning-erp",
@@ -550,7 +565,10 @@
     "letter": "F",
     "term": "Floating Exchange Rate",
     "def": "An exchange-rate regime in which the currency's value is set by demand and supply in the foreign exchange market, giving high monetary policy independence and requiring only small reserves.",
-    "chapter": 3
+    "chapter": 3,
+    "aliases": [
+      "floating"
+    ]
   },
   {
     "id": "fob-free-on-board",
@@ -641,7 +659,10 @@
     "letter": "G",
     "term": "Government Intervention in Trade",
     "def": "State action, such as tariffs, quotas and subsidies, that alters trade flows to protect domestic industry or promote growth, at the risk of retaliation, higher consumer prices and sheltering inefficient firms.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "government intervention"
+    ]
   },
   {
     "id": "green-box",
@@ -693,7 +714,10 @@
     "letter": "H",
     "term": "Horizontal FDI",
     "def": "Foreign direct investment in which a firm undertakes abroad the same activity, typically producing the same products, that it carries out in its home country.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "horizontal"
+    ]
   },
   {
     "id": "ibrd",
@@ -770,7 +794,10 @@
     "letter": "I",
     "term": "Infant Industry Protection",
     "def": "A justification for government intervention that calls for temporarily shielding new domestic industries from foreign competition until they achieve the scale and experience needed to compete.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "infant industry"
+    ]
   },
   {
     "id": "innovation-technological-change",
@@ -871,7 +898,10 @@
     "letter": "K",
     "term": "Knowledge-driven DSS",
     "def": "A type of decision support system that applies stored expert knowledge, typically in the form of rules, to recommend actions for specialised problems.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "knowledge-driven"
+    ]
   },
   {
     "id": "leontief-paradox",
@@ -934,7 +964,10 @@
     "letter": "M",
     "term": "Market-seeking FDI",
     "def": "Foreign direct investment undertaken to serve a foreign market from within it, either to enter a new market or to strengthen an existing presence there.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "market-seeking"
+    ]
   },
   {
     "id": "marrakesh-agreement",
@@ -1102,7 +1135,10 @@
     "letter": "P",
     "term": "Porter’s National Competitive Advantage (Diamond Model)",
     "def": "Michael Porter's 1990 theory that a nation's competitive advantage in an industry rests on factor conditions, demand conditions, related and supporting industries, and firm strategy, structure and rivalry.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "Porter’s diamond"
+    ]
   },
   {
     "id": "pre-shipment-finance",
@@ -1116,14 +1152,20 @@
     "letter": "P",
     "term": "Predatory Dumping",
     "def": "The sale of a product abroad below cost in order to drive out competitors, with the intention of raising prices once market power has been gained.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "predatory"
+    ]
   },
   {
     "id": "price-specie-flow-doctrine",
     "letter": "P",
     "term": "Price–Specie Flow Doctrine",
     "def": "David Hume's argument that trade imbalances correct themselves automatically, because a surplus brings in gold that raises domestic prices until exports fall and the surplus disappears.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "price-specie flow"
+    ]
   },
   {
     "id": "privatisation",
@@ -1165,7 +1207,10 @@
     "letter": "R",
     "term": "Resource-seeking FDI",
     "def": "Foreign direct investment undertaken to secure natural resources, raw materials or lower-cost labour that are unavailable or more costly in the home country.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "resource-seeking"
+    ]
   },
   {
     "id": "sba-stand-by-arrangement",
@@ -1228,14 +1273,20 @@
     "letter": "S",
     "term": "Sporadic Dumping",
     "def": "The occasional sale of surplus stock abroad at prices below those in the home market, typically to dispose of unsold inventory.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "sporadic"
+    ]
   },
   {
     "id": "strategic-asset-seeking-fdi",
     "letter": "S",
     "term": "Strategic-asset-seeking FDI",
     "def": "Foreign direct investment undertaken to acquire technology, patents, brands or specialised capabilities, often by acquisition, that strengthen the investor's long-term competitive position.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "strategic-asset-seeking"
+    ]
   },
   {
     "id": "structural-adjustment-programmes-saps",
@@ -1322,7 +1373,10 @@
     "letter": "T",
     "term": "Transnational Companies (TNCs)",
     "def": "Firms that pursue global efficiency, local responsiveness and worldwide learning at the same time, through an integrated network of interdependent units that share knowledge.",
-    "chapter": 1
+    "chapter": 1,
+    "aliases": [
+      "transnational"
+    ]
   },
   {
     "id": "trims",
@@ -1364,7 +1418,10 @@
     "letter": "V",
     "term": "Vertical FDI",
     "def": "Foreign direct investment in a different stage of the investor's value chain abroad, either upstream in supplies of inputs or downstream in distribution and sales.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "vertical"
+    ]
   },
   {
     "id": "vs-of-big-data",

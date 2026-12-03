@@ -39,7 +39,10 @@
     "letter": "E",
     "term": "Evidence-Based HRM",
     "def": "An approach to HR decision-making that relies on systematic data, analytics and research findings, rather than intuition or custom, to choose and evaluate people practices.",
-    "chapter": 1
+    "chapter": 1,
+    "aliases": [
+      "evidence-based"
+    ]
   },
   {
     "id": "external-recruitment",
@@ -186,7 +189,10 @@
     "letter": "R",
     "term": "Ranking System",
     "def": "A non-quantitative job evaluation method that compares whole jobs with one another and arranges them in order of overall worth, without measuring how far apart they are.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "ranking"
+    ]
   },
   {
     "id": "recruitment",
@@ -354,7 +360,10 @@
     "letter": "L",
     "term": "Learning and Growth Perspective",
     "def": "The balanced scorecard perspective that measures the organisation's capacity to improve through employee skills and training, information systems and culture; customer retention belongs to the customer perspective instead.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "learning and growth"
+    ]
   },
   {
     "id": "position-analysis-questionnaire-paq",
@@ -536,7 +545,10 @@
     "letter": "C",
     "term": "Circumferential Movement",
     "def": "A career move, in Schein's cone, across a functional or technical boundary at the same level of the hierarchy, such as from a loans desk to a treasury desk.",
-    "chapter": 10
+    "chapter": 10,
+    "aliases": [
+      "circumferential"
+    ]
   },
   {
     "id": "nine-box-grid",
@@ -711,7 +723,10 @@
     "letter": "G",
     "term": "Gallup Engagement Groups",
     "def": "A classification of employees by Gallup into three groups: engaged, not engaged (giving time but not energy or passion) and actively disengaged (unhappy and undermining colleagues' efforts).",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "Gallup’s typology"
+    ]
   },
   {
     "id": "job-demands-resources-model",
@@ -725,14 +740,20 @@
     "letter": "K",
     "term": "Kahn's Dimensions of Engagement",
     "def": "The three ways, identified by William Kahn (1990), in which people employ and express themselves in their work roles: physically, cognitively and emotionally.",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "Kahn's three dimensions"
+    ]
   },
   {
     "id": "kahns-psychological-conditions",
     "letter": "K",
     "term": "Kahn's Psychological Conditions",
     "def": "The three psychological conditions that Kahn identified as necessary for engagement: meaningfulness (a return on investing oneself), safety (showing oneself without fear) and availability (having the resources to invest).",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "Kahn's three conditions"
+    ]
   },
   {
     "id": "work-engagement",
@@ -959,7 +980,10 @@
     "letter": "U",
     "term": "Unitary Approach",
     "def": "A view of the organisation as one team with a common purpose and a single source of authority, management, in which conflict is rare and blamed on poor communication or troublemakers.",
-    "chapter": 14
+    "chapter": 14,
+    "aliases": [
+      "unitary"
+    ]
   },
   {
     "id": "agency-shop",

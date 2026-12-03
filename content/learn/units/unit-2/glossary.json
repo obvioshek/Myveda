@@ -4,7 +4,10 @@
     "letter": "A",
     "term": "Achievement Need",
     "def": "A motive, in McClelland's needs theory, to excel and to accomplish challenging but attainable goals against a standard of excellence, with a preference for personal responsibility and prompt feedback.",
-    "chapter": 3
+    "chapter": 3,
+    "aliases": [
+      "need for achievement"
+    ]
   },
   {
     "id": "affiliation-need",
@@ -125,7 +128,10 @@
     "letter": "D",
     "term": "Democratic Leadership",
     "def": "A leadership style in which the leader involves members in discussion and decision-making, delegates authority and encourages participation, while keeping responsibility for the final decision.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "democratic"
+    ]
   },
   {
     "id": "distributive-justice",
@@ -342,7 +348,10 @@
     "letter": "L",
     "term": "Laissez-Faire Leadership",
     "def": "A leadership style in which the leader gives minimal direction and leaves decisions largely to members; it can suit highly skilled, self-motivated professionals but often leads to drift elsewhere.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "laissez-faire"
+    ]
   },
   {
     "id": "leadership",

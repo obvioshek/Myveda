@@ -335,7 +335,10 @@
     "letter": "F",
     "term": "Fixed Position Layout",
     "def": "A facility layout in which the product remains in one place and workers, materials and equipment are brought to it, used for very large or immovable products such as ships and buildings.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "fixed-position"
+    ]
   },
   {
     "id": "forecasting",
@@ -531,7 +534,10 @@
     "letter": "M",
     "term": "Multiplication Law of Probability",
     "def": "A rule of probability stating that the probability of two events both occurring is P(A ∩ B) = P(A) × P(B | A), which reduces to P(A) × P(B) when the events are independent.",
-    "chapter": 3
+    "chapter": 3,
+    "aliases": [
+      "multiplication"
+    ]
   },
   {
     "id": "multistage-sampling",
@@ -986,7 +992,10 @@
     "letter": "S",
     "term": "Stratified Random Sampling",
     "def": "A probability sampling method in which the population is divided into homogeneous, non-overlapping groups (strata), such as age or income groups, and a random sample is drawn from each.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "stratified"
+    ]
   },
   {
     "id": "structured-observation",
@@ -1112,7 +1121,10 @@
     "letter": "W",
     "term": "Weighted Average (W.M.)",
     "def": "An average in which each observation is multiplied by a weight reflecting its relative importance before being summed and divided by the total of the weights.",
-    "chapter": 1
+    "chapter": 1,
+    "aliases": [
+      "weighted mean"
+    ]
   },
   {
     "id": "weighted-factor-rating",

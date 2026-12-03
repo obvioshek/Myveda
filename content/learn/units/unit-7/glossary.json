@@ -264,7 +264,10 @@
     "letter": "E",
     "term": "Exclusive Distribution",
     "def": "A distribution strategy that gives one or very few dealers the exclusive right to sell a product in a given area; typical of luxury and speciality goods.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "exclusive"
+    ]
   },
   {
     "id": "exporting",
@@ -334,7 +337,10 @@
     "letter": "H",
     "term": "Habitual Buying",
     "def": "A type of buying behaviour, found under low involvement and few perceived differences between brands, in which consumers buy out of habit with little search or evaluation.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "habitual"
+    ]
   },
   {
     "id": "heterogeneity-service",
@@ -397,7 +403,10 @@
     "letter": "I",
     "term": "Intensive Distribution",
     "def": "A distribution strategy that places a product in as many outlets as possible; typical of convenience goods that buyers expect to find everywhere.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "intensive"
+    ]
   },
   {
     "id": "interactive-marketing",
@@ -557,7 +566,10 @@
     "letter": "N",
     "term": "New Task Buying",
     "def": "A business buying situation in which an organisation buys a product or service for the first time, involving high risk, extensive information search and many decision participants.",
-    "chapter": 8
+    "chapter": 8,
+    "aliases": [
+      "new task"
+    ]
   },
   {
     "id": "niche-marketing",
@@ -599,7 +611,10 @@
     "letter": "O",
     "term": "Order Point",
     "def": "The inventory level at which a new order should be placed, set to balance the risk of a stockout against the cost of carrying excess stock.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "reorder point"
+    ]
   },
   {
     "id": "penetration-pricing",
@@ -837,7 +852,10 @@
     "letter": "S",
     "term": "Sprinkler Approach",
     "def": "A market-expansion strategy in which a firm enters many foreign markets at the same time, chiefly to gain first-mover advantage.",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "sprinkler"
+    ]
   },
   {
     "id": "stp",
@@ -907,7 +925,10 @@
     "letter": "V",
     "term": "Value-Based Pricing",
     "def": "A pricing method that sets price according to buyers' perceived value of the offering rather than according to the seller's cost.",
-    "chapter": 5
+    "chapter": 5,
+    "aliases": [
+      "value-based"
+    ]
   },
   {
     "id": "variety-seeking-buying",
@@ -969,7 +990,10 @@
     "letter": "Z",
     "term": "Zero-Level Channel",
     "def": "A direct marketing channel in which the producer sells straight to final consumers, with no intermediary levels.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "zero-level"
+    ]
   },
   {
     "id": "zone-of-tolerance",

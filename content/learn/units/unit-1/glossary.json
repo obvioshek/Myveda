@@ -39,7 +39,10 @@
     "letter": "B",
     "term": "Built-In Inflation",
     "def": "Inflation that sustains itself through a wage-price spiral, as workers seek higher wages in expectation of rising prices and firms raise prices to cover the higher wages.",
-    "chapter": 12
+    "chapter": 12,
+    "aliases": [
+      "built-in"
+    ]
   },
   {
     "id": "business-ethics",
@@ -60,7 +63,10 @@
     "letter": "C",
     "term": "Contingency Theory",
     "def": "A theory of management holding that there is no single best way to organise or manage, and that effectiveness depends on fitting structure and style to the environment, technology, size and people.",
-    "chapter": 3
+    "chapter": 3,
+    "aliases": [
+      "contingency approach"
+    ]
   },
   {
     "id": "corporate-governance",
@@ -189,7 +195,10 @@
     "letter": "G",
     "term": "Grapevine Communication",
     "def": "The informal network of communication that grows among employees outside the official channels and spreads information, including rumour, rapidly through an organisation.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "grapevine"
+    ]
   },
   {
     "id": "gross-domestic-product-gdp",
@@ -280,14 +289,20 @@
     "letter": "L",
     "term": "Long-Run Profitability",
     "def": "The level of profit a firm can sustain in the long run in a given market structure: normal profit under perfect and monopolistic competition, possibly supernormal profit under oligopoly and monopoly.",
-    "chapter": 11
+    "chapter": 11,
+    "aliases": [
+      "long-run profit"
+    ]
   },
   {
     "id": "matrix-structure",
     "letter": "M",
     "term": "Matrix Structure",
     "def": "An organisation structure with dual lines of authority, in which employees report both to a functional manager and to a project or product manager.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "matrix"
+    ]
   },
   {
     "id": "monetary-policy",
@@ -329,7 +344,10 @@
     "letter": "N",
     "term": "Neoclassical Theory",
     "def": "A school of management thought of the 1920s and 1930s that treats the organisation as a social system and stresses human relations, motivation and morale as determinants of productivity.",
-    "chapter": 3
+    "chapter": 3,
+    "aliases": [
+      "neoclassical"
+    ]
   },
   {
     "id": "noise-communication",
@@ -703,7 +721,10 @@
     "letter": "T",
     "term": "Transformational Leadership",
     "def": "A style of leadership that inspires followers to go beyond self-interest and to change, through a shared vision, intellectual stimulation and the leader's own example.",
-    "chapter": 2
+    "chapter": 2,
+    "aliases": [
+      "transformational"
+    ]
   },
   {
     "id": "coordination",
@@ -787,7 +808,10 @@
     "letter": "S",
     "term": "Shannon–Weaver Model",
     "def": "A linear model of communication, published in 1949, in which a message passes from source through transmitter, channel and receiver to destination, with noise distorting the signal.",
-    "chapter": 4
+    "chapter": 4,
+    "aliases": [
+      "Shannon and Weaver"
+    ]
   },
   {
     "id": "smcr-model",
@@ -895,7 +919,10 @@
     "letter": "C",
     "term": "Committee Organisation",
     "def": "A form of organisation in which a group of persons is formally appointed to consider, decide or advise jointly on matters referred to it.",
-    "chapter": 6
+    "chapter": 6,
+    "aliases": [
+      "committee"
+    ]
   },
   {
     "id": "project-organisation",

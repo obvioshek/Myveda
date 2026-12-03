@@ -72,7 +72,7 @@ The crawl and test scripts are kept with the project files under
 | 33 | Figure and ground | Visual psychology | fixed |
 | 34 | Visual perception (contrast, size, legibility) | Visual psychology | fixed |
 | 35 | Content modelling | Content strategy | fixed |
-| 36 | Editorial governance | Content strategy | todo |
+| 36 | Editorial governance | Content strategy | fixed |
 | 37 | Funnels | Conversion | todo |
 | 38 | Friction reduction | Conversion | todo |
 | 39 | Design thinking (problem framing) | Human-centred design | todo |
@@ -2048,3 +2048,44 @@ context; it is listed for the content governance principle (36).
 **Left.** Five line breaks remain inside one worked example (marketing return on ad spend), where each line is a step of a single calculation; they are kept as one example.
 
 **Status.** Fixed.
+
+## 36. Editorial governance (Content strategy)
+
+**Definition.** Content governance is the set of roles, standards and processes that keep content accurate and consistent over its life: who owns it, the standards it is written to, how it is reviewed and approved, and when it is updated or retired (18F, "Content governance: what it is and how to get started", 27 July 2021). The Department for Education's design system ("Reviewing and checking content") gives concrete checks for the final review: fewer than 25 words a sentence, no "e.g.", "i.e." or "etc.", consistent wording, and a recheck for accuracy whenever content changes while it is being prepared. Both pages were read through a summarising fetch, so a quotation may differ slightly from the page. Neither page sets a fixed review cycle.
+
+**Tests.**
+1. There is a written standard for chapter text: ownership, spelling, sentences, how terms are named, how claims are marked, and what to do when text changes.
+2. The date the site shows for its content is true.
+3. Terminology is consistent: each glossary term is named in its own chapter by its name or a listed other name, so the reader meets the word the glossary defines.
+4. The text keeps to the standard it claims: one spelling, plain abbreviations, sentence length.
+5. Where a standard can be checked by machine, the build checks it.
+
+**Sweep.** All 119 chapters, all 1,526 glossary terms, the README, `docs/design-disciplines.md`, `content/learn/corrections.ts`, and every place the content date is shown (each chapter's "Cite this" and the sitemap).
+
+**Gaps.**
+- No written standard for chapter text. The README covered interface words and `docs/design-disciplines.md` named vocabulary, claims and corrections, but nothing set spelling, sentence length, how terms are named, or what a change to text requires.
+- `CONTENT_UPDATED` still said 18 October 2026, though chapter text changed many times up to 3 December. Every chapter's "Cite this" and the sitemap's last-modified date showed the stale date, and nothing reminded an editor to change it.
+- 224 glossary terms were never named in their own chapter, by their name or by anything close to it. A reader who opened the term's chapter found the idea under another wording (for example "Kahn's three dimensions" for the term "Kahn's Dimensions of Engagement"), and the site's term links could not link them.
+- One US spelling ("combined organizations") in a definition.
+
+**Fixes.**
+- `docs/design-disciplines.md` now holds the editorial standards for chapter text: one owner who approves changes; British spelling, with names and quotations kept as published; the plain idea, then the definition, then an example; one idea a sentence and most under 25 words; "for example" and "that is" in place of the Latin abbreviations; heads for worked problems; singular term names unless the term names a set or the discipline uses the plural; every pairing marked Documented or My view; no presentation in text; what to do when text changes (bump the date, add a correction for an error of meaning); the glossary review queue; and the checks run before publishing. The README points to it.
+- `CONTENT_UPDATED` is 3 December 2026. `scripts/check-design.mjs`, which runs on every deploy, now fails when chapter text was committed later than that date, and says what to set it to. It trusts only a full git history: on a shallow clone, where the single commit looks as if it touched every file, it skips the check (tested on a depth-1 clone).
+- 75 terms gained `aliases`, the wording their chapter actually uses (for example "Kahn's three dimensions"); 71 of them now link from the chapter text. Two candidate aliases, "push" and "pull", were rejected because they linked the ordinary verb.
+- The 151 terms still unnamed in their chapters are listed, with their chapters, in `content/learn/glossary-review.ts`. The build fails when a term is unnamed and not listed, and when a listed term has since been named, so the queue can only shrink by fixing text or terms. Both failures were tested with a deliberate edit.
+- The build's content check now also fails on "e.g.", "i.e." and "etc." in chapters, lessons and the glossary (none were present).
+- "combined organizations" is now "combined organisations".
+
+**Passed.**
+- Sentence length: about 90% of sentences in chapter text are 25 words or fewer. The longer ones are mostly formal definitions, which the standard allows.
+- Claims: every pairing is marked documented or a view, and the build fails otherwise (principle 35).
+- Corrections: `/learn/corrections` lists each correction with its date, from `content/learn/corrections.ts`.
+- Plural term names (for example "Porter's Five Forces", "Fayol's 14 Principles", "Economies of Scale") name a set or follow the discipline's usage; none needed renaming.
+- No Latin abbreviations, and no other US spelling in chapter text, lessons or the glossary.
+- axe-core (WCAG 2.2 AA) on the four chapters that gained the most term links, light at 1280 and 390 pixels and dark at 1280: no violations.
+
+**Left.**
+- 151 terms in the review queue. Clearing it means rewriting each chapter to use the term's name, or retiring terms the chapter does not teach, which is an editorial decision for each term rather than a mechanical fix.
+- A review date, shown on each chapter, waits for a real subject review (already proposed in `docs/design-disciplines.md`).
+
+**Status.** Fixed, with the review queue left open and tracked by the build.

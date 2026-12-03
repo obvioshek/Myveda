@@ -580,7 +580,10 @@
     "letter": "F",
     "term": "Financial Leverage",
     "def": "The use of fixed-charge funds such as debt in the capital structure, which magnifies the effect of changes in operating profit on the returns and risk of equity shareholders.",
-    "chapter": 16
+    "chapter": 16,
+    "aliases": [
+      "leverage"
+    ]
   },
   {
     "id": "financial-management",
@@ -880,7 +883,10 @@
     "letter": "L",
     "term": "Leverage Irrelevance Theory",
     "def": "A theory holding that, in a perfect capital market without taxes, a firm’s value is independent of its capital structure, because investors can create or undo leverage themselves.",
-    "chapter": 16
+    "chapter": 16,
+    "aliases": [
+      "leverage irrelevance"
+    ]
   },
   {
     "id": "life-cycle-costing",
@@ -957,7 +963,10 @@
     "letter": "M",
     "term": "Material Mix Variance (MMV)",
     "def": "The part of the material usage variance caused by using materials in proportions different from the standard mix.",
-    "chapter": 11
+    "chapter": 11,
+    "aliases": [
+      "mix variance"
+    ]
   },
   {
     "id": "material-price-variance-mpv",
@@ -978,7 +987,10 @@
     "letter": "M",
     "term": "Material Yield Variance (MYV)",
     "def": "The part of the material usage variance caused by actual output differing from the standard output expected from the actual quantity of materials used.",
-    "chapter": 11
+    "chapter": 11,
+    "aliases": [
+      "yield variance"
+    ]
   },
   {
     "id": "materiality-convention",

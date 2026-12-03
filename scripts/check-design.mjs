@@ -12,11 +12,17 @@
 //    screen (README.md, "Words, seen as groups") must not come back in the
 //    interface's text. Comments are skipped.
 //
-// It reads files only, needs nothing installed, and exits non-zero on a
-// failure, naming each one.
+// 4. The content date is current. CONTENT_UPDATED (content/learn/index.ts) is
+//    shown on every chapter and in the sitemap, so it must not be older than
+//    the last commit that changed chapter text (content/learn/units). Skipped
+//    where git or its history is not available.
+//
+// It reads files only (and git's log, for check 4), needs nothing installed,
+// and exits non-zero on a failure, naming each one.
 
 import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
 import { join, extname } from "node:path";
+import { execFileSync } from "node:child_process";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 const read = p => readFileSync(join(ROOT, p), "utf8");
@@ -117,8 +123,20 @@ for (const file of ["app", "components", "content/landing.ts", "content/nav.ts"]
   });
 }
 
+// ---- 4. Content date ----
+{
+  const declared = read("content/learn/index.ts").match(/CONTENT_UPDATED = "(\d{4}-\d{2}-\d{2})"/)?.[1];
+  let last = "";
+  // A shallow clone (as on a deploy host) shows its one commit as touching every
+  // file, which would give a false date, so only a full history is trusted.
+  const git = args => execFileSync("git", args, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+  try { if (git(["rev-parse", "--is-shallow-repository"]) === "false") last = git(["log", "-1", "--format=%cs", "--", "content/learn/units"]); } catch { /* no git here: skip */ }
+  if (!declared) failures.push("content/learn/index.ts: CONTENT_UPDATED is missing or not a YYYY-MM-DD date.");
+  else if (/^\d{4}-\d{2}-\d{2}$/.test(last) && last > declared) failures.push(`Chapter text was last committed on ${last}, but CONTENT_UPDATED says ${declared}: set it to ${last} in content/learn/index.ts.`);
+}
+
 if (failures.length) {
   console.error(`Design check failed (${failures.length}):\n- ${failures.join("\n- ")}`);
   process.exit(1);
 }
-console.log(`Design check passed: ${Object.keys(found.learning.light).length + Object.keys(found.community.light).length} light and ${Object.keys(found.learning.dark).length + Object.keys(found.community.dark).length} dark token declarations agree, tokens.json is current, no retired words.`);
+console.log(`Design check passed: ${Object.keys(found.learning.light).length + Object.keys(found.community.light).length} light and ${Object.keys(found.learning.dark).length + Object.keys(found.community.dark).length} dark token declarations agree, tokens.json is current, no retired words, and the content date is current.`);

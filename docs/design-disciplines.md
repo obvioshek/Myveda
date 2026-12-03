@@ -101,7 +101,24 @@ Changed in this round: a defect. The progress meter on the home page's unit tabs
 - **Vocabulary.** The house words are written down in the README ("Words, seen as groups"). Changed in this round: retired phrases are checked on every build by `scripts/check-design.mjs`, which fails the deploy and says what to write instead. Three retired words had crept into the home page's copy ("the classics", "old texts" and "lesson") and were fixed; the first two are now checked. "Lesson" is still a word in the code, so it is checked by eye.
 - **Claims.** The `documented` and `view` labels keep what a text says apart from what the site argues.
 - **Corrections.** Errors are corrected in public, with a date.
+- **The date shown is the date text changed.** Every chapter's "Cite this" and the sitemap give `CONTENT_UPDATED` (`content/learn/index.ts`) as the last-changed date. It had stayed at 18 October while chapters changed into December; it now says 3 December 2026, and `scripts/check-design.mjs` fails the deploy whenever chapter text was committed after it.
 - **Proposed: a reviewed date.** A chapter could carry the date a subject expert last reviewed it, shown on the page. It is not added, because a date is only honest once a real review has taken place. When one does, add `reviewed?: string` to `ChapterSource` and show it beside the chapter's sources.
+
+### Editorial standards
+
+These hold for chapter text, glossary entries and pairings. Where a check enforces one, it is named; the rest are checked by eye before publishing.
+
+- **Ownership.** Content has one owner, the person who publishes the site. A change to chapter text, a term or a passage is theirs to approve; a reader's report (the "Report a problem" form) is a request, not a change.
+- **Spelling.** British spelling: -ise, -our, organisation, programme. Names, titles and quotations keep the spelling they were published with (the World Trade Organization, the World Health Organization).
+- **Order within a concept.** The idea in plain words first, then the formal definition, then an example. A term's first use in its chapter is its glossary name or a listed alias, so the reader meets the word the glossary defines.
+- **Sentences.** One idea to a sentence, and most sentences under 25 words; a formal definition may run longer. Write "for example" and "that is", not "e.g.", "i.e." or "etc." (the build's content check fails on the abbreviations).
+- **Heads.** A worked problem is headed "Worked example"; an illustration is headed "An example" or by what it shows. Heads are sentence case.
+- **Names of terms.** Singular, unless the term names a set (Porter's Five Forces) or the discipline uses the plural (Economies of Scale). Each idea is one term with one entry; other names it goes by are its `aliases`.
+- **Claims.** Every pairing is marked Documented or My view (the build fails on any other kind). A quotation is cited to text and verse; a modern source to author, title and year.
+- **Presentation stays out of text.** No inline styles, no runs of non-breaking spaces, no fixed widths on figures (the build fails on each); layout belongs to the stylesheet.
+- **When text changes.** Bump `CONTENT_UPDATED` in the same commit (the design check fails otherwise). If the change corrects an error of fact or meaning, add an entry to `content/learn/corrections.ts`, which lists it on `/learn/corrections`.
+- **Glossary review queue.** A term whose name and aliases never appear in its chapter is listed in `content/learn/glossary-review.ts`, with the chapter. The build fails when a new term is unnamed in its chapter and not listed, and when a listed term has since been named, so the queue only shrinks by fixing the text or the term. It holds 151 terms; clearing it means rewriting those chapters to use each term's name, or retiring terms the chapter does not teach.
+- **Before publishing.** `npm run build` runs the content checks (sources, kinds, numbering, presentation, the review queue) and `npm run check:design` runs the vocabulary and date checks; both run on every deploy.
 
 ## 7. Conversion optimisation
 

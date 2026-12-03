@@ -10,6 +10,7 @@
 // parallel, offered for reflection). Keep that distinction when adding to it.
 
 import { lessonProblems, type Lesson } from "./lesson-kit";
+import { UNNAMED_TERMS } from "./glossary-review";
 import { pendingUnitsLabel } from "./pending";
 import { typesetDeep } from "./typeset";
 import type { Chapter, Term, Unit } from "./types";
@@ -47,8 +48,11 @@ export const HOW = {
   translations: translationNote(),
 };
 
-// Edit when chapter text changes; the sitemap reports it as the last-modified date.
-export const CONTENT_UPDATED = "2026-10-18";
+// The date chapter text last changed. Every chapter's "Cite this" and the
+// sitemap's last-modified date show it, so bump it in the same commit as any
+// change under content/learn/units. scripts/check-design.mjs fails the deploy
+// when the units were committed later than this date.
+export const CONTENT_UPDATED = "2026-12-03";
 
 export const LEARN_PATH = "/learn";
 export const GLOSSARY_PATH = "/learn/glossary";
@@ -170,6 +174,8 @@ const UNSAFE = [
 const PRESENTATION = [
   [/\sstyle\s*=/i, "a style attribute"],
   [/&nbsp;|\u00a0{2,}/, "spacing made of non-breaking spaces"],
+  // House style (README, "Editorial standards"): say "for example" or "that is".
+  [/\b(e\.g\.|i\.e\.|etc\.)/i, "a Latin abbreviation (e.g., i.e., etc.)"],
 ] as const;
 function strings(v: unknown, out: string[] = []): string[] {
   if (typeof v === "string") out.push(v);
@@ -182,6 +188,21 @@ function unsafe(where: string, value: unknown, out: string[]) {
     for (const [re, what] of UNSAFE) if (re.test(text)) out.push(`${where} contains ${what}: ${text.slice(0, 80)}`);
     for (const [re, what] of PRESENTATION) if (re.test(text)) out.push(`${where} contains ${what}: ${text.slice(0, 80)}`);
   }
+}
+
+// A glossary term is named in the chapter it belongs to, by its name, its
+// abbreviation or one of its aliases (principle 36). Terms that are not yet are
+// listed in glossary-review.ts, a queue for the editor: a new term must be named
+// in its chapter, and a term that now is named must leave the queue, so the list
+// only shrinks.
+const norm = (s: string) => ` ${s.toLowerCase().replace(/<[^>]+>/g, " ").replace(/&amp;|&/g, " and ").replace(/[’'`]s\b/g, "").replace(/[‐‑–—-]/g, " ").replace(/[^a-z0-9 ]/g, " ").replace(/\b(\w+?)s\b/g, "$1").replace(/\s+/g, " ").trim()} `;
+export function unnamedTerms(): string[] {
+  const text = new Map(CHAPTERS.map(c => [c.slug, norm([c.title, ...c.blocks.map(b => `${b.title ?? ""} ${b.html}`), ...c.pairings.flatMap(p => p.text)].join(" "))]));
+  return GLOSSARY.filter(t => {
+    const names = [t.term.replace(/\s*\(.*?\)/g, ""), ...(t.term.match(/\(([^)]*)\)/)?.slice(1) ?? []), ...(t.aliases ?? [])];
+    const body = text.get(t.chapterSlug) ?? "";
+    return !names.some(n => norm(n).trim() && body.includes(norm(n)));
+  }).map(t => t.id);
 }
 
 function problems(): string[] {
@@ -210,6 +231,9 @@ function problems(): string[] {
     for (const t of u.glossary) if (!u.chapters.some(c => c.n === t.chapter)) out.push(`${u.id}: term "${t.term}" points at missing chapter ${t.chapter}`);
     unsafe(`${u.id} glossary`, u.glossary, out);
   }
+  const unnamed = new Set(unnamedTerms());
+  for (const id of unnamed) if (!UNNAMED_TERMS.has(id)) out.push(`glossary term ${id} is not named in its chapter: use its name there, or give it an alias the chapter uses`);
+  for (const id of UNNAMED_TERMS) if (!unnamed.has(id)) out.push(`glossary term ${id} is now named in its chapter (or gone): take it off glossary-review.ts`);
   return out;
 }
 const found = problems();
