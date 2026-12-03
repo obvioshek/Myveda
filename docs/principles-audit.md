@@ -65,7 +65,7 @@ The crawl and test scripts are kept with the project files under
 | 26 | Norman's three levels | Emotional design | fixed |
 | 27 | Microinteractions | Interaction design | fixed |
 | 28 | Affordances | Interaction design | fixed |
-| 29 | Signifiers | Interaction design | todo |
+| 29 | Signifiers | Interaction design | fixed |
 | 30 | Taxonomy | Information architecture | todo |
 | 31 | Ontology | Information architecture | todo |
 | 32 | Gestalt grouping | Visual psychology | todo |
@@ -1703,5 +1703,71 @@ Hindi pages.
 
 **Left.** None for this principle. The glossary terms open a card but do not
 tell assistive technology so; that is a signifier and goes to principle 29.
+
+**Status.** fixed.
+
+## 29. Signifiers (Interaction design)
+
+**Definition.** Norman, in the preface to the revised *Design of Everyday
+Things* (read on jnd.org; the book itself was not read): affordances are what
+can be done, and "signifiers are signs, perceptible signals of what can be
+done". The preface says the term was first introduced in *Living with
+Complexity*; Wikipedia's article dates it to the 2013 revision of the book.
+Where principle 28 asked whether a control looks actionable, this one asks
+whether the page says *what will happen*: that a link leaves the site or opens
+a new tab, that a file link downloads a file of a given kind, that a button
+opens, toggles or selects something, and which item is the current one.
+
+**Tests.** A crawl of all 178 pages at 1280 px, recording on each:
+- links to another site with no visible or spoken sign that they leave;
+- links that open a new tab and do not say so;
+- links to files (.csv, .txt, .xml, .json, .pdf, .zip, .apkg) that do not
+  name the kind of file;
+- links whose whole text is vague ("here", "more", "read more", "details")
+  with no label to explain them;
+- buttons outside forms with no aria-expanded, aria-pressed, aria-haspopup,
+  aria-checked or aria-selected, each then read by hand to see whether it
+  opens, toggles or selects anything;
+- navigation links to the current page with no aria-current;
+- required fields with no visible mark;
+- glossary terms in chapter text that open a card without saying so.
+
+**Sweep.** 178 pages. No vague link text, no unnamed file links, no nav link
+to the current page without aria-current, and every required field is the
+only field in its form.
+
+**Gaps.**
+1. The 2,035 glossary terms across the chapters open a definition card in
+   place, but said nothing of this to a screen reader: to it they were plain
+   links to the glossary, and the card arrived unannounced.
+2. The "Read it in full" links on the text pages (11, on five texts) open a
+   new tab. They showed the outward arrow, but a screen reader heard only
+   "opens another site", not that a new tab opens.
+3. The two studies cited on the home page (Roediger and Karpicke; Cepeda and
+   colleagues) link to PubMed with no sign that they leave the site.
+
+**Fixes.**
+1. Each glossary term in a chapter now carries aria-haspopup="dialog" and
+   aria-expanded, which turns true while its card is open and false when it
+   closes. Checked with a real click: the card opens, the term reads
+   expanded, and Escape closes the card and returns focus to the term.
+2. The text pages' "Read it in full" links use the site's NewTab sign (the
+   outward arrow and a hidden "(opens in a new tab)"); the note beside them
+   now reads "(free, on another site)" so the two do not repeat each other.
+3. The PubMed links on the home page take the outward arrow and a hidden
+   "(on PubMed)". They open in the same tab, as other links do.
+
+**Passed.**
+- Buttons that carry no state do one thing each time (Back to top, Copy,
+  Print, Start, Check), so a state would be false.
+- The chapter map's side buttons each say "Put it at the centre" and move
+  that chapter to the middle; they select nothing that stays selected, so
+  they need no pressed state. The chosen chapter is shown by the menu above.
+- Axe at 1280 px light and dark and at 390 px on the home page, a text page
+  and a chapter: no violations. A re-crawl of seven sample pages finds no
+  unmarked external or new-tab links and no glossary term without its popup
+  sign.
+
+**Left.** None for this principle.
 
 **Status.** fixed.

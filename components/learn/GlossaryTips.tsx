@@ -41,6 +41,21 @@ export default function GlossaryTips({ terms }: { terms: Record<string, TipTerm>
     return () => document.removeEventListener("click", onClick);
   }, [terms]);
 
+  // Say, before the tap, that a term opens a card: the dotted underline and
+  // help cursor show it on screen, and these attributes say it to a screen
+  // reader.
+  useEffect(() => {
+    const links = [...document.querySelectorAll<HTMLAnchorElement>("a.gt[data-term]")].filter(a => terms[a.dataset.term ?? ""]);
+    for (const a of links) { a.setAttribute("aria-haspopup", "dialog"); a.setAttribute("aria-expanded", "false"); }
+    return () => { for (const a of links) { a.removeAttribute("aria-haspopup"); a.removeAttribute("aria-expanded"); } };
+  }, [terms]);
+
+  useEffect(() => {
+    if (!open) return;
+    open.el.setAttribute("aria-expanded", "true");
+    return () => open.el.setAttribute("aria-expanded", "false");
+  }, [open]);
+
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") close(true); };

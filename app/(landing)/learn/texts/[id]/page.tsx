@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import PageShell from "@/components/landing/PageShell";
-import Arrow from "@/components/landing/Arrow";
+import Arrow, { NewTab } from "@/components/landing/Arrow";
 import { Meter, Tag } from "@/components/learn/Evidence";
 import PassageQuote from "@/components/learn/PassageQuote";
 import CiteThis from "@/components/learn/CiteThis";
@@ -91,7 +91,7 @@ export default async function TextPage({ params }: { params: Promise<{ id: strin
                 <p>We haven’t yet checked an edition to point you to, online or in print, so none is listed. Use the reference with each passage below to find it in an edition you trust.</p>
               )}
               {t.read.length > 0 && (
-                <ul>{t.read.map(r => <li key={r.url}><a className="link ext" href={r.url} target="_blank" rel="noopener noreferrer">{r.label}<Arrow size={14} dir="out" /></a> <span className="ci-fine">(free, opens another site)</span></li>)}</ul>
+                <ul>{t.read.map(r => <li key={r.url}><a className="link ext" href={r.url} target="_blank" rel="noopener noreferrer">{r.label}<NewTab /></a> <span className="ci-fine">(free, on another site)</span></li>)}</ul>
               )}
               {t.further.length > 0 && (
                 <>

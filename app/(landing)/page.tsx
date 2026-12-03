@@ -223,7 +223,7 @@ export default function LandingPage() {
             </div>
             <div className="chap-cta">
               <Link href="/learn/practice" className="btn btn-secondary btn-lg wide">Start practising<Arrow /></Link>
-              <p className="tally">The evidence: <a className="link" href={TESTING_STUDY}>Roediger and Karpicke, 2006</a> on testing; <a className="link" href={SPACING_STUDY}>Cepeda and colleagues, 2006</a> on spacing.</p>
+              <p className="tally">The evidence: <a className="link ext" href={TESTING_STUDY}>Roediger and Karpicke, 2006<Arrow size={14} dir="out" /><span className="sr-only"> (on PubMed)</span></a> on testing; <a className="link ext" href={SPACING_STUDY}>Cepeda and colleagues, 2006<Arrow size={14} dir="out" /><span className="sr-only"> (on PubMed)</span></a> on spacing.</p>
               <p className="tally">Your progress stays on this device and works offline. <Link className="link" href="/learn/study">All study tools</Link></p>
             </div>
           </div>
