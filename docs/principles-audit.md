@@ -44,7 +44,7 @@ The crawl and test scripts are kept with the project files under
 | 5 | Chunking | Learning | fixed |
 | 6 | Dual coding | Learning | fixed |
 | 7 | Cognitive load | Learning | fixed |
-| 8 | Concept mapping | Learning | todo |
+| 8 | Concept mapping | Learning | fixed |
 | 9 | Active recall | Learning | todo |
 | 10 | Spaced repetition | Learning | todo |
 | 11 | Progressive disclosure | Attention and layout | todo |
@@ -445,5 +445,56 @@ that points to another chapter or to "later in this chapter".
   in-chapter link opens the concept it names.
 
 **Left.** None for this principle.
+
+**Status.** fixed.
+
+### 8. Concept mapping
+
+**Definition.** A concept map shows concepts joined by labelled links, so
+that each link reads as a statement ("the normal distribution is fixed by
+a mean and a standard deviation"). Meaningful learning ties a new concept
+to ones the learner already holds, and a map makes those ties visible
+(Novak, J. D. and Gowin, D. B., 1984, *Learning How to Learn*, Cambridge
+University Press).
+
+**Tests.** (a) Every chapter is joined to at least one other. (b) Each
+link says how the two relate, not only that they do. (c) Where the text
+names another chapter, the name is a link, and it points to the right
+place (the right unit, the right chapter). (d) The map, the chapter's own
+"How this chapter connects" section and the text agree.
+
+**Sweep.** The 119 chapters and the 107 links of the map as it stood; all
+61 "Links." paragraphs and every other sentence that names a chapter.
+
+**Gaps.**
+- 31 of 119 chapters had no link at all, among them all of statistics
+  but sampling, PERT and CPM, derivatives, dividend decisions and most of
+  entrepreneurship. The map counted a link only when two glossary terms
+  were shared, which misses links such as dispersion to central tendency.
+- No link on the map said how two chapters relate: the map showed a count
+  of shared terms.
+- The "Links." paragraphs named 86 chapters in plain text, none as a link,
+  and the map ignored them.
+- Six of those pointers named the wrong unit or chapter: Human resource
+  management and Training (Unit 3, not 2), Employee engagement (Unit 3),
+  the recruitment and training chapters (Unit 3), Workforce diversity and
+  Interpersonal behaviour (Unit 2, not "this unit"), and Taylor's piece
+  rate (Theories of Management, not Organisational Behaviour).
+
+**Fixes.**
+- The 86 names are now links, and the six pointers are corrected.
+- Nineteen new "Links." paragraphs join the chapters left out, each
+  stating a relation the two chapters' own text supports (for example,
+  "The divisor σ ÷ √n in the Z statistic is the standard error of the
+  mean"). One plain reference in Business Plan became a link.
+- The map and each chapter page now count a link named in the text, and
+  label every link with the sentence that names it, or else with the
+  shared terms. The later chapter in the syllabus is taken to build on the
+  earlier one.
+- Result: 195 links, 110 of them labelled with a sentence; no chapter is
+  left out.
+
+**Left.** Twenty chapters have a single link. Each is real, and more
+would be invented rather than found in the text.
 
 **Status.** fixed.

@@ -288,7 +288,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
           {(uses.length > 0 || usedIn.length > 0) && (
             <section id="connects" className="ch-conn" aria-labelledby="connects-h">
               <h2 id="connects-h" className="h-xs">How this chapter connects</h2>
-              <p className="ci-fine">Worked out from the glossary terms each chapter uses. A chapter is listed when two or more terms are shared.</p>
+              <p className="ci-fine">A chapter is listed when the text of either names the other, with the sentence that says how, or when the two share two or more glossary terms, which are listed.</p>
               <div className="ch-conn-cols">
                 {uses.length > 0 && <Connections label="Uses ideas from" items={uses} many={many} />}
                 {usedIn.length > 0 && <Connections label="Its ideas are used in" items={usedIn} many={many} />}
@@ -328,7 +328,7 @@ function Connections({ label, items, many }: { label: string; items: ChapterLink
         {items.map(l => (
           <li key={l.slug}>
             <Link href={chapterPath(l.slug)} prefetch={false}>{many && <span className="ci-pu">Unit {l.unitN}</span>}<b>{l.title}</b></Link>
-            <span>{l.terms.join(" · ")}</span>
+            <span>{l.why ?? l.terms.join(" · ")}</span>
           </li>
         ))}
       </ul>
