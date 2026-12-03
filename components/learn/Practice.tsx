@@ -300,7 +300,7 @@ export default function Practice() {
           <h2 id="pr-review-h" className="h-sm">
             {due.length ? `${due.length} to review today.` : listed.length ? "All caught up." : "Nothing to review yet."}
           </h2>
-          <p className="pr-text">{listed.length ? "The questions and terms you missed come back here on the day they are due." : "Questions you get wrong, here or in a chapter, come back here the next day, and then less often until they stick."}</p>
+          <p className="pr-text">{listed.length ? "The questions and terms on your list come back here on the day they are due." : "Questions you get wrong, here or in a chapter, come back here the next day, and then less often until they stick. The last question of each concept you study comes back once more, 3 days on, even if you got it right."}</p>
           <details className="pr-how" open={!listed.length}>
             <summary>How the spacing works</summary>
             <p className="pr-text">Each time you get one right it waits longer: 3 days, then 7, then 21. Right at 21 days, it leaves the list. Get it wrong again and it starts over.</p>

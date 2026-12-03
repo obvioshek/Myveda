@@ -31,7 +31,7 @@ const Tick = () => (
 // (Roediger and Karpicke, 2006). The setting stays on this device.
 const RECALL_KEY = "learn-recall-first";
 
-function Question({ check, n, rid, mixups, onAnswer }: { check: Check; n: number; rid: string; mixups: string[]; onAnswer: (right: boolean) => void }) {
+function Question({ check, n, rid, mixups, keep, onAnswer }: { check: Check; n: number; rid: string; mixups: string[]; keep: boolean; onAnswer: (right: boolean) => void }) {
   const [picked, setPicked] = useState<number | null>(null);
   const recallFirst = useDevice(RECALL_KEY) === "1";
   const [shown, setShown] = useState(false);
@@ -45,7 +45,7 @@ function Question({ check, n, rid, mixups, onAnswer }: { check: Check; n: number
     onAnswer(i === check.answer);
     if (first.current) {
       first.current = false;
-      setLine(recordedLine(recordAnswer(rid, i === check.answer)));
+      setLine(recordedLine(recordAnswer(rid, i === check.answer, keep)));
     }
   };
   return (
@@ -232,7 +232,7 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
               <Part>Check yourself</Part>
               <div className="ls-checks">
                 <RecallFirst />
-                {lesson.check.map((c, i) => <Question key={c.q} check={c} n={i + 1} rid={questionId(slug, lesson.blockId, c.k ?? c.q)} mixups={mixups} onAnswer={ok => answered(i, ok)} />)}
+                {lesson.check.map((c, i) => <Question key={c.q} check={c} n={i + 1} rid={questionId(slug, lesson.blockId, c.k ?? c.q)} mixups={mixups} keep={i === lesson.check.length - 1} onAnswer={ok => answered(i, ok)} />)}
               </div>
             </div>
 

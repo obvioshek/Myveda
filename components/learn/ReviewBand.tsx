@@ -14,7 +14,7 @@ export default function ReviewBand() {
       <div className="wrap band-in">
         <i className="sq" aria-hidden="true" />
         <span className="label">Due for review today</span>
-        <b>{n} {n === 1 ? "question" : "questions"} you missed before</b>
+        <b>{n} {n === 1 ? "question" : "questions"} to recall again</b>
         <Link className="resume" href="/learn/practice#review">Review<Arrow /></Link>
       </div>
     </div>

@@ -46,7 +46,7 @@ The crawl and test scripts are kept with the project files under
 | 7 | Cognitive load | Learning | fixed |
 | 8 | Concept mapping | Learning | fixed |
 | 9 | Active recall | Learning | fixed |
-| 10 | Spaced repetition | Learning | todo |
+| 10 | Spaced repetition | Learning | fixed |
 | 11 | Progressive disclosure | Attention and layout | todo |
 | 12 | Processing fluency | Attention and layout | todo |
 | 13 | Attention | Attention and layout | todo |
@@ -556,5 +556,54 @@ questions, mostly by a few characters; that margin is a weak cue, and
 fixing it would mean rewriting most of the bank. Questions remain
 multiple choice: typed answers would need marking the site cannot do
 reliably.
+
+**Status.** fixed.
+
+### 10. Spaced repetition
+
+**Definition.** Study spread over time is retained longer than the same
+study massed together, and the best gap grows with how long the material
+must be kept (Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T. and
+Rohrer, D., 2006, "Distributed practice in verbal recall tasks: A review
+and quantitative synthesis", *Psychological Bulletin* 132(3), 354–380).
+Spacing works through retrieval: in one study, items dropped from testing
+once they had been recalled were remembered a week later about 36% of the
+time, against about 80% when testing went on (Karpicke, J. D. and
+Roediger, H. L., 2008, "The critical importance of retrieval for
+learning", *Science* 319(5865), 966–968).
+
+**Tests.** (a) Missed material comes back after a gap, and the gap widens
+with each success. (b) Material learned correctly also comes back at
+least once after a gap. (c) The reader can see what is due, wherever they
+are on the site. (d) Every page that describes the schedule describes the
+same one.
+
+**Sweep.** The review list and its schedule; every place that shows or
+describes it (the Practice page, the header badge, the "Due for review"
+band, the overview, the planner, the home page diagram, the chapter, start
+and revision pages, the privacy page); term cards and blank-page recall.
+
+**Gaps.**
+- The schedule passes: a missed question comes back the next day, then
+  after 3, 7 and 21 days, and a miss starts it over. Term cards and recall
+  join the same list. The due count shows in the header on every page.
+- A concept answered right the first time never came back. A reader who
+  finished a chapter without a slip had nothing to review, which is the
+  case the 2008 study found weakest.
+- The "Due for review" band called every due item "questions you missed
+  before", and the Practice page said the list held only what was missed.
+
+**Fixes.**
+- The last check of each concept, usually the applied one, now joins the
+  list when answered right the first time, at the 3-day step, and moves
+  on to 7 and 21 days like any other. The line under the answer says so.
+  One question per concept keeps the load light: a nine-concept chapter
+  adds nine reviews three days later.
+- The band now reads "questions to recall again", and the Practice page,
+  its "How the spacing works" note and the privacy page say what joins
+  the list.
+
+**Left.** The list lives on the device, so no reminder can be sent when
+items fall due; the transfer code carries it to another device.
 
 **Status.** fixed.
