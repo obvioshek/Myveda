@@ -14,6 +14,7 @@ import MixupHint from "./MixupHint";
 import ReadingTip from "./ReadingTip";
 import ReportProblem from "./ReportProblem";
 import { track, trackOpen } from "@/components/landing/track";
+import { summaryCard } from "@/content/learn/summary-card";
 
 function Part({ children }: { children: React.ReactNode }) {
   return <span className="part"><i className="sq" aria-hidden="true" />{children}</span>;
@@ -200,8 +201,9 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
     else window.location.hash = next.id;
   };
 
+  const card = summaryCard(lesson);
   const copy = async () => {
-    const text = [`${lesson.name}`, "", lesson.lead, "", ...lesson.summary.points.map(p => `• ${p}`), "", `Remember: ${lesson.summary.memory}`, "", "From Veda Verse, myvedaverse.in"].join("\n");
+    const text = [`${lesson.name}`, "", ...(card.lead ? [card.lead, ""] : []), ...card.points.map(p => `• ${p}`), "", `Remember: ${lesson.summary.memory}`, "", "From Veda Verse, myvedaverse.in"].join("\n");
     try { await navigator.clipboard.writeText(text); showToast("Summary copied."); } catch { showToast("Couldn’t copy. Select the text and copy it instead."); }
   };
 
@@ -293,8 +295,8 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
                     <span className="story-h">{lesson.name}</span>
                     {/* The idea first, the line to remember last: the two places a
                         reader recalls best (principle 15). */}
-                    <p className="ls-lead">{lesson.lead}</p>
-                    <ul className="ls-points">{lesson.summary.points.map(p => <li key={p}>{p}</li>)}</ul>
+                    {card.lead && <p className="ls-lead">{card.lead}</p>}
+                    <ul className="ls-points">{card.points.map(p => <li key={p}>{p}</li>)}</ul>
                   </div>
                   <div className="cell red">
                     <span className="story-h">Remember</span>

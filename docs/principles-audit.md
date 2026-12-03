@@ -54,7 +54,7 @@ The crawl and test scripts are kept with the project files under
 | 15 | Serial position | Attention and layout | fixed |
 | 16 | Isolation (Von Restorff) | Attention and layout | fixed |
 | 17 | Signalling | Attention and layout | fixed |
-| 18 | Redundancy | Attention and layout | todo |
+| 18 | Redundancy | Attention and layout | fixed |
 | 19 | Coherence | Attention and layout | todo |
 | 20 | Worked examples | Attention and layout | todo |
 | 21 | Six-part structure (hook, context, core, visual, summary, next step) | Structure | todo |
@@ -1039,5 +1039,71 @@ illustrative.
 **Left.** A few one-off run-in heads end with a colon outside the bold
 ("Objectives:") rather than a full stop; they introduce lists, which is a
 different job from a run-in head, and were left.
+
+**Status.** fixed.
+
+### 18. Redundancy
+
+**Definition.** Saying the same thing twice, side by side, costs the
+reader attention for nothing. Trypke, M., Stebner, F. and Wirth, J. (2023),
+"Two types of redundancy in multimedia learning: a literature review",
+*Frontiers in Psychology* 14, 1148035, doi:10.3389/fpsyg.2023.1148035
+(quoted from the abstract and section 1): "According to CLT, the redundancy effect occurs when
+different sources provide the same or unnecessary information", and
+"processing duplicated information strains the learners’ limited cognitive
+capacities". The same review separates this from content redundancy (a
+summary beside its elaboration), whose effects are mixed and "affected by
+learners’ prior knowledge". The design rule: on one view, never print the
+same statement twice; a short gist beside a longer account may stay when
+it adds a way in, and a cue meant for recall may compress what is above it.
+
+**Tests.** (a) On a summary card, the lead line and the points do not
+restate each other (80 per cent or more of one's content words found in
+the other). (b) The line to remember compresses rather than copies. (c) A
+figure's caption says what to read in the figure, not the sentence next to
+it. (d) No sentence of eight words or more appears twice on one page.
+
+**Sweep.** All 492 concept summaries (lead, points, line to remember), by
+script. All 195 figure captions against the paragraphs on either side. A
+browser scan of 177 pages (every fixed page, 119 chapters, all text pages)
+with every collapsed lesson opened, listing every sentence of eight words
+or more that appears more than once and where.
+
+**Gaps.**
+- (a) failed. The lead line added to the summary card under principle 15
+  and one of the card's own points restated each other 271 times: the
+  card opened with the idea and then said it again.
+- (b) passed on intent: the line to remember shares most words with the
+  lead on 65 cards and with a point on 82, but each is a mnemonic
+  compression for recall, not a copy.
+- (c) two captions out of 195 restate their neighbour: the unit 5 option
+  profit figure repeats the worked example's strike and premiums, and the
+  unit 9 import procedure caption repeated the formal definition's ending.
+- (d) on the texts pages, seven quotations used by two chapters were
+  printed twice, in full, one after the other (Tirukkuṟaḷ 1, Bhagavad Gītā
+  1, Arthaśāstra 3, Upaniṣads 1, Ṛgveda 1). Elsewhere the only repeats are
+  the chapter contents list repeating each concept's heading, which is
+  navigation, and the per-passage source line and actions.
+
+**Fixes.**
+- A summary card now drops the lead when its first point already states
+  the idea (92 cards), and otherwise drops later points that restate the
+  lead (80 points), never leaving fewer than two points. The same rule
+  drives the lesson card, its share text, the revision page and the
+  revision pack (content/learn/summary-card.ts). Of the 400 leads kept,
+  only 2 are fully covered by the points taken together.
+- A text's page now groups passages that quote the same words: the
+  quotation is printed once, beside each concept it is read against, each
+  with its own tag ("Documented" or "My view") and chapter link.
+- The unit 9 caption now says how to read the figure: the bill of entry
+  can be filed only once the documents have been retired against payment
+  or acceptance.
+
+**Left.** The option profit caption keeps its strike and premium figures,
+since the chart cannot be read without them. Five cards whose lead is
+itself a list keep all their points. On the Ṛgveda page the hymn of concord
+still appears twice, because the two chapters cite it with different
+references (one adds 10.191.4). The source line on each applied passage
+repeats the text's name by design, so each card stands alone.
 
 **Status.** fixed.

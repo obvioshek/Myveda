@@ -4,6 +4,7 @@ import PageShell from "@/components/landing/PageShell";
 import PrintButton from "@/components/learn/PrintButton";
 import { PRACTICE_PATH, REVISION_PATH, UNITS, chapterPath, deva, lessonsFor } from "@/content/learn";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
+import { summaryCard } from "@/content/learn/summary-card";
 
 const title = "Revision sheets: every concept on one page · Veda Verse";
 const description = "The one-page summary of every concept in each unit, chapter by chapter, with a line to remember. Ready to print or save as a PDF for revision.";
@@ -45,11 +46,11 @@ export default function RevisionPage() {
                 </h3>
                 {lessons ? (
                   <div className="rv-grid">
-                    {lessons.map(l => (
+                    {lessons.map(l => ({ l, card: summaryCard(l) })).map(({ l, card }) => (
                       <article key={l.blockId} className="rv-card">
                         <h4><Link href={`${chapterPath(c.slug)}#${l.blockId}`} prefetch={false}>{l.name}</Link></h4>
-                        <p className="rv-lead">{l.lead}</p>
-                        <ul>{l.summary.points.map(p => <li key={p}>{p}</li>)}</ul>
+                        {card.lead && <p className="rv-lead">{card.lead}</p>}
+                        <ul>{card.points.map(p => <li key={p}>{p}</li>)}</ul>
                         <p className="rv-mem"><b>Remember:</b> {l.summary.memory}</p>
                       </article>
                     ))}

@@ -7,7 +7,7 @@ import { Tag } from "@/components/learn/Evidence";
 import PassageQuote from "@/components/learn/PassageQuote";
 import CiteThis from "@/components/learn/CiteThis";
 import { LEARN_PATH } from "@/content/learn";
-import { TEXTS, TEXTS_PATH, TEXTS_UPDATED, passagesFrom, textById, textPath } from "@/content/learn/texts";
+import { TEXTS, TEXTS_PATH, TEXTS_UPDATED, passageGroups, passagesFrom, textById, textPath } from "@/content/learn/texts";
 import { READING_GUIDE_PATH } from "@/content/learn/reading-guide";
 import { siteUrl } from "@/lib/site";
 import { DEFAULT_OG_IMAGES } from "@/lib/meta";
@@ -41,6 +41,7 @@ export default async function TextPage({ params }: { params: Promise<{ id: strin
   const t = textById((await params).id);
   if (!t) notFound();
   const passages = passagesFrom(t.id);
+  const groups = passageGroups(t.id);
   const order = [...TEXTS].sort((a, b) => a.year - b.year);
   const at = order.findIndex(x => x.id === t.id);
   const prev = order[at - 1] ?? null, next = order[at + 1] ?? null;
@@ -99,17 +100,21 @@ export default async function TextPage({ params }: { params: Promise<{ id: strin
       <section className="wrap tx-sec" aria-labelledby="tx-p-h">
         <h2 id="tx-p-h" className="h-sm">The {passages.length === 1 ? "passage" : `${passages.length} passages`} the chapters quote</h2>
         <ol className="lp-list">
-          {passages.map(p => (
-            <li key={`${p.slug}-${p.pairing}`} className={`lp ${p.kind} has-q`}>
-              <div className="lp-main">
-                <div className="lp-top"><Tag kind={p.kind} /><span className="label">Unit {p.unitN} · {p.chapter}</span></div>
-                <h3 className="lp-h">
-                  <span>{p.modern}</span>
-                  {p.classic && (<><span className="lp-x" aria-hidden="true">↔</span><span className="sr-only"> and </span><span className="lp-c">{p.classic}</span></>)}
-                </h3>
-                <Link className="more" href={p.href} prefetch={false}>Read it in its chapter<Arrow /></Link>
+          {groups.map(g => (
+            <li key={`${g[0].slug}-${g[0].pairing}`} className={`lp ${g.every(p => p.kind === g[0].kind) ? g[0].kind : "mixed"} has-q`}>
+              <div className="lp-set">
+                {g.map(p => (
+                  <div key={`${p.slug}-${p.pairing}`} className="lp-main">
+                    <div className="lp-top"><Tag kind={p.kind} /><span className="label">Unit {p.unitN} · {p.chapter}</span></div>
+                    <h3 className="lp-h">
+                      <span>{p.modern}</span>
+                      {p.classic && (<><span className="lp-x" aria-hidden="true">↔</span><span className="sr-only"> and </span><span className="lp-c">{p.classic}</span></>)}
+                    </h3>
+                    <Link className="more" href={p.href} prefetch={false}>Read it in its chapter<Arrow /></Link>
+                  </div>
+                ))}
               </div>
-              <PassageQuote quote={p.quote} except={t.id} at={{ slug: p.slug, n: p.pairing }} />
+              <PassageQuote quote={g[0].quote} except={t.id} at={{ slug: g[0].slug, n: g[0].pairing }} />
             </li>
           ))}
         </ol>
