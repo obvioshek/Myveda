@@ -372,7 +372,7 @@ export default function Practice() {
           </fieldset>
 
           <details className="pr-more" open={(isExam || onlyWeak || onlyStarted) || undefined}>
-            <summary>More options{isExam || onlyWeak || onlyStarted ? <span className="pr-more-on">: {[isExam && "timed test", onlyWeak && what === "questions" && "weak chapters", onlyStarted && "started chapters"].filter(Boolean).join(", ")}</span> : null}</summary>
+            <summary>{what === "questions" ? "Timed test and chapter filters" : "Chapter filters"}{isExam || onlyWeak || onlyStarted ? <span className="pr-more-on">: {[isExam && "timed test", onlyWeak && what === "questions" && "weak chapters", onlyStarted && "started chapters"].filter(Boolean).join(", ")}</span> : null}</summary>
             {what === "questions" && (
               <div className="pr-exam">
                 <label className="pr-check">

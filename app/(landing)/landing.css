@@ -723,13 +723,6 @@ html .pmenu-panel, html .menu-panel, html .rb-panel { background:
 .ca-notes { display: flex; flex-direction: column; gap: 10px; margin: 0; padding-top: 12px; border-top: 2px solid var(--color-divider); }
 .ca-notes dt { color: var(--color-accent-700); font-size: var(--fs-xs); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .ca-notes dd { margin: 2px 0 0; color: var(--color-text); font-size: var(--fs-body-sm); line-height: 23px; }
-/* "Where they differ" opens on request. */
-.ca-more > summary { display: flex; align-items: center; gap: 8px; min-height: 40px; color: var(--color-accent-700); font-size: var(--fs-xs); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; list-style: none; cursor: pointer; }
-.ca-more > summary::-webkit-details-marker { display: none; }
-.ca-more > summary::after { content: "+"; color: var(--color-accent); font-size: var(--fs-lead); letter-spacing: 0; }
-.ca-more[open] > summary::after { content: "\2212"; }
-.ca-more > summary:hover { color: var(--color-text); }
-.ca-more p { padding-bottom: 6px; color: var(--color-text); font-size: var(--fs-body-sm); line-height: 23px; }
 /* Phones: the themes are one row of chips that scrolls sideways, the way
    filters do in most apps, instead of four stacked rows. */
 @media (max-width: 639px) {
@@ -893,7 +886,6 @@ html[data-theme="dark"] svg :is(rect, circle, path, polygon)[fill="#fff"] { fill
   .srch-btn, .pmenu > summary, .ca-tab, .th-bases button, .ut-all, .foot-col a, .foot-brand, .hi-nav a, .x { min-height: 44px; }
   /* Joined buttons overlap by their 2px border, so each is drawn 48 wide. */
   .ts-b { min-width: 48px; min-height: 44px; }
-  .ca-more > summary { min-height: 44px; }
   .link, .gt, .lp-about a, .tx-k a, .ch-texts-l a, .rg-where a, .hi-list a, .gl-ch, .tally a { padding-block: 14px; margin-block: -14px; }
   .ch-crumbs a { padding-block: 13px; margin-block: -13px; }
   .rp-btn, .try-again, .th-acts button { min-width: 44px; min-height: 48px; margin-block: -8px; justify-content: center; }

@@ -152,6 +152,31 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
 
   useEffect(() => onAllLessons(setOpen), []);
 
+  // A closed concept stays findable. Its body is hidden "until found", so the
+  // browser's find-in-page and links to a passage (#:~:text=) still reach the
+  // text, and opening it happens on the match (Nielsen, 2006: deferred content
+  // must stay reachable). Answers inside stay inert until a choice is made.
+  const bodyIn = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = bodyIn.current;
+    if (!el) return;
+    const found = () => {
+      setOpen(true);
+      openConcept(lesson.name, false, `${path}#${lesson.blockId}`, { title: chapter, total });
+      trackOpen(slug, id);
+    };
+    el.addEventListener("beforematch", found);
+    return () => el.removeEventListener("beforematch", found);
+  }, [lesson.name, lesson.blockId, path, chapter, total, slug, id]);
+  useEffect(() => {
+    const el = bodyIn.current;
+    if (!el) return;
+    if (open) { el.removeAttribute("hidden"); return; }
+    // Wait for the close to finish sliding before the body is set aside.
+    const t = window.setTimeout(() => el.setAttribute("hidden", "until-found"), el.isConnected && el.offsetHeight ? 650 : 0);
+    return () => window.clearTimeout(t);
+  }, [open]);
+
   const toggle = () => {
     if (open) { setOpen(false); return; }
     setOpen(true);
@@ -196,8 +221,8 @@ export default function LessonCard({ lesson, index, total, next = null, path, ch
         </button>
       </div>
 
-      <div className={open ? "reveal slow open" : "reveal slow"} id={bodyId} inert={!open}>
-        <div className="reveal-in">
+      <div className={open ? "reveal slow open" : "reveal slow"} id={bodyId}>
+        <div className="reveal-in" ref={bodyIn}>
           <div className="ls-body">
             {open && <ReadingTip />}
             <div className="ls-before">

@@ -57,7 +57,7 @@ export default function ProfileView({ pr, tab, topics }: { pr: ProfileData; tab:
                 if (!r.ok) setFollowing(following);
               }}>{following ? "Following" : "Follow"}</button>
               <button className="btn btn-secondary" type="button" disabled={pr.blocked} onClick={() => openCompose({ intent: "asking", text: pr.person.handle ? `@${pr.person.handle} ` : "" })}>Ask {first}</button>
-              <button className="btn btn-secondary btn-icon" type="button" aria-label="More" aria-expanded={menu} aria-haspopup="menu" onClick={() => setMenu(!menu)} style={{ width: 40, height: 40 }}><Icon name="more" /></button>
+              <button className="btn btn-secondary btn-icon" type="button" aria-label={`Mute, block or report ${first}`} title="Mute, block or report" aria-expanded={menu} aria-haspopup="menu" onClick={() => setMenu(!menu)} style={{ width: 40, height: 40 }}><Icon name="more" /></button>
               {menu && (
                 <div className="menu" role="menu" style={{ minWidth: 200 }}>
                   <button role="menuitem" type="button" onClick={async () => {

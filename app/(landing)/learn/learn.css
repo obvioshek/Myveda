@@ -121,8 +121,8 @@ h4 { margin: 0; }
 .ch-legend summary::-webkit-details-marker { display: none; }
 .ch-legend-q { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--color-divider); }
 .ch-legend summary:hover .ch-legend-q { color: var(--color-accent-700); text-decoration-color: currentColor; }
-.ch-legend summary::after { content: "+"; color: var(--color-accent); font-size: var(--fs-lead); line-height: 1; }
-.ch-legend[open] summary::after { content: "\2212"; }
+.ch-legend-q::after { content: "+"; display: inline-block; margin-left: 8px; color: var(--color-accent); font-size: var(--fs-lead); line-height: 1; text-decoration: none; }
+.ch-legend[open] .ch-legend-q::after { content: "\2212"; }
 .ch-legend-body { display: grid; gap: 8px 32px; max-width: 900px; margin-top: 10px; }
 .ch-legend-body p { color: var(--soft); font-size: var(--fs-sm); font-weight: 400; line-height: 20px; }
 @media (min-width: 760px) { .ch-legend-body { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -475,7 +475,7 @@ html[data-landing] .rv-ch, html[data-landing] .gl-sec, html[data-landing] .ls { 
   /* Questions print with their options and without answers, for self-testing. */
   .ck-opt { min-height: 0; padding: 4px 8px; border-width: 1px; background: none !important; color: inherit !important; }
   .reveal { grid-template-rows: 1fr !important; }
-  .reveal-in { overflow: visible !important; }
+  .reveal-in { overflow: visible !important; content-visibility: visible !important; }
   .reveal-in > * { opacity: 1 !important; }
   .ls, .gl-sec, .rv-ch { content-visibility: visible !important; }
   .ch-layout { display: block; padding: 0; }

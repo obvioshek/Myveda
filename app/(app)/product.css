@@ -92,7 +92,7 @@ summary, label:has(> input[type="checkbox"], > input[type="radio"]), input[type=
 a:hover .arw.out { transform: translate(2px, -2px); }
 .ext .arw { display: inline; margin-left: 3px; vertical-align: -2px; }
 ::selection { background: color-mix(in srgb, var(--color-accent) 30%, transparent); }
-[hidden] { display: none !important; }
+[hidden]:not([hidden="until-found"]) { display: none !important; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: 0; top: -64px; z-index: 60; background: var(--color-text); color: var(--color-bg); padding: 12px 18px; font-weight: 800; }
 .skip:focus { top: 0; color: var(--color-bg); }

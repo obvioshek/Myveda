@@ -47,7 +47,7 @@ The crawl and test scripts are kept with the project files under
 | 8 | Concept mapping | Learning | fixed |
 | 9 | Active recall | Learning | fixed |
 | 10 | Spaced repetition | Learning | fixed |
-| 11 | Progressive disclosure | Attention and layout | todo |
+| 11 | Progressive disclosure | Attention and layout | fixed |
 | 12 | Processing fluency | Attention and layout | todo |
 | 13 | Attention | Attention and layout | todo |
 | 14 | Pre-attentive cues | Attention and layout | todo |
@@ -605,5 +605,65 @@ and revision pages, the privacy page); term cards and blank-page recall.
 
 **Left.** The list lives on the device, so no reminder can be sent when
 items fall due; the transfer code carries it to another device.
+
+**Status.** fixed.
+
+### 11. Progressive disclosure
+
+**Definition.** Show the few things most readers need first, and keep the
+rest one clear step away. Nielsen, J. (2006), "Progressive disclosure",
+Nielsen Norman Group, 3 December 2006, sets three conditions: what readers
+frequently need must be up front; the control that reveals the rest must
+be labelled so readers know what they will find ("strong information
+scent"); and designs that go beyond two levels of disclosure "typically
+have low usability". It adds that whatever appears on the first view tells
+readers it is important.
+
+**Tests.** (a) No template goes beyond two levels of disclosure. (b) Every
+control that reveals content names what it reveals and shows whether it is
+open. (c) What is shown first is what most readers need, and what is
+folded does not tilt the meaning (a fold must not hide one side of a
+comparison). (d) Folded content stays reachable: by keyboard, by the
+browser's find-in-page, by a link to a passage, and in print.
+
+**Sweep.** Every `<details>` and every button with `aria-expanded` in the
+site (23 controls on a chapter page, 13 on the chapter list, 12 on the home
+page, 4 on Practice, plus the community menus), measured in the rendered
+pages at 1280 and 390 pixels: nesting depth, label, open/closed sign,
+position on the page, print and find behaviour.
+
+**Gaps.**
+- (a) passes: the deepest nesting anywhere is two (a concept, then its
+  "Go deeper" or a term in the contents panel).
+- (d) failed on every chapter page. A closed concept's body was made
+  `inert`, which also takes it out of the browser's find-in-page and out of
+  links that point at a passage. Across 119 chapters, the text of every
+  concept not yet opened could not be found with Ctrl+F.
+- (c) failed on the home page's classical-texts cards: "What it adds" was
+  shown and "Where they differ" was folded, so the first view gave only
+  the side that agrees.
+- (b) failed in three places. Practice's "More options" did not say what
+  it held. The profile menu was named only "More". On phone widths the
+  "+" sign of the chapter's "How they are marked" fold wrapped onto a line
+  of its own, away from the words it belongs to.
+
+**Fixes.**
+- A closed concept's body is now hidden "until found". The browser's find
+  and passage links reach the text and open the concept on the match;
+  keyboard focus still skips closed concepts (checked: no tab stop inside a
+  closed body in 60 presses); answers inside stay hidden until a choice is
+  made; print shows every concept.
+- The classical-texts cards show "What it adds" and "Where they differ"
+  together.
+- Practice's fold is now "Timed test and chapter filters" ("Chapter
+  filters" for terms); the profile menu is "Mute, block or report"; the
+  legend's sign sits after its label.
+
+**Left.** The glossary is one long page (about 51,000 pixels on a laptop).
+It is a reference with a search box and an A to Z index, and folding it
+would take it out of find-in-page, so it stays open. On phones the chapter
+opening (why it matters, the list of concepts, the reading time) puts the
+"Start with the first concept" button just below the first screen; it was
+kept because that list is the chapter's advance organiser (principle 8).
 
 **Status.** fixed.
