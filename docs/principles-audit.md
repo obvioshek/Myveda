@@ -2122,6 +2122,6 @@ context; it is listed for the content governance principle (36).
 - Each step of the reading funnel offers the next: "Start reading" leads to the chapters; a chapter's first button opens the first concept or continues; marking a concept done says how many are left; the last concept and a finished chapter lead to the chapter test.
 - Pages viewed are counted by the provider, so a funnel can start from a page (the chapter list, the five-step walk) without a new step.
 
-**Left.** The funnel's numbers themselves: no counting provider is set on the live site, so there are no counts to read yet, and no drop-off can be named until one is. Marking a concept done, undoing it and marking it again counts `concept-done` twice; it is rare, and a funnel report that keeps the first pass ignores it.
+**Left.** The funnel's numbers themselves. Whether a counting provider is set on the live deployment could not be checked from here; until one is set and has gathered some weeks of counts, no drop-off can be named. Marking a concept done, undoing it and marking it again counts `concept-done` twice; it is rare, and a funnel report that keeps the first pass ignores it.
 
 **Status.** Fixed.
