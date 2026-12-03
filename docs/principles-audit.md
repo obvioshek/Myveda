@@ -60,7 +60,7 @@ The crawl and test scripts are kept with the project files under
 | 21 | Six-part structure (hook, context, core, visual, summary, next step) | Structure | fixed |
 | 22 | Why it matters, as a reason to read | Structure | fixed |
 | 23 | Nudges | Behavioural design | fixed |
-| 24 | Choice architecture | Behavioural design | todo |
+| 24 | Choice architecture | Behavioural design | fixed |
 | 25 | Behavioural economics | Behavioural design | todo |
 | 26 | Norman's three levels | Emotional design | todo |
 | 27 | Microinteractions | Interaction design | todo |
@@ -1426,5 +1426,61 @@ changed.
 
 **Left.** The homepage's example thread starts its "rests on" buttons at
 Lived. It is a labelled example, not a form, so it was left.
+
+**Status.** fixed.
+
+### 24. Choice architecture
+
+**Definition.** Whoever lays out the options shapes the choice. The tools
+named for doing it well are "defaults, expecting error, understanding
+mappings, giving feedback, structuring complex choices, and creating
+incentives" (Thaler, R. H., Sunstein, C. R. and Balz, J. P., 2012, "Choice
+Architecture", in E. Shafir (ed.), *The Behavioral Foundations of Public
+Policy*, p. 428). Read from the Harvard Law School bibliography entry and
+its abstract; the chapter itself was not read. Defaults were run under
+principle 23; incentives do not apply to a free site.
+
+**Tests.**
+1. Expecting error: anything that deletes or empties asks first or can be
+   undone, and states what is lost.
+2. Feedback: every action says what happened, and says so truly, including
+   when it fails.
+3. Mappings: a choice is shown in the terms the reader weighs it by (time,
+   amount, what it leaves out).
+4. Structure: long sets of options (119 chapters, 1,481 questions, 1,475
+   terms) are grouped, filtered or searchable.
+
+**Sweep.** Every delete, clear, reset, remove and start-again control; every
+copy and save action and its message; the choices on practice, the level
+check, the study plan, the revision pack and the quiz maker; the chapter
+list, glossary and quiz picker.
+
+**Gaps.**
+- Deleting a collection or a draft in the members' area happened on one tap,
+  with no question and, for a draft, no message.
+- "Clear the quiz" emptied a quiz of every chosen question on one tap.
+- "Copy link" on a question or a post said "Link copied" even when the
+  browser had refused the copy.
+- Copy buttons on "Cite this page", the feed address, the quiz link and the
+  quiz score went silent when a copy failed.
+- Practice offered 10 to 50 questions with no sense of how long that takes.
+
+**Fixes.**
+- Collections, drafts and clearing a quiz now ask first, saying what is
+  lost and, for a collection, what stays. A deleted draft confirms it.
+- Copy actions say "copied" only when the copy worked; otherwise they say
+  so, and where there is a box, select its text to copy by hand.
+- Practice states the time under the start button: about half a minute a
+  question untimed, as the level check reckons, or the exact time allowed
+  in a timed test.
+
+**Passed.** Deleting a question or a post, and clearing the review list,
+already asked first. Adding a transfer code shows what it holds and merges
+rather than replaces. Calculators return to the chapter's example in one
+step. The study plan states minutes a day and per week; the level check
+states its length. Chapters are grouped by unit, the glossary has A to Z and
+a filter, and the quiz maker filters by unit and chapter.
+
+**Left.** None.
 
 **Status.** fixed.

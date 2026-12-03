@@ -64,6 +64,7 @@ export default function LibraryView({ lib, tab }: { lib: LibraryData; tab: (type
               <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                 <b style={{ flex: 1 }}>{c.name}</b>
                 <button className="btn btn-ghost act" type="button" style={{ padding: "4px 8px", fontSize: 13 }} onClick={async () => {
+                  if (!window.confirm(`Delete the collection “${c.name}”? The saved items stay in Saved.`)) return;
                   if ((await run(deleteCollection(c.id))).ok) toast(`Deleted “${c.name}”. The saved items stay in Saved.`);
                 }}>Delete</button>
               </div>
@@ -104,7 +105,10 @@ export default function LibraryView({ lib, tab }: { lib: LibraryData; tab: (type
                 <div className="sub">Saved {d.when}</div>
               </div>
               <button className="btn btn-secondary" type="button" onClick={() => openCompose(d.draft)}>Continue</button>
-              <button className="btn btn-ghost act" type="button" onClick={() => run(deleteDraft(d.id))}>Delete</button>
+              <button className="btn btn-ghost act" type="button" onClick={async () => {
+                if (!window.confirm("Delete this draft? It can’t be brought back.")) return;
+                if ((await run(deleteDraft(d.id))).ok) toast("Draft deleted.");
+              }}>Delete</button>
             </div>
           ))}
           {lib.drafts.length === 0 && <p className="muted" style={{ fontSize: 15 }}>No drafts. Anything you start writing is kept here until you post it.</p>}

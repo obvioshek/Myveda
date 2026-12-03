@@ -55,8 +55,9 @@ export default function ReaderView({ r }: { r: ReaderData }) {
   };
 
   const share = async () => {
-    try { await navigator.clipboard.writeText(window.location.href); } catch { /* clipboard blocked */ }
-    toast("Link copied. The label travels with it.");
+    // say "copied" only when it was (principle 24: feedback that is true)
+    try { await navigator.clipboard.writeText(window.location.href); toast("Link copied. The label travels with it."); }
+    catch { toast("Couldn’t copy. Copy the address from your browser’s address bar."); }
   };
 
   const flipSave = async () => {

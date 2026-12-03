@@ -92,8 +92,9 @@ export default function QuestionView({ q }: { q: QuestionData }) {
             setSaved(!saved); const r = await run(toggleSave("question", q.id)); if (!r.ok) setSaved(saved);
           }}>{saved ? "Saved" : "Save"}</button>
           <button className="btn btn-secondary" type="button" onClick={async () => {
-            try { await navigator.clipboard.writeText(window.location.href); } catch { /* blocked */ }
-            toast("Link copied. Paste it into a community to share it there.");
+            // say "copied" only when it was (principle 24: feedback that is true)
+            try { await navigator.clipboard.writeText(window.location.href); toast("Link copied. Paste it into a community to share it there."); }
+            catch { toast("Couldn’t copy. Copy the address from your browser’s address bar."); }
           }}>Copy link</button>
           {q.mine && (
             <button className="btn btn-secondary" type="button" onClick={async () => {

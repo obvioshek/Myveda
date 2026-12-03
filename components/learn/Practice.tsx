@@ -387,6 +387,14 @@ export default function Practice() {
           {what === "recall" && recalls === null ? "Loading…" : !pool.length ? "Choose a unit" : isExam ? `Start a ${Math.min(howMany, pool.length)}-question timed test` : `Start ${Math.min(howMany, pool.length)} ${noun}`}
         </button>
       </div>
+      {/* The count in the time it takes (principle 24: a choice shown in the
+          terms the reader weighs it by). Untimed questions are reckoned at
+          half a minute each, as in the level check. */}
+      {what === "questions" && pool.length > 0 && (
+        <p className="ci-fine">{isExam && pace > 0
+          ? `Time allowed: ${Math.round(Math.min(howMany, pool.length) * pace / 60)} minutes.`
+          : `About ${Math.max(1, Math.round(Math.min(howMany, pool.length) * 0.5))} minutes.`}</p>
+      )}
     </section>
   );
 
@@ -836,13 +844,13 @@ function quizSession(items: Q[], title: string, exam: Session["exam"], missing: 
 
 // A line a student can send their teacher: the quiz, the score and the date.
 function QuizResult({ title, right, of, answered }: { title: string; right: number; of: number; answered: number }) {
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<boolean | null>(null);
   const [when] = useState(() => new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }));
   const line = `${title || "Veda Verse quiz"}: ${right} of ${of} right${answered < of ? ` (${of - answered} not answered)` : ""}, ${when}.`;
   return (
     <div className="qz-res">
       <p><span className="label">To send your teacher</span>{line}</p>
-      <button type="button" className="btn btn-secondary" onClick={async () => { try { await navigator.clipboard.writeText(line); setCopied(true); } catch { setCopied(false); } }}>{copied ? "Copied" : "Copy"}</button>
+      <button type="button" className="btn btn-secondary" onClick={async () => { try { await navigator.clipboard.writeText(line); setCopied(true); } catch { setCopied(false); } }}>{copied ? "Copied" : copied === false ? "Couldn’t copy; select the line" : "Copy"}</button>
     </div>
   );
 }

@@ -34,10 +34,10 @@ export default function QuizBuilder() {
   const [failed, setFailed] = useState(false);
   const [unit, setUnit] = useState("");
   const [chapter, setChapter] = useState("");
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<boolean | null>(null);
   const [origin, setOrigin] = useState("");
   const quiz = parse(useDevice(KEY));
-  const save = (next: Partial<Quiz>) => { setCopied(false); writeDevice(KEY, JSON.stringify({ ...quiz, ...next })); };
+  const save = (next: Partial<Quiz>) => { setCopied(null); writeDevice(KEY, JSON.stringify({ ...quiz, ...next })); };
 
   useEffect(() => {
     let live = true;
@@ -133,7 +133,7 @@ export default function QuizBuilder() {
               ))}
             </ol>
           )}
-          {chosen.length > 0 && <button type="button" className="pr-link" onClick={() => save({ ids: [] })}>Clear the quiz</button>}
+          {chosen.length > 0 && <button type="button" className="pr-link" onClick={() => { if (window.confirm(`Take all ${chosen.length} questions out of the quiz?`)) save({ ids: [] }); }}>Clear the quiz</button>}
 
           <div className="tl-f">
             <label htmlFor="qz-title">Title, shown to students</label>
@@ -158,9 +158,9 @@ export default function QuizBuilder() {
           <h2 className="h-xs"><span className="qz-n">3</span>Share or print</h2>
           {chosen.length === 0 ? <p className="ci-fine">The link appears once the quiz has a question.</p> : (
             <>
-              <div className="tl-in qz-link"><input type="text" readOnly value={link} aria-label="Link to the quiz" onFocus={e => e.currentTarget.select()} /></div>
+              <div className="tl-in qz-link"><input id="qz-link" type="text" readOnly value={link} aria-label="Link to the quiz" onFocus={e => e.currentTarget.select()} /></div>
               <div className="btn-row">
-                <button type="button" className="btn btn-primary" onClick={async () => { try { await navigator.clipboard.writeText(link); setCopied(true); } catch { setCopied(false); } }}>{copied ? "Link copied" : "Copy the link"}</button>
+                <button type="button" className="btn btn-primary" onClick={async () => { try { await navigator.clipboard.writeText(link); setCopied(true); } catch { setCopied(false); (document.getElementById("qz-link") as HTMLInputElement | null)?.select(); } }}>{copied ? "Link copied" : copied === false ? "Couldn’t copy; copy it from the box" : "Copy the link"}</button>
                 <a className="btn btn-secondary" href={href} target="_blank" rel="noopener">Preview<NewTab /></a>
                 <button type="button" className="btn btn-secondary" onClick={() => window.print()}>Print with answer key</button>
               </div>
