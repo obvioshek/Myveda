@@ -42,7 +42,7 @@ The crawl and test scripts are kept with the project files under
 | 3 | Source credibility | Content | fixed |
 | 4 | Actionability | Content | fixed |
 | 5 | Chunking | Learning | fixed |
-| 6 | Dual coding | Learning | todo |
+| 6 | Dual coding | Learning | fixed |
 | 7 | Cognitive load | Learning | todo |
 | 8 | Concept mapping | Learning | todo |
 | 9 | Active recall | Learning | todo |
@@ -340,5 +340,55 @@ a chapter, 491 words a concept outside "Go deeper".
 
 **Left.** One "Don't confuse" note in human resource planning is 117
 words; it compares two lists and reads as one point, so it stays whole.
+
+**Status.** fixed.
+
+### 6. Dual coding
+
+**Definition.** Words and pictures are held in two linked memory codes, so
+an idea given in both is easier to recall than one given in words alone
+(Paivio, 1986, *Mental Representations: A Dual Coding Approach*, Oxford
+University Press). People learn better from words with a relevant picture
+than from words alone, and when the picture sits next to the words that
+explain it (Mayer, 2009, *Multimedia Learning*, 2nd ed., Cambridge
+University Press: the multimedia and spatial contiguity principles).
+
+**Tests.** (a) Every concept has a visual that carries its structure: a
+table for comparisons, a figure for a sequence, a cycle, a shape over time
+or a part-whole split. (b) Each figure sits beside the paragraph it
+illustrates and has a caption that says what to see in it. (c) Each figure
+has a text alternative: a labelled image, or one hidden inside a labelled
+wrapper. (d) Figures read in both themes. (e) A figure adds a picture of
+the idea, not decoration.
+
+**Sweep.** All 492 concepts, their 195 inline figures and 682 tables; every
+image on the 185 crawled pages.
+
+**Gaps.**
+- Twelve concepts had no visual at all: what a decision rests on, what
+  makes demand elastic, using elasticity in decisions, the cardinal and
+  the ordinal approaches to utility, the socio-technical approach, group
+  dynamics, the meaning of strategic HRM (a chain written as arrows in
+  text), the limits of green HRM, operating profit and ROCE, dividend
+  discount models, and range and quartile deviation.
+- Four concepts whose structure is a sequence or a comparison of amounts
+  were shown only as a table: Tuckman's stages, the SCOR processes of a
+  supply chain, the life-cycle cost of two machines, and Vernon's product
+  life cycle in trade.
+- Passed: every figure has a caption and a text alternative; every image
+  on the crawled pages has alternative text or a label; figures use the
+  house colours, which switch in the dark theme.
+
+**Fixes.**
+- Sixteen figures, each placed next to the paragraph it pictures, with a
+  caption that states the point and uses the chapter's own example and
+  numbers (the chai stall's ₹2,160 against ₹2,000; Kaveri's ₹100 of sales;
+  the dividend falling in present value from ₹3.57 to ₹2.77; machines X
+  and Y at ₹15.07 and ₹16.17 lakh in today's money). The strategic HRM
+  chain replaces its text arrows.
+- Every concept now has a visual: 492 of 492.
+
+**Left.** None for this principle. Tables remain the visual for
+comparisons, which is what they show best.
 
 **Status.** fixed.
