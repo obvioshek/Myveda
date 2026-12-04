@@ -1,0 +1,66 @@
+# Every Sunday morning (08:00 IST): draft the coming week's social posts from
+# the site's content, check them, and check the live site as search engines
+# see it. Nothing is posted anywhere. The drafts appear in this run's summary
+# and as a downloadable artifact; if a draft or the site has a problem, the
+# run fails and GitHub emails the repository's owner.
+name: Marketing weekly
+
+on:
+  schedule:
+    - cron: "30 2 * * 0"
+  # A change to the drafting or checking code is tried on its pull request.
+  pull_request:
+    paths:
+      - "lib/marketing/**"
+      - "scripts/marketing/**"
+      - "content/learn/**"
+      - ".github/workflows/marketing-weekly.yml"
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Which week to draft: 'next', 'this' or a site week number"
+        default: next
+      weeks:
+        description: "How many weeks to draft"
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  drafts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Draft and check the posts
+        env:
+          WEEK: ${{ github.event.inputs.week || 'next' }}
+          WEEKS: ${{ github.event.inputs.weeks || '1' }}
+        run: |
+          set -o pipefail
+          npx tsx scripts/marketing/drafts.ts --week "$WEEK" --weeks "$WEEKS" --out marketing-drafts | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Check the next year of drafts
+        run: npx tsx scripts/marketing/drafts.ts --week next --check 52
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: marketing-drafts
+          path: marketing-drafts/
+          retention-days: 90
+
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the live site
+        run: node scripts/marketing/site-check.mjs

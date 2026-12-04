@@ -47,3 +47,4 @@ dist/
 
 # Python bytecode from scripts/learn
 __pycache__/
+/marketing-drafts/

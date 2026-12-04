@@ -11,6 +11,10 @@
     {
       "path": "/api/keepalive",
       "schedule": "41 9 * * *"
+    },
+    {
+      "path": "/api/marketing-digest",
+      "schedule": "30 2 * * 0"
     }
   ],
   "git": {
